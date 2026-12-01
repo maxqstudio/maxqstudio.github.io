@@ -1,42 +1,9 @@
 {
   "schema": "pretio.product_highlights.v1",
-  "revision": "pretio-highlights-ZA-20261123T025341Z",
-  "items": [
-    {
-      "id": "pnp-za-country:crosse-blackwell-tangy-mayonnaise-750g",
-      "catalog_id": "pnp-za-country",
-      "retailer": "Pick n Pay",
-      "product_name": "Crosse & Blackwell Tangy Mayonnaise",
-      "brand": "Crosse & Blackwell",
-      "package_size": "750 g",
-      "normal_price": "49.99",
-      "promo_price": "41.99",
-      "currency": "ZAR",
-      "image_url": "https://cdn-prd-02.pnp.co.za/sys-master/images/h8b/had/85415696334878/silo-product-image-v2-18Nov2026-060038-6009522301262-Straight_on-484594-66_400Wx400H",
-      "source_url": "https://www.pnp.co.za/crosse-blackwell-tangy-mayonnaise-750g/p/000000000000174480_EA",
-      "observed_at": "2026-11-23T02:52:33Z",
-      "valid_from": "2026-11-09",
-      "valid_until": "2026-11-29"
-    },
-    {
-      "id": "pnp-za-country:all-gold-tomato-sauce-700ml",
-      "catalog_id": "pnp-za-country",
-      "retailer": "Pick n Pay",
-      "product_name": "All Gold Tomato Sauce",
-      "brand": "All Gold",
-      "package_size": "700 ml",
-      "normal_price": "41.99",
-      "promo_price": "34.99",
-      "currency": "ZAR",
-      "image_url": "https://cdn-prd-02.pnp.co.za/sys-master/images/hb2/h98/11196740894750/silo-product-image-v2-08Jun2023-180209-60019578-Straight_on-151095-739_400Wx400H",
-      "source_url": "https://www.pnp.co.za/all-gold-tomato-sauce-700ml/p/000000000000458531_EA",
-      "observed_at": "2026-11-23T02:52:33Z",
-      "valid_from": "2026-11-09",
-      "valid_until": "2026-11-29"
-    }
-  ],
+  "revision": "pretio-highlights-ZA-20261201T142911Z",
+  "items": [],
   "country": "ZA",
   "currency": "ZAR",
   "schema_version": 1,
-  "generated_at": "2026-11-23T02:53:41Z"
+  "generated_at": "2026-12-01T14:29:11Z"
 }
