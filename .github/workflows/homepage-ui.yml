@@ -9,6 +9,9 @@ on:
       - 'script.js'
       - 'images/maxq-tools-logo.svg'
       - 'tests/homepage-smoke.test.mjs'
+      - 'nightridge/index.html'
+      - 'nightridge/nightridge.css'
+      - 'images/google-play-badge-dark.png'
       - '.github/workflows/homepage-ui.yml'
   pull_request:
     paths:
@@ -18,6 +21,9 @@ on:
       - 'script.js'
       - 'images/maxq-tools-logo.svg'
       - 'tests/homepage-smoke.test.mjs'
+      - 'nightridge/index.html'
+      - 'nightridge/nightridge.css'
+      - 'images/google-play-badge-dark.png'
       - '.github/workflows/homepage-ui.yml'
   workflow_dispatch:
 

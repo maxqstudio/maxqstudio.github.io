@@ -23,6 +23,41 @@ const appearance = async (page) => page.evaluate(() => ({
 }));
 
 try {
+
+  for (const width of [320, 375, 768, 1440]) {
+    for (const stylesheetBlocked of [false, true]) {
+      await test(`Night Ridge Google Play badge stays compact at ${width}px (CSS blocked: ${stylesheetBlocked})`, async () => {
+        const page = await browser.newPage({ viewport: { width, height: 900 } });
+        try {
+          if (stylesheetBlocked) {
+            await page.route('**/nightridge/nightridge.css*', route => route.abort());
+          }
+          const res = await page.goto(base + '/nightridge/index.html', { waitUntil: 'load' });
+          assert.equal(res?.status(), 200);
+          const link = page.getByRole('link', { name: 'Get Night Ridge on Google Play' });
+          assert.equal(await link.getAttribute('href'), 'https://play.google.com/store/apps/details?id=com.maxq.nightridge');
+          const badge = link.locator('img');
+          const size = await badge.evaluate(img => ({
+            loaded: img.complete && img.naturalWidth > 0,
+            width: img.getBoundingClientRect().width,
+            height: img.getBoundingClientRect().height,
+            ratio: img.naturalWidth / img.naturalHeight,
+          }));
+          assert.ok(size.loaded, 'badge must load');
+          assert.ok(size.width >= 180 && size.width <= 200, 'badge must remain compact');
+          assert.ok(Math.abs(size.width / size.height - size.ratio) < 0.05, 'badge aspect ratio must be preserved');
+          if (!stylesheetBlocked) {
+            assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth), false);
+            assert.equal(await page.locator('.actions a[href="support.html"]').isVisible(), true);
+            await page.screenshot({ path: `artifacts/screenshots/nightridge-${width}.png` });
+          }
+        } finally {
+          await page.close();
+        }
+      });
+    }
+  }
+
   await test('Max Cam Scanner pages describe standalone accounts, live AI, and current processing accurately', () => {
     assertTermsPages();
   });

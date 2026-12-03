@@ -47,8 +47,8 @@ h2 { font-size: clamp(28px, 4vw, 40px); margin-bottom: 12px; }
 h3 { font-size: 19px; margin-bottom: 6px; }
 .lead { font-size: 18px; max-width: 520px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
-.google-play-link { display: inline-flex; max-width: 100%; border-radius: 8px; }
-.google-play-badge { width: min(260px, 72vw); height: auto; }
+.google-play-link { display: inline-flex; flex: 0 1 200px; max-width: 100%; border-radius: 8px; }
+.google-play-badge { display: block; width: 200px; max-width: 100%; height: auto; }
 .google-play-link:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 16px; font-weight: 750; text-decoration: none; }
 .button.primary { background: var(--red); color: #fff; }
@@ -96,6 +96,10 @@ details p { margin-top: 8px; }
   .card.wide { grid-row: auto; }
 }
 @media (max-width: 420px) {
+  .header-inner { flex-wrap: wrap; gap: 4px 12px; padding-block: 8px; }
+  .nav { flex-wrap: wrap; }
+  .footer-inner nav { flex-wrap: wrap; max-width: 100%; }
+  .footer-inner a { overflow-wrap: anywhere; }
   .brand { font-size: 16px; gap: 8px; }
   .brand img { width: 32px; height: 32px; }
   .nav { gap: 11px; font-size: 12.5px; }
