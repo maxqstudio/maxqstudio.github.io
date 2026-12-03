@@ -47,6 +47,10 @@ try {
           assert.ok(size.width >= 180 && size.width <= 200, 'badge must remain compact');
           assert.ok(Math.abs(size.width / size.height - size.ratio) < 0.05, 'badge aspect ratio must be preserved');
           if (!stylesheetBlocked) {
+            assert.notEqual(await badge.evaluate(img => getComputedStyle(img).clipPath), 'none', 'white PNG canvas and shadow must be clipped');
+            await link.focus();
+            assert.equal(await link.evaluate(a => getComputedStyle(a).outlineColor), 'rgb(137, 169, 200)', 'keyboard focus remains visible without a white outline');
+            await link.blur();
             assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth), false);
             assert.equal(await page.locator('.actions a[href="support.html"]').isVisible(), true);
             await page.screenshot({ path: `artifacts/screenshots/nightridge-${width}.png` });

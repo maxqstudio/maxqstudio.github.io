@@ -48,8 +48,9 @@ h3 { font-size: 19px; margin-bottom: 6px; }
 .lead { font-size: 18px; max-width: 520px; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 28px; }
 .google-play-link { display: inline-flex; flex: 0 1 200px; max-width: 100%; border-radius: 8px; }
-.google-play-badge { display: block; width: 200px; max-width: 100%; height: auto; }
-.google-play-link:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+/* Mask the baked-in white canvas and drop shadow in the shared PNG. */
+.google-play-badge { display: block; width: 200px; max-width: 100%; height: auto; clip-path: inset(1.5% 1.5% 8.5% round 13px); }
+.google-play-link:focus-visible { outline: 2px solid #89a9c8; outline-offset: 3px; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; border-radius: 16px; font-weight: 750; text-decoration: none; }
 .button.primary { background: var(--red); color: #fff; }
 .button.secondary { border: 1px solid var(--line); background: var(--panel); }
