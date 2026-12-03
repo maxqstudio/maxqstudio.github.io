@@ -96,6 +96,10 @@ details p { margin-top: 8px; }
   .card.wide { grid-row: auto; }
 }
 @media (max-width: 420px) {
+  .header-inner { flex-wrap: wrap; gap: 4px 12px; padding-block: 8px; }
+  .nav { flex-wrap: wrap; }
+  .footer-inner nav { flex-wrap: wrap; max-width: 100%; }
+  .footer-inner a { overflow-wrap: anywhere; }
   .brand { font-size: 16px; gap: 8px; }
   .brand img { width: 32px; height: 32px; }
   .nav { gap: 11px; font-size: 12.5px; }
