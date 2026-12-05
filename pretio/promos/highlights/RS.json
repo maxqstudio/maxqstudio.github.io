@@ -46,21 +46,6 @@
       "valid_until": "2026-12-06"
     },
     {
-      "id": "idea-rs-60008511-limun",
-      "catalog_id": "idea-rs-country",
-      "retailer": "IDEA",
-      "product_name": "Limun",
-      "normal_price": "189.99",
-      "promo_price": "129.99",
-      "currency": "RSD",
-      "image_url": "https://online.idea.rs/images/products/101/101101107_1.jpg?1582726402",
-      "source_url": "https://online.idea.rs/#!/products/60008511/limun",
-      "logo_url": "https://www.idea.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:47:19Z",
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-11-29"
-    },
-    {
       "id": "idea-rs-60000949-pavlaka-20-mm-180g-moja-kravica",
       "catalog_id": "idea-rs-country",
       "retailer": "IDEA",
@@ -74,36 +59,6 @@
       "observed_at": "2026-11-23T02:47:19Z",
       "valid_from": "2026-11-23",
       "valid_until": "2026-12-06"
-    },
-    {
-      "id": "idea-rs-60005614-rosa-voda-negazirana-0-5l",
-      "catalog_id": "idea-rs-country",
-      "retailer": "IDEA",
-      "product_name": "Rosa voda negazirana 0,5l",
-      "normal_price": "59.99",
-      "promo_price": "52.99",
-      "currency": "RSD",
-      "image_url": "https://online.idea.rs/images/products/309/309013904_1.jpg?1736414108",
-      "source_url": "https://online.idea.rs/#!/products/60005614/rosa-voda-negazirana-0-5l",
-      "logo_url": "https://www.idea.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:47:19Z",
-      "valid_from": "2026-11-01",
-      "valid_until": "2026-11-30"
-    },
-    {
-      "id": "idea-rs-60013372-mandarina",
-      "catalog_id": "idea-rs-country",
-      "retailer": "IDEA",
-      "product_name": "Mandarina",
-      "normal_price": "179.99",
-      "promo_price": "159.99",
-      "currency": "RSD",
-      "image_url": "https://online.idea.rs/images/products/101/101101110_1.jpg?1638792908",
-      "source_url": "https://online.idea.rs/#!/products/60013372/mandarina",
-      "logo_url": "https://www.idea.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:47:19Z",
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-11-29"
     },
     {
       "id": "idea-rs-60000416-pavlaka-20-mm-700g-moja-kravica",
@@ -362,8 +317,8 @@
       "brand": "Plazma"
     }
   ],
-  "revision": "pretio-highlights-RS-20261125230700Z",
-  "generated_at": "2026-11-25T23:07:00Z",
+  "revision": "pretio-highlights-RS-20261201T142911Z",
+  "generated_at": "2026-12-01T14:29:11Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",

@@ -123,7 +123,27 @@ class StrictPretioValidatorTests(unittest.TestCase):
         for cc in ("CH", "ZA"):
             p = f"pretio/promos/highlights/{cc}.json"
             feed = validator.read(self.file(p))
-            expired_item = dict(feed["items"][0], id=f"synthetic-expired-{cc}", valid_from="2026-09-17", valid_until="2026-09-23")
+            if feed["items"]:
+                template = feed["items"][0]
+            else:
+                catalog = next(
+                    row
+                    for row in validator.read(self.file("pretio/promos/catalog_app.json"))["items"]
+                    if any(location["country_code"] == cc for location in row["locations"])
+                )
+                template = {
+                    "id": f"synthetic-template-{cc}",
+                    "catalog_id": catalog["id"],
+                    "retailer": catalog["merchant"],
+                    "product_name": "Synthetic pruning fixture",
+                    "normal_price": "2",
+                    "promo_price": "1",
+                    "currency": validator.load_currency(self.root)[cc],
+                    "image_url": "https://example.invalid/synthetic.png",
+                    "source_url": catalog["url"],
+                    "observed_at": "2026-09-17T00:00:00Z",
+                }
+            expired_item = dict(template, id=f"synthetic-expired-{cc}", valid_from="2026-09-17", valid_until="2026-09-23")
             feed["items"].append(expired_item)
             self.rewrite(p, feed)
         de_before = self.file("pretio/promos/highlights/DE.json").read_bytes()
