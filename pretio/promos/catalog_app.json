@@ -81,7 +81,8 @@
     "carrefour.ro",
     "www.aldi.es",
     "www.carrefouruae.com",
-    "www.lidl.pl"
+    "www.lidl.pl",
+    "www.eurospin.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2532,8 +2533,30 @@
         }
       ],
       "last_verified_at": "2026-11-18T03:09:34Z"
+    },
+    {
+      "id": "eurospin-it-volantini",
+      "merchant": "Eurospin",
+      "publisher": "Eurospin Italia S.p.A.",
+      "title": "Eurospin Italia — volantini per negozio",
+      "summary": "Official flyer directory for Italy. Select a store to view local promotions; availability and validity dates vary by store.",
+      "coverage_type": "national",
+      "coverage_label": "Italy — select a store for local offers",
+      "content_type": "webview",
+      "url": "https://www.eurospin.com/it-it/volantino/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "sort_order": 920,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IT",
+          "country": "Italy"
+        }
+      ],
+      "last_verified_at": "2026-12-02T03:09:11Z"
     }
   ],
-  "catalog_revision": "pretio-catalog-expired-it-2026-11-26-v1",
+  "catalog_revision": "pretio-catalog-eurospin-it-2026-12-02-v1",
   "schema_version": 2
 }
