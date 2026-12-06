@@ -1,0 +1,52 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "RS",
+  "currency": "RSD",
+  "revision": "pretio-highlights-v2-RS-20261206T154750Z",
+  "generated_at": "2026-12-06T15:47:50Z",
+  "items": [
+    {
+      "id": "lidl-rs-66000581-doma-i-kupus",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaći kupus",
+      "normal_price": "69.99",
+      "promo_price": "54.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp2c7a08029f3c4a819a1aa5968857085e.png",
+      "source_url": "https://www.lidl.rs/p/domaci-kupus/p66000581",
+      "observed_at": "2026-12-06T15:47:46Z",
+      "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11150766-banane",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Banane",
+      "normal_price": "219.99",
+      "promo_price": "179.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcpee9b5edda4384d6fba0ac93727dd6b8c.png",
+      "source_url": "https://www.lidl.rs/p/banane/p11150766",
+      "observed_at": "2026-12-06T15:47:46Z",
+      "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    }
+  ]
+}

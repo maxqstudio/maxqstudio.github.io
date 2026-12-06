@@ -83,7 +83,13 @@
     "www.carrefouruae.com",
     "www.lidl.pl",
     "www.eurospin.com",
-    "guardianindonesia.co.id"
+    "guardianindonesia.co.id",
+    "www.jiomart.com",
+    "www.sparindia.com",
+    "www.spencers.in",
+    "www.waltermartdelivery.com.ph",
+    "www.landers.ph",
+    "www.snrshopping.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2581,8 +2587,177 @@
         }
       ],
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png"
+    },
+    {
+      "id": "jiomart-in-country",
+      "merchant": "JioMart",
+      "publisher": "Reliance Retail / JioMart",
+      "title": "JioMart India Grocery Offers",
+      "summary": "Official online grocery deals and promotions from JioMart India.",
+      "coverage_type": "national",
+      "coverage_label": "India",
+      "content_type": "webview",
+      "url": "https://www.jiomart.com/c/groceries/2",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 930,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "spar-in-country",
+      "merchant": "SPAR India",
+      "publisher": "SPAR Hypermarket India",
+      "title": "SPAR India Official Grocery Store",
+      "summary": "Official hypermarket offers and grocery promotions from SPAR India.",
+      "coverage_type": "national",
+      "coverage_label": "India",
+      "content_type": "webview",
+      "url": "https://www.sparindia.com/",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 935,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "spencers-in-country",
+      "merchant": "Spencer's",
+      "publisher": "Spencer's Retail",
+      "title": "Spencer's India Official Offers",
+      "summary": "Official supermarket deals and daily essentials from Spencer's India.",
+      "coverage_type": "national",
+      "coverage_label": "India",
+      "content_type": "webview",
+      "url": "https://www.spencers.in/",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 940,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "waltermart-ph-country",
+      "merchant": "WalterMart",
+      "publisher": "WalterMart Supermarket",
+      "title": "WalterMart Philippines Official Offers",
+      "summary": "Official supermarket promos and grocery delivery deals from WalterMart Philippines.",
+      "coverage_type": "national",
+      "coverage_label": "Philippines",
+      "content_type": "webview",
+      "url": "https://www.waltermartdelivery.com.ph/",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 950,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PH",
+          "country": "Philippines"
+        }
+      ]
+    },
+    {
+      "id": "landers-ph-country",
+      "merchant": "Landers Superstore",
+      "publisher": "Landers Superstore",
+      "title": "Landers Superstore Philippines Deals",
+      "summary": "Official superstore grocery deals and promos from Landers Philippines.",
+      "coverage_type": "national",
+      "coverage_label": "Philippines",
+      "content_type": "webview",
+      "url": "https://www.landers.ph/",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 955,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PH",
+          "country": "Philippines"
+        }
+      ]
+    },
+    {
+      "id": "snr-ph-country",
+      "merchant": "S&R Shopping",
+      "publisher": "S&R Membership Shopping",
+      "title": "S&R Philippines Official Offers",
+      "summary": "Official grocery deals and seasonal promotions from S&R Philippines.",
+      "coverage_type": "national",
+      "coverage_label": "Philippines",
+      "content_type": "webview",
+      "url": "https://www.snrshopping.com/",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 960,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PH",
+          "country": "Philippines"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-online-offers",
+      "merchant": "Lidl Schweiz",
+      "publisher": "Lidl Schweiz",
+      "title": "Lidl Schweiz — Aktuelle Angebote",
+      "summary": "Official weekly offers and discounted products on lidl.ch.",
+      "coverage_type": "national",
+      "coverage_label": "Switzerland",
+      "content_type": "webview",
+      "url": "https://www.lidl.ch/de",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T15:46:00Z",
+      "status": "active",
+      "sort_order": 965,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ],
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     }
   ],
-  "catalog_revision": "pretio-catalog-guardian-id-2026-12-06-v1",
+  "catalog_revision": "pretio-catalog-in-ph-ch-2026-12-06-v1",
   "schema_version": 2
 }

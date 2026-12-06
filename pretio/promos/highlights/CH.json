@@ -1,7 +1,34 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261125230700Z",
+  "revision": "pretio-highlights-CH-20261206T154750Z",
   "items": [
+    {
+      "id": "lidl-ch-10062906-capri-sun-multivitamin",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "CAPRI SUN Multivitamin",
+      "normal_price": "4.95",
+      "promo_price": "2.45",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/bNx2Pa9m80rWJr68AsylmLs3YNxLD-FynbLpBmrNQMM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wRjY1QzI1OTc5NTJFREYzNzcwNkVGQTh/DMjY4REMzMzdCMTRCRUMzQkQ1NENBM0NFRENDMkJGNzJFNDZGQ0Y2LnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/capri-sun-multivitamin/p10062906",
+      "observed_at": "2026-12-06T15:47:37Z",
+      "brand": "CAPRI SUN",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
+    },
+    {
+      "id": "lidl-ch-10062852-romatomaten",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Romatomaten",
+      "normal_price": "2.45",
+      "promo_price": "1.89",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/_ddvL1_gl9WsHg9qiYyks5appsYvcaySMm_Y9Lyamto/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENEE5REQwOTEzMTVGMTZEMEY5M0U1MEJ/GMkJEOEQzRTkyNjRBODJDQTJERUI2QzQxOTAzN0IxQUI4NUE2OTA5LnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/romatomaten/p10062852",
+      "observed_at": "2026-12-06T15:47:37Z",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
+    },
     {
       "id": "aldi-suisse-ch-000000000000304228",
       "catalog_id": "aldi-suisse-ch-country",
@@ -72,7 +99,7 @@
       "package_size": "70 g"
     }
   ],
-  "generated_at": "2026-11-25T23:07:00Z",
+  "generated_at": "2026-12-06T15:47:50Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
