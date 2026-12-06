@@ -1,0 +1,99 @@
+name: Pretio daily product highlights sync
+
+on:
+  schedule:
+    # 09:17 and 21:17 WITA (UTC+8)
+    - cron: '17 1,13 * * *'
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: 'Optional comma-separated country codes (blank = all adapters)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry-run only (do not open/update PR)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: pretio-daily-highlights
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run crawler unit tests
+        run: python -m unittest discover -s tooling/pretio_crawler -t . -p 'test_*.py' -v
+
+      - name: Run daily highlights crawler (v1 + v2)
+        env:
+          INPUT_COUNTRIES: ${{ inputs.countries }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          args=(--summary-md /tmp/pretio-daily-summary.md)
+          if [ -n "$INPUT_COUNTRIES" ]; then
+            args+=(--countries "$INPUT_COUNTRIES")
+          fi
+          if [ "$INPUT_DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          python -m tooling.pretio_crawler.runner "${args[@]}"
+          cat /tmp/pretio-daily-summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Strict validation (v1 + v2)
+        if: ${{ !inputs.dry_run }}
+        run: |
+          python tooling/pretio_public_content/validate.py --strict-expiry
+          python -m tooling.pretio_crawler.runner --validate-v2-only
+
+      - name: Check for feed changes
+        id: diff
+        if: ${{ !inputs.dry_run }}
+        run: |
+          if [ -n "$(git status --porcelain -- pretio/promos/highlights)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Push branch and open or update daily PR
+        if: ${{ !inputs.dry_run && steps.diff.outputs.changed == 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          branch="automation/pretio-daily-highlights"
+          today="$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add pretio/promos/highlights
+          git commit -m "chore(pretio): daily product highlights sync ($today)"
+          git push --force-with-lease origin "$branch"
+
+          existing="$(gh pr list --head "$branch" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$existing" ]; then
+            gh pr edit "$existing" \
+              --title "chore(pretio): daily product highlights sync ($today)" \
+              --body-file /tmp/pretio-daily-summary.md
+          else
+            gh pr create \
+              --base main \
+              --head "$branch" \
+              --title "chore(pretio): daily product highlights sync ($today)" \
+              --body-file /tmp/pretio-daily-summary.md
+          fi

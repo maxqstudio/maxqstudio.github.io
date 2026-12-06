@@ -11,11 +11,11 @@ import hashlib
 import json
 import re
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.parse import urlsplit
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 CAT_TOP = {"allowed_hosts", "location_contract", "schema", "items", "catalog_revision", "schema_version"}
 CAT_REQUIRED = {"id", "merchant", "publisher", "title", "summary", "coverage_type", "coverage_label", "content_type", "url", "source_type", "status", "sort_order", "locations"}
@@ -101,10 +101,16 @@ def official_match(source: str, catalog: str) -> bool:
     return a == b or a.endswith("." + b)
 
 
+UTC_OFFSET_FALLBACK = {"ID": 7, "CL": -3, "RS": 1, "US": -8, "ZA": 2, "DE": 1, "CH": 1}
+
+
 def country_today(code: str, override: date | None = None) -> date:
     if override:
         return override
-    return datetime.now(ZoneInfo(TIMEZONE.get(code, "UTC"))).date()
+    try:
+        return datetime.now(ZoneInfo(TIMEZONE.get(code, "UTC"))).date()
+    except ZoneInfoNotFoundError:
+        return datetime.now(timezone(timedelta(hours=UTC_OFFSET_FALLBACK.get(code, 0)))).date()
 
 
 def load_catalog(root: Path):

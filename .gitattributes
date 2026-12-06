@@ -1,1 +1,3 @@
 pretio/location/v2/*.json text eol=lf
+pretio/promos/highlights/*.json text eol=lf
+pretio/promos/highlights/v2/*.json text eol=lf

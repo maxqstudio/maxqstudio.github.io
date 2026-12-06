@@ -82,7 +82,8 @@
     "www.aldi.es",
     "www.carrefouruae.com",
     "www.lidl.pl",
-    "www.eurospin.com"
+    "www.eurospin.com",
+    "guardianindonesia.co.id"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2555,8 +2556,33 @@
         }
       ],
       "last_verified_at": "2026-12-02T03:09:11Z"
+    },
+    {
+      "id": "guardian-id-country",
+      "merchant": "Guardian",
+      "publisher": "Guardian Indonesia",
+      "title": "Promo resmi Guardian Indonesia",
+      "summary": "Lihat promo resmi produk kesehatan, perawatan diri, dan kebutuhan harian Guardian Indonesia.",
+      "coverage_type": "national",
+      "coverage_label": "Nasional",
+      "content_type": "webview",
+      "url": "https://guardianindonesia.co.id/promotions.html",
+      "source_type": "official_retailer",
+      "valid_from": null,
+      "valid_until": null,
+      "last_verified_at": "2026-12-06T14:48:00Z",
+      "status": "active",
+      "sort_order": 95,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ],
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png"
     }
   ],
-  "catalog_revision": "pretio-catalog-eurospin-it-2026-12-02-v1",
+  "catalog_revision": "pretio-catalog-guardian-id-2026-12-06-v1",
   "schema_version": 2
 }
