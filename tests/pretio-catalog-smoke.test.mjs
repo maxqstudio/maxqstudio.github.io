@@ -6,6 +6,7 @@ import { chromium } from 'playwright';
 const base = process.env.TEST_BASE_URL || 'http://127.0.0.1:8765';
 const activeCatalogs = JSON.parse(readFileSync('pretio/promos/catalog_app.json', 'utf8')).items;
 const activeCatalogCount = activeCatalogs.length;
+const activeCountryCount = new Set(activeCatalogs.flatMap(item => item.locations.map(loc => loc.country_code))).size;
 const catalogCountFor = code => activeCatalogs.filter(item => item.locations.some(loc => loc.country_code === code)).length;
 mkdirSync('artifacts/screenshots', { recursive: true });
 const browser = await chromium.launch({ headless: true });
@@ -33,7 +34,7 @@ try {
     for (const name of ['Lidl', 'ALDI Süd', 'ALDI Nord', 'REWE', 'Kaufland']) {
       assert.ok(titles.some(s => s.includes(name)), 'missing retailer ' + name);
     }
-    assert.equal(await page.locator('#stat-countries').innerText(), '24');
+    assert.equal(await page.locator('#stat-countries').innerText(), String(activeCountryCount));
     const links = await page.locator('.catalog-card a.card-action').evaluateAll(els => els.map(el => ({ href: el.href, rel: el.rel, target: el.target })));
     assert.equal(links.length, 5);
     assert.ok(links.every(x => x.href.startsWith('https://') && x.target === '_blank' && x.rel.includes('noopener')));
