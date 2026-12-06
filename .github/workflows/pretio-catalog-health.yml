@@ -1,0 +1,26 @@
+name: Pretio catalog promo health check
+
+on:
+  schedule:
+    # Weekly Monday 10:00 WITA (02:00 UTC)
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  catalog-health:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Check all active catalog URLs and expiry
+        run: |
+          python -m tooling.pretio_crawler.catalog_health --summary-md /tmp/pretio-catalog-health.md
+          cat /tmp/pretio-catalog-health.md >> "$GITHUB_STEP_SUMMARY"

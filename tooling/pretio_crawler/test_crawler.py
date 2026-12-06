@@ -1,0 +1,254 @@
+"""Offline unit tests for Pretio daily crawler adapters and dual v1/v2 builder."""
+from __future__ import annotations
+
+import json
+import shutil
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
+from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
+from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter
+from tooling.pretio_crawler.builder import apply_crawler_results, validate_live_v2
+from tooling.pretio_crawler.models import (
+    AdapterResult,
+    canonical_country_location,
+    canonical_province_locations,
+)
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+
+
+class CrawlerAdapterTests(unittest.TestCase):
+    def test_guardian_parses_discounts_cleans_seo_name_and_skips_expired(self):
+        adapter = IdGuardianAdapter()
+        locs = canonical_country_location(REPO_ROOT, "ID")
+        raw = [
+            {
+                "name": "Selsun 7 Herbals Shampoo 120ml | Anti Ketombe | Promo",
+                "sku": "3130890",
+                "url_key": "selsun-7-herbals-shampoo-120ml-p-3130890",
+                "special_from_date": "2026-12-01 00:00:00",
+                "special_to_date": "2026-12-31 00:00:00",
+                "small_image": {"url": "https://guardianindonesia.co.id/media/a.jpg"},
+                "price_range": {
+                    "minimum_price": {
+                        "regular_price": {"value": 58000, "currency": "IDR"},
+                        "final_price": {"value": 43500, "currency": "IDR"},
+                        "discount": {"percent_off": 25},
+                    }
+                },
+            },
+            {
+                "name": "Expired Item 50ml",
+                "sku": "9999999",
+                "url_key": "expired-item",
+                "special_from_date": "2026-11-01 00:00:00",
+                "special_to_date": "2026-12-01 00:00:00",
+                "small_image": {"url": "https://guardianindonesia.co.id/media/b.jpg"},
+                "price_range": {
+                    "minimum_price": {
+                        "regular_price": {"value": 50000, "currency": "IDR"},
+                        "final_price": {"value": 30000, "currency": "IDR"},
+                        "discount": {"percent_off": 40},
+                    }
+                },
+            },
+            {
+                "name": "No Discount Item",
+                "sku": "8888888",
+                "url_key": "no-discount",
+                "small_image": {"url": "https://guardianindonesia.co.id/media/c.jpg"},
+                "price_range": {
+                    "minimum_price": {
+                        "regular_price": {"value": 20000, "currency": "IDR"},
+                        "final_price": {"value": 20000, "currency": "IDR"},
+                        "discount": {"percent_off": 0},
+                    }
+                },
+            },
+        ]
+        offers = adapter.parse_items(
+            raw,
+            locations=locs,
+            today=date(2026, 12, 6),
+            observed_at="2026-12-06T14:00:00Z",
+        )
+        self.assertEqual(len(offers), 1)
+        o = offers[0]
+        self.assertEqual(o.product_name, "Selsun 7 Herbals Shampoo 120ml")
+        self.assertEqual(o.package_size, "120ml")
+        self.assertEqual(o.normal_price, "58000")
+        self.assertEqual(o.promo_price, "43500")
+        self.assertEqual(o.valid_until, "2026-12-31")
+        self.assertTrue(o.is_countrywide)
+
+    def test_tiptop_parses_regional_offer_with_barcode_and_excludes_v1(self):
+        adapter = IdTipTopAdapter()
+        locs = canonical_province_locations(REPO_ROOT, "ID", ["31", "32", "36"])
+        raw = [
+            {
+                "_id": "prod1",
+                "name": "FAVOUR PRESTIGE TISU WAJAH 50LBR",
+                "main_image": {"large_image": "https://assets.tiptop.co.id/01286410101a.jpg"},
+                "info_product": {
+                    "pricing_stock": [
+                        {
+                            "name": "50LBR",
+                            "image": "",
+                            "pricing_stock_outlet": [
+                                {
+                                    "outlet_id": "out1",
+                                    "available_stock": True,
+                                    "price": 5375,
+                                    "special_price": 2425,
+                                    "special_from_date": "2026-12-01T00:00:00.000Z",
+                                    "special_to_date": "2026-12-15T00:00:00.000Z",
+                                    "sku": "01286410101",
+                                    "external_barcode": "8993163505036",
+                                }
+                            ],
+                        }
+                    ]
+                },
+            }
+        ]
+        offers = adapter.parse_products(
+            raw,
+            outlet_id="out1",
+            outlet_slug="rawamangun",
+            promo_valid_from="2026-12-01",
+            promo_valid_until="2026-12-15",
+            locations=locs,
+            today=date(2026, 12, 6),
+            observed_at="2026-12-06T14:00:00Z",
+        )
+        self.assertEqual(len(offers), 1)
+        o = offers[0]
+        self.assertFalse(o.is_countrywide)
+        self.assertEqual(o.barcode, "8993163505036")
+        self.assertEqual(o.normal_price, "5375")
+        self.assertEqual(o.promo_price, "2425")
+        self.assertEqual(len(o.locations), 3)
+
+    def test_aldi_nord_filters_uvp_and_keeps_own_price_cuts(self):
+        adapter = DeAldiNordAdapter()
+        locs = canonical_country_location(REPO_ROOT, "DE")
+        sample_html = """
+        <div class="product-tile">
+          <img data-testid="image" src="https://s7g10.scene7.com/is/image/aldinord/1" />
+          <p data-testid="brand-name">LA VIE</p>
+          <h2 data-testid="product-name">Speisekartoffeln</h2>
+          <span data-testid="tag-current-price-amount">1.49<sup>**</sup></span>
+          <span data-testid="tag-cross-price-label"><span>2.49</span></span>
+          <span data-testid="tag-sales-unit">1,5-kg-Netz</span>
+          <a href="https://www.aldi-nord.de/produkt/speisekartoffeln-1041207.html">x</a>
+        </div>
+        <div class="product-tile">
+          <img data-testid="image" src="https://s7g10.scene7.com/is/image/aldinord/2" />
+          <h2 data-testid="product-name">UVP Jogurt</h2>
+          <span data-testid="tag-current-price-amount">0.35</span>
+          <span data-testid="tag-cross-price-strike-label">UVP</span>
+          <span data-testid="tag-cross-price-label"><span>0.89</span></span>
+          <a href="https://www.aldi-nord.de/produkt/jogurt-999.html">x</a>
+        </div>
+        """
+        offers = adapter.parse_html(
+            sample_html, locations=locs, observed_at="2026-12-06T14:00:00Z"
+        )
+        self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0].product_name, "Speisekartoffeln")
+        self.assertEqual(offers[0].normal_price, "2.49")
+        self.assertEqual(offers[0].promo_price, "1.49")
+
+
+class DualFeedBuilderTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="pretio_crawler_test_"))
+        shutil.copytree(REPO_ROOT / "pretio", self.tmp / "pretio")
+        shutil.copytree(REPO_ROOT / "tooling/pretio_public_content", self.tmp / "tooling/pretio_public_content")
+        # Normalize existing v1 highlight JSON line endings to LF so SHA-256 matches on Windows.
+        for p in (self.tmp / "pretio/promos/highlights").glob("*.json"):
+            p.write_bytes(p.read_bytes().replace(b"\r\n", b"\n"))
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_dual_builder_routes_national_to_v1_v2_and_regional_only_to_v2(self):
+        guardian = IdGuardianAdapter().parse_items(
+            [
+                {
+                    "name": "Selsun Shampoo 120ml",
+                    "sku": "3130890",
+                    "url_key": "selsun-shampoo-120ml",
+                    "special_from_date": "2026-12-01",
+                    "special_to_date": "2026-12-31",
+                    "small_image": {"url": "https://guardianindonesia.co.id/media/a.jpg"},
+                    "price_range": {
+                        "minimum_price": {
+                            "regular_price": {"value": 58000, "currency": "IDR"},
+                            "final_price": {"value": 43500, "currency": "IDR"},
+                        }
+                    },
+                }
+            ],
+            locations=canonical_country_location(self.tmp, "ID"),
+            today=date(2026, 12, 6),
+            observed_at="2026-12-06T14:00:00Z",
+        )
+        tiptop = IdTipTopAdapter().parse_products(
+            [
+                {
+                    "_id": "p1",
+                    "name": "FAVOUR TISU 50LBR",
+                    "main_image": {"large_image": "https://assets.tiptop.co.id/1.jpg"},
+                    "info_product": {
+                        "pricing_stock": [
+                            {
+                                "name": "50LBR",
+                                "image": "",
+                                "pricing_stock_outlet": [
+                                    {
+                                        "outlet_id": "o1",
+                                        "available_stock": True,
+                                        "price": 5375,
+                                        "special_price": 2425,
+                                        "special_from_date": "2026-12-01",
+                                        "special_to_date": "2026-12-15",
+                                        "sku": "01286410101",
+                                        "external_barcode": "8993163505036",
+                                    }
+                                ],
+                            }
+                        ]
+                    },
+                }
+            ],
+            outlet_id="o1",
+            outlet_slug="rawamangun",
+            promo_valid_from="2026-12-01",
+            promo_valid_until="2026-12-15",
+            locations=canonical_province_locations(self.tmp, "ID", ["31", "32", "36"]),
+            today=date(2026, 12, 6),
+            observed_at="2026-12-06T14:00:00Z",
+        )
+        results = [
+            AdapterResult("id_guardian", "ID", "guardian-id-country", "Guardian", "ok", guardian),
+            AdapterResult("id_tiptop", "ID", "tiptop-location-live", "TIP TOP", "ok", tiptop),
+            # Simulate a failing German adapter: existing non-expired DE v1 items must survive!
+            AdapterResult("de_aldi_nord", "DE", "aldi-nord-de-country", "ALDI Nord", "error", [], "timeout"),
+        ]
+        report = apply_crawler_results(self.tmp, results, as_of=date(2026, 12, 6))
+        self.assertEqual(report["v1"]["ID"]["after"], 1)  # Only Guardian national in v1!
+        self.assertEqual(report["v2"]["ID"]["after"], 2)  # Guardian + TIP TOP in v2!
+        self.assertGreater(report["v1"]["DE"]["after"], 0)  # Preserved on error!
+
+        v2_check = validate_live_v2(self.tmp, as_of=date(2026, 12, 6))
+        self.assertEqual(v2_check["status"], "VALID_V2")
+        self.assertEqual(v2_check["countries"]["ID"]["items"], 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

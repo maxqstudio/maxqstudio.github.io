@@ -8,6 +8,7 @@ on:
       - 'pretio/promos/**'
       - 'pretio/data/currency.json'
       - 'tooling/pretio_public_content/**'
+      - 'tooling/pretio_crawler/**'
       - '.github/workflows/pretio-content-skill-validation.yml'
   push:
     branches: [main]
@@ -17,6 +18,7 @@ on:
       - 'pretio/promos/**'
       - 'pretio/data/currency.json'
       - 'tooling/pretio_public_content/**'
+      - 'tooling/pretio_crawler/**'
       - '.github/workflows/pretio-content-skill-validation.yml'
   workflow_dispatch:
 
@@ -38,9 +40,13 @@ jobs:
         run: |
           python -m py_compile tooling/pretio_public_content/validate.py tooling/pretio_public_content/manifest.py
           python -m unittest discover -s tooling/pretio_public_content -p 'test_*.py' -v
+          python -m unittest discover -s tooling/pretio_crawler -t . -p 'test_*.py' -v
       - name: Current production schema, hashes and expired inventory (read-only)
         run: |
           python tooling/pretio_public_content/validate.py
+          if [ -f pretio/promos/highlights/v2/index.json ]; then
+            python -m tooling.pretio_crawler.runner --validate-v2-only
+          fi
       - name: Enforce expiry on catalog URL rotations in pull requests
         if: github.event_name == 'pull_request'
         run: |
