@@ -11,6 +11,7 @@ from pathlib import Path
 from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
 from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
 from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter
+from tooling.pretio_crawler.adapters.lidl_schwarz import make_ch_lidl_adapter
 from tooling.pretio_crawler.builder import apply_crawler_results, validate_live_v2
 from tooling.pretio_crawler.models import (
     AdapterResult,
@@ -162,6 +163,44 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual(offers[0].product_name, "Speisekartoffeln")
         self.assertEqual(offers[0].normal_price, "2.49")
         self.assertEqual(offers[0].promo_price, "1.49")
+
+    def test_lidl_schwarz_parses_data_grid_data_and_skips_uvp(self):
+        adapter = make_ch_lidl_adapter()
+        locs = canonical_country_location(REPO_ROOT, "CH")
+        item_ok = json.dumps(
+            {
+                "productId": 10062852,
+                "fullTitle": "Romatomaten",
+                "canonicalUrl": "/p/de-CH/romatomaten/p10062852",
+                "image": "https://imgproxy-retcat.assets.schwarz/sample.png",
+                "price": {
+                    "price": 1.89,
+                    "packaging": {"text": "500 g"},
+                    "discount": {"deletedPrice": 2.45},
+                },
+            }
+        ).replace('"', "&quot;")
+        item_uvp = json.dumps(
+            {
+                "productId": 99999999,
+                "fullTitle": "UVP Toaster",
+                "canonicalUrl": "/p/de-CH/toaster/p99999999",
+                "image": "https://imgproxy-retcat.assets.schwarz/uvp.png",
+                "price": {
+                    "price": 19.99,
+                    "discount": {"deletedPrice": 39.99, "isRecommendedPrice": True},
+                },
+            }
+        ).replace('"', "&quot;")
+        sample = f'<div data-grid-data="{item_ok}"></div><div data-grid-data="{item_uvp}"></div>'
+        offers = adapter.parse_html(
+            sample, locations=locs, observed_at="2026-12-06T15:46:00Z"
+        )
+        self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0].product_name, "Romatomaten")
+        self.assertEqual(offers[0].normal_price, "2.45")
+        self.assertEqual(offers[0].promo_price, "1.89")
+        self.assertEqual(offers[0].currency, "CHF")
 
 
 class DualFeedBuilderTests(unittest.TestCase):

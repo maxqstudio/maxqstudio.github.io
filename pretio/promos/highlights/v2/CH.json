@@ -1,0 +1,51 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "CH",
+  "currency": "CHF",
+  "revision": "pretio-highlights-v2-CH-20261206T154750Z",
+  "generated_at": "2026-12-06T15:47:50Z",
+  "items": [
+    {
+      "id": "lidl-ch-10062906-capri-sun-multivitamin",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "CAPRI SUN Multivitamin",
+      "normal_price": "4.95",
+      "promo_price": "2.45",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/bNx2Pa9m80rWJr68AsylmLs3YNxLD-FynbLpBmrNQMM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wRjY1QzI1OTc5NTJFREYzNzcwNkVGQTh/DMjY4REMzMzdCMTRCRUMzQkQ1NENBM0NFRENDMkJGNzJFNDZGQ0Y2LnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/capri-sun-multivitamin/p10062906",
+      "observed_at": "2026-12-06T15:47:37Z",
+      "brand": "CAPRI SUN",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10062852-romatomaten",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Romatomaten",
+      "normal_price": "2.45",
+      "promo_price": "1.89",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/_ddvL1_gl9WsHg9qiYyks5appsYvcaySMm_Y9Lyamto/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENEE5REQwOTEzMTVGMTZEMEY5M0U1MEJ/GMkJEOEQzRTkyNjRBODJDQTJERUI2QzQxOTAzN0IxQUI4NUE2OTA5LnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/romatomaten/p10062852",
+      "observed_at": "2026-12-06T15:47:37Z",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    }
+  ]
+}
