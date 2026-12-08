@@ -30,12 +30,28 @@
 
   <p>This Privacy Policy explains how Max-Q Studio ("we", "us") handles information in our mobile game <strong>Mindverse: Brain Adventure</strong> (Android package <code>com.maxq.mindverse</code>, "the App").</p>
 
-  <div class="note"><strong>Short version.</strong> We do not ask for your name, email, contacts, photos or precise location, and you never create an account. Your game progress is saved only on your device. The App shows ads through Google AdMob, and Google collects some device data to show and measure those ads, as described below.</div>
+  <div class="note"><strong>Short version.</strong> You can play without signing in. Every player gets a random username (for example <em>BrainyFox4821</em>) that appears on the game leaderboards together with your avatar, best scores and country. If you choose to sign in with Google, we also store your Google account email and your game progress so you can restore it on another phone. You can delete your account and this data at any time. The App shows ads through Google AdMob, and Google collects some device data to show and measure those ads, as described below.</div>
 
   <h2>1. Information we collect</h2>
-  <p><strong>We do not collect personal information ourselves.</strong> We have no servers that receive your data, and the App has no login, chat or social features.</p>
+  <p>We use <strong>Google Firebase</strong> (Firebase Authentication and Cloud Firestore, provided by Google LLC) to run accounts, cloud save and leaderboards. Our data is stored in Google Cloud in Jakarta, Indonesia (region asia-southeast2). The App has no chat and no way to send messages to other players.</p>
+  <h3>Every player (no sign-in)</h3>
+  <table>
+    <tr><th>Data</th><th>What it is used for</th></tr>
+    <tr><td>A random player ID created by Firebase Authentication</td><td>Identifying your username and leaderboard entries. It is not linked to your name or email.</td></tr>
+    <tr><td>Username (generated, you can change it) and chosen avatar</td><td>Shown publicly on leaderboards. Usernames must be unique.</td></tr>
+    <tr><td>Best score per game</td><td>Leaderboards.</td></tr>
+    <tr><td>Country code from your phone's region setting (for example ID)</td><td>The &ldquo;My country&rdquo; leaderboard. We do not use GPS or your precise location.</td></tr>
+  </table>
+  <p>Without signing in, the rest of your game progress (crystals, levels, companions, village, settings) is saved only on your phone and is not sent to us.</p>
+  <h3>If you sign in with Google (optional)</h3>
+  <table>
+    <tr><th>Data</th><th>What it is used for</th></tr>
+    <tr><td>Google account email, name and profile photo link, from Google Sign-In</td><td>Signing you in. Your email is never shown to other players. Your Google photo is only used if you pick it as your avatar on your own profile.</td></tr>
+    <tr><td>Game progress (crystals, levels, scores, companions, village buildings, streaks)</td><td>Cloud save, so you can keep your progress on a new phone.</td></tr>
+  </table>
+  <p>We do not sell this data and do not use it for advertising.</p>
   <h3>Game progress stored on your device</h3>
-  <p>The App saves your progress (for example crystals, levels, scores, companions, village buildings and sound settings) in local storage on your phone. This data never leaves your device and is not sent to us. Uninstalling the App or clearing its data deletes it.</p>
+  <p>The App also keeps your progress in local storage on your phone. Uninstalling the App or clearing its data deletes this local copy.</p>
 
   <h2>2. Advertising (Google AdMob)</h2>
   <p>The App is free and supported by ads. We use <strong>Google AdMob</strong>, provided by Google LLC, to show banner, interstitial and optional rewarded ads. When the App loads ads, the Google Mobile Ads SDK automatically collects and shares the following with Google:</p>
@@ -55,19 +71,20 @@
   </ul>
 
   <h2>3. Permissions</h2>
-  <p>The App uses the Internet and network state permissions to load ads, and the advertising ID permission that the Google Mobile Ads SDK requires. It does not request access to your camera, microphone, contacts, photos, files or precise location.</p>
+  <p>The App uses the Internet and network state permissions to load ads, save to the cloud and show leaderboards, and the advertising ID permission that the Google Mobile Ads SDK requires. It does not request access to your camera, microphone, contacts, photos, files or precise location.</p>
 
   <h2>4. Children</h2>
   <p>The App is not directed at children under 13, and we do not knowingly collect personal information from children. If you believe a child has provided personal information through the App, contact us and we will help remove it.</p>
 
   <h2>5. Data retention and deletion</h2>
-  <p>We do not store your data, so there is nothing for us to delete on our side. Game progress stays on your device until you uninstall the App or clear its data. Data collected by Google for advertising is kept according to Google's policies; you can reset or delete your advertising ID at any time as described above.</p>
+  <p>Your username, avatar, scores and (if signed in) cloud save are kept until you delete your account. To delete it, open <strong>Profile &rarr; Delete account</strong> in the App. This removes your account, username, leaderboard entries and cloud save from our servers right away. You can also ask us by email; see <a href="delete-account.html">Delete your account</a>. Progress saved on your phone stays until you uninstall the App or clear its data.</p>
+  <p>Players who never sign in keep their random player ID, username and leaderboard scores on our servers so their name stays the same; email us with your username and we will delete them. Data collected by Google for advertising is kept according to Google's policies; you can reset or delete your advertising ID at any time as described above.</p>
 
   <h2>6. Security</h2>
-  <p>Ad requests are sent over encrypted connections (HTTPS/TLS). Game progress stays inside the App's private storage on your device.</p>
+  <p>All data is sent over encrypted connections (HTTPS/TLS). Firestore security rules only let you read and change your own profile and save; other players can only see usernames, avatars, countries and best scores.</p>
 
   <h2>7. Your rights</h2>
-  <p>Depending on where you live (for example under the GDPR in Europe, the UK GDPR, the CCPA/CPRA in California, or Indonesia's Personal Data Protection Law), you may have rights to access, correct, delete or object to the processing of your personal data. Because we do not hold your personal data, most requests are best handled through your device settings or with Google directly. You are always welcome to contact us and we will help.</p>
+  <p>Depending on where you live (for example under the GDPR in Europe, the UK GDPR, the CCPA/CPRA in California, or Indonesia's Personal Data Protection Law), you may have rights to access, correct, delete or object to the processing of your personal data. You can change your username and avatar and delete your account in the App, or contact us and we will help.</p>
 
   <h2>8. Changes to this policy</h2>
   <p>We may update this policy when the App changes. We will post the new version on this page with a new effective date.</p>
