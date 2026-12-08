@@ -1,0 +1,123 @@
+@font-face{font-family:"Bagel Fat One";src:url(fonts/BagelFatOne-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Gaegu;src:url(fonts/Gaegu-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Gaegu;src:url(fonts/Gaegu-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --terra:#E2572B;--mustard:#F3A712;--sage:#6B9A4B;--sage-l:#9CC07A;--navy:#1E2A44;
+  --kraft:#E7D2AD;--cream:#FFF4E0;--sky:#CFE3EC;--plum:#8D6A9F;--teal:#2F9C95;
+  --shadow:0 6px 0 rgba(0,0,0,.08),0 12px 22px rgba(60,40,20,.18);
+  --body:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--kraft);color:var(--navy);font-family:var(--body);font-size:17px;line-height:1.6;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .10 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>")}
+a{color:var(--terra);font-weight:600}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.display{font-family:"Bagel Fat One",var(--body);font-weight:400;line-height:1.1;margin:0}
+.hand{font-family:Gaegu,var(--body);font-weight:700}
+
+/* paper bits */
+.sticker{background:var(--cream);border:6px solid #fff;border-radius:16px;box-shadow:var(--shadow)}
+.banner{display:inline-block;color:var(--cream);background:var(--terra);border:7px solid #fff;border-radius:14px;
+  padding:.18em .6em .28em;box-shadow:var(--shadow);transform:rotate(-2deg)}
+.banner.sage{background:var(--sage)}.banner.plum{background:var(--plum)}.banner.navy{background:var(--navy)}.banner.teal{background:var(--teal)}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-family:"Bagel Fat One",var(--body);font-weight:400;font-size:1.15rem;
+  text-decoration:none;color:var(--cream);background:var(--navy);border:5px solid #fff;border-radius:14px;padding:.55em 1.1em;box-shadow:var(--shadow);transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn.terra{background:var(--terra)}
+.btn small{display:block;font-family:var(--body);font-size:.7rem;font-weight:600;letter-spacing:.04em;opacity:.85}
+
+/* header */
+.top{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:5px solid #fff;box-shadow:0 4px 14px rgba(60,40,20,.12)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:.55em;text-decoration:none;color:var(--navy);font-family:"Bagel Fat One";font-weight:400;font-size:1.35rem}
+.logo .mark{width:38px;height:38px;border-radius:10px;background:var(--terra);border:4px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.18);
+  display:grid;place-items:center;color:var(--cream);font-size:1.05rem;transform:rotate(-6deg)}
+.top nav a{margin-left:1.3em;color:var(--navy);text-decoration:none;font-weight:600}
+.top nav a:hover{color:var(--terra)}
+
+/* hero */
+.hero{background:var(--sky);position:relative;overflow:hidden;padding:64px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem)}
+.hero .tag{margin:22px 0 14px;font-size:1.55rem}
+.hero p.lead{font-size:1.15rem;max-width:34em}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin:26px 0 40px}
+.pals{position:relative;height:380px}
+.pals img{position:absolute;filter:drop-shadow(0 8px 10px rgba(40,30,10,.25))}
+.hills{display:block;width:100%;height:140px;margin-top:-40px;position:relative;z-index:1}
+.sun{position:absolute;right:6%;top:40px;width:84px;height:84px;border-radius:50%;background:var(--mustard);border:7px solid #fff;box-shadow:var(--shadow)}
+
+section{padding:70px 0}
+.sec-head{text-align:center;margin-bottom:38px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem)}
+.sec-head p{font-size:1.35rem;margin:.9em 0 0}
+
+/* games */
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.game{padding:22px 22px 20px}
+.game:nth-child(odd){transform:rotate(-.8deg)}.game:nth-child(even){transform:rotate(.8deg)}
+.game h3{font-size:1.4rem;margin-bottom:.35em}
+.game .skill{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
+  background:var(--kraft);border-radius:8px;padding:.15em .6em;margin-bottom:.6em}
+.game p{margin:0}
+.bar-terra{border-top:10px solid var(--terra)}.bar-sage{border-top:10px solid var(--sage)}.bar-plum{border-top:10px solid var(--plum)}
+.bar-teal{border-top:10px solid var(--teal)}.bar-navy{border-top:10px solid var(--navy)}.bar-mustard{border-top:10px solid var(--mustard)}
+
+/* screens */
+.screens{background:var(--sage-l);border-top:6px solid #fff;border-bottom:6px solid #fff}
+.strip{display:flex;gap:26px;overflow-x:auto;padding:10px 6px 26px;scroll-snap-type:x mandatory}
+.strip figure{margin:0;flex:0 0 230px;scroll-snap-align:center}
+.strip img{border:8px solid #fff;border-radius:26px;box-shadow:var(--shadow)}
+.strip figure:nth-child(odd) img{transform:rotate(-1.5deg)}.strip figure:nth-child(even) img{transform:rotate(1.5deg)}
+.strip figcaption{text-align:center;font-family:Gaegu;font-weight:700;font-size:1.3rem;margin-top:12px}
+
+/* features */
+.feats{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.feat{display:flex;gap:18px;align-items:center;padding:18px 22px}
+.feat img{width:96px;flex:0 0 96px}
+.feat h3{font-size:1.25rem;margin-bottom:.2em}
+.feat p{margin:0}
+
+/* studio */
+.studio{background:var(--navy);color:var(--cream)}
+.studio .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.studio p{font-size:1.1rem}
+.studio a{color:var(--mustard)}
+.contact{padding:24px 26px;color:var(--navy)}
+.contact a{color:var(--terra)}
+
+footer{background:var(--cream);border-top:6px solid #fff;padding:30px 0;font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{color:var(--navy);margin-right:1.2em}
+
+/* doc pages */
+.doc{max-width:820px;margin:44px auto 70px;padding:40px clamp(20px,5vw,56px)}
+.doc h1{font-size:clamp(2rem,5vw,2.8rem);margin-bottom:.2em}
+.doc h2{font-size:1.45rem;margin:1.8em 0 .5em;color:var(--terra)}
+.doc h3{font-family:var(--body);font-weight:700;font-size:1.05rem;margin:1.3em 0 .3em}
+.doc .meta{font-family:Gaegu;font-weight:700;font-size:1.25rem;margin:0 0 1.4em}
+.doc table{width:100%;border-collapse:collapse;margin:1em 0;font-size:.95rem}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:.6em .7em;border-bottom:2px dashed var(--kraft)}
+.doc th{background:var(--kraft)}
+.doc .note{background:#fff;border-left:8px solid var(--mustard);border-radius:10px;padding:14px 18px;margin:1.2em 0}
+
+@media (max-width:820px){
+  .hero .wrap,.studio .wrap{grid-template-columns:1fr}
+  .pals{height:300px}
+  .games{grid-template-columns:1fr 1fr}
+  .feats{grid-template-columns:1fr}
+  .top nav a{margin-left:.9em;font-size:.95rem}
+}
+@media (max-width:560px){
+  .games{grid-template-columns:1fr}
+  .top nav a:not(.keep){display:none}
+  .sun{display:none}
+}
+.logo .mark-img{width:40px;height:40px;border-radius:10px;border:3px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.18);transform:rotate(-6deg)}
+.top nav a[aria-current]{color:var(--terra)}
+.faq details{background:#fff;border-radius:12px;padding:14px 18px;margin:12px 0;box-shadow:0 3px 0 rgba(0,0,0,.05)}
+.faq summary{cursor:pointer;font-weight:700}
+.faq details p{margin:.6em 0 0}
