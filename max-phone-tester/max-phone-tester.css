@@ -37,7 +37,7 @@ h2{font-size:clamp(1.6rem,3.2vw,2.1rem);line-height:1.15;margin:0 0 8px;font-wei
 .tile.n{background:var(--surface);color:var(--soft);border-color:var(--line)}
 .tile small{display:block;font-weight:600;opacity:.85;font-size:.78rem}
 .shots{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
-.shots img{border-radius:18px;border:1px solid var(--line);width:100%}
+.shots img{border-radius:18px;border:1px solid var(--line);width:100%;aspect-ratio:9/20;object-fit:cover;object-position:top}
 .steps{counter-reset:s;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));padding:0;margin:0;list-style:none}
 .steps li{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px 22px 22px 70px;position:relative;color:var(--soft)}
 .steps li strong{color:var(--ink);display:block}
