@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261209T000844Z",
-  "generated_at": "2026-12-09T00:08:44Z",
+  "revision": "pretio-highlights-v2-ID-20261210T115921Z",
+  "generated_at": "2026-12-10T11:59:21Z",
   "items": [
     {
       "id": "guardian-id-3124354-glad2glow-creamy-berry-overnight-bright-hand-body-serum",
@@ -16,10 +16,33 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/44/3124354~1_20250513123342_2285.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
       "source_url": "https://guardianindonesia.co.id/glad2glow-creamy-berry-overnight-bright-hand-body-serum-300ml-p-3124354.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "300Ml",
       "valid_from": "2026-12-02",
       "valid_until": "2026-12-16",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Melano CC Vitamin C Brightening Facial Wash 130gr",
+      "normal_price": "135000",
+      "promo_price": "69000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/2/3130296~1_20260916152709_5429.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/melano-cc-br-fw130-p-3130296.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "130gr",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -39,10 +62,33 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/70/3130350~1_20261008143049_1235.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/glwspy-mlbr-moist100-p-3130350.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "100Ml",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
+      "normal_price": "69000",
+      "promo_price": "41000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "300Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -58,14 +104,83 @@
       "retailer": "Guardian",
       "product_name": "BOOST Protekid Suplemen Kesehatan Anak Vitamin C & D3, Zinc Rasa Apel - Sirup 60 ml",
       "normal_price": "55500",
-      "promo_price": "36000",
+      "promo_price": "33500",
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/20/3130139~1_20260908122235_6201.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/boost-p-vitc-d3-z-60-p-3130139.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "60 ml",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3120303-noroid-soothing-lotion-pelembab-kulit-kering-200ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Noroid Soothing Lotion Pelembab Kulit Kering 200Ml",
+      "normal_price": "265000",
+      "promo_price": "165000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/53/3120303~1_20260721120134_8295.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/noroid-soothing-lotion-pelembab-kulit-kering-200ml-p-3120303.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "200Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3113024-azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Cicamide Barrier Sunscreen Moisturiser Spf35 Pa+++ 40Gr",
+      "normal_price": "39500",
+      "promo_price": "25500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/88/3113024~1_20261001172639_3102.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa-40gr-p-3113024.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3120304-noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Noroid Soothing Cream Pelembab Kulit Kemerahan Ringan 80Ml",
+      "normal_price": "225000",
+      "promo_price": "146000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/86/3120304~1_20260721120141_7178.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80ml-p-3120304.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "80Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -85,7 +200,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/93/3116992~1_20261001174316_6557.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/la-roche-posay-effaclar-salicylic-acid-serum-30ml-p-3116992.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "30Ml",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -99,19 +214,88 @@
       ]
     },
     {
-      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
+      "id": "guardian-id-3124073-skintiflc-instant-glowing-first-serum-spray-100ml",
       "catalog_id": "guardian-id-country",
       "retailer": "Guardian",
-      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
-      "normal_price": "69000",
-      "promo_price": "48000",
+      "product_name": "Skintiflc - Instant Glowing First Serum Spray 100Ml",
+      "normal_price": "171000",
+      "promo_price": "115000",
       "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "300Ml",
-      "valid_from": "2026-11-29",
-      "valid_until": "2027-01-06",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/17/3124073~1_20261001172641_5368.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/skintiflc-instant-glowing-first-serum-spray-100ml-radiance-booster-centella-kulit-lebih-halus-lembab-p-3124073.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "100Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3126067-glad2glow-brightening-day-cream-pelembab-mencerahkan-30m",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Glad2Glow Brightening Day Cream - Pelembab Mencerahkan 30Ml",
+      "normal_price": "49000",
+      "promo_price": "33000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/74/3126067~1_20250812171324_6205.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/glad2glow-brightening-day-cream-pelembab-mencerahkan-30ml-p-3126067.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "30Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3108306-labore-biomerepair-barrier-revive-cream-50ml-krim-pelemb",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Labore Biomerepair Barrier Revive Cream 50Ml - Krim Pelembab Kulit Sensitif",
+      "normal_price": "221000",
+      "promo_price": "152000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/26/3108306~1_20261001172632_9479.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/labore-biomerepair-barrier-revive-cream-50ml-krim-pelembab-kulit-sensitif-p-3108306.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3108309-labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscre",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Labore Physical Sunscreen Spf 50 Pa++++ 30Ml - Mineral Sunscreen Wajah Non-Comedogenic Untuk Perlindungan Dari Sinar Uva",
+      "normal_price": "187000",
+      "promo_price": "129000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3108309~1_20260803111714_3558.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscreen-wajah-non-comedogenic-untuk-perlindungan-dari-sinar-uva-dan-uvb-p-3108309.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "30Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -131,10 +315,10 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3127687~1_20260122103940_1651.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/bodibreze-edith-fragrance-brightening-body-serum-300ml-p-3127687.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "300Ml",
-      "valid_from": "2026-11-22",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-14",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -145,226 +329,19 @@
       ]
     },
     {
-      "id": "guardian-id-3130735-centrum-complete-multivitamin-dewasa-menjaga-kesehatan-d",
+      "id": "guardian-id-3113025-azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr",
       "catalog_id": "guardian-id-country",
       "retailer": "Guardian",
-      "product_name": "CENTRUM Complete Multivitamin Dewasa Menjaga Kesehatan dan Daya Tahan Tubuh 30 tablet",
-      "normal_price": "145500",
-      "promo_price": "101500",
+      "product_name": "Azarine Calm My Acne Sunscreen Moisturiser Spf35 Pa+++ 40Gr / Sunscreen Gel Untuk Kulit Berminyak Berjerawat Sensitif 40",
+      "normal_price": "39500",
+      "promo_price": "27500",
       "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/47/3130735~1_20261019151423_2989.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/centrum-comp-28-mm30-p-3130735.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "30 tablet",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3120304-noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Noroid Soothing Cream Pelembab Kulit Kemerahan Ringan 80Ml",
-      "normal_price": "225000",
-      "promo_price": "157500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/86/3120304~1_20260721120141_7178.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80ml-p-3120304.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "80Ml",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3120303-noroid-soothing-lotion-pelembab-kulit-kering-200ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Noroid Soothing Lotion Pelembab Kulit Kering 200Ml",
-      "normal_price": "265000",
-      "promo_price": "185500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/53/3120303~1_20260721120134_8295.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/noroid-soothing-lotion-pelembab-kulit-kering-200ml-p-3120303.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "200Ml",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3124073-skintiflc-instant-glowing-first-serum-spray-100ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Skintiflc - Instant Glowing First Serum Spray 100Ml",
-      "normal_price": "171000",
-      "promo_price": "126000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/17/3124073~1_20261001172641_5368.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/skintiflc-instant-glowing-first-serum-spray-100ml-radiance-booster-centella-kulit-lebih-halus-lembab-p-3124073.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "100Ml",
-      "valid_from": "2026-12-06",
-      "valid_until": "2026-12-23",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130332-glamera-coverlasting-satin-matte-cushion-13gr-02-ivory",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 02 Ivory",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/2/3130332~1_20260923162511_6157.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus02-13g-p-3130332.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130331-glamera-coverlasting-satin-matte-cushion-13gr-01-light-i",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 01 Light Ivory",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/23/3130331~1_20260923162504_2816.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus01-13g-p-3130331.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130329-glamera-coverlasting-satin-matte-cushion-13gr-06-neutral",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 06 Neutral Sand",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/38/3130329~1_20260923162555_9376.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus06-13g-p-3130329.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130307-glamera-coverlasting-satin-matte-cushion-13gr-05-neutral",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 05 Neutral Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/56/3130307~1_20260923162553_8222.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus05-13g-p-3130307.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130306-glamera-coverlasting-satin-matte-cushion-13gr-04-warm-be",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 04 Warm Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/65/3130306~1_20260923162545_1723.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus04-13g-p-3130306.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130305-glamera-coverlasting-satin-matte-cushion-13gr-03-cool-be",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 03 Cool Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/21/3130305~1_20260923162536_4197.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus03-13g-p-3130305.html",
-      "observed_at": "2026-12-09T00:08:36Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/76/3113025~1_20261001172638_8794.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr-sunscreen-gel-untuk-kulit-berminyak-berjerawat-sensitif-40ml-p-3113025.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -380,14 +357,14 @@
       "retailer": "Guardian",
       "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Sonic Love",
       "normal_price": "99000",
-      "promo_price": "74000",
+      "promo_price": "69000",
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/92/3130394~1_20260918154127_4395.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/rad-l-m-sonic-love-p-3130394.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "2.7Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -403,14 +380,14 @@
       "retailer": "Guardian",
       "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Love Beat",
       "normal_price": "99000",
-      "promo_price": "74000",
+      "promo_price": "69000",
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3130393~1_20260918154123_7377.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/rad-l-m-love-beat-p-3130393.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "2.7Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -426,14 +403,14 @@
       "retailer": "Guardian",
       "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Downtown Muse",
       "normal_price": "99000",
-      "promo_price": "74000",
+      "promo_price": "69000",
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/9/3130392~1_20260918154121_2854.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/rad-l-m-dow-t-muse-p-3130392.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "2.7Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -449,14 +426,37 @@
       "retailer": "Guardian",
       "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Cool Tempo",
       "normal_price": "99000",
-      "promo_price": "74000",
+      "promo_price": "69000",
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/36/3130391~1_20260918154117_1353.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/rad-l-m-cool-tempo-p-3130391.html",
-      "observed_at": "2026-12-09T00:08:36Z",
+      "observed_at": "2026-12-10T11:59:10Z",
       "package_size": "2.7Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3109671-azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kul",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf45 Pa++++ Sunscreen Kulit Berminyak Berjerawat 50Ml",
+      "normal_price": "66000",
+      "promo_price": "46000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/22/3109671~1_20261001172636_8870.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kulit-berminyak-berjerawat-50ml-p-3109671.html",
+      "observed_at": "2026-12-10T11:59:10Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-09",
+      "valid_until": "2026-12-13",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -476,7 +476,7 @@
       "currency": "IDR",
       "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
       "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "observed_at": "2026-12-06T14:55:17Z",
+      "observed_at": "2026-12-10T11:59:11Z",
       "package_size": "50LBR",
       "valid_from": "2026-12-01",
       "valid_until": "2026-12-15",
@@ -516,7 +516,7 @@
       "currency": "IDR",
       "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
       "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
-      "observed_at": "2026-12-06T14:55:17Z",
+      "observed_at": "2026-12-10T11:59:11Z",
       "package_size": "120LBR",
       "valid_from": "2026-12-01",
       "valid_until": "2026-12-15",
@@ -556,7 +556,7 @@
       "currency": "IDR",
       "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
       "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "observed_at": "2026-12-06T14:55:17Z",
+      "observed_at": "2026-12-10T11:59:11Z",
       "package_size": "200LBR",
       "valid_from": "2026-12-01",
       "valid_until": "2026-12-15",
@@ -585,6 +585,686 @@
         }
       ],
       "barcode": "8993163505128"
+    },
+    {
+      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sayuran Jamur Enoki Rrc",
+      "normal_price": "4450",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "100GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997229179148"
+    },
+    {
+      "id": "tiptop-id-01117450101-geboooyku-daging-ayam-olahan-sosis-ayam",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Geboooyku Daging Ayam Olahan Sosis Ayam",
+      "normal_price": "20000",
+      "promo_price": "11225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01117450101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/geboooyku-daging-ayam-olahan-sosis-ayam",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "375GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018182199"
+    },
+    {
+      "id": "tiptop-id-01092790101-ruby-nuget-ayam",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Ruby Nuget Ayam",
+      "normal_price": "54375",
+      "promo_price": "30975",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01092790101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ruby-nuget-ayam",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018181888"
+    },
+    {
+      "id": "tiptop-id-01217270101-gebooyku-nuget-ayam-stick",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Gebooyku Nuget Ayam Stick",
+      "normal_price": "36675",
+      "promo_price": "20925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01217270101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-stick",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018181765"
+    },
+    {
+      "id": "tiptop-id-01152040101-gebooyku-nuget-ayam-original",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Gebooyku Nuget Ayam Original",
+      "normal_price": "36675",
+      "promo_price": "20925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01152040101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-original",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018181741"
+    },
+    {
+      "id": "tiptop-id-01293490101-ruby-bakso-lohoa-ayam",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Ruby Bakso Lohoa Ayam",
+      "normal_price": "52275",
+      "promo_price": "29850",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01293490101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ruby-bakso-lohoa-ayam",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "400GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184100"
+    },
+    {
+      "id": "tiptop-id-01245190101-bossqu-chicken-sausage",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Bossqu Chicken Sausage",
+      "normal_price": "49400",
+      "promo_price": "28225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01245190101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/bossqu-chicken-sausage",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018182854"
+    },
+    {
+      "id": "tiptop-id-01245200101-bossqu-beef-n-chicken-sausage",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Bossqu Beef N Chicken Sausage",
+      "normal_price": "50700",
+      "promo_price": "28975",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01245200101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/bossqu-beef-n-chicken-sausage",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018182847"
+    },
+    {
+      "id": "tiptop-id-01286420101-favour-multipurpose-towel",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Multipurpose Towel",
+      "normal_price": "12050",
+      "promo_price": "6925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286420101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-multipurpose-towel",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "160LBR",
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-15",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8993163705016"
+    },
+    {
+      "id": "tiptop-id-01294440101-mabell-sosis-single-mb-tempong",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mb Tempong",
+      "normal_price": "8050",
+      "promo_price": "4650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01294440101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mb-tempong",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184582"
+    },
+    {
+      "id": "tiptop-id-01274340102-mabell-sosis-single-mau-banget-gojucha",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Gojucha",
+      "normal_price": "8050",
+      "promo_price": "4650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274340102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-gojucha",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184377"
+    },
+    {
+      "id": "tiptop-id-01274330102-mabell-sosis-single-mau-banget-hot",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Hot",
+      "normal_price": "8050",
+      "promo_price": "4650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274330101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-hot",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184261"
+    },
+    {
+      "id": "tiptop-id-01274320102-mabell-sosis-single-mau-banget-keju",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Keju",
+      "normal_price": "8050",
+      "promo_price": "4650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274320101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-keju",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184339"
+    },
+    {
+      "id": "tiptop-id-01274310101-mabell-sosis-single-mau-banget-orginal",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Orginal",
+      "normal_price": "8050",
+      "promo_price": "4650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274310101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-orginal",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "65GR",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8997018184254"
+    },
+    {
+      "id": "tiptop-id-01286400101-favour-prestige-tisu-mini-soft",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige Tisu Mini Soft",
+      "normal_price": "7550",
+      "promo_price": "4375",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286400101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-mini-soft",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "80LBR",
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-15",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8993163505029"
+    },
+    {
+      "id": "tiptop-id-01235120101-montiss-tissu-softpack-2-in-1-banded",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Montiss Tissu Softpack 2 In 1 Banded",
+      "normal_price": "17875",
+      "promo_price": "10500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id//01235120101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/montiss-tissu-softpack-2-in-1-banded",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "2X200LBR",
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-10",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8993163502059"
+    },
+    {
+      "id": "tiptop-id-01225120101-carmed-moisturizing-lotion-ultimate-essence",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Carmed Moisturizing Lotion Ultimate Essence",
+      "normal_price": "19900",
+      "promo_price": "11775",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01225120101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/carmed-moisturizing-lotion-ultimate-essence",
+      "observed_at": "2026-12-10T11:59:11Z",
+      "package_size": "50ML",
+      "valid_from": "2026-12-01",
+      "valid_until": "2026-12-15",
+      "logo_url": "https://graph.facebook.com/244000162376462/picture?type=large",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ],
+      "barcode": "8995232701462"
     }
   ]
 }

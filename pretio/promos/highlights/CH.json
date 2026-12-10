@@ -1,32 +1,31 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261206T154750Z",
+  "revision": "pretio-highlights-CH-20261210T115921Z",
   "items": [
     {
-      "id": "lidl-ch-10062906-capri-sun-multivitamin",
+      "id": "lidl-ch-10063369-prosecco-valdobbiadene-docg",
       "catalog_id": "lidl-ch-online-offers",
       "retailer": "Lidl Schweiz",
-      "product_name": "CAPRI SUN Multivitamin",
-      "normal_price": "4.95",
-      "promo_price": "2.45",
+      "product_name": "Prosecco Valdobbiadene DOCG",
+      "normal_price": "47.94",
+      "promo_price": "31.96",
       "currency": "CHF",
-      "image_url": "https://imgproxy-retcat.assets.schwarz/bNx2Pa9m80rWJr68AsylmLs3YNxLD-FynbLpBmrNQMM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wRjY1QzI1OTc5NTJFREYzNzcwNkVGQTh/DMjY4REMzMzdCMTRCRUMzQkQ1NENBM0NFRENDMkJGNzJFNDZGQ0Y2LnBuZw.png",
-      "source_url": "https://www.lidl.ch/p/de-CH/capri-sun-multivitamin/p10062906",
-      "observed_at": "2026-12-06T15:47:37Z",
-      "brand": "CAPRI SUN",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/cbY13CR5YKXp9tLHPjeokfnc_229zSxrCc9ip2rJffs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NTkyRjQyNzY0NUI0NzI1ODNCQkNFNUU/0QkM5M0E2RTA1OTIxOUM1OTQyNjZFRDRDMTYwRjVFMUNEM0RBRjMwLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/prosecco-valdobbiadene-docg/p10063369",
+      "observed_at": "2026-12-10T11:59:15Z",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
-      "id": "lidl-ch-10062852-romatomaten",
+      "id": "lidl-ch-10063230-avocado",
       "catalog_id": "lidl-ch-online-offers",
       "retailer": "Lidl Schweiz",
-      "product_name": "Romatomaten",
-      "normal_price": "2.45",
-      "promo_price": "1.89",
+      "product_name": "Avocado",
+      "normal_price": "1.29",
+      "promo_price": "1.09",
       "currency": "CHF",
-      "image_url": "https://imgproxy-retcat.assets.schwarz/_ddvL1_gl9WsHg9qiYyks5appsYvcaySMm_Y9Lyamto/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENEE5REQwOTEzMTVGMTZEMEY5M0U1MEJ/GMkJEOEQzRTkyNjRBODJDQTJERUI2QzQxOTAzN0IxQUI4NUE2OTA5LnBuZw.png",
-      "source_url": "https://www.lidl.ch/p/de-CH/romatomaten/p10062852",
-      "observed_at": "2026-12-06T15:47:37Z",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/fgttcYUJmKQTP5EtJLAyuPDhLah7cRYdse9A46aLjrQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82MDRDRURBNjg3OTdCNzI4NzZDRkI1N0Z/ENzJCQUVBQ0MyNDFEMDYzODJGRUZBRDcwMzg1Qjk1MEQ3Q0NCNjVFLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/avocado/p10063230",
+      "observed_at": "2026-12-10T11:59:15Z",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
@@ -99,7 +98,7 @@
       "package_size": "70 g"
     }
   ],
-  "generated_at": "2026-12-06T15:47:50Z",
+  "generated_at": "2026-12-10T11:59:21Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
