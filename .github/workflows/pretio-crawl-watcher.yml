@@ -1,0 +1,56 @@
+name: Pretio crawl watcher
+
+on:
+  schedule:
+    # Every hour at :41 (off the top of the hour, when GitHub's scheduler is busiest)
+    - cron: '41 * * * *'
+  workflow_dispatch:
+    inputs:
+      observe_only:
+        description: 'Observe only (report what it would do, change nothing)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write       # push the prune branch, delete merged automation branches
+  pull-requests: write  # open, update, close and squash-merge routine PRs
+  actions: write        # start the crawl and CI workflows
+  pages: write          # ask GitHub Pages to rebuild after a merge
+
+concurrency:
+  group: pretio-crawl-watcher
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Watch crawl, fix routine problems, merge green routine PRs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OBSERVE_ONLY: ${{ inputs.observe_only }}
+        run: |
+          args=(--report-json /tmp/watcher-report.json)
+          if [ "$OBSERVE_ONLY" = "true" ]; then
+            args+=(--observe-only)
+          fi
+          python -m tooling.pretio_crawler.watcher "${args[@]}"
+
+      - name: Upload watcher report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pretio-watcher-report
+          path: /tmp/watcher-report.json
+          if-no-files-found: ignore
+          retention-days: 7

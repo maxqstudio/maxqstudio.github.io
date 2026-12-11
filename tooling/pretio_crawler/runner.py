@@ -9,7 +9,7 @@ import time
 from datetime import date
 from pathlib import Path
 
-from .adapters import ALL_ADAPTERS
+from .adapters import ALL_ADAPTERS, DISABLED_ADAPTERS
 from .builder import apply_crawler_results, validate_live_v2
 from .models import AdapterResult
 
@@ -84,6 +84,8 @@ def render_markdown_summary(
             f"| `{r.adapter_name}` | `{r.country}` | {r.retailer} | `{r.status}` | "
             f"{len(r.offers)} | {r.duration_ms} ms | {note} |"
         )
+    for name, reason in sorted(DISABLED_ADAPTERS.items()):
+        lines.append(f"| `{name}` | | | `disabled` | 0 | | {reason} |")
 
     lines.extend(
         [
@@ -134,12 +136,24 @@ def main() -> int:
     parser.add_argument("--as-of", type=date.fromisoformat, default=None)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--validate-v2-only", action="store_true")
+    parser.add_argument(
+        "--prune-only",
+        action="store_true",
+        help="Run no adapters; only drop expired items from v1 + v2 feeds and rebuild indexes",
+    )
     parser.add_argument("--summary-md", type=Path, default=None)
     args = parser.parse_args()
 
     if args.validate_v2_only:
         report = validate_live_v2(args.root, as_of=args.as_of)
         print(json.dumps(report, indent=2))
+        return 0
+
+    if args.prune_only:
+        build_report = apply_crawler_results(
+            args.root, [], as_of=args.as_of, dry_run=args.dry_run
+        )
+        print(json.dumps(build_report, indent=2))
         return 0
 
     countries = (

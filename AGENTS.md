@@ -16,6 +16,12 @@ Pretio uses a **two-track operating model**:
 2. **Catalog Health Check — Automated Weekly:**
    - Handled by [`tooling/pretio_crawler/catalog_health.py`](tooling/pretio_crawler/catalog_health.py) via [`.github/workflows/pretio-catalog-health.yml`](.github/workflows/pretio-catalog-health.yml) every Monday `10:00 WITA` + manual `workflow_dispatch`.
 
+3. **Crawl Watcher — Automated Hourly:**
+   - [`tooling/pretio_crawler/watcher.py`](tooling/pretio_crawler/watcher.py) via [`.github/workflows/pretio-crawl-watcher.yml`](.github/workflows/pretio-crawl-watcher.yml) at `:41` every hour + manual `workflow_dispatch` (with an observe-only switch).
+   - Starts the crawl if none started in 13 h, opens the daily PR when the crawl could not, opens a prune PR (`automation/pretio-prune-expired`) when `main` holds expired items, starts the three CI workflows on routine PRs (PRs opened by `GITHUB_TOKEN` get no CI on their own), squash-merges routine PRs once every gate is green, and asks Pages to rebuild.
+   - Routine = same-repo branch `automation/pretio-daily-highlights`, `automation/pretio-prune-expired`, `fix/pretio-adapter-*` or `fix/pretio-catalog-links-*`, touching only that branch type's allowed files (see `file_allowed` in `watcher.py`). Agents repairing adapters or catalog links should use those branch names so the watcher can merge their PRs.
+   - Everything else, failed CI, conflicts on fix branches, and drops of more than half a country's live items are left open and listed under "Waiting on owner" in the run summary.
+
 ## What LLM Agents ARE Responsible For
 
 Use an LLM agent **only** for bounded, high-leverage engineering tasks:
