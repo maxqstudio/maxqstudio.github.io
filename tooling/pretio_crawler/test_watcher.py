@@ -96,6 +96,13 @@ class CiGateTests(unittest.TestCase):
         self.assertEqual(w.ci_state(w.latest_run_per_workflow(runs, "abc")),
                          ("red", [w.CHECK_WORKFLOWS[1]]))
 
+    def test_runs_waiting_for_approval_do_not_count(self):
+        runs = [self.run_for(wf, conclusion="action_required") for wf in w.CHECK_WORKFLOWS]
+        state, missing = w.ci_state(w.latest_run_per_workflow(runs, "abc"))
+        self.assertEqual(state, "missing")  # watcher then starts its own runs
+        runs += [self.run_for(wf, hours=0) for wf in w.CHECK_WORKFLOWS]
+        self.assertEqual(w.ci_state(w.latest_run_per_workflow(runs, "abc"))[0], "green")
+
     def test_pending(self):
         runs = [self.run_for(wf) for wf in w.CHECK_WORKFLOWS[:2]]
         runs.append(self.run_for(w.CHECK_WORKFLOWS[2], status="in_progress", conclusion=None))

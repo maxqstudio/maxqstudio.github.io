@@ -58,6 +58,9 @@ ADAPTER_RE = re.compile(r"^tooling/pretio_crawler/adapters/[a-z0-9_]+\.py$")
 CRAWLER_TEST = "tooling/pretio_crawler/test_crawler.py"
 CATALOG_FILE = "pretio/promos/catalog_app.json"
 ACTIVE_RUN_STATES = {"queued", "in_progress", "waiting", "requested", "pending"}
+# Runs that never actually tested the commit. "action_required" is what GitHub
+# gives pull_request runs on bot-opened PRs that wait for a manual approval.
+NON_RESULT_CONCLUSIONS = {"action_required", "cancelled", "stale", "skipped"}
 
 
 # --------------------------------------------------------------------------
@@ -124,6 +127,8 @@ def latest_run_per_workflow(runs: list[dict[str, Any]], sha: str) -> dict[str, d
     out: dict[str, dict[str, Any]] = {}
     for r in runs:
         if r.get("head_sha") != sha:
+            continue
+        if r.get("status") == "completed" and r.get("conclusion") in NON_RESULT_CONCLUSIONS:
             continue
         wf = Path(r.get("path", "")).name
         if wf not in CHECK_WORKFLOWS:
