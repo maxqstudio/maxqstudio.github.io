@@ -104,6 +104,27 @@ class LidlSchwarzAdapter:
             if package_size == "":
                 package_size = None
 
+            if self.country == "CH":
+                discount_text = str(discount_obj.get("discountText") or "")
+                if obj.get("multipack") or re.search(r"[+]|gratis", discount_text, re.IGNORECASE):
+                    bundle = re.fullmatch(r"\s*(\d+)\s*\+\s*(\d+)\s+gratis\s*", discount_text, re.IGNORECASE)
+                    keyfacts = obj.get("keyfacts") or {}
+                    description = html_mod.unescape(str(keyfacts.get("description") or ""))
+                    pack = re.search(
+                        r"<li>\s*Pro\s+(\d+)\s*[x×]\s*(\d+(?:[.,]\d+)?)\s*(ml|cl|l)\s*</li>",
+                        description,
+                        re.IGNORECASE,
+                    )
+                    if not bundle or not pack:
+                        continue
+                    paid, free = map(int, bundle.groups())
+                    quantity = int(pack[1])
+                    if paid < 1 or free < 1 or quantity != paid + free:
+                        continue
+                    package_size = f"{quantity} × {pack[2]} {pack[3]} ({paid}+{free} gratis)"
+                    if len(package_size) > 48:
+                        continue
+
             brand_raw = obj.get("brand")
             brand_name = brand_raw.get("name") if isinstance(brand_raw, dict) else brand_raw
             brand = truncate_text(str(brand_name), 80) if brand_name else None

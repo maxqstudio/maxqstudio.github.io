@@ -203,6 +203,42 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual(offers[0].currency, "CHF")
 
 
+    def test_lidl_ch_keeps_multibuy_condition_only_with_matching_pack_quantity(self):
+        adapter = make_ch_lidl_adapter()
+        locs = canonical_country_location(REPO_ROOT, "CH")
+        item = {
+            "productId": 10063369,
+            "fullTitle": "Example retailer bundle",
+            "canonicalUrl": "/p/de-CH/example/p10063369",
+            "image": "https://imgproxy-retcat.assets.schwarz/sample.png",
+            "multipack": False,
+            "price": {
+                "price": 31.96,
+                "discount": {"deletedPrice": 47.94, "discountText": "4+2\u00a0gratis"},
+            },
+        }
+        for description, expected in [
+            ("<ul><li>Pro 6 x 0,75 l</li><li>Einzelflasche = 7.99</li></ul>",
+             "6 × 0,75 l (4+2 gratis)"),
+            ("<ul><li>Pro 4 x 0,75 l</li></ul>", None),
+            ("<ul><li>Einzelflasche = 7.99</li></ul>", None),
+        ]:
+            with self.subTest(description=description):
+                item["keyfacts"] = {"description": description}
+                attr = json.dumps(item).replace('"', "&quot;")
+                offers = adapter.parse_html(
+                    f'<div data-grid-data="{attr}"></div>',
+                    locations=locs, observed_at="2026-12-10T12:00:00Z",
+                )
+                if expected is None:
+                    self.assertEqual(offers, [])
+                else:
+                    self.assertEqual(len(offers), 1)
+                    self.assertEqual(offers[0].package_size, expected)
+                    self.assertEqual(offers[0].promo_price, "31.96")
+                    self.assertEqual(offers[0].normal_price, "47.94")
+
+
 class DualFeedBuilderTests(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp(prefix="pretio_crawler_test_"))
