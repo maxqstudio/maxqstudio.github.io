@@ -39,7 +39,7 @@ def _check_one(item: dict[str, Any], today: str, timeout: int) -> dict[str, Any]
         except urllib.error.HTTPError as exc:
             status = exc.code
             error = f"HTTP {exc.code}"
-            if method == "HEAD" and exc.code in (403, 405, 500, 501):
+            if method == "HEAD" and exc.code in (403, 404, 405, 500, 501):
                 continue
             break
         except Exception as exc:  # noqa: BLE001
