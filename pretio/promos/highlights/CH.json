@@ -1,6 +1,6 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261210T115921Z",
+  "revision": "pretio-highlights-CH-20261211T134049Z",
   "items": [
     {
       "id": "lidl-ch-10063369-prosecco-valdobbiadene-docg",
@@ -42,63 +42,9 @@
       "source_url": "https://www.aldi-suisse.ch/de/produkt/hansaplast-wundspray-000000000000304228",
       "observed_at": "2026-11-23T02:44:00Z",
       "valid_from": "2026-11-16"
-    },
-    {
-      "id": "denner-ch-1008056",
-      "catalog_id": "denner-ch-country",
-      "retailer": "Denner",
-      "product_name": "Danone Danonino FruchtZwerge",
-      "normal_price": "5.40",
-      "promo_price": "3.60",
-      "currency": "CHF",
-      "image_url": "https://denner.imgix.net/assets/6b7bc205-44eb-406f-8aea-37f471e28be4/web/900337_25_09_17.png",
-      "source_url": "https://www.denner.ch/de/aktionen/danone-danonino-fruchtzwerge~p1008056",
-      "observed_at": "2026-11-23T02:44:00Z",
-      "brand": "Danone",
-      "package_size": "12 x 50 g"
-    },
-    {
-      "id": "denner-ch-1020251",
-      "catalog_id": "denner-ch-country",
-      "retailer": "Denner",
-      "product_name": "Mövenpick Caffè Crema",
-      "normal_price": "20.90",
-      "promo_price": "14.95",
-      "currency": "CHF",
-      "image_url": "https://denner.imgix.net/assets/33be0a6d-bc3e-4b38-9ec6-32192cad64b5/web/020479_23_01_31.png",
-      "source_url": "https://www.denner.ch/de/aktionen/moevenpick-caffe-crema~p1020251",
-      "observed_at": "2026-11-23T02:44:00Z",
-      "brand": "Mövenpick",
-      "package_size": "1 kg"
-    },
-    {
-      "id": "denner-ch-1100296",
-      "catalog_id": "denner-ch-country",
-      "retailer": "Denner",
-      "product_name": "Schoggigipfel",
-      "normal_price": "1.70",
-      "promo_price": "1.15",
-      "currency": "CHF",
-      "image_url": "https://denner.imgix.net/assets/6f8765bb-3ad2-4db0-ba06-02bd8ed87e84/web/803318_25_04_15_OFFEN.png",
-      "source_url": "https://www.denner.ch/de/aktionen/schoggigipfel~p1100296",
-      "observed_at": "2026-11-23T02:44:00Z",
-      "package_size": "85 g"
-    },
-    {
-      "id": "denner-ch-1105260",
-      "catalog_id": "denner-ch-country",
-      "retailer": "Denner",
-      "product_name": "Schokobrötchen",
-      "normal_price": "1.10",
-      "promo_price": "0.80",
-      "currency": "CHF",
-      "image_url": "https://denner.imgix.net/assets/745b08ff-3f39-4b5a-9d5d-ea497cd3078d/web/665966_26_01_21.png",
-      "source_url": "https://www.denner.ch/de/aktionen/schokobroetchen~p1105260",
-      "observed_at": "2026-11-23T02:44:00Z",
-      "package_size": "70 g"
     }
   ],
-  "generated_at": "2026-12-10T11:59:21Z",
+  "generated_at": "2026-12-11T13:40:49Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
