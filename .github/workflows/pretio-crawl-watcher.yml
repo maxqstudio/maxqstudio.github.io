@@ -2,8 +2,28 @@ name: Pretio crawl watcher
 
 on:
   schedule:
-    # Every hour at :41 (off the top of the hour, when GitHub's scheduler is busiest)
-    - cron: '41 * * * *'
+    # GitHub drops most scheduled runs in this repo (one :41 run fired in the
+    # 17 hours after this workflow was merged), so ask three times an hour.
+    # Extra runs are harmless: the watcher is idempotent and the concurrency
+    # group below keeps them from overlapping. Off the top of the hour, when
+    # GitHub's scheduler is busiest.
+    - cron: '11,31,51 * * * *'
+  # Do not depend on the scheduler alone: run as soon as the crawl or a CI
+  # check on a routine branch finishes, so a fresh daily PR gets its CI started
+  # and merged right away instead of waiting for the next scheduled run.
+  workflow_run:
+    workflows:
+      - 'Pretio daily product highlights sync'
+      - 'Pretio public content skill & schema gates'
+      - 'Website security regression'
+      - 'Pretio public catalog browser'
+    types: [completed]
+    branches:
+      - 'main'
+      - 'automation/pretio-daily-highlights'
+      - 'automation/pretio-prune-expired'
+      - 'fix/pretio-adapter-**'
+      - 'fix/pretio-catalog-links-**'
   workflow_dispatch:
     inputs:
       observe_only:
@@ -24,6 +44,12 @@ concurrency:
 
 jobs:
   watch:
+    # A workflow_run event can come from a fork's PR CI. The watcher only runs
+    # code from main and never reads the event payload, but there is no reason
+    # to spend a run on a fork, so skip those.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      github.event.workflow_run.head_repository.full_name == github.repository
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
