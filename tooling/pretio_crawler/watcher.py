@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hourly Pretio crawl watcher.
+"""Pretio crawl watcher (runs several times an hour and after each crawl or CI run).
 
 Keeps the daily Product Highlights pipeline moving without a human:
 
