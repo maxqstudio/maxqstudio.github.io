@@ -1,6 +1,6 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261211T134049Z",
+  "revision": "pretio-highlights-CH-20261212T063603Z",
   "items": [
     {
       "id": "lidl-ch-10063369-prosecco-valdobbiadene-docg",
@@ -12,7 +12,8 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/cbY13CR5YKXp9tLHPjeokfnc_229zSxrCc9ip2rJffs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NTkyRjQyNzY0NUI0NzI1ODNCQkNFNUU/0QkM5M0E2RTA1OTIxOUM1OTQyNjZFRDRDMTYwRjVFMUNEM0RBRjMwLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/prosecco-valdobbiadene-docg/p10063369",
-      "observed_at": "2026-12-10T11:59:15Z",
+      "observed_at": "2026-12-12T06:36:00Z",
+      "package_size": "6 × 0,75 l (4+2 gratis)",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
@@ -25,7 +26,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/fgttcYUJmKQTP5EtJLAyuPDhLah7cRYdse9A46aLjrQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82MDRDRURBNjg3OTdCNzI4NzZDRkI1N0Z/ENzJCQUVBQ0MyNDFEMDYzODJGRUZBRDcwMzg1Qjk1MEQ3Q0NCNjVFLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/avocado/p10063230",
-      "observed_at": "2026-12-10T11:59:15Z",
+      "observed_at": "2026-12-12T06:36:00Z",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
@@ -44,7 +45,7 @@
       "valid_from": "2026-11-16"
     }
   ],
-  "generated_at": "2026-12-11T13:40:49Z",
+  "generated_at": "2026-12-12T06:36:03Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
