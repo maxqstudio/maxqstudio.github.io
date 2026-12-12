@@ -17,8 +17,8 @@
     {
       "code": "RS",
       "document_id": "RS",
-      "revision": "pretio-highlights-RS-20261210T115921Z",
-      "sha256": "8cf45d7707d0b82d24dd206c964ae5b489a17d77481002a90d46394899b65559",
+      "revision": "pretio-highlights-RS-20261212T063603Z",
+      "sha256": "ea8ff83a9b474d74a7496ab2b02e2eac9a77206c9315dcc3c11e80b54aaae761",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/RS.json"
     },
     {
@@ -38,19 +38,19 @@
     {
       "code": "DE",
       "document_id": "DE",
-      "revision": "pretio-highlights-DE-20261208T030022Z",
-      "sha256": "3efc92851b266a9330e49b7e508c2a479a60a34982b5ef56251ce02b34961eb0",
+      "revision": "pretio-highlights-DE-20261212T063603Z",
+      "sha256": "404e9b0acc222b66c8214a52ba9c42d8be0521a55c20c6ece58251411fcd0df4",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/DE.json"
     },
     {
       "code": "CH",
       "document_id": "CH",
-      "revision": "pretio-highlights-CH-20261211T134049Z",
-      "sha256": "bdd8a427a193509d672f9339d8187dc6ebd12133fe8d11e4a7a4c0862728f76c",
+      "revision": "pretio-highlights-CH-20261212T063603Z",
+      "sha256": "11df2d9518e18c982b7c29689e8042d16e64216eeed88e60b3ce7c23607b6f26",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-11T23:57:31Z",
+  "revision": "2026-12-12T06:36:03Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }

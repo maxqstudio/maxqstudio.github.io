@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20261210T115921Z",
-  "generated_at": "2026-12-10T11:59:21Z",
+  "revision": "pretio-highlights-v2-RS-20261212T063603Z",
+  "generated_at": "2026-12-12T06:36:03Z",
   "items": [
     {
       "id": "lidl-rs-11495131-campo-largo-tetovac",
@@ -16,8 +16,30 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp1b6a18daf9d747398e8a123236ad0c03.png",
       "source_url": "https://www.lidl.rs/p/campo-largo-tetovac/p11495131",
-      "observed_at": "2026-12-10T11:59:17Z",
+      "observed_at": "2026-12-12T06:36:02Z",
       "brand": "CAMPO LARGO",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11001127-vitasia-humus",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "VITASIA Humus",
+      "normal_price": "169.99",
+      "promo_price": "139.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp757ce2d5df0847cb9926384b6157aa3a.png",
+      "source_url": "https://www.lidl.rs/p/vitasia-humus/p11001127",
+      "observed_at": "2026-12-12T06:36:02Z",
+      "brand": "VITASIA",
+      "package_size": "200 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
       "locations": [
         {
@@ -37,7 +59,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp74c8cc58fdfd4d0aae7b2328a9897623.png",
       "source_url": "https://www.lidl.rs/p/freshona-miks-zelenih-i-kalamon-maslina/p11533688",
-      "observed_at": "2026-12-10T11:59:17Z",
+      "observed_at": "2026-12-12T06:36:02Z",
       "brand": "FRESHONA",
       "package_size": "500 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
