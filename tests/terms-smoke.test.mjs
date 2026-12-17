@@ -95,8 +95,10 @@ export function assertTermsPages() {
   assert.match(enLanding, /They do not connect or sync with maxq\.tools/);
   assert.match(idLanding, /aplikasi pemindai dokumen Android mandiri/i);
   assert.match(idLanding, /tidak terhubung atau tersinkron dengan maxq\.tools/);
-  assert.match(enSupport, /AI mode is available to Free accounts for 5 pages a day/);
-  assert.match(idSupport, /Mode AI tersedia untuk akun Free sebanyak 5 halaman per hari/);
+  assert.match(enSupport, /AI mode is available to Free accounts in a limited daily amount/);
+  assert.doesNotMatch(enSupport, /\d+ pages a day/);
+  assert.match(idSupport, /Mode AI tersedia untuk akun Free dalam jumlah terbatas setiap hari/);
+  assert.doesNotMatch(idSupport, /\d+ halaman per hari/);
   assert.match(enSupport, /full version history/);
   assert.match(idSupport, /seluruh riwayat versi/);
   assert.match(enSupport, /Pro and Pro Team have 25 GB/);
