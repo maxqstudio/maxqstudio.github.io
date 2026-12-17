@@ -18,6 +18,7 @@ test('Pretio landing page reflects v1.5.6 free plan, Gemma 4 AI, and multi-provi
   assert.match(landing, /Gemma 4/);
   assert.match(landing, /Native ads are gone/);
   assert.match(landing, /Product photos in AI results/);
+  assert.match(landing, /photo scans both stay available on Free and count toward that daily limit/);
   assert.match(landing, /Home Best Deal/);
   assert.match(landing, /Product Highlights &amp; Watchlist/);
   assert.match(landing, /Multi-provider AI fallback/i);
