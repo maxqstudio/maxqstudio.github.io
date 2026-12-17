@@ -82,8 +82,9 @@ export function assertTermsPages() {
   for (const page of [enLanding, idLanding, enTerms, idTerms, enPrivacy, idPrivacy]) {
     assert.doesNotMatch(page, /\d+\s*(AI )?(pages|halaman)( AI)?\s*(a day|per day|\/day|per hari|\/hari|\/month|\/bulan)|\d+x the Pro|\d+x dari Pro/i);
   }
-  assert.match(enLanding, /may be a bit slower at busy times/);
-  assert.match(idLanding, /bisa sedikit lebih lambat saat sedang ramai/);
+  // Jackson 17 Dec: the MCS page stays short; busy/slower notes live in Terms and Privacy only.
+  assert.doesNotMatch(enLanding, /slower at busy times/);
+  assert.doesNotMatch(idLanding, /lambat saat sedang ramai/);
 
   // Scanner pages describe the standalone app and current AI/storage/history behavior.
   for (const page of [enLanding, idLanding, enTerms, idTerms, enPrivacy, idPrivacy, enSupport, idSupport]) {
