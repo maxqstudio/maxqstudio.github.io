@@ -26,14 +26,18 @@ export function assertTermsPages() {
 
   // AI mode is live and its external processing is disclosed in both languages.
   assert.match(enTerms, /Effective 17 December 2026/);
-  assert.match(enTerms, /AI mode \(150 AI pages\/month per account on Pro &amp; Pro Team; 750 AI pages\/month per account on Max &amp; Max Team, subject to the usage limits shown in the App\)/);
+  assert.match(enTerms, /AI mode with a monthly allowance per account \(larger on Max &amp; Max Team than on Pro &amp; Pro Team\), subject to the usage limits shown in the App/);
+  assert.match(enTerms, /Free AI mode is provided as available: it runs on shared AI capacity, so it may be slower or fail at busy times/);
+  assert.match(enTerms, /AI limits on any plan may change/);
   assert.match(enTerms, /selected page images are sent to our server and forwarded to our configured AI providers in automatic fallback order/);
   assert.match(enTerms, /AI conversion may misread or omit content/);
   assert.match(enTerms, /https:\/\/openai\.com\/business-data\//);
   assert.match(enTerms, /https:\/\/privacy\.anthropic\.com\/en\//);
   assert.doesNotMatch(enTerms, /AI mode once available/);
   assert.match(idTerms, /Berlaku sejak 17 Desember 2026/);
-  assert.match(idTerms, /mode AI \(150 halaman AI\/bulan per akun untuk Pro &amp; Pro Team; 750 halaman AI\/bulan per akun untuk Max &amp; Max Team, sesuai batas pemakaian yang ditampilkan di Aplikasi\)/);
+  assert.match(idTerms, /mode AI dengan jatah bulanan per akun \(lebih besar untuk Max &amp; Max Team daripada Pro &amp; Pro Team\), sesuai batas pemakaian yang ditampilkan di Aplikasi/);
+  assert.match(idTerms, /Mode AI gratis disediakan sesuai ketersediaan: mode ini memakai kapasitas AI bersama, sehingga bisa lebih lambat atau gagal saat sedang ramai/);
+  assert.match(idTerms, /Batas AI di semua paket dapat berubah/);
   assert.match(idTerms, /gambar halaman yang dipilih dikirim ke server kami dan diteruskan ke penyedia AI yang dikonfigurasi dalam urutan fallback otomatis/);
   assert.match(idTerms, /Konversi AI dapat salah membaca atau melewatkan isi/);
   assert.doesNotMatch(idTerms, /mode AI saat fitur itu tersedia/);
@@ -58,8 +62,10 @@ export function assertTermsPages() {
 
   assert.match(enPrivacy, /Effective 17 December 2026/);
   assert.match(enPrivacy, /selected page images are sent through our server to our configured AI providers \(Free accounts: Google Gemma through the Gemini API, with Cloudflare Workers AI as backup; paid plans: Google Gemini, with automatic fallback to Ollama, OpenAI, or Anthropic\)/);
-  assert.match(enPrivacy, /Free accounts get AI mode for up to 5 pages a day/);
-  assert.match(idPrivacy, /Akun Free mendapat mode AI hingga 5 halaman per hari/);
+  assert.match(enPrivacy, /Free accounts get a limited daily amount of AI mode/);
+  assert.match(enPrivacy, /free AI mode may be slower or a request may fail; the images are not sent to the paid-plan providers instead/);
+  assert.match(idPrivacy, /Akun Free mendapat mode AI dalam jumlah terbatas setiap hari/);
+  assert.match(idPrivacy, /mode AI gratis bisa lebih lambat atau permintaan bisa gagal; gambar tidak dialihkan ke penyedia AI paket berbayar/);
   assert.doesNotMatch(enPrivacy + idPrivacy, /not used to train|tidak dipakai untuk melatih/i);
   assert.match(enPrivacy, /Up to 10 page images may be sent in one request/);
   assert.match(enPrivacy, /AI result is returned to the App as a local document draft/);
@@ -71,6 +77,13 @@ export function assertTermsPages() {
   assert.match(idPrivacy, /sebagai draf dokumen lokal/);
   assert.match(idPrivacy, /menangani gambar yang dikirim sesuai ketentuan dan praktik privasinya sendiri/);
   assert.doesNotMatch(idPrivacy, /Versi saat ini tidak mengirim dokumen ke layanan AI/);
+
+  // Jackson 17 Dec: AI quota numbers are internal; the site says "limited" only.
+  for (const page of [enLanding, idLanding, enTerms, idTerms, enPrivacy, idPrivacy]) {
+    assert.doesNotMatch(page, /\d+\s*(AI )?(pages|halaman)( AI)?\s*(a day|per day|\/day|per hari|\/hari|\/month|\/bulan)|\d+x the Pro|\d+x dari Pro/i);
+  }
+  assert.match(enLanding, /may be a bit slower at busy times/);
+  assert.match(idLanding, /bisa sedikit lebih lambat saat sedang ramai/);
 
   // Scanner pages describe the standalone app and current AI/storage/history behavior.
   for (const page of [enLanding, idLanding, enTerms, idTerms, enPrivacy, idPrivacy, enSupport, idSupport]) {
