@@ -25,14 +25,14 @@ export function assertTermsPages() {
   assert.match(idTerms, /tidak menggabungkan perubahan bersamaan atau menjanjikan pengeditan simultan/);
 
   // AI mode is live and its external processing is disclosed in both languages.
-  assert.match(enTerms, /Effective 24 November 2026/);
+  assert.match(enTerms, /Effective 17 December 2026/);
   assert.match(enTerms, /AI mode \(150 AI pages\/month per account on Pro &amp; Pro Team; 750 AI pages\/month per account on Max &amp; Max Team, subject to the usage limits shown in the App\)/);
   assert.match(enTerms, /selected page images are sent to our server and forwarded to our configured AI providers in automatic fallback order/);
   assert.match(enTerms, /AI conversion may misread or omit content/);
   assert.match(enTerms, /https:\/\/openai\.com\/business-data\//);
   assert.match(enTerms, /https:\/\/privacy\.anthropic\.com\/en\//);
   assert.doesNotMatch(enTerms, /AI mode once available/);
-  assert.match(idTerms, /Berlaku sejak 24 November 2026/);
+  assert.match(idTerms, /Berlaku sejak 17 Desember 2026/);
   assert.match(idTerms, /mode AI \(150 halaman AI\/bulan per akun untuk Pro &amp; Pro Team; 750 halaman AI\/bulan per akun untuk Max &amp; Max Team, sesuai batas pemakaian yang ditampilkan di Aplikasi\)/);
   assert.match(idTerms, /gambar halaman yang dipilih dikirim ke server kami dan diteruskan ke penyedia AI yang dikonfigurasi dalam urutan fallback otomatis/);
   assert.match(idTerms, /Konversi AI dapat salah membaca atau melewatkan isi/);
@@ -56,13 +56,16 @@ export function assertTermsPages() {
   assert.match(idPrivacy, /identitas anggota yang sedang mengedit file/);
   assert.match(idPrivacy, /Anggota workspace juga dapat melihat anggota yang sedang memegang sesi edit/);
 
-  assert.match(enPrivacy, /Effective 24 November 2026/);
-  assert.match(enPrivacy, /selected page images are sent through our server to our configured AI providers \(primary: Google Gemini, with automatic fallback to Ollama, OpenAI, or Anthropic\)/);
+  assert.match(enPrivacy, /Effective 17 December 2026/);
+  assert.match(enPrivacy, /selected page images are sent through our server to our configured AI providers \(Free accounts: Google Gemma through the Gemini API, with Cloudflare Workers AI as backup; paid plans: Google Gemini, with automatic fallback to Ollama, OpenAI, or Anthropic\)/);
+  assert.match(enPrivacy, /Free accounts get AI mode for up to 5 pages a day/);
+  assert.match(idPrivacy, /Akun Free mendapat mode AI hingga 5 halaman per hari/);
+  assert.doesNotMatch(enPrivacy + idPrivacy, /not used to train|tidak dipakai untuk melatih/i);
   assert.match(enPrivacy, /Up to 10 page images may be sent in one request/);
   assert.match(enPrivacy, /AI result is returned to the App as a local document draft/);
   assert.match(enPrivacy, /Each AI provider handles submitted images under its own terms and privacy practices/);
   assert.doesNotMatch(enPrivacy, /current version does not send documents to any AI service/);
-  assert.match(idPrivacy, /Berlaku sejak 24 November 2026/);
+  assert.match(idPrivacy, /Berlaku sejak 17 Desember 2026/);
   assert.match(idPrivacy, /gambar halaman yang dipilih dikirim melalui server kami ke penyedia AI/);
   assert.match(idPrivacy, /Maksimal 10 gambar halaman/);
   assert.match(idPrivacy, /sebagai draf dokumen lokal/);
@@ -79,10 +82,12 @@ export function assertTermsPages() {
   assert.match(enLanding, /They do not connect or sync with maxq\.tools/);
   assert.match(idLanding, /aplikasi pemindai dokumen Android mandiri/i);
   assert.match(idLanding, /tidak terhubung atau tersinkron dengan maxq\.tools/);
-  assert.match(enSupport, /AI mode is available on eligible paid plans/);
-  assert.match(idSupport, /Mode AI tersedia di paket berbayar/);
+  assert.match(enSupport, /AI mode is available to Free accounts for 5 pages a day/);
+  assert.match(idSupport, /Mode AI tersedia untuk akun Free sebanyak 5 halaman per hari/);
   assert.match(enSupport, /full version history/);
   assert.match(idSupport, /seluruh riwayat versi/);
   assert.match(enSupport, /Pro and Pro Team have 25 GB/);
+  assert.match(enSupport, /5 GB of storage in total and up to 5 people per workspace/);
+  assert.match(idSupport, /total penyimpanan 5 GB dan hingga 5 orang per workspace/);
   assert.match(idSupport, /Pro dan Pro Team memiliki penyimpanan 25 GB/);
 }
