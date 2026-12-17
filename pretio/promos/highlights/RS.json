@@ -1,32 +1,18 @@
 {
   "items": [
     {
-      "id": "lidl-rs-11495131-campo-largo-tetovac",
+      "id": "lidl-rs-11001517-nautica-dimljeni-slani-losos",
       "catalog_id": "lidl-rs-country",
       "retailer": "Lidl Srbija",
-      "product_name": "CAMPO LARGO Tetovac",
-      "normal_price": "399.99",
-      "promo_price": "299.99",
+      "product_name": "NAUTICA Dimljeni slani losos",
+      "normal_price": "738.99",
+      "promo_price": "619.99",
       "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcp1b6a18daf9d747398e8a123236ad0c03.png",
-      "source_url": "https://www.lidl.rs/p/campo-largo-tetovac/p11495131",
-      "observed_at": "2026-12-14T04:25:58Z",
-      "brand": "CAMPO LARGO",
-      "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
-    },
-    {
-      "id": "lidl-rs-11533688-freshona-miks-zelenih-i-kalamon-maslina",
-      "catalog_id": "lidl-rs-country",
-      "retailer": "Lidl Srbija",
-      "product_name": "FRESHONA Miks zelenih i kalamon maslina",
-      "normal_price": "398.99",
-      "promo_price": "329.99",
-      "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcp74c8cc58fdfd4d0aae7b2328a9897623.png",
-      "source_url": "https://www.lidl.rs/p/freshona-miks-zelenih-i-kalamon-maslina/p11533688",
-      "observed_at": "2026-12-14T04:25:58Z",
-      "brand": "FRESHONA",
-      "package_size": "500 g",
+      "image_url": "https://www.lidl.rs/assets/gcp06432b73d4934767baa5ee93bc9b5ae4.png",
+      "source_url": "https://www.lidl.rs/p/nautica-dimljeni-slani-losos/p11001517",
+      "observed_at": "2026-12-17T07:21:27Z",
+      "brand": "NAUTICA",
+      "package_size": "200 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
     },
     {
@@ -157,8 +143,8 @@
       "brand": "Plazma"
     }
   ],
-  "revision": "pretio-highlights-RS-20261214T042600Z",
-  "generated_at": "2026-12-14T04:26:00Z",
+  "revision": "pretio-highlights-RS-20261217T072130Z",
+  "generated_at": "2026-12-17T07:21:30Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",

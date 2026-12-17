@@ -1,32 +1,32 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261212T063603Z",
+  "revision": "pretio-highlights-CH-20261217T072130Z",
   "items": [
     {
-      "id": "lidl-ch-10063369-prosecco-valdobbiadene-docg",
+      "id": "lidl-ch-10063609-broccoli",
       "catalog_id": "lidl-ch-online-offers",
       "retailer": "Lidl Schweiz",
-      "product_name": "Prosecco Valdobbiadene DOCG",
-      "normal_price": "47.94",
-      "promo_price": "31.96",
+      "product_name": "Broccoli",
+      "normal_price": "1.79",
+      "promo_price": "1.39",
       "currency": "CHF",
-      "image_url": "https://imgproxy-retcat.assets.schwarz/cbY13CR5YKXp9tLHPjeokfnc_229zSxrCc9ip2rJffs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NTkyRjQyNzY0NUI0NzI1ODNCQkNFNUU/0QkM5M0E2RTA1OTIxOUM1OTQyNjZFRDRDMTYwRjVFMUNEM0RBRjMwLnBuZw.png",
-      "source_url": "https://www.lidl.ch/p/de-CH/prosecco-valdobbiadene-docg/p10063369",
-      "observed_at": "2026-12-12T06:36:00Z",
-      "package_size": "6 × 0,75 l (4+2 gratis)",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/IT1HcAAETwTX_rryff10BQ9sCo7OwcP3KcvZp8ELfGU/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wQjNENjkzMzFBM0MzOUFBQzM1MDU5M0N/FMENDQTZBQkE3NkZCNUVGNkE5QzZDMEVBQzg1QjRBNTQ1NENDRkVGLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/broccoli/p10063609",
+      "observed_at": "2026-12-17T07:21:26Z",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
-      "id": "lidl-ch-10063230-avocado",
+      "id": "lidl-ch-10063664-qualit-suisse-schweinsfilet",
       "catalog_id": "lidl-ch-online-offers",
       "retailer": "Lidl Schweiz",
-      "product_name": "Avocado",
-      "normal_price": "1.29",
-      "promo_price": "1.09",
+      "product_name": "QUALITÉ SUISSE Schweinsfilet",
+      "normal_price": "2.89",
+      "promo_price": "2.39",
       "currency": "CHF",
-      "image_url": "https://imgproxy-retcat.assets.schwarz/fgttcYUJmKQTP5EtJLAyuPDhLah7cRYdse9A46aLjrQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82MDRDRURBNjg3OTdCNzI4NzZDRkI1N0Z/ENzJCQUVBQ0MyNDFEMDYzODJGRUZBRDcwMzg1Qjk1MEQ3Q0NCNjVFLnBuZw.png",
-      "source_url": "https://www.lidl.ch/p/de-CH/avocado/p10063230",
-      "observed_at": "2026-12-12T06:36:00Z",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/1itRku6tmiTdXX6P9pimHWDV7w2lT35seUIGFLAHeOM/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8wNDQ3OEIwQTczNDc4NUI5OUNCM0Y0NDM/xQzIyMUNEMjEzQUZBNEQyOEYxMDdFN0UxMUNCQjhCMEU4NDg0RUZDLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/qualite-suisse-schweinsfilet/p10063664",
+      "observed_at": "2026-12-17T07:21:26Z",
+      "brand": "QUALITÉ SUISSE",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     },
     {
@@ -45,7 +45,7 @@
       "valid_from": "2026-11-16"
     }
   ],
-  "generated_at": "2026-12-12T06:36:03Z",
+  "generated_at": "2026-12-17T07:21:30Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
