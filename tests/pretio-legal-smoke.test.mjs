@@ -10,9 +10,15 @@ const terms = read('pretio/terms.html');
 const dataDeletion = read('pretio/data-deletion.html');
 const support = read('pretio/support.html');
 
-test('Pretio landing page reflects v1.5.0 features and multi-provider AI fallback', () => {
-  assert.match(landing, /What's new in 1\.5\.0/);
-  assert.doesNotMatch(landing, /What's new in 1\.4\.6/);
+test('Pretio landing page reflects v1.5.6 free plan, Gemma 4 AI, and multi-provider AI fallback', () => {
+  assert.match(landing, /What's new in 1\.5\.6/);
+  assert.doesNotMatch(landing, /What's new in 1\.5\.0/);
+  assert.doesNotMatch(landing, /Up to 50/);
+  assert.match(landing, /<li>Ads shown \(no native ads\)<\/li>/);
+  assert.match(landing, /Gemma 4/);
+  assert.match(landing, /Native ads are gone/);
+  assert.match(landing, /Product photos in AI results/);
+  assert.match(landing, /photo scans both stay available on Free and count toward that daily limit/);
   assert.match(landing, /Home Best Deal/);
   assert.match(landing, /Product Highlights &amp; Watchlist/);
   assert.match(landing, /Multi-provider AI fallback/i);
@@ -22,7 +28,7 @@ test('Pretio landing page reflects v1.5.0 features and multi-provider AI fallbac
 });
 
 test('Pretio Privacy Policy discloses v1.5.0 multi-provider AI fallback, grounding cache rule, Remote Config, and security hardening', () => {
-  assert.match(privacy, /November 24, 2026 \(Pretio 1\.5\.0\)/);
+  assert.match(privacy, /December 17, 2026 \(Pretio 1\.5\.6\)/);
   assert.match(privacy, /Multi-Provider AI Fallback/);
   assert.match(privacy, /aiGenerate/);
   assert.match(privacy, /Google Gemini \(primary\)/);
@@ -42,10 +48,12 @@ test('Pretio Privacy Policy discloses v1.5.0 multi-provider AI fallback, groundi
   assert.match(privacy, /maxqstudio\.dev\/pretio\//);
   assert.match(privacy, /Product Watchlist/);
   assert.match(privacy, /anti-SSRF/);
+  assert.match(privacy, /Gemma 4/);
+  assert.doesNotMatch(privacy, /banner, native,/);
 });
 
 test('Pretio Terms and Conditions disclose v1.5.0 AI fallback, Watchlist, Best Deal, and Remote Config update gate', () => {
-  assert.match(terms, /November 24, 2026 \(Pretio 1\.5\.0\)/);
+  assert.match(terms, /December 17, 2026 \(Pretio 1\.5\.6\)/);
   assert.match(terms, /Home Best Deal/);
   assert.match(terms, /Multi-Provider AI Fallback/);
   assert.match(terms, /Google Gemini/);
@@ -60,10 +68,13 @@ test('Pretio Terms and Conditions disclose v1.5.0 AI fallback, Watchlist, Best D
   assert.match(terms, /aiConsumeQuota/);
   assert.match(terms, /non-anonymous Google account/);
   assert.match(terms, /rate-limited per account/);
+  assert.match(terms, /Gemma 4/);
+  assert.doesNotMatch(terms, /up to 50 products/);
+  assert.doesNotMatch(terms, /banner ads, native ads/);
 });
 
 test('Pretio Data Deletion and Support pages reflect v1.5.0 AI fallback and cloud deletion', () => {
-  assert.match(dataDeletion, /November 24, 2026 \(Pretio 1\.5\.0\)/);
+  assert.match(dataDeletion, /December 17, 2026 \(Pretio 1\.5\.6\)/);
   assert.match(dataDeletion, /Google Gemini/);
   assert.match(dataDeletion, /OpenAI/);
   assert.match(dataDeletion, /Anthropic/);
