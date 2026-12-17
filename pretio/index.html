@@ -143,7 +143,7 @@
           </article>
           <article class="feature-card reveal">
             <h3>Product Insight</h3>
-            <p>Open AI-assisted product details when available from Product Detail. AI requests route through Pretio's backend with multi-provider fallback (Google Gemini primary, OpenAI and Anthropic fallback). Treat generated descriptions and estimates as suggestions, not verified facts.</p>
+            <p>Open AI-assisted product details when available from Product Detail. AI requests route through Pretio's backend: Free accounts use Google's Gemma 4 models, and Premium uses Google Gemini with OpenAI and Anthropic fallback. Product photos in AI results are available to Premium users. Treat generated descriptions and estimates as suggestions, not verified facts.</p>
           </article>
         </div>
       </div>
@@ -152,8 +152,26 @@
     <section id="whats-new" class="section">
       <div class="container">
         <div class="section-title wide reveal">
-          <p class="eyebrow">What's new in 1.5.0</p>
-          <h2>Best Deal, Product Watchlist, and reliable multi-provider AI</h2>
+          <p class="eyebrow">What's new in 1.5.6</p>
+          <h2>No item limits on Free, fewer ads, and Gemma 4 AI</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <h3>No item limits on Free</h3>
+            <p>The Free plan no longer limits how many products, prices per product, or shopping-list items you can save.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Fewer ads</h3>
+            <p>Native ads are gone from scan results, Product Insight, comparisons, and price details. The Free plan still shows other ads, such as banners; Premium removes ads.</p>
+          </article>
+          <article class="feature-card reveal">
+            <h3>Free AI on Gemma 4</h3>
+            <p>AI for Free accounts now runs on Google's Gemma 4 models with limited daily use. Product photos in AI results are available to Premium users.</p>
+          </article>
+        </div>
+        <div class="section-title wide reveal">
+          <p class="eyebrow">Also in 1.5</p>
+          <h2>Best Deal, Product Watchlist, and cloud sync</h2>
         </div>
         <div class="feature-grid">
           <article class="feature-card reveal">
@@ -166,7 +184,7 @@
           </article>
           <article class="feature-card reveal">
             <h3>Multi-provider AI fallback</h3>
-            <p>Barcode AI, photo product identification, and Product Insight route through Pretio's backend with automatic fallback (Google Gemini primary, OpenAI and Anthropic fallback) for higher availability. Failed AI attempts are never counted against your quota.</p>
+            <p>Barcode AI, photo product identification, and Product Insight route through Pretio's backend. Free accounts use Google's Gemma 4 models; Premium uses Google Gemini with automatic OpenAI and Anthropic fallback for higher availability. Failed AI attempts are never counted against your usage.</p>
           </article>
           <article class="feature-card reveal">
             <h3>Cloud sync &amp; multiple devices</h3>
@@ -194,24 +212,25 @@
           <article class="feature-card reveal">
             <h3>Free</h3>
             <ul>
-              <li>Up to 50 products</li>
-              <li>Up to 50 prices per product</li>
-              <li>Up to 50 shopping-list items</li>
-              <li>AI scans: Limited</li>
+              <li>Unlimited products, prices, and shopping-list items</li>
+              <li>AI: Limited daily use (Gemma 4)</li>
               <li>1 active phone</li>
+              <li>Ads shown (no native ads)</li>
             </ul>
           </article>
           <article class="feature-card reveal">
             <h3>Premium</h3>
             <ul>
               <li>Unlimited products, prices, and shopping-list items</li>
-              <li>AI scans: Higher Limit</li>
+              <li>AI: Higher limit (Google Gemini)</li>
+              <li>Product photos in AI results</li>
               <li>Up to 3 active phones</li>
+              <li>No ads</li>
             </ul>
           </article>
           <article class="feature-card reveal">
             <h3>Your data is never auto-deleted</h3>
-            <p>If you go over a limit (for example after a plan ends), Pretio never deletes your data automatically. New items are blocked until you delete some or upgrade; everything you already saved stays.</p>
+            <p>Pretio never deletes your data automatically, including when a plan ends. Free has no limits on products, prices, or shopping-list items, so everything you already saved stays and you can keep adding more.</p>
           </article>
           <article class="feature-card reveal">
             <h3>Deleting your data</h3>
@@ -226,7 +245,7 @@
         <div class="section-title wide reveal">
           <p class="eyebrow">Screenshots</p>
           <h2>See Pretio in action</h2>
-          <p>Illustrations of Pretio using sample data; screens in 1.5.0 may differ in detail.</p>
+          <p>Illustrations of Pretio using sample data; screens in 1.5.6 may differ in detail.</p>
         </div>
         <div class="screenshot-grid pretio-screenshot-grid">
           <figure class="pretio-screen-card reveal">
@@ -281,8 +300,9 @@
             <h3>Optional online &amp; AI features</h3>
             <p>
               AI product recognition, barcode enrichment, and Product Insight send requests
-              through Pretio's backend to Google Gemini (primary) and, if unavailable,
-              configured fallback AI providers (OpenAI and Anthropic). Grounded search
+              through Pretio's backend. Free accounts use Google's Gemma 4 models through
+              the Google Gemini API. Premium accounts use Google Gemini (primary) and, if
+              unavailable, configured fallback AI providers (OpenAI and Anthropic). Grounded search
               results are never persistently cached by Pretio. Online search, Product
               Highlights, and catalogs may contact external services, and AI suggestions or
               online prices can be inaccurate or unavailable.
