@@ -3,9 +3,55 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261216T063633Z",
-  "generated_at": "2026-12-16T06:36:33Z",
+  "revision": "pretio-highlights-v2-ID-20261218T181003Z",
+  "generated_at": "2026-12-18T18:10:03Z",
   "items": [
+    {
+      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
+      "normal_price": "69000",
+      "promo_price": "41000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "300Ml",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3109671-azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kul",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf45 Pa++++ Sunscreen Kulit Berminyak Berjerawat 50Ml",
+      "normal_price": "66000",
+      "promo_price": "42500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/22/3109671~1_20261001172636_8870.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kulit-berminyak-berjerawat-50ml-p-3109671.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3130152-mop-mother-of-pearl-unbothered-demi-matte-cushion-15gr-n",
       "catalog_id": "guardian-id-country",
@@ -16,7 +62,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/58/3130152~1_20260824145115_2965.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/mop-udm-cus-w18-15g-p-3130152.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "15gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -39,7 +85,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/20/3130139~1_20260908122235_6201.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/boost-p-vitc-d3-z-60-p-3130139.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "60 ml",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -62,7 +108,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/18/3130119~1_20260824145336_1233.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n20-15g-p-3130119.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "15gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -85,7 +131,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/68/3130118~1_20260824145323_7312.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n15-15g-p-3130118.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "15gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -108,7 +154,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3130117~1_20260824145253_9920.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n10-15g-p-3130117.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "15gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -131,7 +177,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/98/3130116~1_20260824145239_6404.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n00-15g-p-3130116.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "15gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -154,32 +200,9 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/93/3116992~1_20261001174316_6557.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/la-roche-posay-effaclar-salicylic-acid-serum-30ml-p-3116992.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "30Ml",
       "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
-      "normal_price": "69000",
-      "promo_price": "48000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "300Ml",
-      "valid_from": "2026-12-13",
       "valid_until": "2027-01-06",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
@@ -200,10 +223,56 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3127687~1_20260122103940_1651.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/bodibreze-edith-fragrance-brightening-body-serum-300ml-p-3127687.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "300Ml",
       "valid_from": "2026-11-22",
       "valid_until": "2027-01-06",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3113025-azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Calm My Acne Sunscreen Moisturiser Spf35 Pa+++ 40Gr / Sunscreen Gel Untuk Kulit Berminyak Berjerawat Sensitif 40",
+      "normal_price": "39500",
+      "promo_price": "27500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/76/3113025~1_20261001172638_8794.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr-sunscreen-gel-untuk-kulit-berminyak-berjerawat-sensitif-40ml-p-3113025.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3113024-azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Cicamide Barrier Sunscreen Moisturiser Spf35 Pa+++ 40Gr",
+      "normal_price": "39500",
+      "promo_price": "27500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/88/3113024~1_20261001172639_3102.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa-40gr-p-3113024.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -223,10 +292,56 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/47/3130735~1_20261019151423_2989.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/centrum-comp-28-mm30-p-3130735.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "30 tablet",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130185-nutrimax-green-max-ultimate-kapsul-membantu-memelihara-k",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Nutrimax Green Max Ultimate Kapsul Membantu Memelihara Kesehatan Pencernaan 30S",
+      "normal_price": "420000",
+      "promo_price": "294000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/79/3130185~1_20261019172926_9305.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/cn-nmax-green-m-u-30-p-3130185.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "30S",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3123836-azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf 45 Pa ++++ 110Ml",
+      "normal_price": "125000",
+      "promo_price": "87500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/42/3123836~1_20250321231911_1109.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
+      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml-p-3123836.html",
+      "observed_at": "2026-12-18T18:09:56Z",
+      "package_size": "110Ml",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-20",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
       "locations": [
         {
@@ -246,7 +361,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/86/3120304~1_20260721120141_7178.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80ml-p-3120304.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "80Ml",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -269,7 +384,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/53/3120303~1_20260721120134_8295.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/noroid-soothing-lotion-pelembab-kulit-kering-200ml-p-3120303.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "200Ml",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -292,7 +407,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/17/3124073~1_20261001172641_5368.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/skintiflc-instant-glowing-first-serum-spray-100ml-radiance-booster-centella-kulit-lebih-halus-lembab-p-3124073.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "100Ml",
       "valid_from": "2026-12-06",
       "valid_until": "2026-12-23",
@@ -315,7 +430,7 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/2/3130332~1_20260923162511_6157.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/glamera-cs-cus02-13g-p-3130332.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "13Gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
@@ -338,123 +453,8 @@
       "currency": "IDR",
       "image_url": "https://guardianindonesia.co.id/media/catalog/product/23/3130331~1_20260923162504_2816.png?format=jpeg",
       "source_url": "https://guardianindonesia.co.id/glamera-cs-cus01-13g-p-3130331.html",
-      "observed_at": "2026-12-16T06:36:24Z",
+      "observed_at": "2026-12-18T18:09:56Z",
       "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130329-glamera-coverlasting-satin-matte-cushion-13gr-06-neutral",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 06 Neutral Sand",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/38/3130329~1_20260923162555_9376.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus06-13g-p-3130329.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130307-glamera-coverlasting-satin-matte-cushion-13gr-05-neutral",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 05 Neutral Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/56/3130307~1_20260923162553_8222.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus05-13g-p-3130307.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130306-glamera-coverlasting-satin-matte-cushion-13gr-04-warm-be",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 04 Warm Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/65/3130306~1_20260923162545_1723.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus04-13g-p-3130306.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130305-glamera-coverlasting-satin-matte-cushion-13gr-03-cool-be",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "GLAMERA Coverlasting Satin-Matte Cushion 13Gr - 03 Cool Beige",
-      "normal_price": "81000",
-      "promo_price": "60500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/21/3130305~1_20260923162536_4197.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/glamera-cs-cus03-13g-p-3130305.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "13Gr",
-      "valid_from": "2026-11-18",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130394-rose-all-day-lip-mousse-records-2-7gr-new-sonic-love",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Sonic Love",
-      "normal_price": "99000",
-      "promo_price": "74000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/92/3130394~1_20260918154127_4395.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/rad-l-m-sonic-love-p-3130394.html",
-      "observed_at": "2026-12-16T06:36:24Z",
-      "package_size": "2.7Gr",
       "valid_from": "2026-11-18",
       "valid_until": "2027-01-06",
       "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
