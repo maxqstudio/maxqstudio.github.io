@@ -59,21 +59,6 @@
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
     },
     {
-      "id": "idea-rs-60074518-aqua-viva-voda-negazirana-prirodna-mineralna-2-5l",
-      "catalog_id": "idea-rs-country",
-      "retailer": "IDEA",
-      "product_name": "Aqua Viva voda negazirana prirodna mineralna 2,5l",
-      "normal_price": "109.99",
-      "promo_price": "69.99",
-      "currency": "RSD",
-      "image_url": "https://online.idea.rs/images/products/470/470104869_1.jpg?1588605068",
-      "source_url": "https://online.idea.rs/#!/products/60074518/aqua-viva-voda-negazirana-prirodna-mineralna-2-5l",
-      "logo_url": "https://www.idea.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:47:19Z",
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-12-20"
-    },
-    {
       "id": "maxi-rs-7175923-stari-mlinar-brasno-psen-t-400-glatko-stari-mlinar1kg",
       "catalog_id": "maxi-rs-country",
       "retailer": "Maxi",
@@ -186,8 +171,8 @@
       "brand": "Plazma"
     }
   ],
-  "revision": "pretio-highlights-RS-20261220T174845Z",
-  "generated_at": "2026-12-20T17:48:45Z",
+  "revision": "pretio-highlights-RS-20261220T234455Z",
+  "generated_at": "2026-12-20T23:44:55Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",
