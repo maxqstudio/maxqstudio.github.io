@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "lidl-rs-11495265-doma-a-svinjska-ple-ka",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaća svinjska plećka",
+      "normal_price": "789.99",
+      "promo_price": "599.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp73da28a28c0d468db4300b2727c89b3d.png",
+      "source_url": "https://www.lidl.rs/p/domaca-svinjska-plecka/p11495265",
+      "observed_at": "2026-12-20T17:48:44Z",
+      "brand": "SVEŽE MESO",
+      "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
+    },
+    {
+      "id": "lidl-rs-11029597-doma-i-beli-krompir",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaći beli krompir",
+      "normal_price": "129.99",
+      "promo_price": "99.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp3c8597fda4554f3f8c90edd5f638fe0f.png",
+      "source_url": "https://www.lidl.rs/p/domaci-beli-krompir/p11029597",
+      "observed_at": "2026-12-20T17:48:44Z",
+      "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
+    },
+    {
+      "id": "lidl-rs-11030024-mandarine",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Mandarine",
+      "normal_price": "169.99",
+      "promo_price": "139.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp7096935a03ad4cbc9a44e9d64056be3a.png",
+      "source_url": "https://www.lidl.rs/p/mandarine/p11030024",
+      "observed_at": "2026-12-20T17:48:44Z",
+      "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
+    },
+    {
       "id": "lidl-rs-11001517-nautica-dimljeni-slani-losos",
       "catalog_id": "lidl-rs-country",
       "retailer": "Lidl Srbija",
@@ -10,7 +53,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp06432b73d4934767baa5ee93bc9b5ae4.png",
       "source_url": "https://www.lidl.rs/p/nautica-dimljeni-slani-losos/p11001517",
-      "observed_at": "2026-12-17T07:21:27Z",
+      "observed_at": "2026-12-20T17:48:44Z",
       "brand": "NAUTICA",
       "package_size": "200 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
@@ -143,8 +186,8 @@
       "brand": "Plazma"
     }
   ],
-  "revision": "pretio-highlights-RS-20261217T072130Z",
-  "generated_at": "2026-12-17T07:21:30Z",
+  "revision": "pretio-highlights-RS-20261220T174845Z",
+  "generated_at": "2026-12-20T17:48:45Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",
