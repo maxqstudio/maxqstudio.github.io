@@ -2,10 +2,10 @@ import copy
 import json
 import tempfile
 import unittest
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from validate import Invalid
+from validate import Invalid, observation_expired
 from validate_global_highlights import (
     BASE, build_candidate_index, canonical_markets, load_global_currency,
     market_date, validate_candidate,
@@ -95,6 +95,29 @@ class GlobalHighlightContract(unittest.TestCase):
         (self.candidate / "index.json").write_text(json.dumps(index), encoding="utf-8")
         with self.assertRaises(Invalid):
             validate_candidate(ROOT, self.candidate, ZONES, AS_OF)
+
+    def test_current_undated_global_offer_accepted_and_expired_rejected(self):
+        item = self.feed["items"][0]
+        item.pop("valid_until")
+        item["observed_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.write()
+        self.build()
+        (self.candidate / "index.json").unlink()
+        item["observed_at"] = (datetime.now(timezone.utc) - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        self.write()
+        with self.assertRaisesRegex(Invalid, "expired"):
+            self.build()
+
+    def test_observation_boundary_and_legacy_compatibility(self):
+        item = {"id": "obs24-fixture", "observed_at": "2026-12-23T00:00:00Z"}
+        now = datetime(2026, 12, 24, 0, tzinfo=timezone.utc)
+        self.assertFalse(observation_expired(item, "ID", now - timedelta(seconds=1)))
+        self.assertTrue(observation_expired(item, "ID", now))
+        self.assertFalse(observation_expired({**item, "id": "old-legacy"}, "ID", now))
+        self.assertTrue(observation_expired({**item, "id": "new-global"}, "MY", now))
+        self.assertFalse(observation_expired({**item, "valid_until": "2026-12-31"}, "MY", now))
+        with self.assertRaisesRegex(Invalid, "future observation"):
+            observation_expired(item, "MY", now - timedelta(hours=25))
 
     def test_currency_all_active_markets(self):
         markets = load_global_currency(ROOT, canonical_markets(ROOT))

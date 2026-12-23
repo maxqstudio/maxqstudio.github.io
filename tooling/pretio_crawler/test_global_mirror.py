@@ -4,7 +4,7 @@ import json
 import shutil
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from tooling.pretio_crawler.global_mirror import legacy_union, sync_legacy_mirror
@@ -51,6 +51,47 @@ class GlobalMirrorTest(unittest.TestCase):
             self.assertEqual(actual["items"], doc["items"])
         self.assertEqual(before, self.legacy_digest())
         self.assertFalse(sync_legacy_mirror(self.root, as_of=self.as_of)["changed"])
+        self.assertEqual(before, self.legacy_digest())
+
+    def test_managed_global_undated_pruned_without_legacy_drop(self):
+        sync_legacy_mirror(self.root, as_of=self.as_of, initialize=True)
+        directory = self.root / "pretio/promos/highlights/global"
+        from tooling.pretio_crawler.builder import _import_validators, _items_equivalent
+        _import_validators(self.root)
+        from validate_global_highlights import build_candidate_index, load_zone_table
+        catalog = next(x for x in json.loads((self.root / "pretio/promos/catalog_app.json").read_bytes())["items"]
+                       if x["id"] == "giant-my-promotions")
+        now = datetime.now(timezone.utc)
+        item = {"id": "obs24-fixture", "catalog_id": catalog["id"], "retailer": "Giant",
+                "product_name": "Synthetic fixture only", "currency": "MYR",
+                "normal_price": "10", "promo_price": "8",
+                "image_url": "https://www.giant.com.my/fixture.png", "source_url": catalog["url"],
+                "observed_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "locations": [catalog["locations"][0]]}
+        feed = {"schema": "pretio.product_highlights.v2", "schema_version": 2,
+                "country": "MY", "currency": "MYR", "revision": "fixture",
+                "generated_at": item["observed_at"], "items": [item]}
+        index_path = directory / "index.json"
+        zones = {x["code"]: x["timezone"] for x in json.loads(index_path.read_bytes())["countries"]}
+        zones["MY"] = "Asia/Kuala_Lumpur"
+        before = self.legacy_digest()
+        (directory / "MY.json").write_text(json.dumps(feed), encoding="utf-8")
+        with tempfile.TemporaryDirectory() as temp:
+            staged = Path(temp) / "stage"
+            shutil.copytree(directory, staged)
+            (staged / "index.json").unlink()
+            index = build_candidate_index(self.root, staged, zones, load_zone_table(ZONE_TAB), self.as_of)
+            shutil.copyfile(staged / "index.json", index_path)
+        later = {**item, "observed_at": (now + timedelta(seconds=2)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        self.assertFalse(_items_equivalent([item], [later]))
+        # Simulate clock aging without any live refresh.
+        item["observed_at"] = (now - timedelta(hours=25)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        raw = json.dumps(feed).encode()
+        (directory / "MY.json").write_bytes(raw)
+        next(x for x in index["countries"] if x["code"] == "MY")["sha256"] = hashlib.sha256(raw).hexdigest()
+        index_path.write_text(json.dumps(index), encoding="utf-8")
+        self.assertTrue(sync_legacy_mirror(self.root, as_of=self.as_of)["changed"])
+        self.assertEqual(json.loads((directory / "MY.json").read_bytes())["items"], [])
         self.assertEqual(before, self.legacy_digest())
 
     def test_watcher_allows_only_global_feed_json(self):

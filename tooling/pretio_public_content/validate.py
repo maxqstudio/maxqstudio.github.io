@@ -86,6 +86,32 @@ def parse_timestamp(value, where):
         raise Invalid(f"{where}: malformed timestamp") from exc
 
 
+# Global-only markets have no grandfathered undated offers. In legacy markets,
+# the reserved stable ID prefix opts new undated records into freshness tracking.
+OBSERVATION_TTL = timedelta(hours=24)
+OBSERVATION_ID_PREFIX = "obs24-"
+
+
+def observation_managed(item, country):
+    return not item.get("valid_until") and (
+        country not in TIMEZONE or item.get("id", "").startswith(OBSERVATION_ID_PREFIX)
+    )
+
+
+def observation_expired(item, country, now=None):
+    if not observation_managed(item, country):
+        return False
+    now = now or datetime.now(timezone.utc)
+    observed = parse_timestamp(item["observed_at"], "observed_at")
+    require(observed <= now, "observed_at: future observation")
+    return now - observed >= OBSERVATION_TTL
+
+
+def offer_expired(item, country, today, now=None):
+    end = parse_day(item.get("valid_until"), "valid_until")
+    return bool(end and end < today) or observation_expired(item, country, now)
+
+
 def parse_decimal(value, where):
     require(isinstance(value, str) and DEC_RE.fullmatch(value) is not None, f"{where}: canonical decimal string required")
     try:
@@ -208,7 +234,7 @@ def validate_highlight_item(item, where, cc, currency, catalogs, today):
     parse_timestamp(item["observed_at"], where + ".observed_at")
     begin, end = parse_day(item.get("valid_from"), where + ".valid_from"), parse_day(item.get("valid_until"), where + ".valid_until")
     require(not (begin and end and end < begin), f"{where}: invalid validity range")
-    return bool(end and end < today)
+    return bool(end and end < today) or observation_expired(item, cc)
 
 
 def validate(root: Path, as_of: date | None = None, strict_expiry: bool = False):
@@ -276,7 +302,7 @@ def prune_expired(root: Path, as_of: date | None = None):
         path = root / f"pretio/promos/highlights/{cc}.json"
         feed = read(path)
         today = country_today(cc, as_of)
-        kept = [item for item in feed["items"] if not (item.get("valid_until") and parse_day(item["valid_until"], "valid_until") < today)]
+        kept = [item for item in feed["items"] if not offer_expired(item, cc, today, now)]
         if len(kept) == len(feed["items"]):
             continue
         removed = [item["id"] for item in feed["items"] if item not in kept]

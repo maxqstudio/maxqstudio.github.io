@@ -152,14 +152,16 @@ def ci_state(latest: dict[str, dict[str, Any]]) -> tuple[str, list[str]]:
     return "green", []
 
 
-def live_count(feed: dict[str, Any] | None, today: date, parse_day: Callable) -> int:
+def live_count(feed: dict[str, Any] | None, today: date, parse_day: Callable, observation_expired: Callable | None = None) -> int:
     if not feed:
         return 0
     n = 0
     for item in feed.get("items", []):
         raw = item.get("valid_until")
         end = parse_day(raw, "valid_until") if raw else None
-        if end is None or end >= today:
+        if (end is None or end >= today) and not (
+            observation_expired and observation_expired(item)
+        ):
             n += 1
     return n
 
@@ -433,8 +435,9 @@ class Watcher:
                 except (KeyError, ValueError, TypeError, ZoneInfoNotFoundError):
                     out.append(f"{f['filename']}: cannot verify market date")
                     continue
-            before = live_count(self.read_json_at(f["filename"], base_sha), today, self.v1_val.parse_day)
-            after = live_count(self.read_json_at(f["filename"], head_sha), today, self.v1_val.parse_day)
+            stale = lambda item: self.v1_val.observation_expired(item, cc, self.now)
+            before = live_count(self.read_json_at(f["filename"], base_sha), today, self.v1_val.parse_day, stale)
+            after = live_count(self.read_json_at(f["filename"], head_sha), today, self.v1_val.parse_day, stale)
             if mass_drop(before, after):
                 out.append(f"{f['filename']}: {before} -> {after} live items")
         return out
