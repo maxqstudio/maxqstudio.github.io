@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261223T160536Z",
-  "generated_at": "2026-12-23T16:05:36Z",
+  "revision": "pretio-highlights-v2-ID-20261223T170447Z",
+  "generated_at": "2026-12-23T17:04:47Z",
   "items": [
     {
       "id": "guardian-id-3130350-glowsophy-mulberry-5x-ceramide-barrier-moisturizer-100ml",
@@ -465,76 +465,6 @@
           "country": "Indonesia"
         }
       ]
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "observed_at": "2026-12-23T16:05:36Z",
-      "valid_from": "2026-12-17",
-      "valid_until": "2026-12-23",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "id": "superindo-id-prochiz-premium-cheddar-160g",
-      "product_name": "Prochiz Premium Cheddar 160 g",
-      "normal_price": "23990",
-      "promo_price": "18500",
-      "package_size": "160 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/PROCHIZ_PROCESSED_CHEDDAR_CHEESE_PREMIUM_BOX_160GR.jpg"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "observed_at": "2026-12-23T16:05:36Z",
-      "valid_from": "2026-12-17",
-      "valid_until": "2026-12-23",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "id": "superindo-id-bango-kecap-manis-920g",
-      "product_name": "Bango Kecap Manis 920 g (maks. 4 pouch)",
-      "normal_price": "33990",
-      "promo_price": "26900",
-      "package_size": "920 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/BANGO_KECAP_MANIS_PCH_920GR.jpg"
     }
   ]
 }
