@@ -1,0 +1,1581 @@
+{
+  "schema": "pretio.currency.v2",
+  "schema_version": 2,
+  "revision": "pretio-currency-global-cldr49-2026-12-23",
+  "currencies": [
+    {
+      "code": "AED",
+      "name": "United Arab Emirates Dirham",
+      "symbol": "AED",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AE"
+      ]
+    },
+    {
+      "code": "AFN",
+      "name": "Afghan Afghani",
+      "symbol": "AFN",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "AF"
+      ]
+    },
+    {
+      "code": "ALL",
+      "name": "Albanian Lek",
+      "symbol": "ALL",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "AL"
+      ]
+    },
+    {
+      "code": "AMD",
+      "name": "Armenian Dram",
+      "symbol": "AMD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AM"
+      ]
+    },
+    {
+      "code": "AOA",
+      "name": "Angolan Kwanza",
+      "symbol": "AOA",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AO"
+      ]
+    },
+    {
+      "code": "ARS",
+      "name": "Argentine Peso",
+      "symbol": "ARS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AR"
+      ]
+    },
+    {
+      "code": "AUD",
+      "name": "Australian Dollar",
+      "symbol": "AUD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AU",
+        "CC",
+        "CX",
+        "HM",
+        "KI",
+        "NF",
+        "NR",
+        "TV"
+      ]
+    },
+    {
+      "code": "AWG",
+      "name": "Aruban Florin",
+      "symbol": "AWG",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AW"
+      ]
+    },
+    {
+      "code": "AZN",
+      "name": "Azerbaijani Manat",
+      "symbol": "AZN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AZ"
+      ]
+    },
+    {
+      "code": "BAM",
+      "name": "Bosnia-Herzegovina Convertible Mark",
+      "symbol": "BAM",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BA"
+      ]
+    },
+    {
+      "code": "BBD",
+      "name": "Barbadian Dollar",
+      "symbol": "BBD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BB"
+      ]
+    },
+    {
+      "code": "BDT",
+      "name": "Bangladeshi Taka",
+      "symbol": "BDT",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BD"
+      ]
+    },
+    {
+      "code": "BHD",
+      "name": "Bahraini Dinar",
+      "symbol": "BHD",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "BH"
+      ]
+    },
+    {
+      "code": "BIF",
+      "name": "Burundian Franc",
+      "symbol": "BIF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "BI"
+      ]
+    },
+    {
+      "code": "BMD",
+      "name": "Bermudan Dollar",
+      "symbol": "BMD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BM"
+      ]
+    },
+    {
+      "code": "BND",
+      "name": "Brunei Dollar",
+      "symbol": "BND",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BN"
+      ]
+    },
+    {
+      "code": "BOB",
+      "name": "Bolivian Boliviano",
+      "symbol": "BOB",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BO"
+      ]
+    },
+    {
+      "code": "BRL",
+      "name": "Brazilian Real",
+      "symbol": "BRL",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BR"
+      ]
+    },
+    {
+      "code": "BSD",
+      "name": "Bahamian Dollar",
+      "symbol": "BSD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BS"
+      ]
+    },
+    {
+      "code": "BWP",
+      "name": "Botswanan Pula",
+      "symbol": "BWP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BW"
+      ]
+    },
+    {
+      "code": "BYN",
+      "name": "Belarusian Ruble",
+      "symbol": "BYN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BY"
+      ]
+    },
+    {
+      "code": "BZD",
+      "name": "Belize Dollar",
+      "symbol": "BZD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BZ"
+      ]
+    },
+    {
+      "code": "CAD",
+      "name": "Canadian Dollar",
+      "symbol": "CAD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CA"
+      ]
+    },
+    {
+      "code": "CDF",
+      "name": "Congolese Franc",
+      "symbol": "CDF",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CD"
+      ]
+    },
+    {
+      "code": "CHF",
+      "name": "Swiss Franc",
+      "symbol": "CHF",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CH",
+        "LI"
+      ]
+    },
+    {
+      "code": "CLP",
+      "name": "Chilean Peso",
+      "symbol": "$",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "CL"
+      ]
+    },
+    {
+      "code": "CNY",
+      "name": "Chinese Yuan",
+      "symbol": "CNY",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CN"
+      ]
+    },
+    {
+      "code": "COP",
+      "name": "Colombian Peso",
+      "symbol": "COP",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "CO"
+      ]
+    },
+    {
+      "code": "CRC",
+      "name": "Costa Rican Colón",
+      "symbol": "CRC",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CR"
+      ]
+    },
+    {
+      "code": "CUP",
+      "name": "Cuban Peso",
+      "symbol": "CUP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CU"
+      ]
+    },
+    {
+      "code": "CVE",
+      "name": "Cape Verdean Escudo",
+      "symbol": "CVE",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CV"
+      ]
+    },
+    {
+      "code": "CZK",
+      "name": "Czech Koruna",
+      "symbol": "CZK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CZ"
+      ]
+    },
+    {
+      "code": "DJF",
+      "name": "Djiboutian Franc",
+      "symbol": "DJF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "DJ"
+      ]
+    },
+    {
+      "code": "DKK",
+      "name": "Danish Krone",
+      "symbol": "DKK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "DK",
+        "FO",
+        "GL"
+      ]
+    },
+    {
+      "code": "DOP",
+      "name": "Dominican Peso",
+      "symbol": "DOP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "DO"
+      ]
+    },
+    {
+      "code": "DZD",
+      "name": "Algerian Dinar",
+      "symbol": "DZD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "DZ"
+      ]
+    },
+    {
+      "code": "EGP",
+      "name": "Egyptian Pound",
+      "symbol": "EGP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "EG"
+      ]
+    },
+    {
+      "code": "ERN",
+      "name": "Eritrean Nakfa",
+      "symbol": "ERN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "ER"
+      ]
+    },
+    {
+      "code": "ETB",
+      "name": "Ethiopian Birr",
+      "symbol": "ETB",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "ET"
+      ]
+    },
+    {
+      "code": "EUR",
+      "name": "Euro",
+      "symbol": "€",
+      "default_decimal_digits": 2,
+      "symbol_position": "after",
+      "countries": [
+        "AD",
+        "AT",
+        "AX",
+        "BE",
+        "BG",
+        "BL",
+        "CY",
+        "DE",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GF",
+        "GP",
+        "GR",
+        "HR",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MC",
+        "ME",
+        "MF",
+        "MQ",
+        "MT",
+        "NL",
+        "PM",
+        "PT",
+        "RE",
+        "SI",
+        "SK",
+        "SM",
+        "TF",
+        "VA",
+        "YT"
+      ]
+    },
+    {
+      "code": "FJD",
+      "name": "Fijian Dollar",
+      "symbol": "FJD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "FJ"
+      ]
+    },
+    {
+      "code": "FKP",
+      "name": "Falkland Islands Pound",
+      "symbol": "FKP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "FK"
+      ]
+    },
+    {
+      "code": "GBP",
+      "name": "British Pound",
+      "symbol": "GBP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GB",
+        "GG",
+        "GS",
+        "IM",
+        "JE"
+      ]
+    },
+    {
+      "code": "GEL",
+      "name": "Georgian Lari",
+      "symbol": "GEL",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GE"
+      ]
+    },
+    {
+      "code": "GHS",
+      "name": "Ghanaian Cedi",
+      "symbol": "GHS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GH"
+      ]
+    },
+    {
+      "code": "GIP",
+      "name": "Gibraltar Pound",
+      "symbol": "GIP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GI"
+      ]
+    },
+    {
+      "code": "GMD",
+      "name": "Gambian Dalasi",
+      "symbol": "GMD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GM"
+      ]
+    },
+    {
+      "code": "GNF",
+      "name": "Guinean Franc",
+      "symbol": "GNF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "GN"
+      ]
+    },
+    {
+      "code": "GTQ",
+      "name": "Guatemalan Quetzal",
+      "symbol": "GTQ",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GT"
+      ]
+    },
+    {
+      "code": "GYD",
+      "name": "Guyanaese Dollar",
+      "symbol": "GYD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "GY"
+      ]
+    },
+    {
+      "code": "HKD",
+      "name": "Hong Kong Dollar",
+      "symbol": "HKD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "HK"
+      ]
+    },
+    {
+      "code": "HNL",
+      "name": "Honduran Lempira",
+      "symbol": "HNL",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "HN"
+      ]
+    },
+    {
+      "code": "HUF",
+      "name": "Hungarian Forint",
+      "symbol": "HUF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "HU"
+      ]
+    },
+    {
+      "code": "IDR",
+      "name": "Indonesian Rupiah",
+      "symbol": "Rp",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "ID"
+      ]
+    },
+    {
+      "code": "ILS",
+      "name": "Israeli New Shekel",
+      "symbol": "ILS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "IL"
+      ]
+    },
+    {
+      "code": "INR",
+      "name": "Indian Rupee",
+      "symbol": "INR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "IN"
+      ]
+    },
+    {
+      "code": "IQD",
+      "name": "Iraqi Dinar",
+      "symbol": "IQD",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "IQ"
+      ]
+    },
+    {
+      "code": "IRR",
+      "name": "Iranian Rial",
+      "symbol": "IRR",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "IR"
+      ]
+    },
+    {
+      "code": "ISK",
+      "name": "Icelandic Króna",
+      "symbol": "ISK",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "IS"
+      ]
+    },
+    {
+      "code": "JMD",
+      "name": "Jamaican Dollar",
+      "symbol": "JMD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "JM"
+      ]
+    },
+    {
+      "code": "JOD",
+      "name": "Jordanian Dinar",
+      "symbol": "JOD",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "JO"
+      ]
+    },
+    {
+      "code": "JPY",
+      "name": "Japanese Yen",
+      "symbol": "JPY",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "JP"
+      ]
+    },
+    {
+      "code": "KES",
+      "name": "Kenyan Shilling",
+      "symbol": "KES",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "KE"
+      ]
+    },
+    {
+      "code": "KGS",
+      "name": "Kyrgyz Som",
+      "symbol": "KGS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "KG"
+      ]
+    },
+    {
+      "code": "KHR",
+      "name": "Cambodian Riel",
+      "symbol": "KHR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "KH"
+      ]
+    },
+    {
+      "code": "KMF",
+      "name": "Comorian Franc",
+      "symbol": "KMF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "KM"
+      ]
+    },
+    {
+      "code": "KPW",
+      "name": "North Korean Won",
+      "symbol": "KPW",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "KP"
+      ]
+    },
+    {
+      "code": "KRW",
+      "name": "South Korean Won",
+      "symbol": "KRW",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "KR"
+      ]
+    },
+    {
+      "code": "KWD",
+      "name": "Kuwaiti Dinar",
+      "symbol": "KWD",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "KW"
+      ]
+    },
+    {
+      "code": "KYD",
+      "name": "Cayman Islands Dollar",
+      "symbol": "KYD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "KY"
+      ]
+    },
+    {
+      "code": "KZT",
+      "name": "Kazakhstani Tenge",
+      "symbol": "KZT",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "KZ"
+      ]
+    },
+    {
+      "code": "LAK",
+      "name": "Laotian Kip",
+      "symbol": "LAK",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "LA"
+      ]
+    },
+    {
+      "code": "LBP",
+      "name": "Lebanese Pound",
+      "symbol": "LBP",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "LB"
+      ]
+    },
+    {
+      "code": "LKR",
+      "name": "Sri Lankan Rupee",
+      "symbol": "LKR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "LK"
+      ]
+    },
+    {
+      "code": "LRD",
+      "name": "Liberian Dollar",
+      "symbol": "LRD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "LR"
+      ]
+    },
+    {
+      "code": "LYD",
+      "name": "Libyan Dinar",
+      "symbol": "LYD",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "LY"
+      ]
+    },
+    {
+      "code": "MAD",
+      "name": "Moroccan Dirham",
+      "symbol": "MAD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "EH",
+        "MA"
+      ]
+    },
+    {
+      "code": "MDL",
+      "name": "Moldovan Leu",
+      "symbol": "MDL",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MD"
+      ]
+    },
+    {
+      "code": "MGA",
+      "name": "Malagasy Ariary",
+      "symbol": "MGA",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "MG"
+      ]
+    },
+    {
+      "code": "MKD",
+      "name": "Macedonian Denar",
+      "symbol": "MKD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MK"
+      ]
+    },
+    {
+      "code": "MMK",
+      "name": "Myanmar Kyat",
+      "symbol": "MMK",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "MM"
+      ]
+    },
+    {
+      "code": "MNT",
+      "name": "Mongolian Tugrik",
+      "symbol": "MNT",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MN"
+      ]
+    },
+    {
+      "code": "MOP",
+      "name": "Macanese Pataca",
+      "symbol": "MOP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MO"
+      ]
+    },
+    {
+      "code": "MRU",
+      "name": "Mauritanian Ouguiya",
+      "symbol": "MRU",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MR"
+      ]
+    },
+    {
+      "code": "MUR",
+      "name": "Mauritian Rupee",
+      "symbol": "MUR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MU"
+      ]
+    },
+    {
+      "code": "MVR",
+      "name": "Maldivian Rufiyaa",
+      "symbol": "MVR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MV"
+      ]
+    },
+    {
+      "code": "MWK",
+      "name": "Malawian Kwacha",
+      "symbol": "MWK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MW"
+      ]
+    },
+    {
+      "code": "MXN",
+      "name": "Mexican Peso",
+      "symbol": "MXN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MX"
+      ]
+    },
+    {
+      "code": "MYR",
+      "name": "Malaysian Ringgit",
+      "symbol": "MYR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MY"
+      ]
+    },
+    {
+      "code": "MZN",
+      "name": "Mozambican Metical",
+      "symbol": "MZN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "MZ"
+      ]
+    },
+    {
+      "code": "NAD",
+      "name": "Namibian Dollar",
+      "symbol": "NAD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "NA"
+      ]
+    },
+    {
+      "code": "NGN",
+      "name": "Nigerian Naira",
+      "symbol": "NGN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "NG"
+      ]
+    },
+    {
+      "code": "NIO",
+      "name": "Nicaraguan Córdoba",
+      "symbol": "NIO",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "NI"
+      ]
+    },
+    {
+      "code": "NOK",
+      "name": "Norwegian Krone",
+      "symbol": "NOK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "BV",
+        "NO",
+        "SJ"
+      ]
+    },
+    {
+      "code": "NPR",
+      "name": "Nepalese Rupee",
+      "symbol": "NPR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "NP"
+      ]
+    },
+    {
+      "code": "NZD",
+      "name": "New Zealand Dollar",
+      "symbol": "NZD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CK",
+        "NU",
+        "NZ",
+        "PN",
+        "TK"
+      ]
+    },
+    {
+      "code": "OMR",
+      "name": "Omani Rial",
+      "symbol": "OMR",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "OM"
+      ]
+    },
+    {
+      "code": "PEN",
+      "name": "Peruvian Sol",
+      "symbol": "PEN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "PE"
+      ]
+    },
+    {
+      "code": "PGK",
+      "name": "Papua New Guinean Kina",
+      "symbol": "PGK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "PG"
+      ]
+    },
+    {
+      "code": "PHP",
+      "name": "Philippine Peso",
+      "symbol": "PHP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "PH"
+      ]
+    },
+    {
+      "code": "PKR",
+      "name": "Pakistani Rupee",
+      "symbol": "PKR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "PK"
+      ]
+    },
+    {
+      "code": "PLN",
+      "name": "Polish Zloty",
+      "symbol": "PLN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "PL"
+      ]
+    },
+    {
+      "code": "PYG",
+      "name": "Paraguayan Guarani",
+      "symbol": "PYG",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "PY"
+      ]
+    },
+    {
+      "code": "QAR",
+      "name": "Qatari Riyal",
+      "symbol": "QAR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "QA"
+      ]
+    },
+    {
+      "code": "RON",
+      "name": "Romanian Leu",
+      "symbol": "RON",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "RO"
+      ]
+    },
+    {
+      "code": "RSD",
+      "name": "Serbian Dinar",
+      "symbol": "дин.",
+      "default_decimal_digits": 2,
+      "symbol_position": "after",
+      "countries": [
+        "RS"
+      ]
+    },
+    {
+      "code": "RUB",
+      "name": "Russian Ruble",
+      "symbol": "RUB",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "RU"
+      ]
+    },
+    {
+      "code": "RWF",
+      "name": "Rwandan Franc",
+      "symbol": "RWF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "RW"
+      ]
+    },
+    {
+      "code": "SAR",
+      "name": "Saudi Riyal",
+      "symbol": "SAR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SA"
+      ]
+    },
+    {
+      "code": "SBD",
+      "name": "Solomon Islands Dollar",
+      "symbol": "SBD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SB"
+      ]
+    },
+    {
+      "code": "SCR",
+      "name": "Seychellois Rupee",
+      "symbol": "SCR",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SC"
+      ]
+    },
+    {
+      "code": "SDG",
+      "name": "Sudanese Pound",
+      "symbol": "SDG",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SD"
+      ]
+    },
+    {
+      "code": "SEK",
+      "name": "Swedish Krona",
+      "symbol": "SEK",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SE"
+      ]
+    },
+    {
+      "code": "SGD",
+      "name": "Singapore Dollar",
+      "symbol": "SGD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SG"
+      ]
+    },
+    {
+      "code": "SHP",
+      "name": "St. Helena Pound",
+      "symbol": "SHP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SH"
+      ]
+    },
+    {
+      "code": "SLE",
+      "name": "Sierra Leonean Leone",
+      "symbol": "SLE",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SL"
+      ]
+    },
+    {
+      "code": "SOS",
+      "name": "Somali Shilling",
+      "symbol": "SOS",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "SO"
+      ]
+    },
+    {
+      "code": "SRD",
+      "name": "Surinamese Dollar",
+      "symbol": "SRD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SR"
+      ]
+    },
+    {
+      "code": "SSP",
+      "name": "South Sudanese Pound",
+      "symbol": "SSP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SS"
+      ]
+    },
+    {
+      "code": "STN",
+      "name": "São Tomé & Príncipe Dobra",
+      "symbol": "STN",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "ST"
+      ]
+    },
+    {
+      "code": "SYP",
+      "name": "Syrian Pound",
+      "symbol": "SYP",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "SY"
+      ]
+    },
+    {
+      "code": "SZL",
+      "name": "Swazi Lilangeni",
+      "symbol": "SZL",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "SZ"
+      ]
+    },
+    {
+      "code": "THB",
+      "name": "Thai Baht",
+      "symbol": "THB",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TH"
+      ]
+    },
+    {
+      "code": "TJS",
+      "name": "Tajikistani Somoni",
+      "symbol": "TJS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TJ"
+      ]
+    },
+    {
+      "code": "TMT",
+      "name": "Turkmenistani Manat",
+      "symbol": "TMT",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TM"
+      ]
+    },
+    {
+      "code": "TND",
+      "name": "Tunisian Dinar",
+      "symbol": "TND",
+      "default_decimal_digits": 3,
+      "symbol_position": "before",
+      "countries": [
+        "TN"
+      ]
+    },
+    {
+      "code": "TOP",
+      "name": "Tongan Paʻanga",
+      "symbol": "TOP",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TO"
+      ]
+    },
+    {
+      "code": "TRY",
+      "name": "Turkish Lira",
+      "symbol": "TRY",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TR"
+      ]
+    },
+    {
+      "code": "TTD",
+      "name": "Trinidad & Tobago Dollar",
+      "symbol": "TTD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TT"
+      ]
+    },
+    {
+      "code": "TWD",
+      "name": "New Taiwan Dollar",
+      "symbol": "TWD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TW"
+      ]
+    },
+    {
+      "code": "TZS",
+      "name": "Tanzanian Shilling",
+      "symbol": "TZS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "TZ"
+      ]
+    },
+    {
+      "code": "UAH",
+      "name": "Ukrainian Hryvnia",
+      "symbol": "UAH",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "UA"
+      ]
+    },
+    {
+      "code": "UGX",
+      "name": "Ugandan Shilling",
+      "symbol": "UGX",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "UG"
+      ]
+    },
+    {
+      "code": "USD",
+      "name": "US Dollar",
+      "symbol": "$",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AS",
+        "BQ",
+        "EC",
+        "FM",
+        "GU",
+        "IO",
+        "MH",
+        "MP",
+        "PR",
+        "PW",
+        "SV",
+        "TC",
+        "TL",
+        "UM",
+        "US",
+        "VG",
+        "VI"
+      ]
+    },
+    {
+      "code": "UYU",
+      "name": "Uruguayan Peso",
+      "symbol": "UYU",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "UY"
+      ]
+    },
+    {
+      "code": "UZS",
+      "name": "Uzbekistani Som",
+      "symbol": "UZS",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "UZ"
+      ]
+    },
+    {
+      "code": "VES",
+      "name": "Venezuelan Bolívar",
+      "symbol": "VES",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "VE"
+      ]
+    },
+    {
+      "code": "VND",
+      "name": "Vietnamese Dong",
+      "symbol": "VND",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "VN"
+      ]
+    },
+    {
+      "code": "VUV",
+      "name": "Vanuatu Vatu",
+      "symbol": "VUV",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "VU"
+      ]
+    },
+    {
+      "code": "WST",
+      "name": "Samoan Tala",
+      "symbol": "WST",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "WS"
+      ]
+    },
+    {
+      "code": "XAF",
+      "name": "Central African CFA Franc",
+      "symbol": "XAF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "CF",
+        "CG",
+        "CM",
+        "GA",
+        "GQ",
+        "TD"
+      ]
+    },
+    {
+      "code": "XCD",
+      "name": "East Caribbean Dollar",
+      "symbol": "XCD",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "AG",
+        "AI",
+        "DM",
+        "GD",
+        "KN",
+        "LC",
+        "MS",
+        "VC"
+      ]
+    },
+    {
+      "code": "XCG",
+      "name": "Caribbean guilder",
+      "symbol": "XCG",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "CW",
+        "SX"
+      ]
+    },
+    {
+      "code": "XOF",
+      "name": "West African CFA Franc",
+      "symbol": "XOF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "BF",
+        "BJ",
+        "CI",
+        "GW",
+        "ML",
+        "NE",
+        "SN",
+        "TG"
+      ]
+    },
+    {
+      "code": "XPF",
+      "name": "CFP Franc",
+      "symbol": "XPF",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "NC",
+        "PF",
+        "WF"
+      ]
+    },
+    {
+      "code": "YER",
+      "name": "Yemeni Rial",
+      "symbol": "YER",
+      "default_decimal_digits": 0,
+      "symbol_position": "before",
+      "countries": [
+        "YE"
+      ]
+    },
+    {
+      "code": "ZAR",
+      "name": "South African Rand",
+      "symbol": "R",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "ZA"
+      ]
+    },
+    {
+      "code": "ZMW",
+      "name": "Zambian Kwacha",
+      "symbol": "ZMW",
+      "default_decimal_digits": 2,
+      "symbol_position": "before",
+      "countries": [
+        "ZM"
+      ]
+    }
+  ]
+}
