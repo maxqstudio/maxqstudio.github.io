@@ -92,7 +92,8 @@
     "www.spencers.in",
     "www.waltermartdelivery.com.ph",
     "www.landers.ph",
-    "www.snrshopping.com"
+    "www.snrshopping.com",
+    "www.giant.com.my"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2824,8 +2825,88 @@
       ],
       "last_verified_at": "2026-12-23T13:48:26Z",
       "sort_order": 966
+    },
+    {
+      "source_type": "official_retailer",
+      "sort_order": 722,
+      "last_verified_at": "2026-12-23T14:04:43Z",
+      "title": "Promosi Giant Semenanjung Malaysia",
+      "publisher": "Giant Malaysia",
+      "content_type": "webview",
+      "coverage_label": "Semenanjung Malaysia (cawangan terpilih)",
+      "merchant": "Giant",
+      "id": "giant-my-promotions",
+      "url": "https://www.giant.com.my/promotions",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733036",
+          "province": "Terengganu"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733037",
+          "province": "Selangor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733040",
+          "province": "Perlis"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733042",
+          "province": "Pahang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733043",
+          "province": "Negeri Sembilan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733044",
+          "province": "Kelantan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733046",
+          "province": "Kuala Lumpur"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733049",
+          "province": "Johor"
+        }
+      ],
+      "summary": "Promosi mingguan Giant untuk cawangan terpilih di Semenanjung Malaysia. Tempoh, harga dan ketersediaan berbeza mengikut cawangan.",
+      "coverage_type": "national",
+      "status": "active"
     }
   ],
-  "catalog_revision": "pretio-catalog-iq-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-my-2026-12-23-v1",
   "schema_version": 2
 }
