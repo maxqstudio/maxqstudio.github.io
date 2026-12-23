@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-20261223T180743Z",
-  "generated_at": "2026-12-23T18:07:39Z",
+  "revision": "pretio-global-PE-20261223T183212Z",
+  "generated_at": "2026-12-23T18:31:03Z",
   "items": [
     {
       "id": "obs24-plazavea-pe-11129289",
@@ -63,6 +63,98 @@
       "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36244618-450-450/20085715.jpg?v=639258602838870000",
       "source_url": "https://www.plazavea.com.pe/paneton-blanca-flor-caja-1kg/p",
       "observed_at": "2026-12-23T18:07:39Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-39182755",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Panetón con Chispas Sabor Chocolate Cuisine & Co Caja 500g (online, Lima; max. 1 ud.)",
+      "normal_price": "21.90",
+      "promo_price": "16.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/613493/930925-01-69631.jpg?v=638979609773630000",
+      "source_url": "https://www.metro.pe/paneton-con-chispas-sabor-chocolate-cuisine-co-caja-500g/p",
+      "observed_at": "2026-12-23T18:31:03Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-39304395",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Torta 2D Navidad Papá Noel 6 Porciones (online, Lima; max. 1 ud.)",
+      "normal_price": "34.50",
+      "promo_price": "29.32",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/680309/Torta-2D-Navidad-Pap-Noel-6-Porciones-1-285482.jpg?v=639320082377630000",
+      "source_url": "https://www.metro.pe/torta-2d-navidad-pap-noel-6-porciones-1028698/p",
+      "observed_at": "2026-12-23T18:31:03Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-37018",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Panetón Tradicional Metro Bolsa 800g (online, Lima; max. 1 ud.)",
+      "normal_price": "11.90",
+      "promo_price": "9.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/592330/5365-01-18527.jpg?v=638854329783030000",
+      "source_url": "https://www.metro.pe/paneton-tradicional-metro-bolsa-800g/p",
+      "observed_at": "2026-12-23T18:31:03Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-39153575",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Queso Crema con Sauco Delice 150g (online, Lima; max. 1 ud.)",
+      "normal_price": "23.90",
+      "promo_price": "17.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/627404/771276003-1-51945.jpg?v=639035877855500000",
+      "source_url": "https://www.metro.pe/queso-crema-con-sauco-delice-150g-771276003/p",
+      "observed_at": "2026-12-23T18:31:03Z",
       "locations": [
         {
           "type": "city",
