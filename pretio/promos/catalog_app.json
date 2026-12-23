@@ -94,7 +94,8 @@
     "www.landers.ph",
     "www.snrshopping.com",
     "www.giant.com.my",
-    "alfamidiku.com"
+    "alfamidiku.com",
+    "zakupy.auchan.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2930,8 +2931,34 @@
       "summary": "Lihat katalog promosi resmi Alfamidi wilayah Jakarta. Periode dan ketersediaan mengikuti katalog terbaru.",
       "coverage_type": "national",
       "status": "active"
+    },
+    {
+      "id": "auchan-pl-warsaw-promotions",
+      "merchant": "Auchan",
+      "publisher": "Auchan Polska",
+      "title": "Aktualne promocje Auchan online – Warszawa",
+      "summary": "Oferty online dla Warszawy, sprawdź ceny i dostępność dla adresu dostawy. Minimalne zamówienie 100 zł, koszty dostawy i pakowania mogą obowiązywać.",
+      "coverage_type": "national",
+      "coverage_label": "Warszawa (online)",
+      "content_type": "webview",
+      "url": "https://zakupy.auchan.pl/promotions",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-23T22:31:24Z",
+      "status": "active",
+      "sort_order": 976,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-id-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-20261223T223124Z",
   "schema_version": 2
 }
