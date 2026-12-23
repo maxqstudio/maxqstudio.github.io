@@ -17,6 +17,7 @@
     "graph.facebook.com",
     "indogrosir.co.id",
     "intermarche.pt",
+    "jysk.es",
     "kurumsal.sokmarket.com.tr",
     "psrs.alfamart.co.id",
     "sortiment.lidl.ch",
@@ -2778,8 +2779,30 @@
         }
       ],
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
+    },
+    {
+      "id": "jysk-es-offers",
+      "merchant": "JYSK",
+      "publisher": "JYSK España",
+      "title": "Ofertas de JYSK España",
+      "summary": "Furniture and homeware offers in Spain. Online and in-store promotions may differ.",
+      "coverage_type": "national",
+      "coverage_label": "Spain",
+      "content_type": "webview",
+      "url": "https://jysk.es/ofertas",
+      "source_type": "official_retailer",
+      "status": "active",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ],
+      "last_verified_at": "2026-12-23T13:48:26Z",
+      "sort_order": 966
     }
   ],
-  "catalog_revision": "pretio-catalog-ro-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-es-2026-12-23-v1",
   "schema_version": 2
 }
