@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-e451598ea520b849b5189c33",
-  "generated_at": "2026-12-23T19:02:42Z",
+  "revision": "pretio-global-DE-e01c39086ce1936c99936584",
+  "generated_at": "2026-12-23T21:33:10Z",
   "items": [
     {
       "id": "aldi-nord-de-10220890005-chipsfrisch",
@@ -508,6 +508,84 @@
           "type": "country",
           "country_code": "DE",
           "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-de-berlin-span-belg-rispentomaten-lose",
+      "catalog_id": "kaufland-de-country",
+      "retailer": "Kaufland",
+      "product_name": "Span./belg. Rispentomaten, lose (Berlin-Mitte & Schöneberg, 1 kg)",
+      "normal_price": "2.49",
+      "promo_price": "1.99",
+      "currency": "EUR",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00398818FRe-2",
+      "source_url": "https://filiale.kaufland.de/service/filiale/berlin-mitte-8920.html",
+      "observed_at": "2026-12-23T21:33:10Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-24",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-BE",
+          "province": "Berlin",
+          "city_code": "DE-BE:berlin",
+          "city": "Berlin"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-de-berlin-span-eisbergsalat",
+      "catalog_id": "kaufland-de-country",
+      "retailer": "Kaufland",
+      "product_name": "Span. Eisbergsalat (Berlin-Mitte & Schöneberg, 1 Stück)",
+      "normal_price": "1.29",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00398628a",
+      "source_url": "https://filiale.kaufland.de/service/filiale/berlin-mitte-8920.html",
+      "observed_at": "2026-12-23T21:33:10Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-24",
+      "package_size": "1 Stück",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-BE",
+          "province": "Berlin",
+          "city_code": "DE-BE:berlin",
+          "city": "Berlin"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-de-berlin-henglein-gnocchi",
+      "catalog_id": "kaufland-de-country",
+      "retailer": "Kaufland",
+      "product_name": "HENGLEIN Gnocchi (Berlin-Mitte & Schöneberg, 500–600 g)",
+      "normal_price": "2.99",
+      "promo_price": "1.89",
+      "currency": "EUR",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/4001163154858_DE_P",
+      "source_url": "https://filiale.kaufland.de/service/filiale/berlin-mitte-8920.html",
+      "observed_at": "2026-12-23T21:33:10Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-24",
+      "package_size": "500–600 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-BE",
+          "province": "Berlin",
+          "city_code": "DE-BE:berlin",
+          "city": "Berlin"
         }
       ]
     },
