@@ -93,7 +93,8 @@
     "www.waltermartdelivery.com.ph",
     "www.landers.ph",
     "www.snrshopping.com",
-    "www.giant.com.my"
+    "www.giant.com.my",
+    "alfamidiku.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2905,8 +2906,32 @@
       "summary": "Promosi mingguan Giant untuk cawangan terpilih di Semenanjung Malaysia. Tempoh, harga dan ketersediaan berbeza mengikut cawangan.",
       "coverage_type": "national",
       "status": "active"
+    },
+    {
+      "source_type": "official_retailer",
+      "sort_order": 96,
+      "last_verified_at": "2026-12-23T14:14:33Z",
+      "title": "Katalog promo Alfamidi Jakarta",
+      "publisher": "Alfamidi",
+      "content_type": "webview",
+      "coverage_label": "Jakarta",
+      "merchant": "Alfamidi",
+      "id": "alfamidi-id-jakarta",
+      "url": "https://alfamidiku.com/program-promo/detail/jakarta",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        }
+      ],
+      "summary": "Lihat katalog promosi resmi Alfamidi wilayah Jakarta. Periode dan ketersediaan mengikuti katalog terbaru.",
+      "coverage_type": "national",
+      "status": "active"
     }
   ],
-  "catalog_revision": "pretio-catalog-my-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-id-2026-12-23-v1",
   "schema_version": 2
 }
