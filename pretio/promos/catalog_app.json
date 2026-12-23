@@ -2,6 +2,7 @@
   "allowed_hosts": [
     "aeonretail.com.my",
     "agra.com.na",
+    "alhafidh.com",
     "alfagift.id",
     "blog.alfagift.id",
     "catalogos.plazavea.com.pe",
@@ -2345,6 +2346,28 @@
       "sort_order": 820
     },
     {
+      "id": "alhafidh-iq-special-offers",
+      "merchant": "ALHAFIDH",
+      "publisher": "ALHAFIDH",
+      "title": "Special Offers — ALHAFIDH",
+      "summary": "Browse discounts on home appliances and electronics at ALHAFIDH’s Iraq online store. Availability may vary.",
+      "coverage_type": "national",
+      "coverage_label": "Iraq (online offers)",
+      "content_type": "webview",
+      "url": "https://alhafidh.com/collections/special-offers",
+      "source_type": "official_retailer",
+      "status": "active",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ],
+      "last_verified_at": "2026-12-23T14:01:00Z",
+      "sort_order": 825
+    },
+    {
       "id": "conad-it-volantini",
       "merchant": "Conad",
       "publisher": "Conad",
@@ -2803,6 +2826,6 @@
       "sort_order": 966
     }
   ],
-  "catalog_revision": "pretio-catalog-es-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-iq-2026-12-23-v1",
   "schema_version": 2
 }
