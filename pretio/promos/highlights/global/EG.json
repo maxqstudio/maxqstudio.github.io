@@ -1,0 +1,130 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "EG",
+  "currency": "EGP",
+  "revision": "pretio-global-EG-20261223T160855Z",
+  "generated_at": "2026-12-23T16:08:55Z",
+  "items": [
+    {
+      "catalog_id": "spinneys-eg-weekly-deals",
+      "retailer": "Spinneys Egypt",
+      "currency": "EGP",
+      "observed_at": "2026-12-23T16:08:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "EG",
+          "country": "Egypt",
+          "province_code": "geonames:360997",
+          "province": "Giza",
+          "city_code": "geonames:353219",
+          "city": "6th of October City"
+        }
+      ],
+      "id": "obs24-spinneys-eg-347539",
+      "product_name": "Rehana Flour 1 kg",
+      "normal_price": "39.95",
+      "promo_price": "27.95",
+      "package_size": "1 kg",
+      "source_url": "https://www.spinneys-egypt.com/en/product/rehana-fine-flour-1-kg-1kg",
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/347539_ci25zcjj9w22seye.png?width=250&format=webp"
+    },
+    {
+      "catalog_id": "spinneys-eg-weekly-deals",
+      "retailer": "Spinneys Egypt",
+      "currency": "EGP",
+      "observed_at": "2026-12-23T16:08:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "EG",
+          "country": "Egypt",
+          "province_code": "geonames:360997",
+          "province": "Giza",
+          "city_code": "geonames:353219",
+          "city": "6th of October City"
+        }
+      ],
+      "id": "obs24-spinneys-eg-362900",
+      "product_name": "Ariel Gel Detergent Downy Touch 2.35 kg",
+      "normal_price": "279.95",
+      "promo_price": "199.95",
+      "package_size": "2.35 kg",
+      "source_url": "https://www.spinneys-egypt.com/en/product/362900",
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362900_mwamzsevdiieiiww.png?width=250&format=webp"
+    },
+    {
+      "catalog_id": "spinneys-eg-weekly-deals",
+      "retailer": "Spinneys Egypt",
+      "currency": "EGP",
+      "observed_at": "2026-12-23T16:08:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "EG",
+          "country": "Egypt",
+          "province_code": "geonames:360997",
+          "province": "Giza",
+          "city_code": "geonames:353219",
+          "city": "6th of October City"
+        }
+      ],
+      "id": "obs24-spinneys-eg-382215",
+      "product_name": "Rehana Corn Oil 2.35 L",
+      "normal_price": "299.95",
+      "promo_price": "269.95",
+      "package_size": "2.35 L",
+      "source_url": "https://www.spinneys-egypt.com/en/product/rehana-corn-oil-2-35-l",
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/8/382215_tho7nlbmsfy7oavr.png?width=250&format=webp"
+    },
+    {
+      "catalog_id": "spinneys-eg-weekly-deals",
+      "retailer": "Spinneys Egypt",
+      "currency": "EGP",
+      "observed_at": "2026-12-23T16:08:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "EG",
+          "country": "Egypt",
+          "province_code": "geonames:360997",
+          "province": "Giza",
+          "city_code": "geonames:353219",
+          "city": "6th of October City"
+        }
+      ],
+      "id": "obs24-spinneys-eg-256011",
+      "product_name": "Value Washing Powder Bag 8 kg",
+      "normal_price": "399.95",
+      "promo_price": "339.95",
+      "package_size": "8 kg",
+      "source_url": "https://www.spinneys-egypt.com/en/product/spinneys-automatic-washing-powder-8-kg",
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/5/256011_1.jpg?width=250&format=webp"
+    },
+    {
+      "catalog_id": "spinneys-eg-weekly-deals",
+      "retailer": "Spinneys Egypt",
+      "currency": "EGP",
+      "observed_at": "2026-12-23T16:08:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "EG",
+          "country": "Egypt",
+          "province_code": "geonames:360997",
+          "province": "Giza",
+          "city_code": "geonames:353219",
+          "city": "6th of October City"
+        }
+      ],
+      "id": "obs24-spinneys-eg-fine-tissue-deluxe-12",
+      "product_name": "Fine Toilet Tissue Deluxe 12 rolls",
+      "normal_price": "149.95",
+      "promo_price": "119.95",
+      "package_size": "12 rolls",
+      "source_url": "https://www.spinneys-egypt.com/en/product/fine-toilet-tissues-deluxe-3-ply-12-rolls",
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/u/n/untitled_design_49_.png?width=250&format=webp"
+    }
+  ]
+}
