@@ -136,6 +136,7 @@ def main() -> int:
     parser.add_argument("--as-of", type=date.fromisoformat, default=None)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--validate-v2-only", action="store_true")
+    parser.add_argument("--validate-global-only", action="store_true")
     parser.add_argument(
         "--prune-only",
         action="store_true",
@@ -143,6 +144,19 @@ def main() -> int:
     )
     parser.add_argument("--summary-md", type=Path, default=None)
     args = parser.parse_args()
+
+    if args.validate_global_only:
+        from .builder import _import_validators
+        from .global_mirror import LEGACY_ZONE_DATA
+        _import_validators(args.root)
+        from validate_global_highlights import load_zone_table, validate_live_global
+        path = args.root / "pretio/promos/highlights/global/index.json"
+        if path.exists():
+            report = validate_live_global(args.root, load_zone_table(Path(LEGACY_ZONE_DATA)), args.as_of)
+            print(json.dumps({"status": "VALID_GLOBAL", "countries": len(report["countries"])}, indent=2))
+        else:
+            print(json.dumps({"status": "GLOBAL_NOT_ENABLED"}))
+        return 0
 
     if args.validate_v2_only:
         report = validate_live_v2(args.root, as_of=args.as_of)

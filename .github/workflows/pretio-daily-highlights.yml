@@ -60,6 +60,7 @@ jobs:
         run: |
           python tooling/pretio_public_content/validate.py --strict-expiry
           python -m tooling.pretio_crawler.runner --validate-v2-only
+          python -m tooling.pretio_crawler.runner --validate-global-only
 
       - name: Check for feed changes
         id: diff

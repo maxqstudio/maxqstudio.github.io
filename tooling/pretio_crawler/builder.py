@@ -319,6 +319,8 @@ def apply_crawler_results(
         v1_val.validate(root, as_of=as_of, strict_expiry=True)
         if v2_index_entries:
             validate_live_v2(root, as_of=as_of)
+        from .global_mirror import sync_legacy_mirror
+        sync_legacy_mirror(root, as_of=as_of)
 
     return {
         "generated_at": utc,

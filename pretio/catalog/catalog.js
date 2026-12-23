@@ -9,6 +9,8 @@
     error: '', highlightError: '', countries: [], selectedRequest: 0
   };
   const MAX_AGE_DAYS = 30;
+  const GLOBAL_BASE = 'https://maxqstudio.dev/pretio/promos/highlights/global/';
+  const GLOBAL_LOCAL = '../promos/highlights/global/';
   const COUNTRY_PREFERENCE_KEY = 'pretio.catalog.preferredCountry';
   let manualSelectionVersion = 0;
 
@@ -218,6 +220,10 @@
       prices.append(node('span', 'saving', '-' + Math.round((normal - current) / normal * 100) + '% observed'));
     }
     body.append(prices);
+    if (Array.isArray(item.locations) && item.locations.length) {
+      const areas = item.locations.map(loc => [loc.city, loc.province, loc.country].filter(Boolean).join(', '));
+      body.append(node('p', 'highlight-size', 'Eligible area: ' + areas.join(' · ')));
+    }
     const seen = day(item.observed_at) || day(item.valid_from);
     body.append(node('p', 'highlight-disclaimer', 'Recorded' + (seen ? ' ' + seen : ' previously') + ' · This is not a confirmed current offer.'));
     const bottom = node('div', 'card-bottom');
@@ -300,6 +306,65 @@
     if (!res.ok) throw new Error('HTTP ' + res.status);
     return res.json();
   }
+  async function readGlobalBytes(path) {
+    const res = await fetch(path, { cache: 'no-cache', credentials: 'omit', redirect: 'error' });
+    if (res.status === 404) return null;
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const buffer = await res.arrayBuffer();
+    const bytes = new Uint8Array(buffer);
+    if (!bytes.length || bytes.length > 900 * 1024 ||
+        (bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf)) {
+      throw new Error('Invalid global payload bytes');
+    }
+    return bytes;
+  }
+  function decodeGlobal(bytes) {
+    return JSON.parse(new TextDecoder('utf-8', { fatal: true }).decode(bytes));
+  }
+  async function loadHighlightIndex() {
+    const bytes = await readGlobalBytes(GLOBAL_LOCAL + 'index.json');
+    if (bytes === null) {
+      const index = await readJson('../promos/highlights/index.json');
+      if (!index || index.schema !== 'pretio.product_highlights.index.v2' || !Array.isArray(index.countries)) throw new Error('Invalid legacy index');
+      return index;
+    }
+    const index = decodeGlobal(bytes);
+    if (!index || index.schema !== 'pretio.product_highlights.index.v4' || index.schema_version !== 4 ||
+        !Array.isArray(index.countries) || index.countries.length > 249) throw new Error('Invalid global index');
+    const seen = new Set();
+    for (const entry of index.countries) {
+      if (!entry || !/^[A-Z]{2}$/.test(entry.code) || seen.has(entry.code) ||
+          entry.document_id !== entry.code || entry.url !== GLOBAL_BASE + entry.code + '.json' ||
+          !/^[a-f0-9]{64}$/.test(entry.sha256) || typeof entry.revision !== 'string' ||
+          typeof entry.timezone !== 'string') throw new Error('Invalid global country binding');
+      seen.add(entry.code);
+    }
+    return index;
+  }
+  async function loadHighlightFeed(code) {
+    const entry = state.index.countries.find(e => e.code === code);
+    if (!entry) throw new Error('Unknown country feed');
+    if (state.index.schema !== 'pretio.product_highlights.index.v4') {
+      const feed = await readJson('../promos/highlights/' + code + '.json');
+      if (!feed || feed.schema !== 'pretio.product_highlights.v1' || feed.country !== code || !Array.isArray(feed.items)) {
+        throw new Error('Invalid highlight format (' + code + ')');
+      }
+      return feed;
+    }
+    const bytes = await readGlobalBytes(GLOBAL_LOCAL + code + '.json');
+    if (!bytes) throw new Error('Global feed missing (' + code + ')');
+    const hash = Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256', bytes)),
+      b => b.toString(16).padStart(2, '0')).join('');
+    if (hash !== entry.sha256) throw new Error('Global feed hash mismatch');
+    const feed = decodeGlobal(bytes);
+    if (!feed || feed.schema !== 'pretio.product_highlights.v2' || feed.schema_version !== 2 ||
+        feed.country !== code || feed.revision !== entry.revision || !Array.isArray(feed.items) || feed.items.length > 80 ||
+        feed.items.some(item => !Array.isArray(item.locations) || !item.locations.length ||
+          item.locations.some(loc => loc.country_code !== code))) {
+      throw new Error('Invalid global feed (' + code + ')');
+    }
+    return feed;
+  }
   async function selectCountry(code) {
     state.country = supportedCountry(code) ? code : 'ALL';
     state.merchant = 'ALL';
@@ -313,17 +378,18 @@
     state.highlightLoading = feedCountries.length > 0;
     paint();
     if (!state.highlightLoading) return;
-    const loads = await Promise.allSettled(feedCountries.map(async code => {
-      let feed = state.highlightsByCountry.get(code);
-      if (!feed) {
-        feed = await readJson('../promos/highlights/' + code + '.json');
-        if (!feed || feed.schema !== 'pretio.product_highlights.v1' || feed.country !== code || !Array.isArray(feed.items)) {
-          throw new Error('Invalid highlight format (' + code + ')');
+    const loads = [];
+    for (let offset = 0; offset < feedCountries.length; offset += 6) {
+      if (requestId !== state.selectedRequest) return;
+      loads.push(...await Promise.allSettled(feedCountries.slice(offset, offset + 6).map(async code => {
+        let feed = state.highlightsByCountry.get(code);
+        if (!feed) {
+          feed = await loadHighlightFeed(code);
+          state.highlightsByCountry.set(code, feed);
         }
-        state.highlightsByCountry.set(code, feed);
-      }
-      return feed.items.map(item => Object.assign({}, item, { country_code: code }));
-    }));
+        return feed.items.map(item => Object.assign({}, item, { country_code: code }));
+      })));
+    }
     if (requestId !== state.selectedRequest) return;
     const allowedCatalogs = new Set(catalogsInCountry().map(c => c.id));
     state.highlights = loads.flatMap(result => result.status === 'fulfilled'
@@ -400,8 +466,7 @@
       state.catalogs = catalog.items;
       populateCountries();
       try {
-        const index = await readJson('../promos/highlights/index.json');
-        if (index && index.schema === 'pretio.product_highlights.index.v2' && Array.isArray(index.countries)) state.index = index;
+        state.index = await loadHighlightIndex();
       } catch (_) {
         state.index = null; // Keep the retailer catalog usable if highlights are unavailable.
       }
