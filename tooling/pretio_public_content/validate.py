@@ -124,7 +124,11 @@ def official_match(source: str, catalog: str) -> bool:
     def normal(host):
         return host.removeprefix("www.")
     a, b = normal(source), normal(catalog)
-    return a == b or a.endswith("." + b)
+    # PlazaVea's official flyer directory links to its first-party product shop.
+    # Keep this one-way exact alias; never infer trust for arbitrary sibling hosts.
+    return a == b or a.endswith("." + b) or (a, b) == (
+        "plazavea.com.pe", "catalogos.plazavea.com.pe"
+    )
 
 
 UTC_OFFSET_FALLBACK = {"ID": 7, "CL": -3, "RS": 1, "US": -8, "ZA": 2, "DE": 1, "CH": 1}
