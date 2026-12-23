@@ -28,7 +28,7 @@ test('Pretio landing page reflects v1.5.6 free plan, Gemma 4 AI, and multi-provi
 });
 
 test('Pretio Privacy Policy discloses v1.5.0 multi-provider AI fallback, grounding cache rule, Remote Config, and security hardening', () => {
-  assert.match(privacy, /December 17, 2026 \(Pretio 1\.5\.6\)/);
+  assert.match(privacy, /Pretio 1\.5\.7 \(build 84\) from its release/);
   assert.match(privacy, /Multi-Provider AI Fallback/);
   assert.match(privacy, /aiGenerate/);
   assert.match(privacy, /Google Gemini \(primary\)/);
@@ -53,7 +53,7 @@ test('Pretio Privacy Policy discloses v1.5.0 multi-provider AI fallback, groundi
 });
 
 test('Pretio Terms and Conditions disclose v1.5.0 AI fallback, Watchlist, Best Deal, and Remote Config update gate', () => {
-  assert.match(terms, /December 17, 2026 \(Pretio 1\.5\.6\)/);
+  assert.match(terms, /Pretio 1\.5\.7 \(build 84\) from its release/);
   assert.match(terms, /Home Best Deal/);
   assert.match(terms, /Multi-Provider AI Fallback/);
   assert.match(terms, /Google Gemini/);
@@ -84,4 +84,22 @@ test('Pretio Data Deletion and Support pages reflect v1.5.0 AI fallback and clou
   assert.match(support, /Anthropic/);
   assert.match(support, /Firebase Remote Config/);
   assert.match(support, /Delete Account|Account page/);
+});
+
+test('Pretio 1.5.7 explains guest consent, local sign-out, upgrade limits and token usage', () => {
+  for (const page of [privacy, terms]) {
+    assert.match(page, /Start new to delete them/i);
+    assert.match(page, /cancel sign-in/i);
+    assert.match(page, /clears the current account’s local shopping records/);
+    assert.match(page, /no separate guest copy/i);
+    assert.match(page, /existing account/i);
+    assert.match(page, /guest records on this device|settings and guest records/);
+    assert.match(page, /sign out before switching accounts/i);
+    assert.doesNotMatch(page, /guest copy stays|keeping guest records/i);
+    assert.match(page, /shared database/);
+    assert.match(page, /unavailable after the upgrade|no longer be accessible/);
+    assert.match(page, /tokens/i);
+    assert.match(page, /percentage/);
+    assert.doesNotMatch(page, /never deletes your data automatically/i);
+  }
 });
