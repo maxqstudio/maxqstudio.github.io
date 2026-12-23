@@ -95,7 +95,8 @@
     "www.snrshopping.com",
     "www.giant.com.my",
     "alfamidiku.com",
-    "zakupy.auchan.pl"
+    "zakupy.auchan.pl",
+    "tamayuztrading.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2957,8 +2958,34 @@
           "city": "Warsaw"
         }
       ]
+    },
+    {
+      "id": "tamayuz-ae-dubai-online",
+      "merchant": "Tamayuz Trading",
+      "publisher": "Tamayuz Trading",
+      "title": "Tamayuz Trading Dubai — current online grocery offers",
+      "summary": "Retail grocery offers for Dubai online shoppers. Final availability and delivery charges follow the retailer checkout.",
+      "coverage_type": "national",
+      "coverage_label": "Dubai (online)",
+      "content_type": "webview",
+      "url": "https://tamayuztrading.com/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-23T23:05:26Z",
+      "status": "active",
+      "sort_order": 977,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261223T223124Z",
+  "catalog_revision": "pretio-catalog-20261223T230526Z",
   "schema_version": 2
 }
