@@ -315,14 +315,25 @@ class DualFeedBuilderTests(unittest.TestCase):
             # Simulate a failing German adapter: existing non-expired DE v1 items must survive!
             AdapterResult("de_aldi_nord", "DE", "aldi-nord-de-country", "ALDI Nord", "error", [], "timeout"),
         ]
+        def existing_ids(relative, replacing):
+            doc = json.loads((self.tmp / relative).read_bytes())
+            return {x["id"] for x in doc["items"] if x["retailer"] not in replacing and
+                    (not x.get("valid_until") or x["valid_until"] >= "2026-12-06")}
+
+        v1_path = "pretio/promos/highlights/ID.json"
+        v2_path = "pretio/promos/highlights/v2/ID.json"
+        before_v1 = existing_ids(v1_path, {"Guardian"})
+        before_v2 = existing_ids(v2_path, {"Guardian", "TIP TOP"})
         report = apply_crawler_results(self.tmp, results, as_of=date(2026, 12, 6))
-        self.assertEqual(report["v1"]["ID"]["after"], 1)  # Only Guardian national in v1!
-        self.assertEqual(report["v2"]["ID"]["after"], 2)  # Guardian + TIP TOP in v2!
+        v1_ids = {x["id"] for x in json.loads((self.tmp / v1_path).read_bytes())["items"]}
+        v2_ids = {x["id"] for x in json.loads((self.tmp / v2_path).read_bytes())["items"]}
+        self.assertEqual(v1_ids, before_v1 | {guardian[0].id})  # No regional TIP TOP in v1.
+        self.assertEqual(v2_ids, before_v2 | {guardian[0].id, tiptop[0].id})
         self.assertGreater(report["v1"]["DE"]["after"], 0)  # Preserved on error!
 
         v2_check = validate_live_v2(self.tmp, as_of=date(2026, 12, 6))
         self.assertEqual(v2_check["status"], "VALID_V2")
-        self.assertEqual(v2_check["countries"]["ID"]["items"], 2)
+        self.assertEqual(v2_check["countries"]["ID"]["items"], len(v2_ids))
 
 
 if __name__ == "__main__":

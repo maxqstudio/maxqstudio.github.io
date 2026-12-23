@@ -75,8 +75,9 @@ Untuk menambahkan 1 toko baru (misal `id_supermarketx.py`):
    - Class dengan atribut: `name`, `country`, `catalog_id`, `retailer`, `max_items = 20`.
    - Method `fetch(self, root: Path, today: date) -> list[CrawledOffer]`.
    - Gunakan `canonical_country_location(root, cc)` untuk promo nasional, atau `canonical_province_locations(root, cc, [...])` untuk promo regional (kode harus persis sesuai `pretio/location/v2/<CC>.json`).
-   - Hanya terima diskon asli toko (`promo_price < normal_price`, minimal diskon 5%, tolak `UVP`/MSRP, wajib punya `image_url` HTTPS produk individu, `valid_until` format `YYYY-MM-DD` dan belum kadaluarsa).
+   - Hanya terima diskon asli toko (`promo_price < normal_price`, minimal diskon 5%, tolak `UVP`/MSRP, wajib punya `image_url` HTTPS produk individu; bila tanggal akhir resmi tersedia, `valid_until` format `YYYY-MM-DD` dan belum kedaluwarsa).
    - Gunakan Python stdlib saja (`urllib.request`, `json`, `re`) agar GitHub Actions cepat (~15–30 detik) tanpa install browser.
+   - Apabila retailer tidak menyebut tanggal akhir, jangan mengarang `valid_until`. Gunakan `observed_at` dari pengamatan sukses yang nyata. Entri baru tanpa tanggal di tujuh pasar legacy harus menggunakan ID stabil berawalan `obs24-`; seluruh entri tanpa tanggal di pasar global-only memakai TTL 24 jam. Periksa ulang setiap 24 jam atau lebih sering, hapus jika diskon sudah tidak ada atau pengamatan melewati TTL. Jangan memperbarui timestamp dari cache lama. Entri lama tanpa tanggal tetap dipertahankan sampai diverifikasi satu per satu, bukan dihapus massal.
 3. **Daftarkan di `tooling/pretio_crawler/adapters/__init__.py`:**
    - Tambahkan instance adapter ke list `ALL_ADAPTERS`.
 4. **Tambah minimal 1 unit test offline di `tooling/pretio_crawler/test_crawler.py`** memakai sample JSON/HTML (tanpa hit jaringan saat unit test).

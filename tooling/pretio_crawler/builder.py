@@ -34,12 +34,8 @@ def _write_json_lf(path: Path, payload: Any) -> str:
     return hashlib.sha256(raw).hexdigest()
 
 
-def _is_expired(item: dict[str, Any], today: date, v1_val: Any) -> bool:
-    raw = item.get("valid_until")
-    if not raw:
-        return False
-    end = v1_val.parse_day(raw, "valid_until")
-    return bool(end and end < today)
+def _is_expired(item: dict[str, Any], cc: str, today: date, v1_val: Any) -> bool:
+    return v1_val.offer_expired(item, cc, today)
 
 
 def _cap_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -62,7 +58,9 @@ def _cap_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 
 def _normalize_item_for_compare(item: dict[str, Any]) -> dict[str, Any]:
-    """Compare offers ignoring observed_at so unchanged promos keep byte-identical feeds."""
+    """Keep dated and legacy records stable; refresh managed observation timestamps."""
+    if not item.get("valid_until") and item.get("id", "").startswith("obs24-"):
+        return item
     return {k: v for k, v in item.items() if k != "observed_at"}
 
 
@@ -187,7 +185,7 @@ def apply_crawler_results(
         kept: list[dict[str, Any]] = []
         expired_removed = 0
         for item in old_items:
-            if _is_expired(item, today, v1_val):
+            if _is_expired(item, cc, today, v1_val):
                 expired_removed += 1
                 continue
             if item.get("retailer") in fresh_retailers:
@@ -252,7 +250,7 @@ def apply_crawler_results(
         kept: list[dict[str, Any]] = []
         expired_removed = 0
         for item in old_items:
-            if _is_expired(item, today, v1_val):
+            if _is_expired(item, cc, today, v1_val):
                 expired_removed += 1
                 continue
             if item.get("retailer") in fresh_retailers:

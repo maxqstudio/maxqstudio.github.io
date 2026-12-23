@@ -98,9 +98,7 @@ def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGA
                 raise ValueError(f"{cc}: existing global-only feed binding mismatch")
             day = global_val.market_date(cc, zone_map[cc], zones, as_of)
             # Global-only manual/adapter records expire even on a legacy-only crawl.
-            kept = [row for row in payload["items"] if not (
-                row.get("valid_until") and v1.parse_day(row["valid_until"], f"{cc}: valid_until") < day
-            )]
+            kept = [row for row in payload["items"] if not v1.offer_expired(row, cc, day)]
             if len(kept) != len(payload["items"]):
                 payload["items"] = kept
                 payload["revision"] = f"pretio-global-{cc}-" + hashlib.sha256(_encode({k: v for k, v in payload.items() if k != "revision"})).hexdigest()[:24]
