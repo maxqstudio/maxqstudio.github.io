@@ -1,0 +1,48 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "NA",
+  "currency": "NAD",
+  "revision": "pretio-global-NA-20261223T233445Z",
+  "generated_at": "2026-12-23T23:34:45Z",
+  "items": [
+    {
+      "id": "obs24-beares-na-711408",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Samsung 55-inch Ultra HD Smart TV UA55DU7000KXXA (cash; check store stock)",
+      "normal_price": "14999.99",
+      "promo_price": "12999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_d2a6.jpg?width=297&height=199&store=en_na&image-type=thumbnail",
+      "source_url": "https://www.beares.co.na/711408-55-ultra-hd-smart-tv-with-apps",
+      "observed_at": "2026-12-23T23:34:45Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-711543",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Jamie 6-piece cookware set (cash; check store stock)",
+      "normal_price": "1299.99",
+      "promo_price": "999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6_piece_Red_cookware_set_Isolate_HR_6331.jpg?width=297&height=199&store=en_na&image-type=thumbnail",
+      "source_url": "https://www.beares.co.na/jamie-6-piece-cookware-set",
+      "observed_at": "2026-12-23T23:34:45Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    }
+  ]
+}

@@ -96,7 +96,8 @@
     "www.giant.com.my",
     "alfamidiku.com",
     "zakupy.auchan.pl",
-    "tamayuztrading.com"
+    "tamayuztrading.com",
+    "www.beares.co.na"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -2984,8 +2985,30 @@
           "city": "Dubai"
         }
       ]
+    },
+    {
+      "id": "beares-na-promotions",
+      "merchant": "Beares",
+      "publisher": "Beares Namibia",
+      "title": "Beares Namibia — current promotions",
+      "summary": "Official online furniture and appliance offers in Namibia. Store availability and delivery fees vary by location; cash prices, not instalments.",
+      "coverage_type": "national",
+      "coverage_label": "Namibia (online; check store stock)",
+      "content_type": "webview",
+      "url": "https://www.beares.co.na/promotions",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-23T23:34:45Z",
+      "status": "active",
+      "sort_order": 978,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261223T230526Z",
+  "catalog_revision": "pretio-catalog-20261223T233445Z",
   "schema_version": 2
 }
