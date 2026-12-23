@@ -56,6 +56,7 @@
     "www.money.com.tr",
     "www.oceansupercenter.com.mm",
     "www.olimpica.com",
+    "www.penny.ro",
     "www.pnp.co.za",
     "www.rewe.de",
     "www.santaisabel.cl",
@@ -2453,6 +2454,28 @@
       "sort_order": 870
     },
     {
+      "id": "penny-ro-oferte",
+      "merchant": "PENNY",
+      "publisher": "PENNY România",
+      "title": "Oferte PENNY România",
+      "summary": "Weekly offers in Romania, including PENNY Card deals. Offers and availability may vary by store.",
+      "coverage_type": "national",
+      "coverage_label": "Romania",
+      "content_type": "webview",
+      "url": "https://www.penny.ro/oferte",
+      "source_type": "official_retailer",
+      "status": "active",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ],
+      "last_verified_at": "2026-12-23T13:47:18.908Z",
+      "sort_order": 875
+    },
+    {
       "id": "foodloversmarket-za-specials",
       "merchant": "Food Lover's Market",
       "publisher": "Food Lover's Market",
@@ -2757,6 +2780,6 @@
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     }
   ],
-  "catalog_revision": "pretio-catalog-cl-2026-12-23-v1",
+  "catalog_revision": "pretio-catalog-ro-2026-12-23-v1",
   "schema_version": 2
 }
