@@ -16,8 +16,8 @@ class GlobalCurrencyContractTest(unittest.TestCase):
     def test_schema_and_country_mappings(self):
         doc = self.global_doc
         self.assertEqual(set(doc), {"schema", "schema_version", "revision", "currencies"})
-        self.assertEqual(doc["schema"], "pretio.currency.global.v1")
-        self.assertEqual(doc["schema_version"], 1)
+        self.assertEqual(doc["schema"], "pretio.currency.v2")
+        self.assertEqual(doc["schema_version"], 2)
         self.assertTrue(0 < len(doc["revision"]) <= 80)
         self.assertTrue(0 < len(doc["currencies"]) <= 200)
         canonical = {row["code"] for row in self.directory["countries"]}
