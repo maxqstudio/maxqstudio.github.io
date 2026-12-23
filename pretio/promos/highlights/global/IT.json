@@ -1,0 +1,98 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "IT",
+  "currency": "EUR",
+  "revision": "pretio-global-IT-20261223T173035Z",
+  "generated_at": "2026-12-23T17:30:30Z",
+  "items": [
+    {
+      "catalog_id": "eurospin-it-volantini",
+      "retailer": "Eurospin",
+      "currency": "EUR",
+      "observed_at": "2026-12-23T17:30:30Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2026-12-24",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IT",
+          "country": "Italy"
+        }
+      ],
+      "source_url": "https://flyer.eurospin.com/it-it/punti-vendita/eurospin-italia/promozioni/p29-2026-sapori-in-festa-natale/speciali/natale-di-follia",
+      "id": "eurospin-it-prosciutto-crudo",
+      "product_name": "Fresche Fette prosciutto crudo 2 x 100 g",
+      "normal_price": "4.98",
+      "promo_price": "3.49",
+      "package_size": "200 g",
+      "image_url": "https://flyer.eurospin.com/files/d648d675-8708-418b-b52d-09fed3f8c6fc/12510101%20PROSCIUTTO%20CRUDO_100g.jpg?width=600&height=600"
+    },
+    {
+      "catalog_id": "eurospin-it-volantini",
+      "retailer": "Eurospin",
+      "currency": "EUR",
+      "observed_at": "2026-12-23T17:30:30Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2026-12-24",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IT",
+          "country": "Italy"
+        }
+      ],
+      "source_url": "https://flyer.eurospin.com/it-it/punti-vendita/eurospin-italia/promozioni/p29-2026-sapori-in-festa-natale/speciali/natale-di-follia",
+      "id": "eurospin-it-land-burro",
+      "product_name": "Land burro 500 g",
+      "normal_price": "3.69",
+      "promo_price": "2.49",
+      "package_size": "500 g",
+      "image_url": "https://flyer.eurospin.com/files/0ba1f4dd-1aac-44bd-980e-4655587e3db4/138044.1_Burro_500g.jpg?width=600&height=600"
+    },
+    {
+      "catalog_id": "eurospin-it-volantini",
+      "retailer": "Eurospin",
+      "currency": "EUR",
+      "observed_at": "2026-12-23T17:30:30Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2026-12-24",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IT",
+          "country": "Italy"
+        }
+      ],
+      "source_url": "https://flyer.eurospin.com/it-it/punti-vendita/eurospin-italia/promozioni/p29-2026-sapori-in-festa-natale/speciali/natale-di-follia",
+      "id": "eurospin-it-ondina-tonno",
+      "product_name": "Ondina tonno pinna gialla in olio extravergine 3 x 60 g",
+      "normal_price": "2.99",
+      "promo_price": "1.99",
+      "package_size": "180 g",
+      "image_url": "https://flyer.eurospin.com/files/113d029d-c4ac-4069-b69f-ff2d65388702/17605601_tonno_pinnagialla%203x60g.jpg?width=600&height=600"
+    },
+    {
+      "catalog_id": "eurospin-it-volantini",
+      "retailer": "Eurospin",
+      "currency": "EUR",
+      "observed_at": "2026-12-23T17:30:30Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2026-12-24",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IT",
+          "country": "Italy"
+        }
+      ],
+      "source_url": "https://flyer.eurospin.com/it-it/punti-vendita/eurospin-italia/promozioni/p29-2026-sapori-in-festa-natale/speciali/natale-di-follia",
+      "id": "eurospin-it-delizie-lenticchie",
+      "product_name": "Delizie dal Sole lenticchie 400 g",
+      "normal_price": "0.49",
+      "promo_price": "0.35",
+      "package_size": "400 g",
+      "image_url": "https://flyer.eurospin.com/files/5788d59c-ae92-4b36-bf5a-6e2db8ab9a33/11560601-10430001%20LENTICCHIE%20400g%20DELIZIE%20DAL%20SOLE-8017596014825-20260422_01.jpg?width=600&height=600"
+    }
+  ]
+}
