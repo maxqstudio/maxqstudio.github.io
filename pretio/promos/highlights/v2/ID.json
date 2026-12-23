@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261223T160536Z",
-  "generated_at": "2026-12-23T16:05:36Z",
+  "revision": "pretio-highlights-v2-ID-20261223T170338Z",
+  "generated_at": "2026-12-23T17:03:38Z",
   "items": [
     {
       "id": "guardian-id-3130350-glowsophy-mulberry-5x-ceramide-barrier-moisturizer-100ml",
@@ -470,10 +470,6 @@
       "catalog_id": "superindo-national-live",
       "retailer": "Super Indo",
       "currency": "IDR",
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "observed_at": "2026-12-23T16:05:36Z",
-      "valid_from": "2026-12-17",
-      "valid_until": "2026-12-23",
       "locations": [
         {
           "type": "city",
@@ -494,21 +490,21 @@
           "city": "Kota Palembang"
         }
       ],
-      "id": "superindo-id-prochiz-premium-cheddar-160g",
-      "product_name": "Prochiz Premium Cheddar 160 g",
-      "normal_price": "23990",
-      "promo_price": "18500",
-      "package_size": "160 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/PROCHIZ_PROCESSED_CHEDDAR_CHEESE_PREMIUM_BOX_160GR.jpg"
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-anchor-nz-butter-200g",
+      "product_name": "Anchor NZ Butter Salted/Unsalted 200 g",
+      "normal_price": "86890",
+      "promo_price": "64900",
+      "package_size": "200 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/ANCHOR_NZ_BUTTER_SALTED,_UNSALTED_PCS_200GR.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
     },
     {
       "catalog_id": "superindo-national-live",
       "retailer": "Super Indo",
       "currency": "IDR",
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "observed_at": "2026-12-23T16:05:36Z",
-      "valid_from": "2026-12-17",
-      "valid_until": "2026-12-23",
       "locations": [
         {
           "type": "city",
@@ -529,12 +525,261 @@
           "city": "Kota Palembang"
         }
       ],
-      "id": "superindo-id-bango-kecap-manis-920g",
-      "product_name": "Bango Kecap Manis 920 g (maks. 4 pouch)",
-      "normal_price": "33990",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-bango-kecap-manis-685g",
+      "product_name": "Bango Kecap Manis Refill 685 g (maks. 4 pouch)",
+      "normal_price": "25990",
+      "promo_price": "22000",
+      "package_size": "685 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/BANGO_KECAP_MANIS_REFILL_PCH_685GR.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-sunsilk-shampoo-320ml",
+      "product_name": "Sunsilk Shampoo Glossy Black/Silky Smooth/Anti Dandruff & Silky 320 ml (maks. 4 botol)",
+      "normal_price": "56990",
+      "promo_price": "36890",
+      "package_size": "320 ml",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SUNSILK_SHAMPOO_GLOSSY_BLACK,_SILKY_SMOOTH,_ANTI_DANDRUFF_SILKY_BTL_320ML2.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-kanzler-chicken-nugget-450g",
+      "product_name": "Kanzler Chicken Nugget/Crispy 450 g",
+      "normal_price": "53890",
+      "promo_price": "39500",
+      "package_size": "450 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/KANZLER_CHICKEN_NUGGET,_CHICKEN_CRISPY_PCK_450GR.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-soklin-softergent-1450g",
+      "product_name": "So Klin Softergent Liquid 1.45 kg (maks. 4 pouch)",
+      "normal_price": "35990",
+      "promo_price": "27900",
+      "package_size": "1.45 kg",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SO_KLIN_SOFTERGENT_LIQUID_PCH_1_45KG1.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-rinso-detergen-1295g",
+      "product_name": "Rinso Detergen Bubuk Anti Noda 1295 g (maks. 4 pack)",
+      "normal_price": "34990",
       "promo_price": "26900",
-      "package_size": "920 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/BANGO_KECAP_MANIS_PCH_920GR.jpg"
+      "package_size": "1295 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/RINSO_DETERGEN_BUBUK_ANTI_NODA_PCK_1295GR.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-mama-lemon-1500g",
+      "product_name": "Mama Lemon Jeruk Nipis/Total Clean 1500 g (maks. 4 pouch)",
+      "normal_price": "21290",
+      "promo_price": "16900",
+      "package_size": "1500 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/MAMA_LEMON_CAIRAN_PENCUCI_PIRING_JERUK_NIPIS,_TOTAL_CLEAN_PCH_1500GR.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-frisian-flag-kental-manis-535g",
+      "product_name": "Frisian Flag Kental Manis Putih/Cokelat 535 g (maks. 4 pouch)",
+      "normal_price": "18990",
+      "promo_price": "15490",
+      "package_size": "535 g",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/FRISIAN_FLAG_KENTAL_MANIS_VALUE_PACK_PUTIH_COKELAT_PCH_535GR1.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
+    },
+    {
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "currency": "IDR",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ],
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
+      "id": "superindo-id-365-minyak-goreng-2l",
+      "product_name": "365 Minyak Goreng 2 L (maks. 2 pouch)",
+      "normal_price": "42950",
+      "promo_price": "39900",
+      "package_size": "2 L",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/365_MINYAK_GORENG_PCH_2000ML.jpg",
+      "observed_at": "2026-12-23T17:03:38Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30"
     }
   ]
 }
