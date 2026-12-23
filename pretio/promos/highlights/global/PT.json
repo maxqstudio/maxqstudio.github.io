@@ -1,0 +1,135 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "PT",
+  "currency": "EUR",
+  "revision": "pretio-global-PT-20261223T163448Z",
+  "generated_at": "2026-12-23T16:34:48Z",
+  "items": [
+    {
+      "id": "auchan-pt-3987993",
+      "catalog_id": "auchan-pt-country",
+      "retailer": "Auchan",
+      "product_name": "Consola de jogos one two fun 240 jogos (online, 2650-435 Amadora)",
+      "normal_price": "19.99",
+      "promo_price": "9.99",
+      "currency": "EUR",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dwf806592a/images/hi-res/003987993.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
+      "source_url": "https://www.auchan.pt/pt/brinquedos/brinquedos-educativos-e-criativos/brinquedos-interativos-e-eletronicos/consola-de-jogos-one-two-fun-240-jogos/3987993.html",
+      "observed_at": "2026-12-23T16:34:48Z",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2271772",
+          "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "auchan-pt-3862567",
+      "catalog_id": "auchan-pt-country",
+      "retailer": "Auchan",
+      "product_name": "Coluna one two fun com 2 microfones (online, 2650-435 Amadora)",
+      "normal_price": "24.99",
+      "promo_price": "14.99",
+      "currency": "EUR",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw28ce6179/images/hi-res/003862567.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
+      "source_url": "https://www.auchan.pt/pt/brinquedos/brinquedos-educativos-e-criativos/instrumentos-musicais-de-brincar/coluna-one-two-fun-com-2-microfones/3862567.html",
+      "observed_at": "2026-12-23T16:34:48Z",
+      "valid_from": "2026-10-27",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2271772",
+          "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "auchan-pt-3643220",
+      "catalog_id": "auchan-pt-country",
+      "retailer": "Auchan",
+      "product_name": "Jogo festa da musica hitster (online, 2650-435 Amadora)",
+      "normal_price": "24.99",
+      "promo_price": "19.99",
+      "currency": "EUR",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw17a91ac8/images/hi-res/003643220.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
+      "source_url": "https://www.auchan.pt/pt/brinquedos/jogos-e-puzzles/jogos/jogos-de-cartas-e-caixas-de-magia/jogo-festa-da-musica-hitster/3643220.html",
+      "observed_at": "2026-12-23T16:34:48Z",
+      "valid_from": "2026-10-29",
+      "valid_until": "2027-01-05",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2271772",
+          "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "auchan-pt-3585065",
+      "catalog_id": "auchan-pt-country",
+      "retailer": "Auchan",
+      "product_name": "Prato servir vidro actuel forma estrela verde 20cm (online, 2650-435 Amadora)",
+      "normal_price": "2.49",
+      "promo_price": "1.50",
+      "currency": "EUR",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dwf7d37b1c/images/hi-res/003585065.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
+      "source_url": "https://www.auchan.pt/pt/casa-e-jardim/mesa/loica-de-servir/travessas-e-cestos-de-pao/prato-servir-vidro-actuel-forma-estrela-verde-20cm/3585065.html",
+      "observed_at": "2026-12-23T16:34:48Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2271772",
+          "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "auchan-pt-3996383",
+      "catalog_id": "auchan-pt-country",
+      "retailer": "Auchan",
+      "product_name": "Forma natal actuel silicone tijolo 26x17x3.5cm (online, 2650-435 Amadora)",
+      "normal_price": "2.99",
+      "promo_price": "2.00",
+      "currency": "EUR",
+      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw8d3ee3f4/images/hi-res/003996383.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
+      "source_url": "https://www.auchan.pt/pt/casa-e-jardim/cozinha/forno-e-microondas/formas-para-bolos/forma-natal-actuel-silicone-tijolo-26x17x3.5cm/3996383.html",
+      "observed_at": "2026-12-23T16:34:48Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2271772",
+          "city": "Amadora"
+        }
+      ]
+    }
+  ]
+}
