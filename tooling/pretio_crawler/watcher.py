@@ -53,7 +53,7 @@ CI_WAIT_SECONDS = 15 * 60
 MASS_DROP_RATIO = 0.5
 MASS_DROP_MIN_BEFORE = 4
 
-FEED_RE = re.compile(r"^pretio/promos/highlights/(v2/)?([A-Z]{2}|index)\.json$")
+FEED_RE = re.compile(r"^pretio/promos/highlights/(v2/|global/)?([A-Z]{2}|index)\.json$")
 ADAPTER_RE = re.compile(r"^tooling/pretio_crawler/adapters/[a-z0-9_]+\.py$")
 CRAWLER_TEST = "tooling/pretio_crawler/test_crawler.py"
 CATALOG_FILE = "pretio/promos/catalog_app.json"
@@ -326,6 +326,9 @@ class Watcher:
         v2 = py(["-m", "tooling.pretio_crawler.runner", "--validate-v2-only"], root)
         if v2.returncode != 0:
             return False, (v2.stderr or v2.stdout).strip()[-400:]
+        v4 = py(["-m", "tooling.pretio_crawler.runner", "--validate-global-only"], root)
+        if v4.returncode != 0:
+            return False, (v4.stderr or v4.stdout).strip()[-400:]
         return True, ""
 
     def check_expired_on_main(self) -> None:
@@ -419,6 +422,17 @@ class Watcher:
                 continue
             cc = m.group(2)
             today = self.v1_val.country_today(cc)
+            if m.group(1) == "global/":
+                from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+                index = self.read_json_at("pretio/promos/highlights/global/index.json", head_sha)
+                rows = [entry for entry in (index or {}).get("countries", []) if entry.get("code") == cc]
+                try:
+                    if len(rows) != 1:
+                        raise ValueError("missing or duplicate global timezone")
+                    today = self.now.astimezone(ZoneInfo(rows[0]["timezone"])).date()
+                except (KeyError, ValueError, TypeError, ZoneInfoNotFoundError):
+                    out.append(f"{f['filename']}: cannot verify market date")
+                    continue
             before = live_count(self.read_json_at(f["filename"], base_sha), today, self.v1_val.parse_day)
             after = live_count(self.read_json_at(f["filename"], head_sha), today, self.v1_val.parse_day)
             if mass_drop(before, after):

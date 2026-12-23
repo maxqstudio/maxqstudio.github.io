@@ -5,6 +5,7 @@ on:
     paths:
       - 'pretio/catalog/**'
       - 'pretio/promos/**'
+      - 'pretio/data/currency-global.json'
       - 'pretio/index.html'
       - 'tests/pretio-catalog-smoke.test.mjs'
       - '.github/workflows/pretio-catalog.yml'
@@ -13,6 +14,7 @@ on:
     paths:
       - 'pretio/catalog/**'
       - 'pretio/promos/**'
+      - 'pretio/data/currency-global.json'
       - 'pretio/index.html'
       - 'tests/pretio-catalog-smoke.test.mjs'
       - '.github/workflows/pretio-catalog.yml'

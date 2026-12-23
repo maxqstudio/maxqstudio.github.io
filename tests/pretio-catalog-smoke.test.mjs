@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
+import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
 
@@ -83,6 +84,44 @@ try {
     assert.equal(await page.locator('.highlight-card').count(), 1);
     assert.deepEqual(errors, []);
     await page.close();
+  });
+
+  await test('Global MY reader checks SHA and renders explicit regional labels', async () => {
+    const catalog = activeCatalogs.find(item => item.id === 'giant-my-promotions');
+    const feed = JSON.stringify({
+      schema: 'pretio.product_highlights.v2', schema_version: 2, revision: 'fixture',
+      country: 'MY', currency: 'MYR', generated_at: '2026-12-23T00:00:00Z',
+      items: [{
+        id: 'fixture', catalog_id: catalog.id, retailer: 'Giant', product_name: 'Synthetic test offer',
+        normal_price: '10.00', promo_price: '8.00', currency: 'MYR',
+        source_url: catalog.url, image_url: 'https://www.giant.com.my/fixture.png',
+        observed_at: '2026-12-23T00:00:00Z', locations: [catalog.locations[0]]
+      }]
+    });
+    const sha = createHash('sha256').update(feed).digest('hex');
+    const index = {
+      schema: 'pretio.product_highlights.index.v4', schema_version: 4, revision: 'fixture',
+      countries: [{ code: 'MY', document_id: 'MY', revision: 'fixture', sha256: sha,
+        url: 'https://maxqstudio.dev/pretio/promos/highlights/global/MY.json', timezone: 'Asia/Kuala_Lumpur' }]
+    };
+    const page = await browser.newPage();
+    await page.route('**/promos/highlights/global/index.json', route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(index) }));
+    await page.route('**/promos/highlights/global/MY.json', route => route.fulfill({ status: 200, contentType: 'application/json', body: feed }));
+    const errors = await openCatalog(page, '?country=MY&tab=highlights');
+    const card = page.locator('.highlight-card', { hasText: 'Synthetic test offer' });
+    await card.waitFor();
+    assert.match(await card.innerText(), /Eligible area:/);
+    assert.ok((await card.innerText()).includes(catalog.locations[0].province));
+    assert.deepEqual(errors, []);
+    await page.close();
+
+    const tampered = await browser.newPage();
+    await tampered.route('**/promos/highlights/global/index.json', route => route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(index) }));
+    await tampered.route('**/promos/highlights/global/MY.json', route => route.fulfill({ status: 200, contentType: 'application/json', body: feed + ' ' }));
+    await openCatalog(tampered, '?country=MY&tab=highlights');
+    await tampered.waitForFunction(() => document.body.textContent.includes('feeds unavailable'));
+    assert.equal(await tampered.locator('.highlight-card').count(), 0);
+    await tampered.close();
   });
 
   await test('IP country from same-origin Cloudflare trace is the initial market', async () => {

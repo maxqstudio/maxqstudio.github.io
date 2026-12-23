@@ -1,0 +1,156 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "CH",
+  "currency": "CHF",
+  "revision": "pretio-global-CH-20261223T150537Z",
+  "generated_at": "2026-12-23T07:18:23Z",
+  "items": [
+    {
+      "id": "lidl-ch-10064018-fendant-du-valais-aoc",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Fendant du Valais AOC",
+      "normal_price": "5.99",
+      "promo_price": "4.45",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/4kjTjv75tJCoCDBSj2Sn8XZeQeqHQPeYcTdJ--EOOSo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DRjdGNzg2QzVEODcyRjlBMUZBN0ZBODA/3QzhGRDVEMDlCQzM4QkQ1RTYwNTc1OTlEQjhGQzRFMjFEMDQ2OTVBLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/fendant-du-valais-aoc/p10064018",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10064036-allini-secco-rosato-bianco",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "ALLINI Secco Rosato/Bianco",
+      "normal_price": "1.59",
+      "promo_price": "1.19",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/drWd17j8spi-KHpQVYY49ucbDrzkwx5FsPBArmiUY58/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80M0Q0M0REMkI1MzA1OUNEQTM0RjFDMDk/zRjlBRjk5NDc1RkQ1MzcxQkYxOTNFNEQ1QTI2OUE5QkQyQkI0RTRDLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/allini-secco-rosato-bianco/p10064036",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "brand": "ALLINI",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10063932-mango",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Mango",
+      "normal_price": "1.49",
+      "promo_price": "1.19",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/Zg8Mnf8-5AO8ql5g80FCE18ThRfDAKCqviY6BpALSDQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMjBCMzVFMjQ3MDIyNzhCQ0RGMjNGNzB/GNjQwREI1M0M5ODMzOUJERjZDODYyMTcxNkU3RjQwM0U0NzZGRjY1LnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/mango/p10063932",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10063850-livarno-jersey-fixleintuch",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "LIVARNO Jersey-Fixleintuch",
+      "normal_price": "6.99",
+      "promo_price": "5.99",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/YiM1sHP4rCqd4rlTH658s3_IBZcmnjyexMkFL151GVg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EQzdFNDRBM0Q2N0IyNEE0QTE2QzU5QUE/1RjJDNDk4RUMzQTMyN0E0NzEyODY0NUM4MDg2RTYyMEEwRTgyRTlBLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063850",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "brand": "LIVARNO",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10063848-livarno-jersey-fixleintuch",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "LIVARNO Jersey-Fixleintuch",
+      "normal_price": "4.49",
+      "promo_price": "3.99",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/j-H_ivZPnYScYF_RoQhTOlKuXVPTC6chdheAyYlvm6U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80OEY2QzM2QUFGOTM1QjEyQTUyQjJCQ0J/EODYyNEMwRDU2OTVBREU4NDVBNjMyRjY1Rjg3RkNCNkJERkMyRkUyLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063848",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "brand": "LIVARNO",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "lidl-ch-10063849-livarno-jersey-fixleintuch",
+      "catalog_id": "lidl-ch-online-offers",
+      "retailer": "Lidl Schweiz",
+      "product_name": "LIVARNO Jersey-Fixleintuch",
+      "normal_price": "5.49",
+      "promo_price": "4.99",
+      "currency": "CHF",
+      "image_url": "https://imgproxy-retcat.assets.schwarz/Tqe_bRgxnebGnEQhFOmvj6kUkDsRRQT5zw58wFEHgF0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQkIzODAxNDVFOTk5NjQwRENGMjNEMTI/wQkI2MUU2RUQ2MENGNjdDQzc0MjhDNkQxQjVBRkEwNkMzNERBRTlDLnBuZw.png",
+      "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063849",
+      "observed_at": "2026-12-23T07:18:20Z",
+      "brand": "LIVARNO",
+      "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "aldi-suisse-ch-000000000000304228",
+      "catalog_id": "aldi-suisse-ch-country",
+      "retailer": "ALDI Suisse",
+      "product_name": "Hansaplast Wundspray",
+      "brand": "Hansaplast",
+      "package_size": "50 ml",
+      "normal_price": "4.99",
+      "promo_price": "4.89",
+      "currency": "CHF",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/26f9ade8-b04a-4a81-82c2-3534a415752f/Wundspray",
+      "source_url": "https://www.aldi-suisse.ch/de/produkt/hansaplast-wundspray-000000000000304228",
+      "observed_at": "2026-11-23T02:44:00Z",
+      "valid_from": "2026-11-16",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    }
+  ]
+}

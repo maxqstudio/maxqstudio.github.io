@@ -1,0 +1,63 @@
+{
+  "schema": "pretio.product_highlights.index.v4",
+  "schema_version": 4,
+  "revision": "2026-12-23T15:05:37Z",
+  "countries": [
+    {
+      "code": "CH",
+      "document_id": "CH",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/CH.json",
+      "revision": "pretio-global-CH-20261223T150537Z",
+      "sha256": "e6fca8af8c3e5a1d175efef66773aec2b18d4ce32fe23f4dcc35ab3d385c7da6",
+      "timezone": "Europe/Zurich"
+    },
+    {
+      "code": "CL",
+      "document_id": "CL",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/CL.json",
+      "revision": "pretio-global-CL-20261223T150537Z",
+      "sha256": "6a0212bcb4dd66bfe9b2f6f0a5daa761f78feaba84035a23e29e28864e26db1a",
+      "timezone": "America/Santiago"
+    },
+    {
+      "code": "DE",
+      "document_id": "DE",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/DE.json",
+      "revision": "pretio-global-DE-20261223T150537Z",
+      "sha256": "c0d26cfdab978ceb8ec3ff6f7c47b1effdf45faa8631e91f9ffeddcacb8b5415",
+      "timezone": "Europe/Berlin"
+    },
+    {
+      "code": "ID",
+      "document_id": "ID",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/ID.json",
+      "revision": "pretio-global-ID-20261223T150537Z",
+      "sha256": "217366a0d818dbfbfd6f1221fc3f8a3ec2dc3a1c8d565c2c5ea91c79a5479139",
+      "timezone": "Asia/Jakarta"
+    },
+    {
+      "code": "RS",
+      "document_id": "RS",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/RS.json",
+      "revision": "pretio-global-RS-20261223T150537Z",
+      "sha256": "81b6df6df306669bcccfd4f228e86fc627e11f80f4caec708f8c8aa28f325da6",
+      "timezone": "Europe/Belgrade"
+    },
+    {
+      "code": "US",
+      "document_id": "US",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/US.json",
+      "revision": "pretio-global-US-20261223T150537Z",
+      "sha256": "bf3a6c52a02ce2c41f69a259fa35b00c6d685689c5f1feba27ccb72db2ed9b25",
+      "timezone": "America/Los_Angeles"
+    },
+    {
+      "code": "ZA",
+      "document_id": "ZA",
+      "url": "https://maxqstudio.dev/pretio/promos/highlights/global/ZA.json",
+      "revision": "pretio-global-ZA-20261223T150537Z",
+      "sha256": "c293d76e75e0884826e7e6d73d8c0ebf1fd3db03a23434fcfc029aa8d63af387",
+      "timezone": "Africa/Johannesburg"
+    }
+  ]
+}

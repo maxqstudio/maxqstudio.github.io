@@ -8,6 +8,8 @@ on:
       - '**/*.mjs'
       - 'pretio/promos/catalog_app.json'
       - 'pretio/promos/highlights/*.json'
+      - 'pretio/promos/highlights/global/*.json'
+      - 'pretio/data/currency-global.json'
       - 'tests/site-security.test.mjs'
       - '.github/workflows/website-security.yml'
   pull_request:
@@ -17,6 +19,8 @@ on:
       - '**/*.mjs'
       - 'pretio/promos/catalog_app.json'
       - 'pretio/promos/highlights/*.json'
+      - 'pretio/promos/highlights/global/*.json'
+      - 'pretio/data/currency-global.json'
       - 'tests/site-security.test.mjs'
       - '.github/workflows/website-security.yml'
   workflow_dispatch:

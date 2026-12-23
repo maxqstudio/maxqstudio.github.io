@@ -1,0 +1,632 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "DE",
+  "currency": "EUR",
+  "revision": "pretio-global-DE-20261223T150537Z",
+  "generated_at": "2026-12-20T06:26:59Z",
+  "items": [
+    {
+      "id": "aldi-nord-de-10220890005-chipsfrisch",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Chipsfrisch",
+      "normal_price": "1.99",
+      "promo_price": "0.88",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022089_43_2022_chipsfrisch_gesalzen_comp?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/chipsfrisch-10220890005.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "FUNNY-FRISCH",
+      "package_size": "150-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10220880005-chipsfrisch",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Chipsfrisch",
+      "normal_price": "1.99",
+      "promo_price": "0.88",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022088_46_2024_chipsfrisch_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/chipsfrisch-10220880005.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "FUNNY-FRISCH",
+      "package_size": "150-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-52270000004-weizen-br-tchen",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Weizen-Brötchen",
+      "normal_price": "2.29",
+      "promo_price": "1.11",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/5227_23_2025_goldstuecke_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/weizen-broetchen-52270000004.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "COPPENRATH & WIESE",
+      "package_size": "450-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-1020066-mehrkornbr-tchen",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Mehrkornbrötchen",
+      "normal_price": "2.29",
+      "promo_price": "1.11",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1020066_52_2026_tkcuwmehrkornbroetchen_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/mehrkornbroetchen-1020066.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "COPPENRATH & WIESE",
+      "package_size": "300-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-17890000004-ristorante-pizza-tonno",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Ristorante Pizza Tonno",
+      "normal_price": "3.49",
+      "promo_price": "1.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1789_28_2024_tkdroetkerristorantetonno_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-tonno-17890000004.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "DR. OETKER",
+      "package_size": "355-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-17820000004-ristorante-pizza-salame",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Ristorante Pizza Salame",
+      "normal_price": "3.49",
+      "promo_price": "1.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1782_36_2024_tkdroetkerristorantesalame_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-salame-17820000004.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "DR. OETKER",
+      "package_size": "320-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-1026734-ristorante-pizza-spinaci",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Ristorante Pizza Spinaci",
+      "normal_price": "3.49",
+      "promo_price": "1.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1026734_52_2026_tk_dr_oetker_ristorante_spinaci_1_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-spinaci-1026734.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "DR. OETKER",
+      "package_size": "390-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-1022983-ristorante-pizza-speciale",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Ristorante Pizza Speciale",
+      "normal_price": "3.49",
+      "promo_price": "1.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022983_52_2026_tk_dr_oetker_ristorante_speciale_1_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-speciale-1022983.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "DR. OETKER",
+      "package_size": "345-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-3932-energydrink",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Energydrink",
+      "normal_price": "1.59",
+      "promo_price": "0.85",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/3932_52_2026_monsterenergy_20_on_comp_011226_185214?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/energydrink-3932.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "MONSTER",
+      "package_size": "0,5-L-Dose",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10246230004-energy-drink-original",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Energy Drink Original",
+      "normal_price": "1.59",
+      "promo_price": "0.85",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1024623_50_2023_monsterenergy05l_01_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/energy-drink-original-10246230004.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "MONSTER ENERGY",
+      "package_size": "0,5-L-Dose",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-40950000001-mon-ch-ri",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Mon Chéri",
+      "normal_price": "3.99",
+      "promo_price": "2.22",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/4095_52_2026_mon_cheri_157g_1_on_251126_110444?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/mon-cheri-40950000001.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "FERRERO",
+      "package_size": "157-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10070370001-nutella",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Nutella",
+      "normal_price": "3.99",
+      "promo_price": "2.22",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1007037_52_2026_nutella_01_on_301126_180923?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/nutella-10070370001.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "FERRERO",
+      "package_size": "500-g-Glas",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-287-erdn-sse",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Erdnüsse",
+      "normal_price": "2.49",
+      "promo_price": "1.49",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/0287_21_2026_ueltjeerdnuesse_02_on_comp_101226_185545?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/erdnuesse-287.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "ÜLTJE",
+      "package_size": "180-g-Dose",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10136930002-l-ndertee",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Ländertee",
+      "normal_price": "2.49",
+      "promo_price": "1.59",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1013693_30_2026_teekanne_laendertee_10_on_comp_070826_100622?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/laendertee-10136930002.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "TEEKANNE",
+      "package_size": "Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-1044424-bumix",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Bumix",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1044424_52_2026_haribo_bumix_175g_1_on?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/bumix-1044424.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "HARIBO",
+      "package_size": "175-g-Packung",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10214300003-sortiment",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Sortiment",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021430_52_2026_haribonordwest_on_comp_101226_191726?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/sortiment-10214300003.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "HARIBO",
+      "package_size": "Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10214290003-pico-balla",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Pico-Balla",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021429_30_2026_picoballa_on_comp_080726_080548?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/pico-balla-10214290003.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "HARIBO",
+      "package_size": "160-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10214280003-goldb-ren",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Goldbären",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021428_51_2023_haribogolbaeren_02_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/goldbaeren-10214280003.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "HARIBO",
+      "package_size": "Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10214270003-konfekties-lakritz-schnecken",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Konfekties / Lakritz-Schnecken",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021427_51_2023_haribolakritzschnecken_02_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/konfekties-lakritz-schnecken-10214270003.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "brand": "HARIBO",
+      "package_size": "Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-nord-de-10046250002-haribo",
+      "catalog_id": "aldi-nord-de-country",
+      "retailer": "ALDI Nord",
+      "product_name": "Haribo",
+      "normal_price": "1.19",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://s7g10.scene7.com/is/image/aldinord/1004625_44_2026_haribo_sortiment_16_comp2_141026_164423?bfc=on&wid=1440&fmt=webp-alpha",
+      "source_url": "https://www.aldi-nord.de/produkt/haribo-10046250002.html",
+      "observed_at": "2026-12-20T06:26:55Z",
+      "package_size": "175-g-Beutel",
+      "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "lidl-de-solevita-orangensaft-100-1l",
+      "catalog_id": "lidl-de-country",
+      "retailer": "Lidl",
+      "product_name": "Solevita Orangensaft 100%",
+      "brand": "Solevita",
+      "package_size": "1 L",
+      "normal_price": "1.99",
+      "promo_price": "1.39",
+      "currency": "EUR",
+      "image_url": "https://img.lidl/RhXEVZziQNZd2RmEZv4d6EgSiswcgSnarPUm9Kjazdc/dpr%3A1/g%3Ace%3A0%3A0/h%3A491/rt%3Afill/w%3A872/czM6Ly9jb3Jwb3JhdGUvY29ycG9yYXRlL2ltYWdlcy85LzEvMi80LzE2NDIxOS0xLWdlci1ERS82NTkzY2Q5ODdhMzgtMjYwODI0X0xpZGxfRm90b19QcmVpc3Nlbmt1bmctU2FmdC5qcGc",
+      "source_url": "https://unternehmen.lidl.de/pressemitteilungen/2026/260824_preissenkung-saft",
+      "logo_url": "https://www.lidl.de/apple-touch-icon.png",
+      "observed_at": "2026-09-23T08:16:19Z",
+      "valid_from": "2026-08-24",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-cachet-katzenfutter-nass-100-g-rinderpastete",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Katzenfutter Nass 100 g, Rinderpastete",
+      "normal_price": "0.25",
+      "promo_price": "0.20",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/2af039f9-6e5f-4758-a418-aea50bbaa39f/Katzenfutter%20Nass%20100%20g%20Rinderpastete",
+      "source_url": "https://www.aldi-sued.de/produkt/cachet-katzenfutter-nass-100-g-rinderpastete-000000000593979002",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "CACHET",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-romeo-premium-hunde-nassfutter-400-g-rind",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Hunde Nassfutter 400 g, Rind",
+      "normal_price": "0.99",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/0ab51786-9b70-44e9-8df0-6cf0b0cccbfe/Hunde%20Nassfutter%20400%20g%20Rind",
+      "source_url": "https://www.aldi-sued.de/produkt/romeo-premium-hunde-nassfutter-400-g-rind-000000000594395001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "ROMEO PREMIUM",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-cachet-premium-katzentrockenfutter-800-g-frischgefluegel",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Premium Katzentrockenfutter 800 g, Frischgeflügel",
+      "normal_price": "1.89",
+      "promo_price": "1.79",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/cd0d9f48-1387-4cac-9293-f8a6c0c26ceb/Premium%20Katzentrockenfutter%20800%20g%20Frischgeflgel",
+      "source_url": "https://www.aldi-sued.de/produkt/cachet-premium-katzentrockenfutter-800-g-frischgefluegel-000000000218017002",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "CACHET",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-cachet-katzen-nassfutter-8-x-85-g-fisch",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Katzen-Nassfutter 8 x 85 g, Fisch",
+      "normal_price": "3.95",
+      "promo_price": "3.45",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/b025471d-b8ec-45c8-9c06-d6f59ed111bd/KatzenNassfutter%208%20x%2085%20g%20Fisch",
+      "source_url": "https://www.aldi-sued.de/produkt/cachet-katzen-nassfutter-8-x-85-g-fisch-000000000558597001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "CACHET",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-cachet-premium-katzen-nassfutter-85-g-kalbspastete",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Katzen Nassfutter 85 g, Kalbspastete",
+      "normal_price": "0.45",
+      "promo_price": "0.35",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/143a27c3-bac7-43b3-83bc-2d561e2d7b99/Katzen%20Nassfutter%2085%20g%20Kalbspastete",
+      "source_url": "https://www.aldi-sued.de/produkt/cachet-premium-katzen-nassfutter-85-g-kalbspastete-000000000594013001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "CACHET PREMIUM",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-cachet-premium-katzen-nassfutter-205-g-fischgelee",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Katzen Nassfutter 205 g, Fischgelee",
+      "normal_price": "0.69",
+      "promo_price": "0.59",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/498126c1-582d-4030-abad-a20a36662334/Katzen%20Nassfutter%20205%20g%20Fischgelee",
+      "source_url": "https://www.aldi-sued.de/produkt/cachet-premium-katzen-nassfutter-205-g-fischgelee-000000000594078001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "CACHET PREMIUM",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-romeo-premium-hunde-nassfutter-150-g-rinderpastete",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Hunde Nassfutter 150 g, Rinderpastete",
+      "normal_price": "0.45",
+      "promo_price": "0.35",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/5bd2b4d0-dcc7-4c93-89af-ec6e2fc4ac34/Hunde%20Nassfutter%20150%20g%20Rinderpastete",
+      "source_url": "https://www.aldi-sued.de/produkt/romeo-premium-hunde-nassfutter-150-g-rinderpastete-000000000594178001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "ROMEO PREMIUM",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "aldi-sued-de-romeo-classic-hunde-nassfutter-300-g-rind-leber",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Classic Hunde-Nassfutter 300 g, Rind & Leber",
+      "normal_price": "0.60",
+      "promo_price": "0.55",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/232/52ccc1da-c949-4311-b1ec-ed2dd1e0e66e/Classic%20HundeNassfutter%20300%20g%20Rind%20%20Leber",
+      "source_url": "https://www.aldi-sued.de/produkt/romeo-classic-hunde-nassfutter-300-g-rind-leber-000000000594276001",
+      "observed_at": "2026-11-23T02:45:00Z",
+      "brand": "ROMEO",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    }
+  ]
+}
