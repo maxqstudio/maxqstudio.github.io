@@ -1,0 +1,56 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "PL",
+  "currency": "PLN",
+  "revision": "pretio-global-PL-20261223T223124Z",
+  "generated_at": "2026-12-23T22:31:24Z",
+  "items": [
+    {
+      "id": "obs24-auchan-pl-00871064",
+      "catalog_id": "auchan-pl-warsaw-promotions",
+      "retailer": "Auchan",
+      "product_name": "Skyr Piątnica naturalny 150 g (online, Warszawa 00-686; min. zamówienie 100 zł)",
+      "normal_price": "3.28",
+      "promo_price": "2.95",
+      "currency": "PLN",
+      "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/c76565f1-2b3f-429a-9937-2318364c1471/200x200.webp",
+      "source_url": "https://zakupy.auchan.pl/products/skyr-jogurt-typu-islandzkiego-naturalny-pi%C4%85tnica-150-g/00871064",
+      "observed_at": "2026-12-23T22:31:24Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-auchan-pl-00657987",
+      "catalog_id": "auchan-pl-warsaw-promotions",
+      "retailer": "Auchan",
+      "product_name": "Skyr Piątnica waniliowy 150 g (online, Warszawa 00-686; min. zamówienie 100 zł)",
+      "normal_price": "3.28",
+      "promo_price": "2.95",
+      "currency": "PLN",
+      "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a1701905-0c8f-4903-a015-c2016ae4bf89/200x200.webp",
+      "source_url": "https://zakupy.auchan.pl/products/skyr-jogurt-typu-islandzkiego-waniliowy-pi%C4%85tnica-150-g/00657987",
+      "observed_at": "2026-12-23T22:31:24Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    }
+  ]
+}
