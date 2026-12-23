@@ -52,6 +52,13 @@ class OnlineShopContractTests(unittest.TestCase):
     def test_registered_marketplace_store_with_official_host_is_schema_compatible(self):
         self.assertFalse(self.validate_item())
 
+    def test_verified_plazavea_flyer_to_shop_alias_is_exact(self):
+        self.assertTrue(validator.official_match("www.plazavea.com.pe", "catalogos.plazavea.com.pe"))
+        self.assertFalse(validator.official_match("untrusted.plazavea.com.pe", "catalogos.plazavea.com.pe"))
+        self.assertFalse(validator.official_match("plazavea.com.pe.evil.example", "catalogos.plazavea.com.pe"))
+        self.assertFalse(validator.official_match("plazavea.com.pe", "other.plazavea.com.pe"))
+        self.assertFalse(validator.official_match("example.com", "catalogos.example.com"))
+
     def test_google_shopping_discovery_is_not_an_acceptable_source_url(self):
         with self.assertRaisesRegex(validator.Invalid, "not the catalog's official website"):
             self.validate_item({"source_url": "https://www.google.com/search?tbm=shop&q=sku-123"})
