@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-20261223T150537Z",
-  "generated_at": "2026-12-20T06:26:59Z",
+  "revision": "pretio-global-DE-e451598ea520b849b5189c33",
+  "generated_at": "2026-12-23T19:02:42Z",
   "items": [
     {
       "id": "aldi-nord-de-10220890005-chipsfrisch",
@@ -437,6 +437,72 @@
       "observed_at": "2026-12-20T06:26:55Z",
       "package_size": "175-g-Beutel",
       "logo_url": "https://www.aldi-nord.de/favicon.ico",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "rewe-de-kw52-2026-1400102",
+      "catalog_id": "rewe-de-country",
+      "retailer": "REWE",
+      "product_name": "Lorenz Pommels 75 g (30-Tage-Tief 1,19 €)",
+      "package_size": "75 g",
+      "normal_price": "1.99",
+      "promo_price": "0.88",
+      "currency": "EUR",
+      "image_url": "https://img.rewe-static.de/REWE_Center_HZ52_2026/1400102/21215403-34_digital-image.png?impolicy=s-offers&imwidth=200",
+      "source_url": "https://www.rewe.de/angebote/nationale-angebote/topangebote/",
+      "observed_at": "2026-12-23T19:02:42Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "rewe-de-kw52-2026-7741099",
+      "catalog_id": "rewe-de-country",
+      "retailer": "REWE",
+      "product_name": "Lorenz Crunchips Paprika 150 g (30-Tage-Tief 1,19 €)",
+      "package_size": "150 g",
+      "normal_price": "1.99",
+      "promo_price": "0.88",
+      "currency": "EUR",
+      "image_url": "https://img.rewe-static.de/Klein52_2026/7741099/36873912-43_digital-image.png?impolicy=s-offers&imwidth=200",
+      "source_url": "https://www.rewe.de/angebote/nationale-angebote/topangebote/",
+      "observed_at": "2026-12-23T19:02:42Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "rewe-de-kw52-2026-167266",
+      "catalog_id": "rewe-de-country",
+      "retailer": "REWE",
+      "product_name": "Melitta Auslese Kaffee 500 g (30-Tage-Tief 5,49 €)",
+      "package_size": "500 g",
+      "normal_price": "8.49",
+      "promo_price": "4.99",
+      "currency": "EUR",
+      "image_url": "https://img.rewe-static.de/REWE_Center_HZ52_2026/0167266/21439610-64_digital-image.png?impolicy=s-offers&imwidth=200",
+      "source_url": "https://www.rewe.de/angebote/nationale-angebote/topangebote/",
+      "observed_at": "2026-12-23T19:02:42Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
       "locations": [
         {
           "type": "country",
