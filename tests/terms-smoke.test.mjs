@@ -70,12 +70,14 @@ export function assertTermsPages() {
   assert.match(enPrivacy, /Up to 10 page images may be sent in one request/);
   assert.match(enPrivacy, /AI result is returned to the App as a local document draft/);
   assert.match(enPrivacy, /Each AI provider handles submitted images under its own terms and privacy practices/);
+  assert.match(enPrivacy, /Google may keep AI requests for a limited time to detect abuse\./);
   assert.doesNotMatch(enPrivacy, /current version does not send documents to any AI service/);
   assert.match(idPrivacy, /Berlaku sejak 17 Desember 2026/);
   assert.match(idPrivacy, /gambar halaman yang dipilih dikirim melalui server kami ke penyedia AI/);
   assert.match(idPrivacy, /Maksimal 10 gambar halaman/);
   assert.match(idPrivacy, /sebagai draf dokumen lokal/);
   assert.match(idPrivacy, /menangani gambar yang dikirim sesuai ketentuan dan praktik privasinya sendiri/);
+  assert.match(idPrivacy, /Google dapat menyimpan permintaan AI untuk waktu terbatas guna mendeteksi penyalahgunaan\./);
   assert.doesNotMatch(idPrivacy, /Versi saat ini tidak mengirim dokumen ke layanan AI/);
 
   // Jackson 17 Dec: AI quota numbers are internal; the site says "limited" only.
