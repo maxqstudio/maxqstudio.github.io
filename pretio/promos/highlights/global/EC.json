@@ -1,0 +1,136 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "EC",
+  "currency": "USD",
+  "revision": "pretio-global-EC-20261223T192715Z",
+  "generated_at": "2026-12-23T19:26:20Z",
+  "items": [
+    {
+      "id": "tia-ec-navidad-200540",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "Epson EcoTank L3352 impresora multifuncional blanca (web, tarjeta/efectivo)",
+      "normal_price": "339.00",
+      "promo_price": "249.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_156262000_1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240&format=jpeg",
+      "source_url": "https://www.tia.com.ec/impresora-multifuncional-l3352-ecotank-epson-blanco-156262000.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "id": "tia-ec-navidad-195481",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "American Star enfriador de aire 3 L con control remoto (web, tarjeta/efectivo)",
+      "normal_price": "99.00",
+      "promo_price": "69.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/e/n/enfriador_de_aire.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240",
+      "source_url": "https://www.tia.com.ec/enfriador-de-aire-3-l-con-control-remoto-american-star-155565000.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "id": "tia-ec-navidad-166919",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "Xiaomi Redmi Buds 6 Play negro (web, tarjeta/efectivo)",
+      "normal_price": "39.00",
+      "promo_price": "19.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_151879002_1.jpeg_1745264143114.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240&format=jpeg",
+      "source_url": "https://www.tia.com.ec/auriculares-inalambricos-redmi-buds-6-play-xiaomi-negro-151879002.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "id": "tia-ec-navidad-193083",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "JBL Grip parlante inalámbrico negro (web, tarjeta/efectivo)",
+      "normal_price": "99.00",
+      "promo_price": "59.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_155159003_1.jpeg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240",
+      "source_url": "https://www.tia.com.ec/parlante-inalambrico-jbl-grip-negro-155159003.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "id": "tia-ec-navidad-197258",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "Xiaomi Redmi Watch 6 Active negro (web, tarjeta/efectivo)",
+      "normal_price": "79.01",
+      "promo_price": "49.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_155830003_1.jpeg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240",
+      "source_url": "https://www.tia.com.ec/reloj-inteligente-redmi-watch-6-active-xiaomi-negro-ref-czgl-155830003.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    },
+    {
+      "id": "tia-ec-navidad-60474",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "Home Club mesa plegable 180 x 74 cm (web, tarjeta/efectivo)",
+      "normal_price": "89.00",
+      "promo_price": "44.90",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_132826000_1.jpeg_1746483781749.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240&format=jpeg",
+      "source_url": "https://www.tia.com.ec/mesa-plegable-180x74-cm-home-club-132826000.html",
+      "observed_at": "2026-12-23T19:26:20Z",
+      "valid_from": "2026-12-07",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
+    }
+  ]
+}
