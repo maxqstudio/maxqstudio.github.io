@@ -50,7 +50,7 @@
     "www.lidl.rs",
     "www.lottemart.co.id",
     "www.maxi.rs",
-    "www.mayorista10.cl",
+    "www.super10.cl",
     "www.metro.pe",
     "www.migros.ch",
     "www.money.com.tr",
@@ -1142,19 +1142,19 @@
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logotipo_Tottus.svg"
     },
     {
-      "id": "mayorista10-country-cl",
-      "merchant": "Mayorista 10",
-      "publisher": "Mayorista 10",
-      "title": "Ofertas Mayorista 10",
-      "summary": "Revisa las ofertas oficiales de Mayorista 10.",
+      "id": "super10-country-cl",
+      "merchant": "Super10",
+      "publisher": "Super10",
+      "title": "Catálogo Super10",
+      "summary": "Revisa el catálogo oficial de Super10. Consulta la vigencia y disponibilidad de las ofertas en tu tienda.",
       "coverage_type": "national",
       "coverage_label": "Chile",
       "content_type": "webview",
-      "url": "https://www.mayorista10.cl/",
+      "url": "https://www.super10.cl/catalogo",
       "source_type": "official_retailer",
       "valid_from": null,
       "valid_until": null,
-      "last_verified_at": "2026-09-14T00:00:00Z",
+      "last_verified_at": "2026-12-23T09:30:00Z",
       "status": "active",
       "sort_order": 160,
       "locations": [
@@ -1163,8 +1163,7 @@
           "country_code": "CL",
           "country": "Chile"
         }
-      ],
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/SUPERMERCADO_MAYORISTA_10_LOGO.png"
+      ]
     },
     {
       "id": "alvi-country-cl",
@@ -2758,6 +2757,6 @@
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     }
   ],
-  "catalog_revision": "pretio-catalog-in-ph-ch-2026-12-06-v1",
+  "catalog_revision": "pretio-catalog-cl-2026-12-23-v1",
   "schema_version": 2
 }
