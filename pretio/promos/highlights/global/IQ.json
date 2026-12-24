@@ -1,0 +1,69 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "IQ",
+  "currency": "IQD",
+  "revision": "pretio-global-IQ-20261224T063047Z",
+  "generated_at": "2026-12-24T06:30:47Z",
+  "items": [
+    {
+      "id": "obs24-cosmeticca-iq-flamingo-razors",
+      "catalog_id": "cosmeticca-iq-offers",
+      "retailer": "Cosmeticca",
+      "product_name": "Flamingo Razor 3 pcs (online)",
+      "normal_price": "3750",
+      "promo_price": "1875",
+      "currency": "IQD",
+      "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/326561.jpg?v=1755821176&width=1946",
+      "source_url": "https://cosmeticca-iraq.com/en/products/flamingo-razor-3-pcs",
+      "observed_at": "2026-12-24T06:30:47Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ],
+      "package_size": "3 pcs"
+    },
+    {
+      "id": "obs24-cosmeticca-iq-qiang-ren-nail-clipper",
+      "catalog_id": "cosmeticca-iq-offers",
+      "retailer": "Cosmeticca",
+      "product_name": "Qiang Ren Nail Clipper (online; retailer image illustrative)",
+      "normal_price": "2750",
+      "promo_price": "1650",
+      "currency": "IQD",
+      "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/326571.jpg?v=1755820560&width=1946",
+      "source_url": "https://cosmeticca-iraq.com/en/products/nail-clipper-qiang-ren",
+      "observed_at": "2026-12-24T06:30:47Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cosmeticca-iq-sol-spritz",
+      "catalog_id": "cosmeticca-iq-offers",
+      "retailer": "Cosmeticca",
+      "product_name": "Sol de Janeiro Spritz & Shine Perfume Mist Set (online)",
+      "normal_price": "79750",
+      "promo_price": "71775",
+      "currency": "IQD",
+      "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/SOLDEJANEIROSPRITS_SHINE41PERFUMEMIST30MLSET.png?v=1771831010&width=1946",
+      "source_url": "https://cosmeticca-iraq.com/en/products/sol-de-janeiro-sprits-shine-4-1-perfume-mist-30-ml-set",
+      "observed_at": "2026-12-24T06:30:47Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ],
+      "package_size": "4 × 30 ml"
+    }
+  ]
+}
