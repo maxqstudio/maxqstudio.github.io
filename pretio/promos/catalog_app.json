@@ -104,7 +104,8 @@
     "store.iloilosupermart.com",
     "www.farmacenter.com.py",
     "www.supermercadosmytienda.com",
-    "www.akkadiroots.com"
+    "www.akkadiroots.com",
+    "www.lezzetkapimda.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3254,8 +3255,34 @@
           "city": "Bengaluru"
         }
       ]
+    },
+    {
+      "id": "lezzetkapimda-tr-izmit-firsatlar",
+      "merchant": "Lezzetkapımda",
+      "publisher": "Lezzetkapımda",
+      "title": "Lezzetkapımda Fırsatlar",
+      "summary": "Official online offers from the İzmit-based store. Delivery is address-dependent; cold-chain routes and fees are confirmed at checkout.",
+      "coverage_type": "national",
+      "coverage_label": "İzmit (online; check delivery)",
+      "content_type": "webview",
+      "url": "https://www.lezzetkapimda.com/category/f%C4%B1rsatlar",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T05:28:32Z",
+      "status": "active",
+      "sort_order": 987,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "TR",
+          "country": "Turkey",
+          "province_code": "geonames:742865",
+          "province": "Kocaeli",
+          "city_code": "geonames:745028",
+          "city": "İzmit"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T045808Z",
+  "catalog_revision": "pretio-catalog-20261224T052832Z",
   "schema_version": 2
 }
