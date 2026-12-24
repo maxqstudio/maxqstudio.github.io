@@ -98,7 +98,8 @@
     "zakupy.auchan.pl",
     "tamayuztrading.com",
     "www.beares.co.na",
-    "exclusivelyfood.co.za"
+    "exclusivelyfood.co.za",
+    "www.cykfoodway.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3043,8 +3044,34 @@
           "city": "Gqeberha"
         }
       ]
+    },
+    {
+      "id": "cyk-foodway-my-penang",
+      "merchant": "CYK Foodway",
+      "publisher": "CYK Foodway",
+      "title": "CYK Foodway Penang Online Offers",
+      "summary": "Official online grocery offers on Penang Island, George Town; minimum order RM30, mainland delivery temporarily unavailable. Check local delivery and availability.",
+      "coverage_type": "national",
+      "coverage_label": "George Town, Penang Island (online)",
+      "content_type": "webview",
+      "url": "https://www.cykfoodway.com/penang",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T01:00:20Z",
+      "status": "active",
+      "sort_order": 980,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T003157Z",
+  "catalog_revision": "pretio-catalog-20261224T010020Z",
   "schema_version": 2
 }
