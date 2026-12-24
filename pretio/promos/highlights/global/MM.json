@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MM",
   "currency": "MMK",
-  "revision": "pretio-global-MM-20261224T103325Z",
-  "generated_at": "2026-12-24T10:33:25Z",
+  "revision": "pretio-global-MM-20261224T110500Z",
+  "generated_at": "2026-12-24T11:05:00Z",
   "items": [
     {
       "id": "obs24-myzaay-mm-milla-milk-180ml-4pc",
@@ -44,6 +44,28 @@
       "valid_from": "2026-12-17",
       "valid_until": "2027-01-06",
       "package_size": "500 g (20 sachets)",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "MM",
+          "country": "Myanmar"
+        }
+      ]
+    },
+    {
+      "id": "ocean-mm-hearty-heart-red-collagen-serum-30ml-20261217",
+      "catalog_id": "ocean-supercenter-mm-promotions",
+      "retailer": "Ocean Supercenter",
+      "product_name": "Hearty Heart Red Collagen Booster Serum 30 ml (Ocean stores; prices may change)",
+      "normal_price": "34000",
+      "promo_price": "30000",
+      "currency": "MMK",
+      "image_url": "https://heartyheart.com/storage/products/50323_1697785263.jpg",
+      "source_url": "https://www.oceansupercenter.com.mm/traditionalfooddfair?lang=en",
+      "observed_at": "2026-12-24T11:05:00Z",
+      "valid_from": "2026-12-17",
+      "valid_until": "2027-01-06",
+      "package_size": "30 ml",
       "locations": [
         {
           "type": "country",
