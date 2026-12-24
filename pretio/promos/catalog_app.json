@@ -3124,8 +3124,30 @@
           "city": "Iloilo"
         }
       ]
+    },
+    {
+      "id": "kaufland-ro-weekly-offers",
+      "merchant": "Kaufland",
+      "publisher": "Kaufland",
+      "title": "Kaufland Oferte Actuale",
+      "summary": "Official current offers for a selected Kaufland store in Romania. Choose your branch; prices and availability may differ.",
+      "coverage_type": "national",
+      "coverage_label": "Romania (store-selected offers)",
+      "content_type": "webview",
+      "url": "https://www.kaufland.ro/cataloage-cu-reduceri.html",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T03:01:56Z",
+      "status": "active",
+      "sort_order": 983,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T022747Z",
+  "catalog_revision": "pretio-catalog-20261224T030156Z",
   "schema_version": 2
 }
