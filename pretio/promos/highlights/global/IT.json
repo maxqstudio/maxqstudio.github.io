@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IT",
   "currency": "EUR",
-  "revision": "pretio-global-IT-20261223T173035Z",
-  "generated_at": "2026-12-23T17:30:30Z",
+  "revision": "pretio-global-IT-20261224T015958Z",
+  "generated_at": "2026-12-24T01:59:58Z",
   "items": [
     {
       "catalog_id": "eurospin-it-volantini",
@@ -93,6 +93,77 @@
       "promo_price": "0.35",
       "package_size": "400 g",
       "image_url": "https://flyer.eurospin.com/files/5788d59c-ae92-4b36-bf5a-6e2db8ab9a33/11560601-10430001%20LENTICCHIE%20400g%20DELIZIE%20DAL%20SOLE-8017596014825-20260422_01.jpg?width=600&height=600"
+    },
+    {
+      "id": "conad-it-sardinia-pomodori-secchi-270g-20261214",
+      "catalog_id": "conad-it-volantini",
+      "retailer": "Conad",
+      "product_name": "Sapori & Dintorni Conad Pomodori secchi di Calabria sottolio 270 g (Carta Conad, selected Sardinia stores)",
+      "normal_price": "2.89",
+      "promo_price": "2.55",
+      "currency": "EUR",
+      "image_url": "https://www.conad.it/assets/products/8003170098992/ID-Shot.jpeg/renditions/medium.jpeg",
+      "source_url": "https://www.conad.it/assets/common/volantini/cno/v20262/20262626psuperstoresardegna.pdf#page=20",
+      "observed_at": "2026-12-24T01:59:58Z",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-28",
+      "package_size": "270 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:2525473",
+          "city": "Cagliari"
+        },
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:2524533",
+          "city": "Iglesias"
+        },
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:3172154",
+          "city": "Nuoro"
+        },
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:3172087",
+          "city": "Olbia"
+        },
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:2523665",
+          "city": "Quartu Sant'Elena"
+        },
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:2523228",
+          "province": "Sardinia",
+          "city_code": "geonames:3167096",
+          "city": "Sassari"
+        }
+      ]
     }
   ]
 }
