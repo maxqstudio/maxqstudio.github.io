@@ -101,7 +101,8 @@
     "exclusivelyfood.co.za",
     "www.cykfoodway.com",
     "myzaay.com",
-    "store.iloilosupermart.com"
+    "store.iloilosupermart.com",
+    "www.farmacenter.com.py"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3146,8 +3147,61 @@
           "country": "Romania"
         }
       ]
+    },
+    {
+      "id": "farmacenter-py-especial-web",
+      "merchant": "Farmacenter",
+      "publisher": "Farmacenter",
+      "title": "Farmacenter Especial Web",
+      "summary": "Official monthly web specials. Online prices; delivery or branch pickup in covered areas, stock and delivery costs may vary.",
+      "coverage_type": "national",
+      "coverage_label": "Selected cities (online and pickup)",
+      "content_type": "webview",
+      "url": "https://www.farmacenter.com.py/catalogo?grp=252",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T04:02:19Z",
+      "status": "active",
+      "sort_order": 984,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437863",
+          "city": "Lambaré"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437056",
+          "city": "San Lorenzo"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439440",
+          "province": "Alto Paraná Department",
+          "city_code": "geonames:3439101",
+          "city": "Ciudad del Este"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3474570",
+          "province": "Asuncion",
+          "city_code": "geonames:3439389",
+          "city": "Asunción"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T030156Z",
+  "catalog_revision": "pretio-catalog-20261224T040219Z",
   "schema_version": 2
 }

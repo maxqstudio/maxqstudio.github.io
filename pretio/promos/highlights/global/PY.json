@@ -1,0 +1,136 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "PY",
+  "currency": "PYG",
+  "revision": "pretio-global-PY-20261224T040219Z",
+  "generated_at": "2026-12-24T04:02:19Z",
+  "items": [
+    {
+      "id": "obs24-farmacenter-py-10034187",
+      "catalog_id": "farmacenter-py-especial-web",
+      "retailer": "Farmacenter",
+      "product_name": "Palmolive Smoothies Blackberry & Banana Liquid Soap 250 ml (online; confirm branch stock)",
+      "normal_price": "28369",
+      "promo_price": "14185",
+      "currency": "PYG",
+      "image_url": "https://f.fcdn.app/imgs/38c631/www.farmacenter.com.py/farmpy/e9d3/webp/catalogo/10034187_10034187_1/1000x1000/palmolive-jab-liq-smot-mora-y-ban-250-ml-unica.jpg",
+      "source_url": "https://www.farmacenter.com.py/catalogo/palmolive-jab-liq-smot-mora-y-ban-250-ml_10034187_10034187",
+      "observed_at": "2026-12-24T04:02:19Z",
+      "package_size": "250 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439440",
+          "province": "Alto Paraná Department",
+          "city_code": "geonames:3439101",
+          "city": "Ciudad del Este"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3474570",
+          "province": "Asuncion",
+          "city_code": "geonames:3439389",
+          "city": "Asunción"
+        }
+      ]
+    },
+    {
+      "id": "obs24-farmacenter-py-10006563",
+      "catalog_id": "farmacenter-py-especial-web",
+      "retailer": "Farmacenter",
+      "product_name": "Protex Men Sport Liquid Soap 250 ml (online; confirm branch stock)",
+      "normal_price": "24100",
+      "promo_price": "12050",
+      "currency": "PYG",
+      "image_url": "https://f.fcdn.app/imgs/8b61b0/www.farmacenter.com.py/farmpy/d83a/webp/catalogo/10006563_10006563_1/1000x1000/protex-jabon-liq-x-250-ml-men-sport-uni-unica.jpg",
+      "source_url": "https://www.farmacenter.com.py/catalogo/protex-jabon-liq-x-250-ml-men-sport-uni_10006563_10006563",
+      "observed_at": "2026-12-24T04:02:19Z",
+      "package_size": "250 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437863",
+          "city": "Lambaré"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437056",
+          "city": "San Lorenzo"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439440",
+          "province": "Alto Paraná Department",
+          "city_code": "geonames:3439101",
+          "city": "Ciudad del Este"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3474570",
+          "province": "Asuncion",
+          "city_code": "geonames:3439389",
+          "city": "Asunción"
+        }
+      ]
+    },
+    {
+      "id": "obs24-farmacenter-py-10034186",
+      "catalog_id": "farmacenter-py-especial-web",
+      "retailer": "Farmacenter",
+      "product_name": "Colgate Total Interdental Toothpaste 140 g (online; confirm branch stock)",
+      "normal_price": "51996",
+      "promo_price": "25998",
+      "currency": "PYG",
+      "image_url": "https://f.fcdn.app/imgs/4e4f56/www.farmacenter.com.py/farmpy/f833/webp/catalogo/10034186_10034186_1/1000x1000/colgate-cr-dent-total-interdental-140-gr-unica.jpg",
+      "source_url": "https://www.farmacenter.com.py/catalogo/colgate-cr-dent-total-interdental-140-gr_10034186_10034186",
+      "observed_at": "2026-12-24T04:02:19Z",
+      "package_size": "140 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437863",
+          "city": "Lambaré"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437056",
+          "city": "San Lorenzo"
+        },
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3474570",
+          "province": "Asuncion",
+          "city_code": "geonames:3439389",
+          "city": "Asunción"
+        }
+      ]
+    }
+  ]
+}
