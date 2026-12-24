@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-e577c160ebd722d35b8267b9",
-  "generated_at": "2026-12-24T07:28:44Z",
+  "revision": "pretio-global-ID-20261224T113234Z",
+  "generated_at": "2026-12-24T11:32:34Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1132,6 +1132,30 @@
           "country": "Indonesia",
           "province_code": "36",
           "province": "Banten"
+        }
+      ]
+    },
+    {
+      "id": "alfamidi-id-kusuka-original-180g-20261216",
+      "catalog_id": "alfamidi-id-jakarta",
+      "retailer": "Alfamidi",
+      "product_name": "Kusuka Keripik Singkong Original 180 g (toko offline Jakarta)",
+      "normal_price": "18900",
+      "promo_price": "16900",
+      "currency": "IDR",
+      "image_url": "https://www.kusukachips.com/media/2026/09/07/2026-ori-180g-edit-website.png",
+      "source_url": "https://alfamidiku.com/medias/promo/product-1797384016-3.jpeg",
+      "observed_at": "2026-12-24T11:32:34Z",
+      "valid_from": "2026-12-16",
+      "valid_until": "2026-12-31",
+      "package_size": "180 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
         }
       ]
     }
