@@ -3,22 +3,41 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-global-RS-20261223T150537Z",
-  "generated_at": "2026-12-21T07:18:55Z",
+  "revision": "pretio-global-RS-a6293d0874427a84e10e8526",
+  "generated_at": "2026-12-24T07:28:44Z",
   "items": [
     {
-      "id": "lidl-rs-11495265-doma-a-svinjska-ple-ka",
+      "id": "lidl-rs-11030083-limun",
       "catalog_id": "lidl-rs-country",
       "retailer": "Lidl Srbija",
-      "product_name": "Domaća svinjska plećka",
-      "normal_price": "789.99",
-      "promo_price": "599.99",
+      "product_name": "Limun",
+      "normal_price": "149.99",
+      "promo_price": "99.99",
       "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcp73da28a28c0d468db4300b2727c89b3d.png",
-      "source_url": "https://www.lidl.rs/p/domaca-svinjska-plecka/p11495265",
-      "observed_at": "2026-12-21T07:18:54Z",
-      "brand": "SVEŽE MESO",
+      "image_url": "https://www.lidl.rs/assets/gcpf9da6fa3f0a245649f0e37919ca99f70.png",
+      "source_url": "https://www.lidl.rs/p/limun/p11030083",
+      "observed_at": "2026-12-24T07:28:40Z",
       "package_size": "1 kg",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11500143-sve-i-ure-i-batak",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Sveži ćureći batak",
+      "normal_price": "459.99",
+      "promo_price": "379.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcpb4b382c7a4884b169c2a142b821b6252.png",
+      "source_url": "https://www.lidl.rs/p/svezi-cureci-batak/p11500143",
+      "observed_at": "2026-12-24T07:28:40Z",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
       "locations": [
         {
@@ -38,9 +57,31 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp194c2c66ce9240419a88f668a911263f.png",
       "source_url": "https://www.lidl.rs/p/maitre-jean-pierre-kroasani/p11000797",
-      "observed_at": "2026-12-21T07:18:54Z",
+      "observed_at": "2026-12-24T07:28:40Z",
       "brand": "MAITRE JEAN-PIERRE",
       "package_size": "5 x 48 g",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11151197-doma-i-beli-krompir",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaći beli krompir",
+      "normal_price": "89.99",
+      "promo_price": "74.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp3f946ca9ac0248b49f60a79826c98bb4.jpg",
+      "source_url": "https://www.lidl.rs/p/domaci-beli-krompir/p11151197",
+      "observed_at": "2026-12-24T07:28:40Z",
+      "brand": "QUALITÉ SUISSE",
+      "package_size": "1 kg",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
       "locations": [
         {
