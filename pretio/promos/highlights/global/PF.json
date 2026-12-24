@@ -3,28 +3,9 @@
   "schema_version": 2,
   "country": "PF",
   "currency": "XPF",
-  "revision": "pretio-global-PF-20261223T203242Z",
-  "generated_at": "2026-12-23T20:32:42Z",
+  "revision": "pretio-global-PF-20261224T173606Z",
+  "generated_at": "2026-12-24T17:36:06Z",
   "items": [
-    {
-      "id": "obs24-tahiti-pas-cher-bonnet-noel-simple",
-      "catalog_id": "tahiti-pas-cher-pf-catalog",
-      "retailer": "Tahiti Pas Cher",
-      "product_name": "BONNET NOEL SIMPLE (prix indicatif, fret en sus)",
-      "normal_price": "250",
-      "promo_price": "200",
-      "currency": "XPF",
-      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/106377-247x247.jpg",
-      "source_url": "https://www.tahitipascher.pf/boutique/deco-noel/deco-divers/bonnet-noel-simple/",
-      "observed_at": "2026-12-23T20:32:42Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PF",
-          "country": "French Polynesia"
-        }
-      ]
-    },
     {
       "id": "obs24-tahiti-pas-cher-sapin-pop-up-blanc-rouge-1-5m",
       "catalog_id": "tahiti-pas-cher-pf-catalog",
@@ -35,26 +16,7 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/106808-247x247.png",
       "source_url": "https://www.tahitipascher.pf/boutique/deco-noel/sapins/sapin-pop-up-blanc-rouge-1-5m/",
-      "observed_at": "2026-12-23T20:32:42Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PF",
-          "country": "French Polynesia"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tahiti-pas-cher-guir-48led-blanc-froid-int",
-      "catalog_id": "tahiti-pas-cher-pf-catalog",
-      "retailer": "Tahiti Pas Cher",
-      "product_name": "GUIR 48LED BLANC FROID INT (prix indicatif, fret en sus)",
-      "normal_price": "390",
-      "promo_price": "312",
-      "currency": "XPF",
-      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/095210-247x247.png",
-      "source_url": "https://www.tahitipascher.pf/boutique/deco-noel/solaire-electrique/guir-48led-blanc-froid-int-2/",
-      "observed_at": "2026-12-23T20:32:42Z",
+      "observed_at": "2026-12-24T17:36:06Z",
       "locations": [
         {
           "type": "country",
@@ -73,7 +35,7 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/102445.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/ameublement/miroir-ovale/",
-      "observed_at": "2026-12-23T20:32:42Z",
+      "observed_at": "2026-12-24T17:36:06Z",
       "locations": [
         {
           "type": "country",
@@ -92,7 +54,7 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/099096-247x247.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/plein-air-jouets/bowling-bois/",
-      "observed_at": "2026-12-23T20:32:42Z",
+      "observed_at": "2026-12-24T17:36:06Z",
       "locations": [
         {
           "type": "country",
@@ -111,7 +73,7 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/100614-247x247.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/creatif/jeux-de-constructions-la-ferme/",
-      "observed_at": "2026-12-23T20:32:42Z",
+      "observed_at": "2026-12-24T17:36:06Z",
       "locations": [
         {
           "type": "country",
