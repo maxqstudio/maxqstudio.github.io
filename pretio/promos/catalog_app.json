@@ -100,7 +100,8 @@
     "www.beares.co.na",
     "exclusivelyfood.co.za",
     "www.cykfoodway.com",
-    "myzaay.com"
+    "myzaay.com",
+    "store.iloilosupermart.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3097,8 +3098,34 @@
           "city": "Yangon"
         }
       ]
+    },
+    {
+      "id": "iloilo-supermart-ph-great-deals",
+      "merchant": "Iloilo Supermart",
+      "publisher": "Iloilo Supermart",
+      "title": "Iloilo Supermart Great Deals",
+      "summary": "Official online offers for Iloilo City. Pickup at Atrium; delivery and concierge fees may apply. Check stock before ordering.",
+      "coverage_type": "national",
+      "coverage_label": "Iloilo City (online and Atrium pickup)",
+      "content_type": "webview",
+      "url": "https://store.iloilosupermart.com/product-category/great-deals/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T02:27:47Z",
+      "status": "active",
+      "sort_order": 982,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T013252Z",
+  "catalog_revision": "pretio-catalog-20261224T022747Z",
   "schema_version": 2
 }
