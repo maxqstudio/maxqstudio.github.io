@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-20261223T233445Z",
-  "generated_at": "2026-12-23T23:34:45Z",
+  "revision": "pretio-global-NA-20261224T155739Z",
+  "generated_at": "2026-12-24T15:57:39Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -14,9 +14,9 @@
       "normal_price": "14999.99",
       "promo_price": "12999.99",
       "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_d2a6.jpg?width=297&height=199&store=en_na&image-type=thumbnail",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=265&height=265&store=en_na&image-type=image",
       "source_url": "https://www.beares.co.na/711408-55-ultra-hd-smart-tv-with-apps",
-      "observed_at": "2026-12-23T23:34:45Z",
+      "observed_at": "2026-12-24T15:57:39Z",
       "locations": [
         {
           "type": "country",
@@ -26,16 +26,18 @@
       ]
     },
     {
-      "id": "obs24-beares-na-711543",
+      "id": "obs24-beares-na-711513",
       "catalog_id": "beares-na-promotions",
       "retailer": "Beares",
-      "product_name": "Jamie 6-piece cookware set (cash; check store stock)",
-      "normal_price": "1299.99",
-      "promo_price": "999.99",
+      "product_name": "Russell Hobbs 36L Black Microwave RHEM36PO42DB (cash; while stocks last)",
+      "normal_price": "2999.99",
+      "promo_price": "1499.99",
       "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6_piece_Red_cookware_set_Isolate_HR_6331.jpg?width=297&height=199&store=en_na&image-type=thumbnail",
-      "source_url": "https://www.beares.co.na/jamie-6-piece-cookware-set",
-      "observed_at": "2026-12-23T23:34:45Z",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=265&height=265&store=en_na&image-type=image",
+      "source_url": "https://www.beares.co.na/catalog/product/view/id/1554/s/36l-black-microwave/",
+      "observed_at": "2026-12-24T15:57:39Z",
+      "brand": "Russell Hobbs",
+      "package_size": "36 L",
       "locations": [
         {
           "type": "country",
