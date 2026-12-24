@@ -3,9 +3,333 @@
   "schema_version": 2,
   "country": "CL",
   "currency": "CLP",
-  "revision": "pretio-global-CL-20261223T150537Z",
-  "generated_at": "2026-11-23T02:53:41Z",
+  "revision": "pretio-global-CL-7922283e23088812cea7e168",
+  "generated_at": "2026-12-24T03:31:34Z",
   "items": [
+    {
+      "id": "alvi-cl-nescafe-tradicion-170g-20261125-club",
+      "catalog_id": "alvi-country-cl",
+      "retailer": "Alvi",
+      "product_name": "Nescafé Tradición Café Instantáneo 170 g (Club Alvi, RUT required, listed branches)",
+      "brand": "Nescafé",
+      "package_size": "170 g",
+      "normal_price": "8150",
+      "promo_price": "7340",
+      "currency": "CLP",
+      "image_url": "https://alvicl.vteximg.com.br/arquivos/ids/168193/000000000000010521-UN-01.jpg?v=639144591378600000",
+      "source_url": "https://fe-browse-alvi-gcp-alvi-prod.alvi.cl/product/cafe-instantaneo-tradicion-lata-2",
+      "observed_at": "2026-12-24T03:31:34Z",
+      "valid_from": "2026-11-25",
+      "valid_until": "2027-01-12",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LI",
+          "province": "Libertador General Bernardo O'Higgins",
+          "city_code": "CL-LI:rancagua",
+          "city": "Rancagua"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LI",
+          "province": "Libertador General Bernardo O'Higgins",
+          "city_code": "CL-LI:rengo",
+          "city": "Rengo"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LI",
+          "province": "Libertador General Bernardo O'Higgins",
+          "city_code": "CL-LI:san-fernando",
+          "city": "San Fernando"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LI",
+          "province": "Libertador General Bernardo O'Higgins",
+          "city_code": "CL-LI:santa-cruz",
+          "city": "Santa Cruz"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LI",
+          "province": "Libertador General Bernardo O'Higgins",
+          "city_code": "CL-LI:san-vicente",
+          "city": "San Vicente"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-ML",
+          "province": "Maule",
+          "city_code": "CL-ML:curico",
+          "city": "Curicó"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-ML",
+          "province": "Maule",
+          "city_code": "CL-ML:linares",
+          "city": "Linares"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-ML",
+          "province": "Maule",
+          "city_code": "CL-ML:talca",
+          "city": "Talca"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-NB",
+          "province": "Ñuble",
+          "city_code": "CL-NB:chillan",
+          "city": "Chillán"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-BI",
+          "province": "Biobío",
+          "city_code": "CL-BI:concepcion",
+          "city": "Concepción"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-BI",
+          "province": "Biobío",
+          "city_code": "CL-BI:coronel",
+          "city": "Coronel"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-BI",
+          "province": "Biobío",
+          "city_code": "CL-BI:hualpen",
+          "city": "Hualpén"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-BI",
+          "province": "Biobío",
+          "city_code": "CL-BI:los-angeles",
+          "city": "Los Ángeles"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-AR",
+          "province": "La Araucanía",
+          "city_code": "CL-AR:angol",
+          "city": "Angol"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-AR",
+          "province": "La Araucanía",
+          "city_code": "CL-AR:temuco",
+          "city": "Temuco"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:cerro-navia",
+          "city": "Cerro Navia"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:conchali",
+          "city": "Conchalí"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:el-bosque",
+          "city": "El Bosque"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:la-pintana",
+          "city": "La Pintana"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:las-condes",
+          "city": "Las Condes"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:lo-prado",
+          "city": "Lo Prado"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:maipu",
+          "city": "Maipú"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:penaflor",
+          "city": "Peñaflor"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:penalolen",
+          "city": "Peñalolén"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:pudahuel",
+          "city": "Pudahuel"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:puente-alto",
+          "city": "Puente Alto"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:quilicura",
+          "city": "Quilicura"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:quinta-normal",
+          "city": "Quinta Normal"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:recoleta",
+          "city": "Recoleta"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:renca",
+          "city": "Renca"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:san-bernardo",
+          "city": "San Bernardo"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:san-joaquin",
+          "city": "San Joaquín"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:san-ramon",
+          "city": "San Ramón"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-RM",
+          "province": "Metropolitana de Santiago",
+          "city_code": "CL-RM:talagante",
+          "city": "Talagante"
+        }
+      ]
+    },
     {
       "id": "jumbo-cl-1589277-pak",
       "catalog_id": "jumbo-country-cl",
