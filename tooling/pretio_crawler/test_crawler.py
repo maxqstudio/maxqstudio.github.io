@@ -6,11 +6,13 @@ import shutil
 import tempfile
 import unittest
 from datetime import date
+from copy import deepcopy
+from unittest.mock import patch
 from pathlib import Path
 
 from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
 from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
-from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter
+from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter, OUTLET_ID, rawamangun_location, _regular_catalog
 from tooling.pretio_crawler.adapters.lidl_schwarz import make_ch_lidl_adapter
 from tooling.pretio_crawler.builder import _cap_items, apply_crawler_results, validate_live_v2
 from tooling.pretio_crawler.models import (
@@ -89,7 +91,7 @@ class CrawlerAdapterTests(unittest.TestCase):
 
     def test_tiptop_parses_regional_offer_with_barcode_and_excludes_v1(self):
         adapter = IdTipTopAdapter()
-        locs = canonical_province_locations(REPO_ROOT, "ID", ["31", "32", "36"])
+        locs = rawamangun_location(REPO_ROOT)
         raw = [
             {
                 "_id": "prod1",
@@ -102,7 +104,8 @@ class CrawlerAdapterTests(unittest.TestCase):
                             "image": "",
                             "pricing_stock_outlet": [
                                 {
-                                    "outlet_id": "out1",
+                                    "outlet_id": OUTLET_ID,
+                                    "stock": "15",
                                     "available_stock": True,
                                     "price": 5375,
                                     "special_price": 2425,
@@ -119,7 +122,7 @@ class CrawlerAdapterTests(unittest.TestCase):
         ]
         offers = adapter.parse_products(
             raw,
-            outlet_id="out1",
+            outlet_id=OUTLET_ID,
             outlet_slug="rawamangun",
             promo_valid_from="2026-12-01",
             promo_valid_until="2026-12-15",
@@ -133,7 +136,37 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual(o.barcode, "8993163505036")
         self.assertEqual(o.normal_price, "5375")
         self.assertEqual(o.promo_price, "2425")
-        self.assertEqual(len(o.locations), 3)
+        self.assertEqual(len(o.locations), 1)
+        self.assertEqual(o.locations[0]["city_code"], "31.75")
+        self.assertIn("min. belanja Rp150.000", o.product_name)
+        multi = deepcopy(raw)
+        multi[0]["info_product"]["pricing_stock"].append(deepcopy(multi[0]["info_product"]["pricing_stock"][0]))
+        self.assertEqual(adapter.parse_products(multi, outlet_id=OUTLET_ID,
+                         outlet_slug="rawamangun", promo_valid_from="2026-12-01",
+                         promo_valid_until="2026-12-15", locations=locs,
+                         today=date(2026, 12, 6), observed_at="2026-12-06T14:00:00Z"), [])
+        for changes in (
+            {"available_stock": None}, {"stock": "0"},
+            {"special_from_date": "2026-12-07"}, {"special_from_date": None},
+            {"special_to_date": "2026-12-05"}, {"special_to_date": None},
+            {"outlet_id": "wrong"}, {"sku": "99999"}, {"special_price": None},
+        ):
+            bad = deepcopy(raw)
+            bad[0]["info_product"]["pricing_stock"][0]["pricing_stock_outlet"][0].update(changes)
+            self.assertEqual(adapter.parse_products(bad, outlet_id=OUTLET_ID,
+                             outlet_slug="rawamangun", promo_valid_from="2026-12-01",
+                             promo_valid_until="2026-12-15", locations=locs,
+                             today=date(2026, 12, 6), observed_at="2026-12-06T14:00:00Z"), [], changes)
+
+    def test_tiptop_rejects_wrong_outlet_and_member_promotions(self):
+        with patch("tooling.pretio_crawler.adapters.id_tiptop.http_get_json",
+                   return_value={"data": [{"_id": "wrong", "name": "Rawamangun"}]}):
+            with self.assertRaises(RuntimeError):
+                IdTipTopAdapter()._pick_outlet()
+        self.assertTrue(_regular_catalog("PROMO KATALOG 16 DES"))
+        self.assertTrue(_regular_catalog("PROMO JSM 24 DES"))
+        self.assertFalse(_regular_catalog("PROMO KATALOG MEMBER"))
+        self.assertFalse(_regular_catalog("PROMO DERMA ANGEL"))
 
     def test_aldi_nord_filters_uvp_and_keeps_own_price_cuts(self):
         adapter = DeAldiNordAdapter()
@@ -279,7 +312,7 @@ class DualFeedBuilderTests(unittest.TestCase):
                 {
                     "_id": "p1",
                     "name": "FAVOUR TISU 50LBR",
-                    "main_image": {"large_image": "https://assets.tiptop.co.id/1.jpg"},
+                    "main_image": {"large_image": "https://assets.tiptop.co.id/01286410101a.jpg"},
                     "info_product": {
                         "pricing_stock": [
                             {
@@ -287,7 +320,8 @@ class DualFeedBuilderTests(unittest.TestCase):
                                 "image": "",
                                 "pricing_stock_outlet": [
                                     {
-                                        "outlet_id": "o1",
+                                        "outlet_id": OUTLET_ID,
+                                        "stock": "15",
                                         "available_stock": True,
                                         "price": 5375,
                                         "special_price": 2425,
@@ -302,11 +336,11 @@ class DualFeedBuilderTests(unittest.TestCase):
                     },
                 }
             ],
-            outlet_id="o1",
+            outlet_id=OUTLET_ID,
             outlet_slug="rawamangun",
             promo_valid_from="2026-12-01",
             promo_valid_until="2026-12-15",
-            locations=canonical_province_locations(self.tmp, "ID", ["31", "32", "36"]),
+            locations=rawamangun_location(self.tmp),
             today=date(2026, 12, 6),
             observed_at="2026-12-06T14:00:00Z",
         )

@@ -1,4 +1,4 @@
-"""Official TIP TOP Supermarket promo adapter (Jabodetabek provinces: 31, 32, 36)."""
+"""Official TIP TOP Supermarket promo adapter (Rawamangun online outlet only)."""
 from __future__ import annotations
 
 import re
@@ -9,7 +9,7 @@ from typing import Any
 
 from ..models import (
     CrawledOffer,
-    canonical_province_locations,
+    load_location_country,
     format_price,
     http_get_json,
     parse_iso_day,
@@ -19,10 +19,22 @@ from ..models import (
 )
 
 PROXY_BASE = "https://shop.tiptop.co.id/api/proxy"
-LOGO_URL = "https://graph.facebook.com/244000162376462/picture?type=large"
-PROVINCE_CODES = ["31", "32", "36"]  # DKI Jakarta, Jawa Barat, Banten
+OUTLET_ID = "63bcfc340bcec42a8f284bfd"
+OUTLET_SLUG = "rawamangun"
+ONLINE_CONDITION = " (online Rawamangun; min. belanja Rp150.000)"
 BARCODE_RE = re.compile(r"^\d{8,14}$")
-PREFERRED_OUTLET_NAME = "rawamangun"
+
+def rawamangun_location(root: Path) -> list[dict[str, str]]:
+    doc = load_location_country(root, "ID")
+    province = next(p for p in doc["provinces"] if p["province_code"] == "31")
+    city = next(c for c in province["cities"] if c["city_code"] == "31.75")
+    return [{"type": "city", "country_code": doc["country_code"], "country": doc["country"],
+             "province_code": province["province_code"], "province": province["province"],
+             "city_code": city["city_code"], "city": city["city"]}]
+
+
+def _regular_catalog(title: str) -> bool:
+    return bool(re.search(r"\bPROMO (KATALOG|JSM)\b", title.upper())) and "MEMBER" not in title.upper()
 
 
 def _format_title_case(raw: str) -> str:
@@ -59,6 +71,8 @@ class IdTipTopAdapter:
         today: date,
         observed_at: str,
     ) -> list[CrawledOffer]:
+        if outlet_id != OUTLET_ID or outlet_slug != OUTLET_SLUG or len(locations) != 1 or locations[0].get("city_code") != "31.75":
+            raise ValueError("Unverified TIP TOP outlet or location")
         offers: list[CrawledOffer] = []
         seen_ids: set[str] = set()
         today_str = today.isoformat()
@@ -75,18 +89,16 @@ class IdTipTopAdapter:
             for variant in pricing_list:
                 variant_name = (variant.get("name") or "").strip()
                 variant_img = (variant.get("image") or "").strip()
-                image_url = variant_img if variant_img.startswith("https://") else main_img
-                if not image_url.startswith("https://"):
-                    continue
+                image_url = variant_img or (main_img if len(pricing_list) == 1 else "")
 
                 for outlet_price in variant.get("pricing_stock_outlet") or []:
                     if outlet_price.get("outlet_id") != outlet_id:
                         continue
-                    if outlet_price.get("available_stock") is False:
+                    if outlet_price.get("available_stock") is not True or not str(outlet_price.get("stock", "")).isdigit() or int(outlet_price["stock"]) <= 0:
                         continue
 
                     raw_normal = outlet_price.get("price")
-                    raw_promo = outlet_price.get("special_price") or outlet_price.get("discount_price")
+                    raw_promo = outlet_price.get("special_price")
                     if raw_normal is None or raw_promo is None:
                         continue
 
@@ -100,19 +112,14 @@ class IdTipTopAdapter:
                     if (normal_dec - promo_dec) / normal_dec < Decimal("0.05"):
                         continue
 
-                    valid_from = (
-                        parse_iso_day(outlet_price.get("special_from_date"))
-                        or promo_valid_from
-                    )
-                    valid_until = (
-                        parse_iso_day(outlet_price.get("special_to_date"))
-                        or parse_iso_day(outlet_price.get("promo_end_date"))
-                        or promo_valid_until
-                    )
-                    if valid_until and valid_until < today_str:
+                    start = parse_iso_day(outlet_price.get("special_from_date"))
+                    end = parse_iso_day(outlet_price.get("special_to_date"))
+                    if not all((start, end, promo_valid_from, promo_valid_until)):
                         continue
-                    if valid_from and valid_until and valid_until < valid_from:
-                        valid_from = None
+                    valid_from = max(start, promo_valid_from)
+                    valid_until = min(end, promo_valid_until)
+                    if not valid_from <= today_str <= valid_until:
+                        continue
 
                     raw_barcode = str(
                         outlet_price.get("external_barcode")
@@ -121,12 +128,16 @@ class IdTipTopAdapter:
                     ).strip()
                     barcode = raw_barcode if BARCODE_RE.fullmatch(raw_barcode) else None
 
-                    sku = re.sub(r"[^A-Za-z0-9_-]", "", str(outlet_price.get("sku") or product.get("_id") or ""))
-                    if not sku:
+                    sku = str(outlet_price.get("sku") or "")
+                    if not re.fullmatch(r"[0-9]+", sku) or not re.fullmatch(r"https://assets\.tiptop\.co\.id/" + re.escape(sku) + r"[a-z]?\.jpg", image_url, re.I):
                         continue
-                    display_name = _format_title_case(raw_name)
+                    condition = ONLINE_CONDITION
+                    limit = outlet_price.get("max_qty_promo", 0)
+                    if str(limit).isdigit() and int(limit) > 0:
+                        condition = condition[:-1] + f"; maks. {int(limit)} pcs)"
+                    display_name = truncate_text(_format_title_case(raw_name), 120 - len(condition)) + condition
                     package_size = truncate_text(variant_name, 48) if variant_name else None
-                    offer_id = f"tiptop-id-{sku}-{slugify(display_name, 52)}"[:128]
+                    offer_id = f"tiptop-id-{sku}-{slugify(raw_name, 52)}"[:128]
                     if offer_id in seen_ids:
                         continue
                     seen_ids.add(offer_id)
@@ -145,7 +156,6 @@ class IdTipTopAdapter:
                             currency="IDR",
                             image_url=image_url,
                             source_url=source_url,
-                            logo_url=LOGO_URL,
                             observed_at=observed_at,
                             valid_from=valid_from,
                             valid_until=valid_until,
@@ -168,12 +178,13 @@ class IdTipTopAdapter:
         outlets = resp.get("data") or []
         if not outlets:
             raise RuntimeError("TIP TOP returned no outlets")
-        chosen = outlets[0]
-        for o in outlets:
-            if PREFERRED_OUTLET_NAME in str(o.get("name") or "").lower():
-                chosen = o
-                break
-        return str(chosen["_id"]), slugify(str(chosen.get("name") or "rawamangun"), 40)
+        for outlet in outlets:
+            if (str(outlet.get("_id")) == OUTLET_ID
+                    and str(outlet.get("name", "")).casefold() == OUTLET_SLUG
+                    and "jakarta timur" in str(outlet.get("address", "")).casefold()
+                    and outlet.get("is_deleted") is False and outlet.get("status") == 1):
+                return OUTLET_ID, OUTLET_SLUG
+        raise RuntimeError("Verified Rawamangun outlet unavailable")
 
     def _active_promos(self, today: date) -> list[dict[str, Any]]:
         today_str = today.isoformat()
@@ -196,7 +207,7 @@ class IdTipTopAdapter:
             for pr in rows:
                 start = parse_iso_day(pr.get("start_date"))
                 end = parse_iso_day(pr.get("end_date"))
-                if end and end >= today_str and (not start or start <= today_str):
+                if start and end and start <= today_str <= end and _regular_catalog(str(pr.get("title", ""))):
                     active.append(pr)
         # Prioritize PROMO KATALOG & PROMO JSM first.
         active.sort(
@@ -210,7 +221,7 @@ class IdTipTopAdapter:
         return active
 
     def fetch(self, root: Path, today: date) -> list[CrawledOffer]:
-        locations = canonical_province_locations(root, self.country, PROVINCE_CODES)
+        locations = rawamangun_location(root)
         observed_at = utc_now_iso()
         outlet_id, outlet_slug = self._pick_outlet()
         promos = self._active_promos(today)
