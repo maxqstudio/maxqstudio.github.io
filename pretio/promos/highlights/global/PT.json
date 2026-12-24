@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-20261223T163448Z",
-  "generated_at": "2026-12-23T16:34:48Z",
+  "revision": "pretio-global-PT-20261224T013517Z",
+  "generated_at": "2026-12-24T01:35:17Z",
   "items": [
     {
       "id": "auchan-pt-3987993",
@@ -128,6 +128,50 @@
           "province": "Lisbon",
           "city_code": "geonames:2271772",
           "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11000845-20261221",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Dulano Selection Salame Italiano 100 g",
+      "normal_price": "2.49",
+      "promo_price": "2.09",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcp5cfbda005baf494096f0cae4f016835e.png",
+      "source_url": "https://www.lidl.pt/p/dulano-selection-salame-italiano/p11000845",
+      "observed_at": "2026-12-24T01:35:17Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
+      "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11002278-20261221",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Purio Saco do Lixo FF Perfumado 30 L, 20 unid. (Lidl Plus required)",
+      "normal_price": "1.09",
+      "promo_price": "0.85",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcp75544d17f03a46318689502ff9e4c6ea.png",
+      "source_url": "https://www.lidl.pt/p/purio-saco-do-lixo-ff-perfumado-30-l/p11002278",
+      "observed_at": "2026-12-24T01:35:17Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-27",
+      "package_size": "20 pcs × 30 L",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
         }
       ]
     }
