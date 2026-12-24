@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-20261224T040219Z",
-  "generated_at": "2026-12-24T04:02:19Z",
+  "revision": "pretio-global-PY-20261224T203303Z",
+  "generated_at": "2026-12-24T20:33:03Z",
   "items": [
     {
       "id": "obs24-farmacenter-py-10034187",
@@ -16,7 +16,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/38c631/www.farmacenter.com.py/farmpy/e9d3/webp/catalogo/10034187_10034187_1/1000x1000/palmolive-jab-liq-smot-mora-y-ban-250-ml-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/palmolive-jab-liq-smot-mora-y-ban-250-ml_10034187_10034187",
-      "observed_at": "2026-12-24T04:02:19Z",
+      "observed_at": "2026-12-24T20:33:03Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -49,7 +49,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/8b61b0/www.farmacenter.com.py/farmpy/d83a/webp/catalogo/10006563_10006563_1/1000x1000/protex-jabon-liq-x-250-ml-men-sport-uni-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/protex-jabon-liq-x-250-ml-men-sport-uni_10006563_10006563",
-      "observed_at": "2026-12-24T04:02:19Z",
+      "observed_at": "2026-12-24T20:33:03Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -100,7 +100,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/4e4f56/www.farmacenter.com.py/farmpy/f833/webp/catalogo/10034186_10034186_1/1000x1000/colgate-cr-dent-total-interdental-140-gr-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/colgate-cr-dent-total-interdental-140-gr_10034186_10034186",
-      "observed_at": "2026-12-24T04:02:19Z",
+      "observed_at": "2026-12-24T20:33:03Z",
       "package_size": "140 g",
       "locations": [
         {
