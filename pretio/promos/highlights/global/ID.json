@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-20261224T142037Z",
-  "generated_at": "2026-12-24T14:20:37Z",
+  "revision": "pretio-global-ID-20261224T143028Z",
+  "generated_at": "2026-12-24T14:30:28Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1380,6 +1380,90 @@
           "city": "Tanjung"
         }
       ]
+    },
+    {
+      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige tisu wajah travel pack 50 lembar (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5375",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "observed_at": "2026-12-24T14:30:28Z",
+      "brand": "Favour",
+      "package_size": "50 lembar",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505036"
+    },
+    {
+      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Gentle Touch mini soft pack 2 ply 120 lembar (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6475",
+      "promo_price": "3350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
+      "observed_at": "2026-12-24T14:30:28Z",
+      "brand": "Favour",
+      "package_size": "120 lembar",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505135"
+    },
+    {
+      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Gentle Touch soft pack 2 ply 200 lembar (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12050",
+      "promo_price": "6350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "observed_at": "2026-12-24T14:30:28Z",
+      "brand": "Favour",
+      "package_size": "200 lembar",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505128"
     }
   ]
 }
