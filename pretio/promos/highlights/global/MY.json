@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-20261224T095817Z",
-  "generated_at": "2026-12-24T09:58:17Z",
+  "revision": "pretio-global-MY-20261224T163702Z",
+  "generated_at": "2026-12-24T16:37:02Z",
   "items": [
     {
       "id": "obs24-cyk-my-pg-10186",
@@ -16,7 +16,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_e168bf30e774438891615e2dc318a6b8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/strawberry-500g-pack",
-      "observed_at": "2026-12-24T01:00:20Z",
+      "observed_at": "2026-12-24T16:37:02Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_040da984ba624158ae5efea1402353e8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/australia-avacado-pear-nos",
-      "observed_at": "2026-12-24T01:00:20Z",
+      "observed_at": "2026-12-24T16:37:02Z",
       "package_size": "1 pc",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_7b4b9fd13d57483b93be7b209df8b1c1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/endive-frisee-green-300-g",
-      "observed_at": "2026-12-24T01:00:20Z",
+      "observed_at": "2026-12-24T16:37:02Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -88,7 +88,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_0a4039bc0c5741aebcd5ee4608b87a19~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/mushroom-enoki-pack",
-      "observed_at": "2026-12-24T01:00:20Z",
+      "observed_at": "2026-12-24T16:37:02Z",
       "package_size": "1 pack",
       "locations": [
         {
