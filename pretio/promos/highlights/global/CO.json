@@ -1,0 +1,130 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "CO",
+  "currency": "COP",
+  "revision": "pretio-global-CO-20261224T043220Z",
+  "generated_at": "2026-12-24T04:32:20Z",
+  "items": [
+    {
+      "id": "obs24-my-tienda-co-aranjuez-12002",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Ajo Maya 3 unidades (3 units; Aranjuez online)",
+      "normal_price": "2800",
+      "promo_price": "2240",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/10276.png",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T04:32:20Z",
+      "package_size": "3 units",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-12109",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Lechuga Batavia (1 unit; Aranjuez online)",
+      "normal_price": "4000",
+      "promo_price": "3200",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1024.png",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T04:32:20Z",
+      "package_size": "1 unit",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-12110",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Lechuga crespa bolsa (1 bag; Aranjuez online)",
+      "normal_price": "3300",
+      "promo_price": "2640",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1046.png",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T04:32:20Z",
+      "package_size": "1 bag",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-12011",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Tomate de aliño extra (1 libra; Aranjuez online)",
+      "normal_price": "4500",
+      "promo_price": "3600",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1037.png",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T04:32:20Z",
+      "package_size": "1 libra",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-12021",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Cilantro (1 libra; Aranjuez online)",
+      "normal_price": "6000",
+      "promo_price": "4800",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1022.png",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T04:32:20Z",
+      "package_size": "1 libra",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    }
+  ]
+}
