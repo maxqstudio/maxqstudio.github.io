@@ -105,7 +105,8 @@
     "www.farmacenter.com.py",
     "www.supermercadosmytienda.com",
     "www.akkadiroots.com",
-    "www.lezzetkapimda.com"
+    "www.lezzetkapimda.com",
+    "cosmeticca-iraq.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3281,8 +3282,30 @@
           "city": "İzmit"
         }
       ]
+    },
+    {
+      "id": "cosmeticca-iq-offers",
+      "merchant": "Cosmeticca",
+      "publisher": "Cosmeticca",
+      "title": "Cosmeticca Offers",
+      "summary": "Official beauty and personal-care online offers across Iraq. Cash on delivery or card; shipping charges depend on address and order size.",
+      "coverage_type": "national",
+      "coverage_label": "Iraq (online)",
+      "content_type": "webview",
+      "url": "https://cosmeticca-iraq.com/en/collections/best-sellers",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T06:30:47Z",
+      "status": "active",
+      "sort_order": 988,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T052832Z",
+  "catalog_revision": "pretio-catalog-20261224T063047Z",
   "schema_version": 2
 }
