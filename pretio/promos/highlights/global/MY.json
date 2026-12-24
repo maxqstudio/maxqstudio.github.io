@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-20261224T010020Z",
-  "generated_at": "2026-12-24T01:00:20Z",
+  "revision": "pretio-global-MY-20261224T095817Z",
+  "generated_at": "2026-12-24T09:58:17Z",
   "items": [
     {
       "id": "obs24-cyk-my-pg-10186",
@@ -99,6 +99,32 @@
           "province": "Penang",
           "city_code": "geonames:1735106",
           "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "aeon-my-hr2562-00-maluri-20261221",
+      "catalog_id": "aeon-my-promotions",
+      "retailer": "AEON",
+      "product_name": "Philips Hand Blender + Chopper HR2562/00 1000W (AEON STYLE Taman Maluri; members only; while stocks last)",
+      "normal_price": "469.00",
+      "promo_price": "279.00",
+      "currency": "MYR",
+      "image_url": "https://aeonretail.com.my/wp-content/uploads/2026/12/AEON-Merry-Deals-Electrical-Specials-Single-PosterElectrical_FA-6-1-800x1132.jpg",
+      "source_url": "https://aeonretail.com.my/wp-content/uploads/2026/12/AEON-Merry-Deals-Electrical-Specials-Single-PosterElectrical_FA-6-1-scaled.jpg",
+      "observed_at": "2026-12-24T09:58:17Z",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-03",
+      "package_size": "1 unit",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733046",
+          "province": "Kuala Lumpur",
+          "city_code": "geonames:1735161",
+          "city": "Kuala Lumpur"
         }
       ]
     }
