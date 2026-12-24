@@ -12,9 +12,10 @@ from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
 from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
 from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter
 from tooling.pretio_crawler.adapters.lidl_schwarz import make_ch_lidl_adapter
-from tooling.pretio_crawler.builder import apply_crawler_results, validate_live_v2
+from tooling.pretio_crawler.builder import _cap_items, apply_crawler_results, validate_live_v2
 from tooling.pretio_crawler.models import (
     AdapterResult,
+    CrawledOffer,
     canonical_country_location,
     canonical_province_locations,
 )
@@ -334,6 +335,50 @@ class DualFeedBuilderTests(unittest.TestCase):
         v2_check = validate_live_v2(self.tmp, as_of=date(2026, 12, 6))
         self.assertEqual(v2_check["status"], "VALID_V2")
         self.assertEqual(v2_check["countries"]["ID"]["items"], len(v2_ids))
+
+    def test_refresh_does_not_remove_other_catalog_of_same_retailer(self):
+        from tooling.pretio_crawler.builder import _write_json_lf
+        root = self.tmp / "pretio/promos/highlights"
+        locs = canonical_country_location(self.tmp, "CH")
+        preserved = CrawledOffer(
+            id="test-lidl-other-catalog", catalog_id="lidl-ch-country",
+            retailer="Lidl Schweiz", country="CH", product_name="Test assortment item",
+            normal_price="2.99", promo_price="1.99", currency="CHF",
+            image_url="https://sortiment.lidl.ch/media/catalog/product/test.jpg",
+            source_url="https://sortiment.lidl.ch/de/test-product",
+            observed_at="2026-12-06T14:00:00Z", locations=locs,
+        )
+        refreshed = CrawledOffer(
+            id="test-lidl-new", catalog_id="lidl-ch-online-offers",
+            retailer="Lidl Schweiz", country="CH", product_name="Test weekly item",
+            normal_price="4.99", promo_price="3.99", currency="CHF",
+            image_url="https://www.lidl.ch/media/test.jpg",
+            source_url="https://www.lidl.ch/p/de-CH/test",
+            observed_at="2026-12-06T14:00:00Z", locations=locs,
+        )
+        for path, item in [(root / "CH.json", preserved.to_v1_dict()),
+                           (root / "v2/CH.json", preserved.to_v2_dict())]:
+            feed = json.loads(path.read_bytes())
+            feed["items"] = [x for x in feed["items"] if x["catalog_id"] != "lidl-ch-country"]
+            feed["items"].append(item)
+            _write_json_lf(path, feed)
+        apply_crawler_results(
+            self.tmp,
+            [AdapterResult("ch_lidl", "CH", "lidl-ch-online-offers", "Lidl Schweiz", "ok", [refreshed])],
+            as_of=date(2026, 12, 6),
+        )
+        for path in [root / "CH.json", root / "v2/CH.json", root / "global/CH.json"]:
+            rows = json.loads(path.read_bytes())["items"]
+            self.assertIn(preserved.id, {x["id"] for x in rows})
+            self.assertEqual([x["id"] for x in rows if x["catalog_id"] == "lidl-ch-online-offers"], [refreshed.id])
+
+    def test_cap_reserves_catalog_coverage_without_increasing_retailer_limit(self):
+        fresh = [{"id": f"offer-{i}", "retailer": "Lidl", "catalog_id": "weekly"} for i in range(20)]
+        other = {"id": "assortment-item", "retailer": "Lidl", "catalog_id": "assortment"}
+        result = _cap_items(fresh + [other])
+        self.assertEqual(len(result), 20)
+        self.assertIn(other, result)
+        self.assertEqual(result[:-1], fresh[:19])
 
 
 if __name__ == "__main__":

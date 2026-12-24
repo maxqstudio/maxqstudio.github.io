@@ -45,12 +45,12 @@
     {
       "code": "CH",
       "document_id": "CH",
-      "revision": "pretio-highlights-CH-20261224T072844Z",
-      "sha256": "651463410b81c7c7948d7281ec03bb66e70a45b5b95337526e601193f14b36bf",
+      "revision": "pretio-highlights-CH-20261224T073201Z",
+      "sha256": "8212fa7dac5ecf2893f1c45f2fc35207b015138ff5861781be8f8eecf2476bcf",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-24T07:28:44Z",
+  "revision": "2026-12-24T07:32:01Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }

@@ -39,22 +39,31 @@ def _is_expired(item: dict[str, Any], cc: str, today: date, v1_val: Any) -> bool
 
 
 def _cap_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    capped: list[dict[str, Any]] = []
+    # Reserve one offer from each catalog before filling remaining retailer/country
+    # slots. Keep the original order of selected rows, and never exceed either cap.
+    selected: set[int] = set()
     seen_ids: set[str] = set()
+    seen_catalogs: set[str] = set()
     by_retailer: dict[str, int] = {}
-    for item in items:
-        item_id = item["id"]
-        retailer = item["retailer"]
-        if item_id in seen_ids:
-            continue
+
+    def take(index: int, item: dict[str, Any]) -> bool:
+        item_id, retailer = item["id"], item["retailer"]
+        if item_id in seen_ids or len(selected) >= MAX_PER_COUNTRY:
+            return False
         if by_retailer.get(retailer, 0) >= MAX_PER_RETAILER:
-            continue
-        if len(capped) >= MAX_PER_COUNTRY:
-            break
+            return False
+        selected.add(index)
         seen_ids.add(item_id)
         by_retailer[retailer] = by_retailer.get(retailer, 0) + 1
-        capped.append(item)
-    return capped
+        return True
+
+    for index, item in enumerate(items):
+        catalog_id = item["catalog_id"]
+        if catalog_id not in seen_catalogs and take(index, item):
+            seen_catalogs.add(catalog_id)
+    for index, item in enumerate(items):
+        take(index, item)
+    return [item for index, item in enumerate(items) if index in selected]
 
 
 def _normalize_item_for_compare(item: dict[str, Any]) -> dict[str, Any]:
@@ -133,9 +142,9 @@ def apply_crawler_results(
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
     utc = now.isoformat().replace("+00:00", "Z")
 
-    # Group successful offers by country & retailer.
-    v1_new_by_country: dict[str, dict[str, list[dict[str, Any]]]] = {}
-    v2_new_by_country: dict[str, dict[str, list[dict[str, Any]]]] = {}
+    # Group successful offers by country and exact retailer/catalog pair.
+    v1_new_by_country: dict[str, dict[tuple[str, str], list[dict[str, Any]]]] = {}
+    v2_new_by_country: dict[str, dict[tuple[str, str], list[dict[str, Any]]]] = {}
     for res in results:
         if res.status != "ok" or not res.offers:
             continue
@@ -148,6 +157,8 @@ def apply_crawler_results(
         valid_v1: list[dict[str, Any]] = []
         valid_v2: list[dict[str, Any]] = []
         for offer in res.offers:
+            if offer.catalog_id != res.catalog_id or offer.retailer != res.retailer:
+                continue
             v1_item = offer.to_v1_dict()
             try:
                 is_exp = v1_val.validate_highlight_item(
@@ -162,9 +173,9 @@ def apply_crawler_results(
                 valid_v1.append(v1_item)
 
         if valid_v1:
-            v1_new_by_country.setdefault(cc, {})[res.retailer] = valid_v1
+            v1_new_by_country.setdefault(cc, {}).setdefault((res.retailer, res.catalog_id), []).extend(valid_v1)
         if valid_v2:
-            v2_new_by_country.setdefault(cc, {})[res.retailer] = valid_v2
+            v2_new_by_country.setdefault(cc, {}).setdefault((res.retailer, res.catalog_id), []).extend(valid_v2)
 
     # --- 1. Update v1 feeds (pretio/promos/highlights/<CC>.json + index.json) ---
     v1_index_path = root / "pretio/promos/highlights/index.json"
@@ -179,22 +190,22 @@ def apply_crawler_results(
         today = v1_val.country_today(cc, as_of)
 
         old_items: list[dict[str, Any]] = list(feed.get("items", []))
-        fresh_retailers = v1_new_by_country.get(cc, {})
+        fresh_catalogs = v1_new_by_country.get(cc, {})
 
-        # Keep existing non-expired items from retailers NOT replaced in this run.
+        # Keep existing non-expired items from catalogs NOT replaced in this run.
         kept: list[dict[str, Any]] = []
         expired_removed = 0
         for item in old_items:
             if _is_expired(item, cc, today, v1_val):
                 expired_removed += 1
                 continue
-            if item.get("retailer") in fresh_retailers:
+            if (item.get("retailer"), item.get("catalog_id")) in fresh_catalogs:
                 continue
             kept.append(item)
 
         merged_items: list[dict[str, Any]] = []
-        for retailer in sorted(fresh_retailers):
-            merged_items.extend(fresh_retailers[retailer])
+        for key in sorted(fresh_catalogs):
+            merged_items.extend(fresh_catalogs[key])
         merged_items.extend(kept)
         merged_items = _cap_items(merged_items)
 
@@ -246,20 +257,20 @@ def apply_crawler_results(
             old_items = []
             old_revision = f"pretio-highlights-v2-{cc}-{stamp}"
 
-        fresh_retailers = v2_new_by_country.get(cc, {})
+        fresh_catalogs = v2_new_by_country.get(cc, {})
         kept: list[dict[str, Any]] = []
         expired_removed = 0
         for item in old_items:
             if _is_expired(item, cc, today, v1_val):
                 expired_removed += 1
                 continue
-            if item.get("retailer") in fresh_retailers:
+            if (item.get("retailer"), item.get("catalog_id")) in fresh_catalogs:
                 continue
             kept.append(item)
 
         merged_items = []
-        for retailer in sorted(fresh_retailers):
-            merged_items.extend(fresh_retailers[retailer])
+        for key in sorted(fresh_catalogs):
+            merged_items.extend(fresh_catalogs[key])
         merged_items.extend(kept)
         merged_items = _cap_items(merged_items)
 
