@@ -1,0 +1,62 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "RO",
+  "currency": "RON",
+  "revision": "pretio-global-RO-20261224T030156Z",
+  "generated_at": "2026-12-24T03:01:56Z",
+  "items": [
+    {
+      "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
+      "catalog_id": "kaufland-ro-weekly-offers",
+      "retailer": "Kaufland",
+      "product_name": "Jacobs Krönung Coffee Beans 1 kg (București-Colentina store)",
+      "normal_price": "89.99",
+      "promo_price": "64.99",
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8711000539330_RO_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Cafea_Revelion_&kloffer-articleID=00076733",
+      "observed_at": "2026-12-24T03:01:56Z",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-31",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:683504",
+          "province": "Bucharest",
+          "city_code": "geonames:683506",
+          "city": "Bucharest"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-ro-colentina-chillberry-white-chocolate-raspberries-150g-20261223",
+      "catalog_id": "kaufland-ro-weekly-offers",
+      "retailer": "Kaufland",
+      "product_name": "Chillberry White Chocolate Raspberries 150 g (București-Colentina store)",
+      "normal_price": "29.49",
+      "promo_price": "19.99",
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20815987_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Deserturi_Revelion_&kloffer-articleID=20815987",
+      "observed_at": "2026-12-24T03:01:56Z",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-31",
+      "package_size": "150 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:683504",
+          "province": "Bucharest",
+          "city_code": "geonames:683506",
+          "city": "Bucharest"
+        }
+      ]
+    }
+  ]
+}
