@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CL",
   "currency": "CLP",
-  "revision": "pretio-global-CL-7922283e23088812cea7e168",
-  "generated_at": "2026-12-24T03:31:34Z",
+  "revision": "pretio-global-CL-20261224T210222Z",
+  "generated_at": "2026-12-24T21:02:22Z",
   "items": [
     {
       "id": "alvi-cl-nescafe-tradicion-170g-20261125-club",
@@ -334,60 +334,16 @@
       "id": "jumbo-cl-1589277-pak",
       "catalog_id": "jumbo-country-cl",
       "retailer": "Jumbo",
-      "product_name": "Pack 12 un. Leche Soprole Entera Natural 1 L",
+      "product_name": "Pack 12 un. Leche Soprole Entera Natural 1 L (online; verifica disponibilidad local)",
       "brand": "Soprole",
       "package_size": "12 x 1 L",
-      "normal_price": "16200",
-      "promo_price": "13200",
+      "normal_price": "14390",
+      "promo_price": "13080",
       "currency": "CLP",
       "image_url": "https://jumbocl.vtexassets.com/arquivos/ids/351685-900-900?aspect=true&height=900&width=900",
       "source_url": "https://www.jumbo.cl/pack-leche-entera-soprole-1-l-12-unid/p",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-09-23T08:07:56Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CL",
-          "country": "Chile"
-        }
-      ]
-    },
-    {
-      "id": "jumbo-cl-1842649",
-      "catalog_id": "jumbo-country-cl",
-      "retailer": "Jumbo",
-      "product_name": "Huevos Coliumo Premium Grandes Blancos 30 un.",
-      "brand": "Coliumo",
-      "package_size": "30 un.",
-      "normal_price": "10610",
-      "promo_price": "7990",
-      "currency": "CLP",
-      "image_url": "https://jumbocl.vtexassets.com/arquivos/ids/512617-900-900?aspect=true&height=900&width=900",
-      "source_url": "https://www.jumbo.cl/huevo-grande-blanco-30-un/p",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-09-23T08:07:56Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CL",
-          "country": "Chile"
-        }
-      ]
-    },
-    {
-      "id": "jumbo-cl-915067",
-      "catalog_id": "jumbo-country-cl",
-      "retailer": "Jumbo",
-      "product_name": "Aceite de Oliva Las Doscientas Extra Virgen 500 ml",
-      "brand": "Las Doscientas",
-      "package_size": "500 ml",
-      "normal_price": "9340",
-      "promo_price": "6790",
-      "currency": "CLP",
-      "image_url": "https://jumbocl.vtexassets.com/arquivos/ids/352472-900-900?aspect=true&height=900&width=900",
-      "source_url": "https://www.jumbo.cl/aceite-de-oliva-las-doscientas-500-ml-blend-extra-virgen/p",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-09-23T08:07:56Z",
+      "observed_at": "2026-12-24T21:02:22Z",
       "locations": [
         {
           "type": "country",
@@ -400,16 +356,16 @@
       "id": "jumbo-cl-1236587",
       "catalog_id": "jumbo-country-cl",
       "retailer": "Jumbo",
-      "product_name": "Papel Higiénico Elite Ultra Suave Doble Hoja 50 m 18 un.",
+      "product_name": "Papel Higiénico Elite Ultra Suave Doble Hoja 50 m 18 un. (online; verifica disponibilidad local)",
       "brand": "Elite",
       "package_size": "18 un. x 50 m",
       "normal_price": "24490",
-      "promo_price": "15650",
+      "promo_price": "16490",
       "currency": "CLP",
       "image_url": "https://jumbocl.vteximg.com.br/arquivos/ids/671930-900-900/Papel-Higienico-Elite-Ultra-Suave-Doble-Hoja-50-m-18-un.jpg",
       "source_url": "https://www.jumbo.cl/papel-higienico-elite-ultra-doble-hoja-18-rollos-50-m-c-u/p",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-11-23T02:45:00Z",
+      "observed_at": "2026-12-24T21:02:22Z",
       "locations": [
         {
           "type": "country",
@@ -422,16 +378,16 @@
       "id": "jumbo-cl-264343",
       "catalog_id": "jumbo-country-cl",
       "retailer": "Jumbo",
-      "product_name": "Aceite de Maravilla Chef 1 L",
+      "product_name": "Aceite de Maravilla Chef 1 L (online; verifica disponibilidad local)",
       "brand": "Chef",
       "package_size": "1 L",
       "normal_price": "3490",
-      "promo_price": "2792",
+      "promo_price": "3090",
       "currency": "CLP",
       "image_url": "https://jumbocl.vteximg.com.br/arquivos/ids/452172-900-900/Aceite-de-Maravilla-Chef-1-L.jpg",
       "source_url": "https://www.jumbo.cl/aceite-maravilla-chef-1-l/p",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-11-23T02:45:00Z",
+      "observed_at": "2026-12-24T21:02:22Z",
       "locations": [
         {
           "type": "country",
@@ -444,16 +400,16 @@
       "id": "jumbo-cl-1247547",
       "catalog_id": "jumbo-country-cl",
       "retailer": "Jumbo",
-      "product_name": "Aceite de Oliva Chef Extra Virgen 1 L",
+      "product_name": "Aceite de Oliva Chef Extra Virgen 1 L (online; verifica disponibilidad local)",
       "brand": "Chef",
       "package_size": "1 L",
-      "normal_price": "18390",
-      "promo_price": "14712",
+      "normal_price": "18450",
+      "promo_price": "14590",
       "currency": "CLP",
       "image_url": "https://jumbocl.vteximg.com.br/arquivos/ids/298602-900-900/Aceite-de-Oliva-extra-virgen-1-L.jpg",
       "source_url": "https://www.jumbo.cl/aceite-de-oliva-chef-botella-1-l-extra-virgen-2/p",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-11-23T02:45:00Z",
+      "observed_at": "2026-12-24T21:02:22Z",
       "locations": [
         {
           "type": "country",
@@ -466,38 +422,16 @@
       "id": "jumbo-cl-302978",
       "catalog_id": "jumbo-country-cl",
       "retailer": "Jumbo",
-      "product_name": "Mantequilla Soprole con Sal 250 g",
+      "product_name": "Mantequilla Soprole con Sal 250 g (online; verifica disponibilidad local)",
       "brand": "Soprole",
       "package_size": "250 g",
-      "normal_price": "3140",
+      "normal_price": "3090",
       "promo_price": "2790",
       "currency": "CLP",
       "image_url": "https://jumbocl.vteximg.com.br/arquivos/ids/684253-900-900/Mantequilla-Soprole-con-Sal-250-g.jpg",
       "source_url": "https://www.jumbo.cl/mantequilla-con-sal-soprole-250-g/p",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-11-23T02:45:00Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CL",
-          "country": "Chile"
-        }
-      ]
-    },
-    {
-      "id": "jumbo-cl-1991096",
-      "catalog_id": "jumbo-country-cl",
-      "retailer": "Jumbo",
-      "product_name": "Huevos Cuisine & Co Gallinas Libres Extra Color 20 un.",
-      "brand": "Cuisine & Co",
-      "package_size": "20 un.",
-      "normal_price": "8390",
-      "promo_price": "6990",
-      "currency": "CLP",
-      "image_url": "https://jumbocl.vteximg.com.br/arquivos/ids/495103-900-900/Huevos-Cuisine---Co-Gallinas-Libres-Extra-Color-20-un.jpg",
-      "source_url": "https://www.jumbo.cl/huevo-ext-col-gall-libre-20-u-cuisine-and-co-1991096/p",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Logo_Jumbo_Cencosud.png",
-      "observed_at": "2026-11-23T02:45:00Z",
+      "observed_at": "2026-12-24T21:02:22Z",
       "locations": [
         {
           "type": "country",
