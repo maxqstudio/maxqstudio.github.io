@@ -3,129 +3,9 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-20261224T090716Z",
-  "generated_at": "2026-12-24T09:07:16Z",
+  "revision": "pretio-global-CO-20261224T205800Z",
+  "generated_at": "2026-12-24T20:58:00Z",
   "items": [
-    {
-      "id": "obs24-my-tienda-co-aranjuez-12002",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Ajo Maya 3 unidades (3 units; Aranjuez online)",
-      "normal_price": "2800",
-      "promo_price": "2240",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/10276.png",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T04:32:20Z",
-      "package_size": "3 units",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
-    {
-      "id": "obs24-my-tienda-co-aranjuez-12109",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Lechuga Batavia (1 unit; Aranjuez online)",
-      "normal_price": "4000",
-      "promo_price": "3200",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1024.png",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T04:32:20Z",
-      "package_size": "1 unit",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
-    {
-      "id": "obs24-my-tienda-co-aranjuez-12110",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Lechuga crespa bolsa (1 bag; Aranjuez online)",
-      "normal_price": "3300",
-      "promo_price": "2640",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1046.png",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T04:32:20Z",
-      "package_size": "1 bag",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
-    {
-      "id": "obs24-my-tienda-co-aranjuez-12011",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Tomate de aliño extra (1 libra; Aranjuez online)",
-      "normal_price": "4500",
-      "promo_price": "3600",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1037.png",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T04:32:20Z",
-      "package_size": "1 libra",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
-    {
-      "id": "obs24-my-tienda-co-aranjuez-12021",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Cilantro (1 libra; Aranjuez online)",
-      "normal_price": "6000",
-      "promo_price": "4800",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/kratscontenedor/Fotos_carrito/1022.png",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T04:32:20Z",
-      "package_size": "1 libra",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
     {
       "id": "olimpica-co-2330173",
       "catalog_id": "olimpica-co-promotions",
@@ -144,6 +24,126 @@
           "type": "country",
           "country_code": "CO",
           "country": "Colombia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-193",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Quesito Betania 500 g (Aranjuez online)",
+      "normal_price": "12600",
+      "promo_price": "10710",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7707222550551.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T20:58:00Z",
+      "package_size": "500 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-9215",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Quesito Betania 400 g (Aranjuez online)",
+      "normal_price": "10600",
+      "promo_price": "9010",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7707222550049.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T20:58:00Z",
+      "package_size": "400 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-354",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Yogur Zarzal Yogus sixpack 6 x 150 g (Aranjuez online)",
+      "normal_price": "8300",
+      "promo_price": "6640",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T20:58:00Z",
+      "package_size": "6 x 150 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-7858",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Helado Colombina Chocolate 300 g (Aranjuez online)",
+      "normal_price": "18500",
+      "promo_price": "13875",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702011124319.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T20:58:00Z",
+      "package_size": "300 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-8347",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Helado Colombina Cookies & Cream 300 g (Aranjuez online)",
+      "normal_price": "17900",
+      "promo_price": "13425",
+      "currency": "COP",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702011124357.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-24T20:58:00Z",
+      "package_size": "300 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
         }
       ]
     }
