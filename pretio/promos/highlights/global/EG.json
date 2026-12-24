@@ -3,14 +3,14 @@
   "schema_version": 2,
   "country": "EG",
   "currency": "EGP",
-  "revision": "pretio-global-EG-20261223T160855Z",
-  "generated_at": "2026-12-23T16:08:55Z",
+  "revision": "pretio-global-EG-20261224T020216Z",
+  "generated_at": "2026-12-24T02:02:16Z",
   "items": [
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-23T16:08:55Z",
+      "observed_at": "2026-12-24T02:02:16Z",
       "locations": [
         {
           "type": "city",
@@ -34,7 +34,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-23T16:08:55Z",
+      "observed_at": "2026-12-24T02:02:16Z",
       "locations": [
         {
           "type": "city",
@@ -58,7 +58,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-23T16:08:55Z",
+      "observed_at": "2026-12-24T02:02:16Z",
       "locations": [
         {
           "type": "city",
@@ -82,7 +82,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-23T16:08:55Z",
+      "observed_at": "2026-12-24T02:02:16Z",
       "locations": [
         {
           "type": "city",
@@ -106,7 +106,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-23T16:08:55Z",
+      "observed_at": "2026-12-24T02:02:16Z",
       "locations": [
         {
           "type": "city",
