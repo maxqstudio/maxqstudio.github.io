@@ -77,66 +77,24 @@
       "observed_at": "2026-12-24T21:02:22Z"
     },
     {
-      "id": "santaisabel-cl-1800913",
-      "catalog_id": "santaisabel-country-cl",
-      "retailer": "Santa Isabel",
-      "product_name": "Aceite Vegetal Cuisine & Co 900 ml",
-      "brand": "Cuisine & Co",
-      "package_size": "900 ml",
-      "normal_price": "1890",
-      "promo_price": "1690",
-      "currency": "CLP",
-      "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/296011-900-900/Aceite-vegetal-libre-de-colesterol-900-ml.jpg",
-      "source_url": "https://www.santaisabel.cl/aceite-vegetal-libre-de-colesterol-900-ml-cuisine-and-co-1800913/p",
-      "observed_at": "2026-11-23T02:45:00Z"
-    },
-    {
       "id": "santaisabel-cl-1790810",
       "catalog_id": "santaisabel-country-cl",
       "retailer": "Santa Isabel",
-      "product_name": "Toalla de Papel Abolengo XL 100 m",
+      "product_name": "Toalla de Papel Abolengo XL 100 m (online; verifica disponibilidad local)",
       "brand": "Abolengo",
       "package_size": "100 m",
       "normal_price": "4190",
-      "promo_price": "2990",
+      "promo_price": "3290",
       "currency": "CLP",
       "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/598119-900-900/Toalla-de-Papel-Abolengo-XL-100-m.jpg",
       "source_url": "https://www.santaisabel.cl/toalla-abolengo-xl-100-mt/p",
-      "observed_at": "2026-11-23T02:45:00Z"
-    },
-    {
-      "id": "santaisabel-cl-265113",
-      "catalog_id": "santaisabel-country-cl",
-      "retailer": "Santa Isabel",
-      "product_name": "Café Instantáneo Nescafé Tradición Tarro 170 g",
-      "brand": "Nescafé",
-      "package_size": "170 g",
-      "normal_price": "8850",
-      "promo_price": "6680",
-      "currency": "CLP",
-      "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/580922-900-900/Cafe-Nescafe-Tradicion-170-g.jpg",
-      "source_url": "https://www.santaisabel.cl/cafe-instantaneo-nescafe-tradicion-170-g/p",
-      "observed_at": "2026-11-23T02:45:00Z"
-    },
-    {
-      "id": "santaisabel-cl-2072038",
-      "catalog_id": "santaisabel-country-cl",
-      "retailer": "Santa Isabel",
-      "product_name": "Toalla de Papel Swan Clásica 40 m",
-      "brand": "Swan",
-      "package_size": "40 m",
-      "normal_price": "1690",
-      "promo_price": "990",
-      "currency": "CLP",
-      "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/594532-900-900/Toalla-de-Papel-Swan-Clasica-40-m.jpg",
-      "source_url": "https://www.santaisabel.cl/toalla-papel-swan-2072038/p",
-      "observed_at": "2026-11-23T02:45:00Z"
+      "observed_at": "2026-12-24T21:36:20Z"
     },
     {
       "id": "santaisabel-cl-2093265",
       "catalog_id": "santaisabel-country-cl",
       "retailer": "Santa Isabel",
-      "product_name": "Papel Higiénico Confort Doble Hoja Rendiplus 60 m 4 un.",
+      "product_name": "Papel Higiénico Confort Doble Hoja Rendiplus 60 m 4 un. (online; verifica disponibilidad local)",
       "brand": "Confort",
       "package_size": "4 un. x 60 m",
       "normal_price": "3590",
@@ -144,7 +102,7 @@
       "currency": "CLP",
       "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/628660-900-900/PAPEL-HIGIENICO.jpg",
       "source_url": "https://www.santaisabel.cl/papel-higienico-2093265/p",
-      "observed_at": "2026-11-23T02:45:00Z"
+      "observed_at": "2026-12-24T21:36:20Z"
     },
     {
       "id": "lider-cl-00780290000546",
@@ -313,8 +271,8 @@
     }
   ],
   "country": "CL",
-  "generated_at": "2026-12-24T21:02:22Z",
+  "generated_at": "2026-12-24T21:36:20Z",
   "schema": "pretio.product_highlights.v1",
   "currency": "CLP",
-  "revision": "pretio-highlights-CL-20261224T210222Z"
+  "revision": "pretio-highlights-CL-20261224T213620Z"
 }
