@@ -1,0 +1,109 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "ZA",
+  "currency": "ZAR",
+  "revision": "pretio-highlights-v2-ZA-20261224T003157Z",
+  "generated_at": "2026-12-24T00:31:57Z",
+  "items": [
+    {
+      "id": "obs24-exclusively-food-za-cookies-milk",
+      "catalog_id": "exclusively-food-za-specials",
+      "retailer": "Exclusively Food",
+      "product_name": "Beacon Cookies N Milk Slab 80G (online; East London / central Gqeberha, check delivery radius)",
+      "normal_price": "17.50",
+      "promo_price": "15.99",
+      "currency": "ZAR",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2021/05/BEACON-COOKIES-N-MILK-SLAB-80g-300x300.jpg",
+      "source_url": "https://exclusivelyfood.co.za/product/beacon-cookies-n-milk-slab-80g/",
+      "observed_at": "2026-12-24T00:31:57Z",
+      "package_size": "80 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:1006984",
+          "city": "East London"
+        },
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:964420",
+          "city": "Gqeberha"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exclusively-food-za-forest-fruit-nut",
+      "catalog_id": "exclusively-food-za-specials",
+      "retailer": "Exclusively Food",
+      "product_name": "Beacon Forest Fruit And Nut Slab 80G (online; East London / central Gqeberha, check delivery radius)",
+      "normal_price": "17.50",
+      "promo_price": "15.99",
+      "currency": "ZAR",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/BEACON-FOREST-FRUIT-AND-NUT-SLAB-80g-01-300x300.jpg",
+      "source_url": "https://exclusivelyfood.co.za/product/product-38/",
+      "observed_at": "2026-12-24T00:31:57Z",
+      "package_size": "80 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:1006984",
+          "city": "East London"
+        },
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:964420",
+          "city": "Gqeberha"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exclusively-food-za-hazel-heaven",
+      "catalog_id": "exclusively-food-za-specials",
+      "retailer": "Exclusively Food",
+      "product_name": "Beacon Hazel Heaven Slab 80G (online; East London / central Gqeberha, check delivery radius)",
+      "normal_price": "17.50",
+      "promo_price": "15.99",
+      "currency": "ZAR",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/Beacon-Hazel-Heaven-80g-300x300.jpg",
+      "source_url": "https://exclusivelyfood.co.za/product/product-39/",
+      "observed_at": "2026-12-24T00:31:57Z",
+      "package_size": "80 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:1006984",
+          "city": "East London"
+        },
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:964420",
+          "city": "Gqeberha"
+        }
+      ]
+    }
+  ]
+}
