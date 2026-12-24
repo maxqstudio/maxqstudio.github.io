@@ -124,7 +124,7 @@ class MassDropTests(unittest.TestCase):
 class AdapterRegistryTests(unittest.TestCase):
     def test_disabled_adapters_are_not_run(self):
         names = {a.name for a in ALL_ADAPTERS}
-        self.assertIn("id_tiptop", DISABLED_ADAPTERS)
+        self.assertIn("id_tiptop", names)  # Rawamangun-only adapter reverified against live API.
         self.assertFalse(names & set(DISABLED_ADAPTERS))
 
 
