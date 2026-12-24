@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-20261223T230526Z",
-  "generated_at": "2026-12-23T23:05:26Z",
+  "revision": "pretio-global-AE-20261224T193101Z",
+  "generated_at": "2026-12-24T19:31:01Z",
   "items": [
     {
       "id": "obs24-tamayuz-ae-syrian-olive-oil-1000-ml",
@@ -40,6 +40,56 @@
       "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/5c608d4c69.jpg",
       "source_url": "https://tamayuztrading.com/product/apple-vinegar-500ml/",
       "observed_at": "2026-12-23T23:05:26Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "organic-foods-cafe-ae-5425003611124-20261231",
+      "catalog_id": "organic-foods-cafe-ae-dubai-offers",
+      "retailer": "Organic Foods & Café",
+      "product_name": "Chiquita Organic Banana Pack (Dubai online; approx. 1 kg)",
+      "normal_price": "15.85",
+      "promo_price": "12.68",
+      "currency": "AED",
+      "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/598fa392-48fd-11ec-b4fb-0a520340c4c4/6a587b88bf8d68.78424900.webp",
+      "source_url": "https://organicfoodsandcafe.com/product/chiquita-organic-banana-pack",
+      "observed_at": "2026-12-24T19:31:01Z",
+      "valid_until": "2026-12-31",
+      "package_size": "approx. 1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "organic-foods-cafe-ae-6161103800707-20261231",
+      "catalog_id": "organic-foods-cafe-ae-dubai-offers",
+      "retailer": "Organic Foods & Café",
+      "product_name": "Organic Avocado Hass Pre Pack 2 pcs (Dubai online)",
+      "normal_price": "16.54",
+      "promo_price": "13.23",
+      "currency": "AED",
+      "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/b8988c71-c6d6-11ec-9db7-0a520340c4c4/6a587b46986aa9.82391552.webp",
+      "source_url": "https://organicfoodsandcafe.com/product/organic-avocado-hass-2pcs",
+      "observed_at": "2026-12-24T19:31:01Z",
+      "valid_until": "2026-12-31",
+      "package_size": "2 pcs",
       "locations": [
         {
           "type": "city",
