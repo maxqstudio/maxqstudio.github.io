@@ -1,6 +1,6 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261224T072844Z",
+  "revision": "pretio-highlights-CH-20261224T073201Z",
   "items": [
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
@@ -98,9 +98,22 @@
       "source_url": "https://www.aldi-suisse.ch/de/produkt/hansaplast-wundspray-000000000000304228",
       "observed_at": "2026-11-23T02:44:00Z",
       "valid_from": "2026-11-16"
+    },
+    {
+      "id": "obs24-lidl-sortiment-ch-1025161",
+      "catalog_id": "lidl-ch-country",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Paw Patrol Frucht-Gummi Mini 240 g",
+      "normal_price": "2.99",
+      "promo_price": "1.99",
+      "currency": "CHF",
+      "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/b4d8daca087e724c0fba4501ead491d0/1/0/1025161_PSXX.jpg",
+      "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
+      "observed_at": "2026-12-24T07:32:01Z",
+      "package_size": "240 g"
     }
   ],
-  "generated_at": "2026-12-24T07:28:44Z",
+  "generated_at": "2026-12-24T07:32:01Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"

@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-global-CH-a44b8eb0ba44000b504a63e4",
-  "generated_at": "2026-12-24T07:28:44Z",
+  "revision": "pretio-global-CH-0893875f0bcb6ad933894304",
+  "generated_at": "2026-12-24T07:32:01Z",
   "items": [
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
@@ -122,6 +122,26 @@
       "observed_at": "2026-12-24T07:28:37Z",
       "brand": "LIVARNO",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-lidl-sortiment-ch-1025161",
+      "catalog_id": "lidl-ch-country",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Paw Patrol Frucht-Gummi Mini 240 g",
+      "normal_price": "2.99",
+      "promo_price": "1.99",
+      "currency": "CHF",
+      "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/b4d8daca087e724c0fba4501ead491d0/1/0/1025161_PSXX.jpg",
+      "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
+      "observed_at": "2026-12-24T07:32:01Z",
+      "package_size": "240 g",
       "locations": [
         {
           "type": "country",
