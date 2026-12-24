@@ -3,14 +3,14 @@
   "schema_version": 2,
   "country": "EG",
   "currency": "EGP",
-  "revision": "pretio-global-EG-20261224T020216Z",
-  "generated_at": "2026-12-24T02:02:16Z",
+  "revision": "pretio-global-EG-20261224T183358Z",
+  "generated_at": "2026-12-24T18:33:58Z",
   "items": [
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T02:02:16Z",
+      "observed_at": "2026-12-24T18:33:58Z",
       "locations": [
         {
           "type": "city",
@@ -34,7 +34,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T02:02:16Z",
+      "observed_at": "2026-12-24T18:33:58Z",
       "locations": [
         {
           "type": "city",
@@ -49,7 +49,7 @@
       "id": "obs24-spinneys-eg-362900",
       "product_name": "Ariel Gel Detergent Downy Touch 2.35 kg",
       "normal_price": "279.95",
-      "promo_price": "199.95",
+      "promo_price": "239.95",
       "package_size": "2.35 kg",
       "source_url": "https://www.spinneys-egypt.com/en/product/362900",
       "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362900_mwamzsevdiieiiww.png?width=250&format=webp"
@@ -58,7 +58,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T02:02:16Z",
+      "observed_at": "2026-12-24T18:33:58Z",
       "locations": [
         {
           "type": "city",
@@ -82,7 +82,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T02:02:16Z",
+      "observed_at": "2026-12-24T18:33:58Z",
       "locations": [
         {
           "type": "city",
@@ -106,7 +106,7 @@
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T02:02:16Z",
+      "observed_at": "2026-12-24T18:33:58Z",
       "locations": [
         {
           "type": "city",
