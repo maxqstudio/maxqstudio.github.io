@@ -3,78 +3,9 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-20261223T183212Z",
-  "generated_at": "2026-12-23T18:31:03Z",
+  "revision": "pretio-global-PE-20261224T142037Z",
+  "generated_at": "2026-12-24T14:20:37Z",
   "items": [
-    {
-      "id": "obs24-plazavea-pe-11129289",
-      "catalog_id": "plazavea-pe-national",
-      "retailer": "plazaVea",
-      "product_name": "Panetón COSTA Bolsa 800g (online, Lima; max. 3 uds.)",
-      "normal_price": "25.40",
-      "promo_price": "16.90",
-      "currency": "PEN",
-      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/33014989-450-450/20366134.jpg?v=638991057521800000",
-      "source_url": "https://www.plazavea.com.pe/paneton-costa-bolsa-800g/p",
-      "observed_at": "2026-12-23T18:07:39Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PE",
-          "country": "Peru",
-          "province_code": "geonames:3936451",
-          "province": "Lima Province",
-          "city_code": "geonames:3936456",
-          "city": "Lima"
-        }
-      ]
-    },
-    {
-      "id": "obs24-plazavea-pe-13473",
-      "catalog_id": "plazavea-pe-national",
-      "retailer": "plazaVea",
-      "product_name": "Panetón GLORIA Lata 900g (online, Lima; max. 3 uds.)",
-      "normal_price": "41.90",
-      "promo_price": "34.90",
-      "currency": "PEN",
-      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/32809723-450-450/144729.jpg?v=638974482824200000",
-      "source_url": "https://www.plazavea.com.pe/paneton-gloria-lata-900g/p",
-      "observed_at": "2026-12-23T18:07:39Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PE",
-          "country": "Peru",
-          "province_code": "geonames:3936451",
-          "province": "Lima Province",
-          "city_code": "geonames:3936456",
-          "city": "Lima"
-        }
-      ]
-    },
-    {
-      "id": "obs24-plazavea-pe-4617",
-      "catalog_id": "plazavea-pe-national",
-      "retailer": "plazaVea",
-      "product_name": "Panetón BLANCA FLOR Caja 900g (online, Lima; max. 3 uds.)",
-      "normal_price": "29.80",
-      "promo_price": "23.90",
-      "currency": "PEN",
-      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36244618-450-450/20085715.jpg?v=639258602838870000",
-      "source_url": "https://www.plazavea.com.pe/paneton-blanca-flor-caja-1kg/p",
-      "observed_at": "2026-12-23T18:07:39Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PE",
-          "country": "Peru",
-          "province_code": "geonames:3936451",
-          "province": "Lima Province",
-          "city_code": "geonames:3936456",
-          "city": "Lima"
-        }
-      ]
-    },
     {
       "id": "obs24-metro-pe-39182755",
       "catalog_id": "metro-pe-online-catalogs",
