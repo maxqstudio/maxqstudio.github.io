@@ -1,0 +1,82 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "IN",
+  "currency": "INR",
+  "revision": "pretio-global-IN-20261224T045808Z",
+  "generated_at": "2026-12-24T04:58:08Z",
+  "items": [
+    {
+      "id": "obs24-akkadi-in-rajamudi",
+      "catalog_id": "akkadi-roots-in-bengaluru-rice",
+      "retailer": "Akkadi Roots",
+      "product_name": "Rajamudi Rice 1 kg (online; image illustrative)",
+      "normal_price": "160",
+      "promo_price": "139",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/34363f_1863601086fd4f309e7dfd6655b847d6~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.akkadiroots.com/product-page/rajamudi-rice-organic-1kg",
+      "observed_at": "2026-12-24T04:58:08Z",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IN",
+          "country": "India",
+          "province_code": "geonames:1267701",
+          "province": "Karnataka",
+          "city_code": "geonames:1277333",
+          "city": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "id": "obs24-akkadi-in-swarnasiri",
+      "catalog_id": "akkadi-roots-in-bengaluru-rice",
+      "retailer": "Akkadi Roots",
+      "product_name": "Swarnasiri Sanna Rice 1 kg (online; image illustrative)",
+      "normal_price": "149",
+      "promo_price": "129",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/34363f_56a606d10cb34b9cac124d1b4db26a2d~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.akkadiroots.com/product-page/swarna-siri-sanna-rice-organic",
+      "observed_at": "2026-12-24T04:58:08Z",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IN",
+          "country": "India",
+          "province_code": "geonames:1267701",
+          "province": "Karnataka",
+          "city_code": "geonames:1277333",
+          "city": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "id": "obs24-akkadi-in-hmt-sanna",
+      "catalog_id": "akkadi-roots-in-bengaluru-rice",
+      "retailer": "Akkadi Roots",
+      "product_name": "HMT Ramaji Sanna Rice 1 kg (online; image illustrative)",
+      "normal_price": "159",
+      "promo_price": "149",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/34363f_d6122ae822d145ac9647c03fce87ef60~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.akkadiroots.com/product-page/dadaji-ramaji-rice-hmt-rice-organic-1kg",
+      "observed_at": "2026-12-24T04:58:08Z",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IN",
+          "country": "India",
+          "province_code": "geonames:1267701",
+          "province": "Karnataka",
+          "city_code": "geonames:1277333",
+          "city": "Bengaluru"
+        }
+      ]
+    }
+  ]
+}

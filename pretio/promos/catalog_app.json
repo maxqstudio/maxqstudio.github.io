@@ -103,7 +103,8 @@
     "myzaay.com",
     "store.iloilosupermart.com",
     "www.farmacenter.com.py",
-    "www.supermercadosmytienda.com"
+    "www.supermercadosmytienda.com",
+    "www.akkadiroots.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3227,8 +3228,34 @@
           "city": "Medellín"
         }
       ]
+    },
+    {
+      "id": "akkadi-roots-in-bengaluru-rice",
+      "merchant": "Akkadi Roots",
+      "publisher": "Akkadi Roots",
+      "title": "Akkadi Roots Native Rice & Rice Products",
+      "summary": "Official online rice selection for Bengaluru. Delivery charges depend on distance and order amount; availability may vary. Retailer product images are illustrative.",
+      "coverage_type": "national",
+      "coverage_label": "Bengaluru (online)",
+      "content_type": "webview",
+      "url": "https://www.akkadiroots.com/organic-desi-rice-rice-products",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T04:58:08Z",
+      "status": "active",
+      "sort_order": 986,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IN",
+          "country": "India",
+          "province_code": "geonames:1267701",
+          "province": "Karnataka",
+          "city_code": "geonames:1277333",
+          "city": "Bengaluru"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T043220Z",
+  "catalog_revision": "pretio-catalog-20261224T045808Z",
   "schema_version": 2
 }
