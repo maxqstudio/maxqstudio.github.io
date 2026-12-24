@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ZA",
   "currency": "ZAR",
-  "revision": "pretio-global-ZA-aff4fb5bdc139d0b7d7a709f",
-  "generated_at": "2026-12-24T00:31:57Z",
+  "revision": "pretio-global-ZA-4b078ed41a36f2f0185c863e",
+  "generated_at": "2026-12-24T17:00:54Z",
   "items": [
     {
       "id": "obs24-exclusively-food-za-cookies-milk",
@@ -14,9 +14,9 @@
       "normal_price": "17.50",
       "promo_price": "15.99",
       "currency": "ZAR",
-      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2021/05/BEACON-COOKIES-N-MILK-SLAB-80g-300x300.jpg",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2021/05/BEACON-COOKIES-N-MILK-SLAB-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/beacon-cookies-n-milk-slab-80g/",
-      "observed_at": "2026-12-24T00:31:57Z",
+      "observed_at": "2026-12-24T17:00:54Z",
       "package_size": "80 g",
       "locations": [
         {
@@ -47,9 +47,9 @@
       "normal_price": "17.50",
       "promo_price": "15.99",
       "currency": "ZAR",
-      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/BEACON-FOREST-FRUIT-AND-NUT-SLAB-80g-01-300x300.jpg",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/BEACON-FOREST-FRUIT-AND-NUT-SLAB-80g-01.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-38/",
-      "observed_at": "2026-12-24T00:31:57Z",
+      "observed_at": "2026-12-24T17:00:54Z",
       "package_size": "80 g",
       "locations": [
         {
@@ -80,9 +80,9 @@
       "normal_price": "17.50",
       "promo_price": "15.99",
       "currency": "ZAR",
-      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/Beacon-Hazel-Heaven-80g-300x300.jpg",
+      "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/Beacon-Hazel-Heaven-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-39/",
-      "observed_at": "2026-12-24T00:31:57Z",
+      "observed_at": "2026-12-24T17:00:54Z",
       "package_size": "80 g",
       "locations": [
         {
