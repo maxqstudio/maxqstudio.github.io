@@ -97,7 +97,8 @@
     "alfamidiku.com",
     "zakupy.auchan.pl",
     "tamayuztrading.com",
-    "www.beares.co.na"
+    "www.beares.co.na",
+    "exclusivelyfood.co.za"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3007,8 +3008,43 @@
           "country": "Namibia"
         }
       ]
+    },
+    {
+      "id": "exclusively-food-za-specials",
+      "merchant": "Exclusively Food",
+      "publisher": "Exclusively Food",
+      "title": "Exclusively Food Online Specials",
+      "summary": "Official online offers. Delivery within 10 km of stores in East London and central Gqeberha; collection also available. Check local availability.",
+      "coverage_type": "national",
+      "coverage_label": "East London & central Gqeberha, Eastern Cape (online)",
+      "content_type": "webview",
+      "url": "https://exclusivelyfood.co.za/specials/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T00:31:57Z",
+      "status": "active",
+      "sort_order": 979,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:1006984",
+          "city": "East London"
+        },
+        {
+          "type": "city",
+          "country_code": "ZA",
+          "country": "South Africa",
+          "province_code": "ZA-EC",
+          "province": "Eastern Cape",
+          "city_code": "geonames:964420",
+          "city": "Gqeberha"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261223T233445Z",
+  "catalog_revision": "pretio-catalog-20261224T003157Z",
   "schema_version": 2
 }
