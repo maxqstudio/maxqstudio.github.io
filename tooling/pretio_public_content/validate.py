@@ -124,11 +124,14 @@ def official_match(source: str, catalog: str) -> bool:
     def normal(host):
         return host.removeprefix("www.")
     a, b = normal(source), normal(catalog)
-    # PlazaVea's official flyer directory links to its first-party product shop.
-    # Keep this one-way exact alias; never infer trust for arbitrary sibling hosts.
-    return a == b or a.endswith("." + b) or (a, b) == (
-        "plazavea.com.pe", "catalogos.plazavea.com.pe"
-    )
+    # Verified one-way exact first-party pairs. PlazaVea's flyer directory links
+    # to its shop; Alfagift is Alfamart's official omnichannel and the retailer
+    # publishes its in-store flyers on alfamart.co.id. Never trust other siblings.
+    first_party_pairs = {
+        ("plazavea.com.pe", "catalogos.plazavea.com.pe"),
+        ("alfamart.co.id", "blog.alfagift.id"),
+    }
+    return a == b or a.endswith("." + b) or (a, b) in first_party_pairs
 
 
 UTC_OFFSET_FALLBACK = {"ID": 7, "CL": -3, "RS": 1, "US": -8, "ZA": 2, "DE": 1, "CH": 1}
