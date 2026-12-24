@@ -99,7 +99,8 @@
     "tamayuztrading.com",
     "www.beares.co.na",
     "exclusivelyfood.co.za",
-    "www.cykfoodway.com"
+    "www.cykfoodway.com",
+    "myzaay.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3070,8 +3071,34 @@
           "city": "George Town"
         }
       ]
+    },
+    {
+      "id": "myzaay-mm-yangon-grocery",
+      "merchant": "MyZAAY Supermarket",
+      "publisher": "MyZAAY Supermarket",
+      "title": "MyZAAY Yangon Grocery Online Offers",
+      "summary": "Official grocery listing with online discounts. Same-day service only in selected Yangon townships, delivery fees apply; confirm address and stock.",
+      "coverage_type": "national",
+      "coverage_label": "Selected Yangon townships (online)",
+      "content_type": "webview",
+      "url": "https://myzaay.com/collections/sameday-delivery",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T01:32:52Z",
+      "status": "active",
+      "sort_order": 981,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MM",
+          "country": "Myanmar",
+          "province_code": "geonames:1298822",
+          "province": "Yangon",
+          "city_code": "geonames:1298824",
+          "city": "Yangon"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T010020Z",
+  "catalog_revision": "pretio-catalog-20261224T013252Z",
   "schema_version": 2
 }
