@@ -102,7 +102,8 @@
     "www.cykfoodway.com",
     "myzaay.com",
     "store.iloilosupermart.com",
-    "www.farmacenter.com.py"
+    "www.farmacenter.com.py",
+    "www.supermercadosmytienda.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3200,8 +3201,34 @@
           "city": "Asunción"
         }
       ]
+    },
+    {
+      "id": "mytienda-co-medellin-promotions",
+      "merchant": "MyTienda",
+      "publisher": "MyTienda",
+      "title": "MyTienda Medellín Online Promotions",
+      "summary": "Official online promotions for the selected branch. Select MyTienda Aranjuez in Medellín to see local prices; availability and delivery coverage vary.",
+      "coverage_type": "national",
+      "coverage_label": "Medellín (Aranjuez store, online)",
+      "content_type": "webview",
+      "url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T04:32:20Z",
+      "status": "active",
+      "sort_order": 985,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T040219Z",
+  "catalog_revision": "pretio-catalog-20261224T043220Z",
   "schema_version": 2
 }
