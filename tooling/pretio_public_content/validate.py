@@ -124,14 +124,9 @@ def official_match(source: str, catalog: str) -> bool:
     def normal(host):
         return host.removeprefix("www.")
     a, b = normal(source), normal(catalog)
-    # Verified one-way exact first-party pairs. PlazaVea's flyer directory links
-    # to its shop; Alfagift is Alfamart's official omnichannel and the retailer
-    # publishes its in-store flyers on alfamart.co.id. Never trust other siblings.
-    first_party_pairs = {
-        ("plazavea.com.pe", "catalogos.plazavea.com.pe"),
-        ("alfamart.co.id", "blog.alfagift.id"),
-    }
-    return a == b or a.endswith("." + b) or (a, b) in first_party_pairs
+    # Mirror the shipped Android _sameOfficialSite check exactly.
+    # A sibling or parent-domain alias can invalidate an entire country feed.
+    return a == b or a.endswith("." + b)
 
 
 UTC_OFFSET_FALLBACK = {"ID": 7, "CL": -3, "RS": 1, "US": -8, "ZA": 2, "DE": 1, "CH": 1}

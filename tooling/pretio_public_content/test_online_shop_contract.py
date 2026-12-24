@@ -52,15 +52,15 @@ class OnlineShopContractTests(unittest.TestCase):
     def test_registered_marketplace_store_with_official_host_is_schema_compatible(self):
         self.assertFalse(self.validate_item())
 
-    def test_verified_plazavea_flyer_to_shop_alias_is_exact(self):
-        self.assertTrue(validator.official_match("www.plazavea.com.pe", "catalogos.plazavea.com.pe"))
+    def test_plazavea_alias_rejected_by_shipped_client(self):
+        self.assertFalse(validator.official_match("www.plazavea.com.pe", "catalogos.plazavea.com.pe"))
         self.assertFalse(validator.official_match("untrusted.plazavea.com.pe", "catalogos.plazavea.com.pe"))
         self.assertFalse(validator.official_match("plazavea.com.pe.evil.example", "catalogos.plazavea.com.pe"))
         self.assertFalse(validator.official_match("plazavea.com.pe", "other.plazavea.com.pe"))
         self.assertFalse(validator.official_match("example.com", "catalogos.example.com"))
 
-    def test_verified_alfamart_retailer_to_alfagift_catalog_alias_is_exact(self):
-        self.assertTrue(validator.official_match("www.alfamart.co.id", "blog.alfagift.id"))
+    def test_alfamart_alias_rejected_by_shipped_client(self):
+        self.assertFalse(validator.official_match("www.alfamart.co.id", "blog.alfagift.id"))
         self.assertFalse(validator.official_match("untrusted.alfamart.co.id", "blog.alfagift.id"))
         self.assertFalse(validator.official_match("alfamart.co.id.evil.example", "blog.alfagift.id"))
         self.assertFalse(validator.official_match("alfamart.co.id", "other.alfagift.id"))
