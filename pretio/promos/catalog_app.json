@@ -107,7 +107,8 @@
     "www.akkadiroots.com",
     "www.lezzetkapimda.com",
     "cosmeticca-iraq.com",
-    "bioshi.es"
+    "bioshi.es",
+    "organicfoodsandcafe.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3327,8 +3328,34 @@
           "country": "Spain"
         }
       ]
+    },
+    {
+      "id": "organic-foods-cafe-ae-dubai-offers",
+      "merchant": "Organic Foods & Café",
+      "publisher": "Organic Foods & Café",
+      "title": "Organic Foods & Café — Dubai online offers",
+      "summary": "Official retailer homepage with rotating Offers section. Dubai online delivery; prices and availability subject to checkout. Free delivery above AED 100; fees apply otherwise.",
+      "coverage_type": "national",
+      "coverage_label": "Dubai (online; confirm delivery)",
+      "content_type": "webview",
+      "url": "https://organicfoodsandcafe.com/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T19:31:01Z",
+      "status": "active",
+      "sort_order": 990,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T070239Z",
+  "catalog_revision": "pretio-catalog-20261224T193101Z",
   "schema_version": 2
 }
