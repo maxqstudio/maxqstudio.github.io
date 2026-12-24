@@ -1,0 +1,106 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "MY",
+  "currency": "MYR",
+  "revision": "pretio-global-MY-20261224T010020Z",
+  "generated_at": "2026-12-24T01:00:20Z",
+  "items": [
+    {
+      "id": "obs24-cyk-my-pg-10186",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Cameron strawberries 300 g (approx.) (George Town online)",
+      "normal_price": "11.90",
+      "promo_price": "10.12",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_e168bf30e774438891615e2dc318a6b8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.cykfoodway.com/product-page/strawberry-500g-pack",
+      "observed_at": "2026-12-24T01:00:20Z",
+      "package_size": "300 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cyk-my-pg-10409",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Australian avocado pear (1 pc) (George Town online)",
+      "normal_price": "7.00",
+      "promo_price": "6.65",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_040da984ba624158ae5efea1402353e8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.cykfoodway.com/product-page/australia-avacado-pear-nos",
+      "observed_at": "2026-12-24T01:00:20Z",
+      "package_size": "1 pc",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cyk-my-pg-10858",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Endive / frisee green 300 g (approx.) (George Town online)",
+      "normal_price": "7.20",
+      "promo_price": "5.76",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_7b4b9fd13d57483b93be7b209df8b1c1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.cykfoodway.com/product-page/endive-frisee-green-300-g",
+      "observed_at": "2026-12-24T01:00:20Z",
+      "package_size": "300 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cyk-my-pg-10113",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Enoki mushroom (pack) (George Town online)",
+      "normal_price": "1.40",
+      "promo_price": "1.26",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_0a4039bc0c5741aebcd5ee4608b87a19~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.cykfoodway.com/product-page/mushroom-enoki-pack",
+      "observed_at": "2026-12-24T01:00:20Z",
+      "package_size": "1 pack",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
+    }
+  ]
+}
