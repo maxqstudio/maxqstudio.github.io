@@ -106,7 +106,8 @@
     "www.supermercadosmytienda.com",
     "www.akkadiroots.com",
     "www.lezzetkapimda.com",
-    "cosmeticca-iraq.com"
+    "cosmeticca-iraq.com",
+    "bioshi.es"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3304,8 +3305,30 @@
           "country": "Iraq"
         }
       ]
+    },
+    {
+      "id": "bioshi-es-ofertas",
+      "merchant": "Bioshi",
+      "publisher": "Bioshi",
+      "title": "Bioshi Ofertas — España",
+      "summary": "Official Spanish-market online discounts against retailer’s lowest price in the previous 30 days. One-time purchase; delivery options and fees depend on the address and order weight.",
+      "coverage_type": "national",
+      "coverage_label": "Spain (online; check delivery)",
+      "content_type": "webview",
+      "url": "https://bioshi.es/es/products?promocja=1",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-24T07:02:39Z",
+      "status": "active",
+      "sort_order": 989,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T063047Z",
+  "catalog_revision": "pretio-catalog-20261224T070239Z",
   "schema_version": 2
 }
