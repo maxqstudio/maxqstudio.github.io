@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-20261224T113234Z",
-  "generated_at": "2026-12-24T11:32:34Z",
+  "revision": "pretio-global-ID-20261224T115854Z",
+  "generated_at": "2026-12-24T11:58:54Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1156,6 +1156,228 @@
           "country": "Indonesia",
           "province_code": "31",
           "province": "Daerah Khusus Ibukota Jakarta"
+        }
+      ]
+    },
+    {
+      "id": "indomaret-id-makarizo-amber-wood-100ml-20261224",
+      "catalog_id": "indomaret-national-live",
+      "retailer": "Indomaret",
+      "product_name": "Makarizo Hair Energy Scentsations Amber Wood 100 ml (Jawa, Bali, selected Lombok cities)",
+      "normal_price": "31900",
+      "promo_price": "26900",
+      "currency": "IDR",
+      "image_url": "https://makarizo.com/wp-content/uploads/2025/08/Hair-Energy-Scentsations-Amber-Wood-100mL-Imagery-20230404-1.png",
+      "source_url": "https://www.indomaret.co.id/wp-content/uploads/HMI-24Des.pdf#page=2",
+      "observed_at": "2026-12-24T11:58:54Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30",
+      "package_size": "100 ml",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "51",
+          "province": "Bali"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1644131",
+          "city": "Gerung"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1635882",
+          "city": "Mataram"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1630662",
+          "city": "Praya"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1627957",
+          "city": "Selong"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1624997",
+          "city": "Tanjung"
+        }
+      ]
+    },
+    {
+      "id": "indomaret-id-makarizo-white-musk-100ml-20261224",
+      "catalog_id": "indomaret-national-live",
+      "retailer": "Indomaret",
+      "product_name": "Makarizo Hair Energy Scentsations White Musk 100 ml (Jawa, Bali, selected Lombok cities)",
+      "normal_price": "31900",
+      "promo_price": "26900",
+      "currency": "IDR",
+      "image_url": "https://makarizo.com/wp-content/uploads/2025/08/Hair-Energy-Scentsations-WM-100mL-Imagery-20220627-1.png",
+      "source_url": "https://www.indomaret.co.id/wp-content/uploads/HMI-24Des.pdf#page=2",
+      "observed_at": "2026-12-24T11:58:54Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-30",
+      "package_size": "100 ml",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "51",
+          "province": "Bali"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1644131",
+          "city": "Gerung"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1635882",
+          "city": "Mataram"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1630662",
+          "city": "Praya"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1627957",
+          "city": "Selong"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "52",
+          "province": "Nusa Tenggara Barat",
+          "city_code": "geonames:1624997",
+          "city": "Tanjung"
         }
       ]
     }
