@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CL",
   "currency": "CLP",
-  "revision": "pretio-global-CL-20261224T213620Z",
-  "generated_at": "2026-12-24T21:36:20Z",
+  "revision": "pretio-global-CL-20261224T223139Z",
+  "generated_at": "2026-12-24T22:31:39Z",
   "items": [
     {
       "id": "alvi-cl-nescafe-tradicion-170g-20261125-club",
@@ -571,63 +571,19 @@
       ]
     },
     {
-      "id": "tottus-cl-140788923",
-      "catalog_id": "tottus-country-cl",
-      "retailer": "Tottus",
-      "product_name": "Azúcar Granulada Iansa 900 g",
-      "brand": "Iansa",
-      "package_size": "900 g",
-      "normal_price": "1320",
-      "promo_price": "1000",
-      "currency": "CLP",
-      "image_url": "https://media.tottus.cl/tottusCL/80002826_1/width=240,height=240,quality=70,format=webp,fit=pad",
-      "source_url": "https://www.tottus.cl/tottus-cl/articulo/140788923/azucar-granulada-iansa-900-gr/140788924",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logotipo_Tottus.svg",
-      "observed_at": "2026-11-23T02:45:00Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CL",
-          "country": "Chile"
-        }
-      ]
-    },
-    {
       "id": "tottus-cl-150094189",
       "catalog_id": "tottus-country-cl",
       "retailer": "Tottus",
-      "product_name": "Atún Lomitos en Agua Tottus 140 g",
+      "product_name": "Atún Lomitos en Agua Tottus 140 g (online; verifica precio y disponibilidad local)",
       "brand": "Tottus",
       "package_size": "140 g",
       "normal_price": "1350",
-      "promo_price": "1000",
+      "promo_price": "990",
       "currency": "CLP",
       "image_url": "https://media.tottus.cl/tottusCL/80008084_2/width=240,height=240,quality=70,format=webp,fit=pad",
       "source_url": "https://www.tottus.cl/tottus-cl/articulo/150094189/atun-lomito-agua-tottus-140gr/150094190",
       "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logotipo_Tottus.svg",
-      "observed_at": "2026-11-23T02:45:00Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CL",
-          "country": "Chile"
-        }
-      ]
-    },
-    {
-      "id": "tottus-cl-110607034",
-      "catalog_id": "tottus-country-cl",
-      "retailer": "Tottus",
-      "product_name": "Arroz Tottus G2 Grano Largo Fino 1 Kg",
-      "brand": "Tottus",
-      "package_size": "1 kg",
-      "normal_price": "1290",
-      "promo_price": "1000",
-      "currency": "CLP",
-      "image_url": "https://media.tottus.cl/tottusCL/20314273_1/width=240,height=240,quality=70,format=webp,fit=pad",
-      "source_url": "https://www.tottus.cl/tottus-cl/articulo/110607034/arroz-tottus-g2-largo-fino-1-kg/110607035",
-      "logo_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Logotipo_Tottus.svg",
-      "observed_at": "2026-11-23T02:45:00Z",
+      "observed_at": "2026-12-24T22:31:39Z",
       "locations": [
         {
           "type": "country",
