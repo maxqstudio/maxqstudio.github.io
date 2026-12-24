@@ -1,0 +1,82 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "TR",
+  "currency": "TRY",
+  "revision": "pretio-global-TR-20261224T052832Z",
+  "generated_at": "2026-12-24T05:28:32Z",
+  "items": [
+    {
+      "id": "obs24-lezzet-tr-soup",
+      "catalog_id": "lezzetkapimda-tr-izmit-firsatlar",
+      "retailer": "Lezzetkapımda",
+      "product_name": "Doğal Hazır Çorba Avantaj Paketi (online; delivery subject to address)",
+      "normal_price": "2870",
+      "promo_price": "2700",
+      "currency": "TRY",
+      "image_url": "https://static.wixstatic.com/media/5a882e_7c69b68ffaf344f3989f1fc881af8b53~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.lezzetkapimda.com/product-page/6-l%C4%B1-avantaj-paketi-do%C4%9Fal-haz%C4%B1r-%C3%A7orbalar-6-x-660-ml",
+      "observed_at": "2026-12-24T05:28:32Z",
+      "package_size": "6 × 660 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "TR",
+          "country": "Turkey",
+          "province_code": "geonames:742865",
+          "province": "Kocaeli",
+          "city_code": "geonames:745028",
+          "city": "İzmit"
+        }
+      ]
+    },
+    {
+      "id": "obs24-lezzet-tr-cheesecake",
+      "catalog_id": "lezzetkapimda-tr-izmit-firsatlar",
+      "retailer": "Lezzetkapımda",
+      "product_name": "Frambuazlı Cheesecake (online; delivery subject to address)",
+      "normal_price": "1600",
+      "promo_price": "1450",
+      "currency": "TRY",
+      "image_url": "https://static.wixstatic.com/media/5a882e_9f74fef7d0d044f98371992520a06bea~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
+      "source_url": "https://www.lezzetkapimda.com/product-page/frambuazl%C4%B1-cheesecake-160-g-12-dilim-kutu",
+      "observed_at": "2026-12-24T05:28:32Z",
+      "package_size": "12 × 160 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "TR",
+          "country": "Turkey",
+          "province_code": "geonames:742865",
+          "province": "Kocaeli",
+          "city_code": "geonames:745028",
+          "city": "İzmit"
+        }
+      ]
+    },
+    {
+      "id": "obs24-lezzet-tr-sultan",
+      "catalog_id": "lezzetkapimda-tr-izmit-firsatlar",
+      "retailer": "Lezzetkapımda",
+      "product_name": "Premium Pasta Sultan Tatlısı (online; delivery subject to address)",
+      "normal_price": "1350",
+      "promo_price": "1264",
+      "currency": "TRY",
+      "image_url": "https://static.wixstatic.com/media/5a882e_bc7223397cbb4807b6558971897cd1ed~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.lezzetkapimda.com/product-page/premi%CC%87um-pasta-sultan-tatlisi-130-g-8-dilim",
+      "observed_at": "2026-12-24T05:28:32Z",
+      "package_size": "8 × 130 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "TR",
+          "country": "Turkey",
+          "province_code": "geonames:742865",
+          "province": "Kocaeli",
+          "city_code": "geonames:745028",
+          "city": "İzmit"
+        }
+      ]
+    }
+  ]
+}
