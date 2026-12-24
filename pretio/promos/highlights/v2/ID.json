@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261224T115854Z",
-  "generated_at": "2026-12-24T11:58:54Z",
+  "revision": "pretio-highlights-v2-ID-20261224T123239Z",
+  "generated_at": "2026-12-24T12:32:39Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1378,6 +1378,28 @@
           "province": "Nusa Tenggara Barat",
           "city_code": "geonames:1624997",
           "city": "Tanjung"
+        }
+      ]
+    },
+    {
+      "id": "alfamart-id-merries-goodskin-nbs40-20261224",
+      "catalog_id": "alfamart-national-live",
+      "retailer": "Alfamart",
+      "product_name": "Merries Good Skin Pants NB-S 40 pcs (excludes rest areas, airports, stations and ports)",
+      "normal_price": "76600",
+      "promo_price": "57500",
+      "currency": "IDR",
+      "image_url": "https://merries.co.id/img/Good%20Skin_NBS40%20Perspective.png",
+      "source_url": "https://www.alfamart.co.id/promo-detail/paling-murah-sejagat-22",
+      "observed_at": "2026-12-24T12:32:39Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-31",
+      "package_size": "40 pcs",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
         }
       ]
     }

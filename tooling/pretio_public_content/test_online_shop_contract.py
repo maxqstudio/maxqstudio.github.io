@@ -59,6 +59,13 @@ class OnlineShopContractTests(unittest.TestCase):
         self.assertFalse(validator.official_match("plazavea.com.pe", "other.plazavea.com.pe"))
         self.assertFalse(validator.official_match("example.com", "catalogos.example.com"))
 
+    def test_verified_alfamart_retailer_to_alfagift_catalog_alias_is_exact(self):
+        self.assertTrue(validator.official_match("www.alfamart.co.id", "blog.alfagift.id"))
+        self.assertFalse(validator.official_match("untrusted.alfamart.co.id", "blog.alfagift.id"))
+        self.assertFalse(validator.official_match("alfamart.co.id.evil.example", "blog.alfagift.id"))
+        self.assertFalse(validator.official_match("alfamart.co.id", "other.alfagift.id"))
+        self.assertFalse(validator.official_match("blog.alfagift.id", "alfamart.co.id"))
+
     def test_google_shopping_discovery_is_not_an_acceptable_source_url(self):
         with self.assertRaisesRegex(validator.Invalid, "not the catalog's official website"):
             self.validate_item({"source_url": "https://www.google.com/search?tbm=shop&q=sku-123"})
