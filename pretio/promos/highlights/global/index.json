@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v4",
   "schema_version": 4,
-  "revision": "2026-12-25T18:02:41Z",
+  "revision": "pretio-global-index-70ebc3602460dbdb982c0f17",
   "countries": [
     {
       "code": "AE",
@@ -23,8 +23,8 @@
       "code": "CL",
       "document_id": "CL",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/CL.json",
-      "revision": "pretio-global-CL-604844987654bac238529896",
-      "sha256": "d0d106bf681d3d3bc0098cbe1b43bd918d85a96418edbfbb539c91eb9b2da0af",
+      "revision": "pretio-global-CL-c3451242d524697d9fbdbb60",
+      "sha256": "78cd817b1f3d5527327661dc42d884b5ede857f18cef2257c257d5f656971e3e",
       "timezone": "America/Santiago"
     },
     {
