@@ -190,10 +190,33 @@ class CrawlerAdapterTests(unittest.TestCase):
           <a href="https://www.aldi-nord.de/produkt/jogurt-999.html">x</a>
         </div>
         """
+        product = {
+            "productSlug": "speisekartoffeln-1041207", "isAvailable": True,
+            "isComingSoon": False, "isRecall": False,
+            "currentPrice": {"priceValue": 1.49, "strikePrice": {"strikePriceValue": 2.49}},
+            "promotionPrices": [{"priceValue": 1.49, "strikePrice": {"strikePriceValue": 2.49},
+                                 "validFromLocalDate": "2026-12-01", "validUntilLocalDate": "2026-12-06"}],
+        }
+        def page(metadata):
+            api = [["OFFER_GET", {"req": {"week": "current"}, "res": {"algoliaDataMap": {
+                "1041207": metadata, "999": {**metadata, "productSlug": "jogurt-999"}
+            }}}]]
+            return sample_html + '<script id="__NEXT_DATA__" type="application/json">' + json.dumps(
+                {"props": {"pageProps": {"apiData": json.dumps(api)}}}
+            ) + '</script>'
         offers = adapter.parse_html(
-            sample_html, locations=locs, observed_at="2026-12-06T14:00:00Z"
+            page(product), locations=locs, observed_at="2026-12-06T14:00:00Z"
         )
         self.assertEqual(len(offers), 1)
+        self.assertEqual(offers[0].valid_from, "2026-12-01")
+        self.assertEqual(offers[0].valid_until, "2026-12-06")
+        self.assertEqual(adapter.parse_html(page(product), locations=locs, observed_at="2026-12-06T23:00:00Z"), [])
+        self.assertEqual(adapter.parse_html(page(product), locations=locs, observed_at="2026-11-30T22:00:00Z"), [])
+        self.assertEqual(adapter.parse_html(page({**product, "currentPrice": {"priceValue": 2.49}}), locations=locs, observed_at="2026-12-06T14:00:00Z"), [])
+        self.assertEqual(adapter.parse_html(page({**product, "isAvailable": False}), locations=locs, observed_at="2026-12-06T14:00:00Z"), [])
+        self.assertEqual(adapter.parse_html(page({**product, "promotionPrices": []}), locations=locs, observed_at="2026-12-06T14:00:00Z"), [])
+        with self.assertRaises(ValueError):
+            adapter.parse_html(sample_html, locations=locs, observed_at="2026-12-06T14:00:00Z")
         self.assertEqual(offers[0].product_name, "Speisekartoffeln")
         self.assertEqual(offers[0].normal_price, "2.49")
         self.assertEqual(offers[0].promo_price, "1.49")

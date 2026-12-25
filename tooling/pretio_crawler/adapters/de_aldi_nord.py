@@ -2,10 +2,12 @@
 from __future__ import annotations
 
 import html as html_mod
+import json
 import re
-from datetime import date
+from datetime import date, datetime
 from decimal import Decimal
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from ..models import (
     CrawledOffer,
@@ -35,6 +37,28 @@ class DeAldiNordAdapter:
         locations: list[dict[str, str]],
         observed_at: str,
     ) -> list[CrawledOffer]:
+        # Current-week tiles can remain online after their offer ends. Match each
+        # rendered price pair to the official structured offer dates and availability.
+        match = re.search(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', page_html, re.S)
+        if match is None:
+            raise ValueError("ALDI Nord offer metadata missing")
+        data = json.loads(match.group(1))
+        responses = json.loads(data["props"]["pageProps"]["apiData"])
+        current = [entry[1]["res"]["algoliaDataMap"] for entry in responses
+                   if entry[0] == "OFFER_GET" and entry[1]["req"].get("week") == "current"]
+        if len(current) != 1:
+            raise ValueError("ALDI Nord current-week offer metadata missing or ambiguous")
+        by_slug = {}
+        for product in current[0].values():
+            slug = product.get("productSlug")
+            if not isinstance(slug, str) or not slug:
+                continue
+            if slug in by_slug:
+                raise ValueError("ALDI Nord duplicate product slug")
+            by_slug[slug] = product
+        market_day = datetime.fromisoformat(observed_at.replace("Z", "+00:00")).astimezone(
+            ZoneInfo("Europe/Berlin")
+        ).date()
         offers: list[CrawledOffer] = []
         seen_ids: set[str] = set()
         tiles = re.split(r'(?=<div class="product-tile")', page_html)[1:]
@@ -63,7 +87,8 @@ class DeAldiNordAdapter:
             if not normal_str or not promo_str:
                 continue
             normal_dec, promo_dec = Decimal(normal_str), Decimal(promo_str)
-            if normal_dec <= 0 or promo_dec <= 0 or promo_dec >= normal_dec:
+            if (normal_dec <= 0 or promo_dec <= 0 or promo_dec >= normal_dec
+                    or (normal_dec - promo_dec) / normal_dec < Decimal("0.05")):
                 continue
 
             brand_m = re.search(r'data-testid="brand-name">([^<]+)<', tile)
@@ -83,6 +108,33 @@ class DeAldiNordAdapter:
             image_url = html_mod.unescape(img_m.group(1)).strip()
             if not image_url.startswith("https://"):
                 continue
+
+            slug = source_url.rsplit("/", 1)[-1].removesuffix(".html")
+            product = by_slug.get(slug)
+            if (not product or product.get("isAvailable") is not True
+                    or product.get("isComingSoon") is not False or product.get("isRecall") is not False):
+                continue
+            current_price = product.get("currentPrice") or {}
+            current_strike = current_price.get("strikePrice") or {}
+            if (format_price(str(current_price.get("priceValue")), decimals=2) != promo_str
+                    or format_price(str(current_strike.get("strikePriceValue")), decimals=2) != normal_str):
+                continue
+            date_pairs = set()
+            for promotion in product.get("promotionPrices", []):
+                strike = promotion.get("strikePrice") or {}
+                if (format_price(str(promotion.get("priceValue")), decimals=2) != promo_str
+                        or format_price(str(strike.get("strikePriceValue")), decimals=2) != normal_str):
+                    continue
+                try:
+                    start = date.fromisoformat(promotion["validFromLocalDate"])
+                    end = date.fromisoformat(promotion["validUntilLocalDate"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if start <= market_day <= end:
+                    date_pairs.add((start.isoformat(), end.isoformat()))
+            if len(date_pairs) != 1:
+                continue
+            valid_from, valid_until = date_pairs.pop()
 
             sku_m = re.search(r"-(\d+)\.html$", source_url)
             sku = sku_m.group(1) if sku_m else slugify(raw_name, 32)
@@ -108,6 +160,8 @@ class DeAldiNordAdapter:
                     logo_url=LOGO_URL,
                     observed_at=observed_at,
                     locations=locations,
+                    valid_from=valid_from,
+                    valid_until=valid_until,
                 )
             )
 
