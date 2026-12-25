@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-20261224T180148Z",
-  "generated_at": "2026-12-24T18:01:48Z",
+  "revision": "pretio-global-PL-20261225T103654Z",
+  "generated_at": "2026-12-25T10:36:54Z",
   "items": [
     {
       "id": "obs24-auchan-pl-00871064",
@@ -16,7 +16,7 @@
       "currency": "PLN",
       "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/c76565f1-2b3f-429a-9937-2318364c1471/200x200.webp",
       "source_url": "https://zakupy.auchan.pl/products/skyr-jogurt-typu-islandzkiego-naturalny-pi%C4%85tnica-150-g/00871064",
-      "observed_at": "2026-12-24T18:01:48Z",
+      "observed_at": "2026-12-25T10:36:54Z",
       "locations": [
         {
           "type": "city",
@@ -27,7 +27,9 @@
           "city_code": "geonames:756135",
           "city": "Warsaw"
         }
-      ]
+      ],
+      "valid_from": "2026-12-17",
+      "valid_until": "2026-12-27"
     },
     {
       "id": "obs24-auchan-pl-00657987",
@@ -39,7 +41,7 @@
       "currency": "PLN",
       "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/a1701905-0c8f-4903-a015-c2016ae4bf89/200x200.webp",
       "source_url": "https://zakupy.auchan.pl/products/skyr-jogurt-typu-islandzkiego-waniliowy-pi%C4%85tnica-150-g/00657987",
-      "observed_at": "2026-12-24T18:01:48Z",
+      "observed_at": "2026-12-25T10:36:54Z",
       "locations": [
         {
           "type": "city",
@@ -50,7 +52,9 @@
           "city_code": "geonames:756135",
           "city": "Warsaw"
         }
-      ]
+      ],
+      "valid_from": "2026-12-17",
+      "valid_until": "2026-12-27"
     }
   ]
 }
