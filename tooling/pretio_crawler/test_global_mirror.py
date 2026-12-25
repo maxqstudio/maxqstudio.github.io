@@ -73,7 +73,7 @@ class GlobalMirrorTest(unittest.TestCase):
                 "generated_at": item["observed_at"], "items": [item]}
         index_path = directory / "index.json"
         zones = {x["code"]: x["timezone"] for x in json.loads(index_path.read_bytes())["countries"]}
-        zones["MY"] = "Asia/Kuala_Lumpur"
+        zones["MY"] = "Asia/Kuching"
         before = self.legacy_digest()
         (directory / "MY.json").write_text(json.dumps(feed), encoding="utf-8")
         with tempfile.TemporaryDirectory() as temp:

@@ -23,6 +23,21 @@ MAX_BYTES = 900 * 1024
 INDEX_FIELDS = {"schema", "schema_version", "revision", "countries"}
 ENTRY_FIELDS = {"code", "document_id", "url", "revision", "sha256", "timezone"}
 CURRENCY_FIELDS = {"code", "name", "symbol", "default_decimal_digits", "symbol_position", "countries"}
+CLIENT_SLIM_TIMEZONES_PATH = Path(__file__).with_name("client_slim_timezones.txt")
+
+
+def load_client_slim_timezones(path=CLIENT_SLIM_TIMEZONES_PATH):
+    """Load the 341 canonical IANA zones bundled in Pretio 1.5.8/1.5.9 slim tzdb."""
+    zones = {
+        line.strip()
+        for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.lstrip().startswith("#")
+    }
+    require(bool(zones), "empty client slim timezone allowlist")
+    return frozenset(zones)
+
+
+CLIENT_SLIM_TIMEZONES = load_client_slim_timezones()
 
 
 def _unique_object(pairs):
@@ -98,6 +113,10 @@ def load_zone_table(path):
 def market_date(cc, zone, zones, as_of=None, now=None):
     _client_text(zone, 64, f"{cc}.timezone")
     require(zone in zones.get(cc, set()), f"{cc}: timezone not associated with market")
+    require(
+        zone in CLIENT_SLIM_TIMEZONES,
+        f"{cc}: timezone '{zone}' unsupported by Pretio 1.5.8/1.5.9 slim tzdb",
+    )
     try:
         tz = ZoneInfo(zone)
     except ZoneInfoNotFoundError as exc:

@@ -13,7 +13,7 @@ from validate_global_highlights import (
 
 ROOT = Path(__file__).resolve().parents[2]
 AS_OF = date(2026, 12, 23)
-ZONES = {"MY": {"Asia/Kuala_Lumpur", "Asia/Kuching"}, "DE": {"Europe/Berlin"}}
+ZONES = {"MY": {"Asia/Kuala_Lumpur", "Asia/Kuching"}, "DE": {"Europe/Berlin"}, "NL": {"Europe/Amsterdam"}}
 
 
 class GlobalHighlightContract(unittest.TestCase):
@@ -41,7 +41,7 @@ class GlobalHighlightContract(unittest.TestCase):
     def write(self, feed=None):
         (self.candidate / "MY.json").write_text(json.dumps(feed or self.feed), encoding="utf-8")
 
-    def build(self, zone="Asia/Kuala_Lumpur"):
+    def build(self, zone="Asia/Kuching"):
         return build_candidate_index(ROOT, self.candidate, {"MY": zone}, ZONES, AS_OF)
 
     def test_new_market_index_matches_android_contract(self):
@@ -50,12 +50,19 @@ class GlobalHighlightContract(unittest.TestCase):
         self.assertEqual(index["schema"], "pretio.product_highlights.index.v4")
         self.assertEqual(index["schema_version"], 4)
         self.assertEqual(index["countries"][0]["url"], BASE + "/MY.json")
-        self.assertEqual(index["countries"][0]["timezone"], "Asia/Kuala_Lumpur")
+        self.assertEqual(index["countries"][0]["timezone"], "Asia/Kuching")
         self.assertEqual(validate_candidate(ROOT, self.candidate, ZONES, AS_OF), index)
+
+    def test_slim_tzdb_incompatible_alias_rejected(self):
+        self.write()
+        with self.assertRaisesRegex(Invalid, "slim tzdb"):
+            self.build("Asia/Kuala_Lumpur")
+        with self.assertRaisesRegex(Invalid, "slim tzdb"):
+            market_date("NL", "Europe/Amsterdam", ZONES)
 
     def test_market_date_and_wrong_country_timezone(self):
         now = datetime(2026, 12, 23, 16, 0, tzinfo=timezone.utc)
-        self.assertEqual(market_date("MY", "Asia/Kuala_Lumpur", ZONES, now=now), date(2026, 12, 24))
+        self.assertEqual(market_date("MY", "Asia/Kuching", ZONES, now=now), date(2026, 12, 24))
         self.write()
         with self.assertRaises(Invalid):
             self.build("Europe/Berlin")
