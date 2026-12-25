@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-d46ca25b775f903d1243ceda",
-  "generated_at": "2026-12-25T07:42:19Z",
+  "revision": "pretio-global-ID-20261225T080439Z",
+  "generated_at": "2026-12-25T08:04:39Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1110,6 +1110,33 @@
         }
       ],
       "barcode": "8993163505128"
+    },
+    {
+      "id": "grandlucky-id-fan-orange-1l-20261223",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "FAN Orange Juice 100% Natural 1 L (GrandLucky Jatabek; selama stok ada)",
+      "normal_price": "39900",
+      "promo_price": "33900",
+      "currency": "IDR",
+      "image_url": "https://new-sevegep.com.cy/wp-content/uploads/2020/12/fan-orange-1-ltr_-300x500.png",
+      "source_url": "https://promo.grandlucky.co.id/assets/uploads/1797994100_%5BJSM-Jatabek%5D%2023-27%20Dec26.pdf#page=12",
+      "observed_at": "2026-12-25T07:35:32Z",
+      "brand": "FAN",
+      "package_size": "1 L",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
     }
   ]
 }
