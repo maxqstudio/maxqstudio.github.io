@@ -3,7 +3,77 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-fea38e8af1c4e8b7f43318bc",
-  "generated_at": "2026-12-24T14:33:07Z",
-  "items": []
+  "revision": "pretio-global-PE-20261225T150023Z",
+  "generated_at": "2026-12-25T15:00:23Z",
+  "items": [
+    {
+      "id": "obs24-metro-pe-39182755",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Panetón con Chispas Sabor Chocolate Cuisine & Co Caja 500g (online, Lima; max. 1 ud.)",
+      "normal_price": "21.90",
+      "promo_price": "16.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/613493/930925-01-69631.jpg?v=638979609773630000",
+      "source_url": "https://www.metro.pe/paneton-con-chispas-sabor-chocolate-cuisine-co-caja-500g/p",
+      "observed_at": "2026-12-25T15:00:23Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-37018",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Panetón Tradicional Metro Bolsa 800g (online, Lima; max. 1 ud.)",
+      "normal_price": "11.90",
+      "promo_price": "9.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/592330/5365-01-18527.jpg?v=638854329783030000",
+      "source_url": "https://www.metro.pe/paneton-tradicional-metro-bolsa-800g/p",
+      "observed_at": "2026-12-25T15:00:23Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "obs24-metro-pe-39153575",
+      "catalog_id": "metro-pe-online-catalogs",
+      "retailer": "Metro",
+      "product_name": "Queso Crema con Sauco Delice 150g (online, Lima; max. 1 ud.)",
+      "normal_price": "23.90",
+      "promo_price": "17.90",
+      "currency": "PEN",
+      "image_url": "https://metroio.vtexassets.com/arquivos/ids/627404/771276003-1-51945.jpg?v=639035877855500000",
+      "source_url": "https://www.metro.pe/queso-crema-con-sauco-delice-150g-771276003/p",
+      "observed_at": "2026-12-25T15:00:23Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PE",
+          "country": "Peru",
+          "province_code": "geonames:3936451",
+          "province": "Lima Province",
+          "city_code": "geonames:3936456",
+          "city": "Lima"
+        }
+      ]
+    }
+  ]
 }
