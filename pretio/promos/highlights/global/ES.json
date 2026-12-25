@@ -3,29 +3,9 @@
   "schema_version": 2,
   "country": "ES",
   "currency": "EUR",
-  "revision": "pretio-global-ES-20261225T030315Z",
-  "generated_at": "2026-12-25T03:03:15Z",
+  "revision": "pretio-global-ES-20261225T213107Z",
+  "generated_at": "2026-12-25T21:31:07Z",
   "items": [
-    {
-      "id": "obs24-bioshi-es-boswena-prune",
-      "catalog_id": "bioshi-es-ofertas",
-      "retailer": "Bioshi",
-      "product_name": "Boswena Ciruela Pasa 1 kg (online; prior 30-day low)",
-      "normal_price": "7.53",
-      "promo_price": "6.21",
-      "currency": "EUR",
-      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/3b1eac491125b310adaad3dcd339e2cf/pol_pl_Sliwka-suszona-1-kg-Boswena-105945_1.png.webp",
-      "source_url": "https://bioshi.es/es/products/ciruela-pasa-1-kg-boswena-105945",
-      "observed_at": "2026-12-25T02:32:00Z",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ES",
-          "country": "Spain"
-        }
-      ]
-    },
     {
       "id": "obs24-bioshi-es-terrasana-shoyu",
       "catalog_id": "bioshi-es-ofertas",
@@ -36,7 +16,7 @@
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/136d37b2b7e30cfc5303cfce900544d1/pol_pl_Sos-sojowy-shoyu-z-dozownikiem-BIO-150-ml-Terrasana-101494_1.png.webp",
       "source_url": "https://bioshi.es/es/products/salsa-de-soja-shoyu-con-dosificador-bio-150-ml-terrasana-101494",
-      "observed_at": "2026-12-25T02:32:00Z",
+      "observed_at": "2026-12-25T21:31:07Z",
       "package_size": "150 ml",
       "locations": [
         {
@@ -56,8 +36,28 @@
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/82698db2a45754fcf271eafdda54a544/pol_pl_Weganska-czekolada-truskawkowa-BIO-80-g-Super-Fudgio-48709_1.jpg.webp",
       "source_url": "https://bioshi.es/es/products/chocolate-vegano-ecologico-de-fresa-80-g-super-fudgio-48709",
-      "observed_at": "2026-12-25T02:32:00Z",
+      "observed_at": "2026-12-25T21:31:07Z",
       "package_size": "80 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-tola-almonds-99313",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Tola Almendras tostadas-saladas 2 kg (online; prior 30-day low)",
+      "normal_price": "38.55",
+      "promo_price": "31.09",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/e45778d57c5bf601d00a62e820d7fe81/pol_pl_Migdaly-prazono-solone-2-kg-Tola-99313_1.png",
+      "source_url": "https://bioshi.es/es/products/almendras-tostadas-saladas-2-kg-tola-99313",
+      "observed_at": "2026-12-25T21:31:07Z",
+      "package_size": "2 kg",
       "locations": [
         {
           "type": "country",
