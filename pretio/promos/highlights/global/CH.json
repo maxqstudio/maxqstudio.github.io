@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-global-CH-20261225T043447Z",
-  "generated_at": "2026-12-25T04:34:47Z",
+  "revision": "pretio-global-CH-20261225T145739Z",
+  "generated_at": "2026-12-25T14:57:39Z",
   "items": [
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
@@ -142,28 +142,6 @@
       "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
       "observed_at": "2026-12-25T04:02:00Z",
       "package_size": "240 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CH",
-          "country": "Switzerland"
-        }
-      ]
-    },
-    {
-      "id": "aldi-suisse-ch-000000000000304228",
-      "catalog_id": "aldi-suisse-ch-country",
-      "retailer": "ALDI Suisse",
-      "product_name": "Hansaplast Wundspray",
-      "brand": "Hansaplast",
-      "package_size": "50 ml",
-      "normal_price": "4.99",
-      "promo_price": "4.89",
-      "currency": "CHF",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/26f9ade8-b04a-4a81-82c2-3534a415752f/Wundspray",
-      "source_url": "https://www.aldi-suisse.ch/de/produkt/hansaplast-wundspray-000000000000304228",
-      "observed_at": "2026-11-23T02:44:00Z",
-      "valid_from": "2026-11-16",
       "locations": [
         {
           "type": "country",
