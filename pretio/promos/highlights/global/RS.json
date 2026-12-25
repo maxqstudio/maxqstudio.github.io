@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-global-RS-20261225T003519Z",
-  "generated_at": "2026-12-25T00:35:19Z",
+  "revision": "pretio-global-RS-20261225T010238Z",
+  "generated_at": "2026-12-25T01:02:38Z",
   "items": [
     {
       "id": "lidl-rs-11030083-limun",
@@ -92,44 +92,164 @@
       ]
     },
     {
-      "id": "maxi-rs-7478963-heineken-pivo-heineken-0-33l-limenka",
+      "id": "maxi-rs-7233616",
       "catalog_id": "maxi-rs-country",
       "retailer": "Maxi",
-      "product_name": "Heineken Pivo Heineken 0,33l limenka",
-      "normal_price": "104.99",
-      "promo_price": "69.99",
+      "product_name": "Perfex Mega dvoslojni 2/1 (online advertised; check price and stock by address)",
+      "normal_price": "219.99",
+      "promo_price": "169.99",
       "currency": "RSD",
-      "image_url": "https://static.maxi.rs/medias/sys_master/products/hd8/hc9/9290290561054.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-      "source_url": "https://www.maxi.rs/Picje-kafa-i-chaj/Pivo/Svetlo/Pivo-Heineken-0-33l-limenka/p/7478963",
+      "image_url": "https://static.maxi.rs/medias/sys_master/products/h3f/h44/9185926283294.jpg",
+      "source_url": "https://www.maxi.rs/Kucjna-hemija-i-papirna-galanterija/Papirna-galanterija/Ubrusi/Ubrus-Mega-dvoslojni-Perfex-2-1/p/7233616",
       "logo_url": "https://www.maxi.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:52:05Z",
-      "brand": "Heineken",
+      "observed_at": "2026-12-25T01:02:38Z",
+      "brand": "Perfex",
+      "package_size": "2 rolls",
+      "valid_until": "2027-01-14",
       "locations": [
         {
-          "type": "country",
+          "type": "city",
           "country_code": "RS",
-          "country": "Serbia"
+          "country": "Serbia",
+          "province_code": "RS-00",
+          "province": "Beograd",
+          "city_code": "RS-00:beograd",
+          "city": "Beograd"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-04",
+          "province": "Južnobanatski okrug",
+          "city_code": "RS-04:pancevo",
+          "city": "Pančevo"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-06",
+          "province": "Južnobački okrug",
+          "city_code": "RS-06:novi-sad",
+          "city": "Novi Sad"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-20",
+          "province": "Nišavski okrug",
+          "city_code": "RS-20:nis",
+          "city": "Niš"
         }
       ]
     },
     {
-      "id": "maxi-rs-7176016-grand-kafa-mlevena-grand-gold-200g",
+      "id": "maxi-rs-7199188",
       "catalog_id": "maxi-rs-country",
       "retailer": "Maxi",
-      "product_name": "Grand Kafa mlevena Grand Gold 200g",
-      "normal_price": "489.99",
-      "promo_price": "419.99",
+      "product_name": "Maxi Jumbo kuhinjski ubrus u boji 1/1 (online advertised; check price and stock by address)",
+      "normal_price": "279.99",
+      "promo_price": "229.99",
       "currency": "RSD",
-      "image_url": "https://static.maxi.rs/medias/sys_master/products/hdc/hbb/9189928927262.jpg?buildNumber=a9f2e53372062d0a3c294b6efbbae500b736fb9decc0161ff3ce37945bb5860a&imwidth=300",
-      "source_url": "https://www.maxi.rs/Picje-kafa-i-chaj/Kafa/Tradicionalna-kafa/Kafa-mlevena-Grand-Gold-200g/p/7176016",
+      "image_url": "https://static.maxi.rs/medias/sys_master/products/hc4/h21/9262504837150.jpg",
+      "source_url": "https://www.maxi.rs/Kucjna-hemija-i-papirna-galanterija/Papirna-galanterija/Ubrusi/Kuhinjski-ubrus-u-boji-Jumbo-Maxi-1-1/p/7199188",
       "logo_url": "https://www.maxi.rs/favicon.ico",
-      "observed_at": "2026-11-23T02:52:05Z",
-      "brand": "Grand",
+      "observed_at": "2026-12-25T01:02:38Z",
+      "brand": "Maxi",
+      "package_size": "1 roll",
+      "valid_until": "2027-01-04",
       "locations": [
         {
-          "type": "country",
+          "type": "city",
           "country_code": "RS",
-          "country": "Serbia"
+          "country": "Serbia",
+          "province_code": "RS-00",
+          "province": "Beograd",
+          "city_code": "RS-00:beograd",
+          "city": "Beograd"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-04",
+          "province": "Južnobanatski okrug",
+          "city_code": "RS-04:pancevo",
+          "city": "Pančevo"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-06",
+          "province": "Južnobački okrug",
+          "city_code": "RS-06:novi-sad",
+          "city": "Novi Sad"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-20",
+          "province": "Nišavski okrug",
+          "city_code": "RS-20:nis",
+          "city": "Niš"
+        }
+      ]
+    },
+    {
+      "id": "maxi-rs-7192886",
+      "catalog_id": "maxi-rs-country",
+      "retailer": "Maxi",
+      "product_name": "Lindt Excellence Dark Orange 100 g (online advertised; check price and stock by address)",
+      "normal_price": "454.99",
+      "promo_price": "429.99",
+      "currency": "RSD",
+      "image_url": "https://static.maxi.rs/medias/sys_master/products/h6d/h33/9284742184990.png",
+      "source_url": "https://www.maxi.rs/Slatki-i-slani-konditori/Chokoladni-proizvodi/Chokolade/Crna-chokolada/Cokolada-Excellence-Dark-Orange-100g/p/7192886",
+      "logo_url": "https://www.maxi.rs/favicon.ico",
+      "observed_at": "2026-12-25T01:02:38Z",
+      "brand": "Lindt",
+      "package_size": "100 g",
+      "valid_until": "2027-01-04",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-00",
+          "province": "Beograd",
+          "city_code": "RS-00:beograd",
+          "city": "Beograd"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-04",
+          "province": "Južnobanatski okrug",
+          "city_code": "RS-04:pancevo",
+          "city": "Pančevo"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-06",
+          "province": "Južnobački okrug",
+          "city_code": "RS-06:novi-sad",
+          "city": "Novi Sad"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-20",
+          "province": "Nišavski okrug",
+          "city_code": "RS-20:nis",
+          "city": "Niš"
         }
       ]
     }
