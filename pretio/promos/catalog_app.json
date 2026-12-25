@@ -108,7 +108,8 @@
     "www.lezzetkapimda.com",
     "cosmeticca-iraq.com",
     "bioshi.es",
-    "organicfoodsandcafe.com"
+    "organicfoodsandcafe.com",
+    "promo.grandlucky.co.id"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3354,8 +3355,34 @@
           "city": "Dubai"
         }
       ]
+    },
+    {
+      "id": "grandlucky-id-jakarta-selatan",
+      "merchant": "GrandLucky",
+      "publisher": "GrandLucky Superstore",
+      "title": "Katalog promo GrandLucky Jatabek",
+      "summary": "Promo resmi GrandLucky Jatabek yang diperbarui retailer; cakupan konservatif outlet SCBD dan Radio Dalam, Jakarta Selatan. Selama persediaan masih ada.",
+      "coverage_type": "national",
+      "coverage_label": "Jakarta Selatan (SCBD dan Radio Dalam)",
+      "content_type": "webview",
+      "url": "https://promo.grandlucky.co.id/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-25T08:04:39Z",
+      "status": "active",
+      "sort_order": 1000,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261224T193101Z",
+  "catalog_revision": "pretio-catalog-20261225T080439Z",
   "schema_version": 2
 }
