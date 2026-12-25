@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-20261224T163702Z",
-  "generated_at": "2026-12-24T16:37:02Z",
+  "revision": "pretio-global-MY-20261225T040046Z",
+  "generated_at": "2026-12-25T04:00:46Z",
   "items": [
     {
       "id": "obs24-cyk-my-pg-10186",
@@ -112,7 +112,7 @@
       "currency": "MYR",
       "image_url": "https://aeonretail.com.my/wp-content/uploads/2026/12/AEON-Merry-Deals-Electrical-Specials-Single-PosterElectrical_FA-6-1-800x1132.jpg",
       "source_url": "https://aeonretail.com.my/wp-content/uploads/2026/12/AEON-Merry-Deals-Electrical-Specials-Single-PosterElectrical_FA-6-1-scaled.jpg",
-      "observed_at": "2026-12-24T09:58:17Z",
+      "observed_at": "2026-12-25T03:29:00Z",
       "valid_from": "2026-12-21",
       "valid_until": "2027-01-03",
       "package_size": "1 unit",
