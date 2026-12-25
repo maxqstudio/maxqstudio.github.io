@@ -1,7 +1,7 @@
 {
   "currency": "EUR",
-  "revision": "pretio-highlights-DE-20261225T053344Z",
-  "generated_at": "2026-12-25T05:33:44Z",
+  "revision": "pretio-highlights-DE-20261225T063121Z",
+  "generated_at": "2026-12-25T06:31:21Z",
   "items": [
     {
       "id": "aldi-nord-de-10220890005-chipsfrisch",
@@ -13,9 +13,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022089_43_2022_chipsfrisch_gesalzen_comp?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/chipsfrisch-10220890005.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "FUNNY-FRISCH",
       "package_size": "150-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -28,9 +30,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022088_46_2024_chipsfrisch_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/chipsfrisch-10220880005.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "FUNNY-FRISCH",
       "package_size": "150-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -43,9 +47,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/5227_23_2025_goldstuecke_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/weizen-broetchen-52270000004.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "COPPENRATH & WIESE",
       "package_size": "450-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -58,9 +64,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1020066_52_2026_tkcuwmehrkornbroetchen_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/mehrkornbroetchen-1020066.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "COPPENRATH & WIESE",
       "package_size": "300-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -73,9 +81,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1789_28_2024_tkdroetkerristorantetonno_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-tonno-17890000004.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "DR. OETKER",
       "package_size": "355-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -88,9 +98,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1782_36_2024_tkdroetkerristorantesalame_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-salame-17820000004.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "DR. OETKER",
       "package_size": "320-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -103,9 +115,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1026734_52_2026_tk_dr_oetker_ristorante_spinaci_1_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-spinaci-1026734.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "DR. OETKER",
       "package_size": "390-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -118,9 +132,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1022983_52_2026_tk_dr_oetker_ristorante_speciale_1_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/ristorante-pizza-speciale-1022983.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "DR. OETKER",
       "package_size": "345-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -133,9 +149,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/3932_52_2026_monsterenergy_20_on_comp_011226_185214?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/energydrink-3932.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "MONSTER",
       "package_size": "0,5-L-Dose",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -148,9 +166,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1024623_50_2023_monsterenergy05l_01_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/energy-drink-original-10246230004.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "MONSTER ENERGY",
       "package_size": "0,5-L-Dose",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -163,9 +183,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/4095_52_2026_mon_cheri_157g_1_on_251126_110444?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/mon-cheri-40950000001.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "FERRERO",
       "package_size": "157-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -178,9 +200,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1007037_52_2026_nutella_01_on_301126_180923?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/nutella-10070370001.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "FERRERO",
       "package_size": "500-g-Glas",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -193,9 +217,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/0287_21_2026_ueltjeerdnuesse_02_on_comp_101226_185545?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/erdnuesse-287.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "ÜLTJE",
       "package_size": "180-g-Dose",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -208,9 +234,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1013693_30_2026_teekanne_laendertee_10_on_comp_070826_100622?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/laendertee-10136930002.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "TEEKANNE",
       "package_size": "Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -223,9 +251,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1044424_52_2026_haribo_bumix_175g_1_on?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/bumix-1044424.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "HARIBO",
       "package_size": "175-g-Packung",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -238,9 +268,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021430_52_2026_haribonordwest_on_comp_101226_191726?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/sortiment-10214300003.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "HARIBO",
       "package_size": "Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -253,9 +285,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021429_30_2026_picoballa_on_comp_080726_080548?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/pico-balla-10214290003.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "HARIBO",
       "package_size": "160-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -268,9 +302,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021428_51_2023_haribogolbaeren_02_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/goldbaeren-10214280003.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "HARIBO",
       "package_size": "Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -283,9 +319,11 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1021427_51_2023_haribolakritzschnecken_02_on_comp?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/konfekties-lakritz-schnecken-10214270003.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "brand": "HARIBO",
       "package_size": "Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
@@ -298,8 +336,10 @@
       "currency": "EUR",
       "image_url": "https://s7g10.scene7.com/is/image/aldinord/1004625_44_2026_haribo_sortiment_16_comp2_141026_164423?bfc=on&wid=1440&fmt=webp-alpha",
       "source_url": "https://www.aldi-nord.de/produkt/haribo-10046250002.html",
-      "observed_at": "2026-12-20T06:26:55Z",
+      "observed_at": "2026-12-25T06:31:19Z",
       "package_size": "175-g-Beutel",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-26",
       "logo_url": "https://www.aldi-nord.de/favicon.ico"
     },
     {
