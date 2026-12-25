@@ -3,14 +3,14 @@
   "schema_version": 2,
   "country": "EG",
   "currency": "EGP",
-  "revision": "pretio-global-EG-20261224T183358Z",
-  "generated_at": "2026-12-24T18:33:58Z",
+  "revision": "pretio-global-EG-20261225T110552Z",
+  "generated_at": "2026-12-25T11:05:52Z",
   "items": [
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T18:33:58Z",
+      "observed_at": "2026-12-25T11:05:52Z",
       "locations": [
         {
           "type": "city",
@@ -28,13 +28,15 @@
       "promo_price": "27.95",
       "package_size": "1 kg",
       "source_url": "https://www.spinneys-egypt.com/en/product/rehana-fine-flour-1-kg-1kg",
-      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/347539_ci25zcjj9w22seye.png?width=250&format=webp"
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/4/347539_ci25zcjj9w22seye.png?width=250&format=webp",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04"
     },
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T18:33:58Z",
+      "observed_at": "2026-12-25T11:05:52Z",
       "locations": [
         {
           "type": "city",
@@ -52,13 +54,15 @@
       "promo_price": "239.95",
       "package_size": "2.35 kg",
       "source_url": "https://www.spinneys-egypt.com/en/product/362900",
-      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362900_mwamzsevdiieiiww.png?width=250&format=webp"
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/6/362900_mwamzsevdiieiiww.png?width=250&format=webp",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04"
     },
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T18:33:58Z",
+      "observed_at": "2026-12-25T11:05:52Z",
       "locations": [
         {
           "type": "city",
@@ -76,13 +80,15 @@
       "promo_price": "269.95",
       "package_size": "2.35 L",
       "source_url": "https://www.spinneys-egypt.com/en/product/rehana-corn-oil-2-35-l",
-      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/8/382215_tho7nlbmsfy7oavr.png?width=250&format=webp"
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/8/382215_tho7nlbmsfy7oavr.png?width=250&format=webp",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04"
     },
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T18:33:58Z",
+      "observed_at": "2026-12-25T11:05:52Z",
       "locations": [
         {
           "type": "city",
@@ -100,13 +106,15 @@
       "promo_price": "339.95",
       "package_size": "8 kg",
       "source_url": "https://www.spinneys-egypt.com/en/product/spinneys-automatic-washing-powder-8-kg",
-      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/5/256011_1.jpg?width=250&format=webp"
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/5/256011_1.jpg?width=250&format=webp",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04"
     },
     {
       "catalog_id": "spinneys-eg-weekly-deals",
       "retailer": "Spinneys Egypt",
       "currency": "EGP",
-      "observed_at": "2026-12-24T18:33:58Z",
+      "observed_at": "2026-12-25T11:05:52Z",
       "locations": [
         {
           "type": "city",
@@ -124,7 +132,9 @@
       "promo_price": "119.95",
       "package_size": "12 rolls",
       "source_url": "https://www.spinneys-egypt.com/en/product/fine-toilet-tissues-deluxe-3-ply-12-rolls",
-      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/u/n/untitled_design_49_.png?width=250&format=webp"
+      "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/u/n/untitled_design_49_.png?width=250&format=webp",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04"
     }
   ]
 }
