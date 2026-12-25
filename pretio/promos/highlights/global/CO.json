@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-20261225T035808Z",
-  "generated_at": "2026-12-25T03:58:08Z",
+  "revision": "pretio-global-CO-20261225T125918Z",
+  "generated_at": "2026-12-25T12:59:18Z",
   "items": [
     {
       "id": "olimpica-co-2330173",
@@ -28,17 +28,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-193",
+      "id": "obs24-my-tienda-co-aranjuez-18241",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Quesito Betania 500 g (Aranjuez online)",
-      "normal_price": "12600",
-      "promo_price": "10710",
+      "product_name": "Doritos Mega Queso 48 g (Aranjuez online)",
+      "normal_price": "2700",
+      "promo_price": "2295",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7707222550551.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189060006.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T20:58:00Z",
-      "package_size": "500 g",
+      "observed_at": "2026-12-25T12:59:18Z",
+      "package_size": "48 g",
       "locations": [
         {
           "type": "city",
@@ -52,17 +52,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-9215",
+      "id": "obs24-my-tienda-co-aranjuez-18027",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Quesito Betania 400 g (Aranjuez online)",
-      "normal_price": "10600",
-      "promo_price": "9010",
+      "product_name": "Papas Margarita Limón 36 g (Aranjuez online)",
+      "normal_price": "2800",
+      "promo_price": "2380",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7707222550049.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189056023.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T20:58:00Z",
-      "package_size": "400 g",
+      "observed_at": "2026-12-25T12:59:18Z",
+      "package_size": "36 g",
       "locations": [
         {
           "type": "city",
@@ -76,17 +76,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-354",
+      "id": "obs24-my-tienda-co-aranjuez-12639",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Yogur Zarzal Yogus sixpack 6 x 150 g (Aranjuez online)",
-      "normal_price": "8300",
-      "promo_price": "6640",
+      "product_name": "Cheetos Familiar 40 g (Aranjuez online)",
+      "normal_price": "2200",
+      "promo_price": "1870",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189057877.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T20:58:00Z",
-      "package_size": "6 x 150 g",
+      "observed_at": "2026-12-25T12:59:18Z",
+      "package_size": "40 g",
       "locations": [
         {
           "type": "city",
@@ -100,17 +100,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-7858",
+      "id": "obs24-my-tienda-co-aranjuez-13045",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Helado Colombina Chocolate 300 g (Aranjuez online)",
-      "normal_price": "18500",
-      "promo_price": "13875",
+      "product_name": "Papas Margarita Mega Lonchera 22 units 558 g (Aranjuez online)",
+      "normal_price": "27900",
+      "promo_price": "23715",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702011124319.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189226884.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T20:58:00Z",
-      "package_size": "300 g",
+      "observed_at": "2026-12-25T12:59:18Z",
+      "package_size": "558 g",
       "locations": [
         {
           "type": "city",
@@ -124,17 +124,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-8347",
+      "id": "obs24-my-tienda-co-aranjuez-5028",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Helado Colombina Cookies & Cream 300 g (Aranjuez online)",
-      "normal_price": "17900",
-      "promo_price": "13425",
+      "product_name": "Chokis Chocolatosas 19 g (Aranjuez online)",
+      "normal_price": "1900",
+      "promo_price": "1615",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702011124357.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189011251.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-24T20:58:00Z",
-      "package_size": "300 g",
+      "observed_at": "2026-12-25T12:59:18Z",
+      "package_size": "19 g",
       "locations": [
         {
           "type": "city",
