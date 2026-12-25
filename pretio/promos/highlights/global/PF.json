@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PF",
   "currency": "XPF",
-  "revision": "pretio-global-PF-20261224T173606Z",
-  "generated_at": "2026-12-24T17:36:06Z",
+  "revision": "pretio-global-PF-20261225T095825Z",
+  "generated_at": "2026-12-25T09:58:25Z",
   "items": [
     {
       "id": "obs24-tahiti-pas-cher-sapin-pop-up-blanc-rouge-1-5m",
@@ -16,14 +16,15 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/106808-247x247.png",
       "source_url": "https://www.tahitipascher.pf/boutique/deco-noel/sapins/sapin-pop-up-blanc-rouge-1-5m/",
-      "observed_at": "2026-12-24T17:36:06Z",
+      "observed_at": "2026-12-25T09:58:25Z",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ]
+      ],
+      "valid_until": "2026-12-31"
     },
     {
       "id": "obs24-tahiti-pas-cher-miroir-ovale",
@@ -35,14 +36,15 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/102445.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/ameublement/miroir-ovale/",
-      "observed_at": "2026-12-24T17:36:06Z",
+      "observed_at": "2026-12-25T09:58:25Z",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ]
+      ],
+      "valid_until": "2027-01-04"
     },
     {
       "id": "obs24-tahiti-pas-cher-bowling-bois",
@@ -54,14 +56,15 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/099096-247x247.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/plein-air-jouets/bowling-bois/",
-      "observed_at": "2026-12-24T17:36:06Z",
+      "observed_at": "2026-12-25T09:58:25Z",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ]
+      ],
+      "valid_until": "2026-12-31"
     },
     {
       "id": "obs24-tahiti-pas-cher-jeux-de-constructions-la-ferme",
@@ -73,14 +76,15 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/100614-247x247.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/creatif/jeux-de-constructions-la-ferme/",
-      "observed_at": "2026-12-24T17:36:06Z",
+      "observed_at": "2026-12-25T09:58:25Z",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ]
+      ],
+      "valid_until": "2026-12-31"
     }
   ]
 }
