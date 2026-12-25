@@ -3,33 +3,9 @@
   "schema_version": 2,
   "country": "MM",
   "currency": "MMK",
-  "revision": "pretio-global-MM-20261224T163702Z",
+  "revision": "pretio-global-MM-ebde5d6cbd09aaefa1744084",
   "generated_at": "2026-12-24T16:37:02Z",
   "items": [
-    {
-      "id": "obs24-myzaay-mm-milla-milk-180ml-4pc",
-      "catalog_id": "myzaay-mm-yangon-grocery",
-      "retailer": "MyZAAY Supermarket",
-      "product_name": "Milla Sweetened Flavoured Milk 180 ml × 4 (Yangon online, selected delivery areas)",
-      "normal_price": "9750",
-      "promo_price": "3650",
-      "currency": "MMK",
-      "image_url": "https://myzaay.com/cdn/shop/products/Millamilk180x4pc.jpg?v=1646038503",
-      "source_url": "https://myzaay.com/products/milla-sweetened-flavoured-milk-180ml-4pcs",
-      "observed_at": "2026-12-24T16:37:02Z",
-      "package_size": "4 × 180 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "MM",
-          "country": "Myanmar",
-          "province_code": "geonames:1298822",
-          "province": "Yangon",
-          "city_code": "geonames:1298824",
-          "city": "Yangon"
-        }
-      ]
-    },
     {
       "id": "citymart-mm-premier-aharra-cereal-500g-20261217",
       "catalog_id": "citymart-mm-promotions",
