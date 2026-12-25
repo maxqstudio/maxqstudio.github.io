@@ -10,6 +10,7 @@ from copy import deepcopy
 from unittest.mock import patch
 from pathlib import Path
 
+from tooling.pretio_crawler.adapters.cl_super10 import ClSuper10Adapter, HEADING
 from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
 from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
 from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter, OUTLET_ID, rawamangun_location, _regular_catalog
@@ -26,6 +27,43 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_super10_only_explicit_active_member_prices_and_exact_images(self):
+        adapter = ClSuper10Adapter()
+        ean = "7842216000190"
+        row = {"ean": ean, "name": "Arroz", "description": "1 kg",
+               "category": "A LUKA", "price": "$1.240", "offer-price": "$1.000",
+               "date": "23.09.2026 al 06.01.2027"}
+        def image(sku, url=None):
+            return {"fields": {"ean": sku, "imagen": {"fields": {"file": {
+                "url": url or f"//images.ctfassets.net/63tonbtz0lhl/asset/abcdef/{sku}.webp",
+                "fileName": f"{sku}.webp"}}}}}
+        def render(rows, images, heading=HEADING):
+            page = {"titulo": heading, "productos": {"offers": rows}, "imagenesProductos": images}
+            return f'<h1>{heading}</h1><script id="__NEXT_DATA__">{json.dumps({"props": {"pageProps": {"page": page}}})}</script>'
+        def parse(rows, images, heading=HEADING):
+            return adapter.parse_html(render(rows, images, heading), today=date(2026, 12, 25),
+                locations=canonical_country_location(REPO_ROOT, "CL"), observed_at="2026-12-25T01:00:00Z")
+        valid = parse([row], [image(ean)])
+        self.assertEqual(len(valid), 1)
+        offer = valid[0]
+        self.assertTrue(offer.is_countrywide)
+        self.assertIn("RUT de socio", offer.product_name)
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.valid_until), ("1240", "1000", "2027-01-06"))
+        for patch_data in (
+            {"offer-price": "2x $1.000"}, {"price": "-"}, {"offer-price": "$1.230"},
+            {"date": "26.12.2026 al 06.01.2027"}, {"date": "23.09.2026 al 24.12.2026"},
+            {"date": "bad"}, {"category": "CERVEZAS"}, {"name": "Oferta exclusiva Unipay"},
+        ):
+            self.assertEqual(parse([dict(row, **patch_data)], [image(ean)]), [])
+        self.assertEqual(parse([row, dict(row, price="$1.500")], [image(ean)]), [])
+        self.assertEqual(parse([row], [image(ean), image(ean)]), [])
+        self.assertEqual(parse([row], [image(ean, "//images.ctfassets.net/63tonbtz0lhl/asset/abcdef/no-image.jpg")]), [])
+        self.assertEqual(parse([row], [image(ean, "//evil.example/63tonbtz0lhl/asset/abcdef/" + ean + ".webp")]), [])
+        self.assertEqual(parse([row], [image(ean)], "Other promotion"), [])
+        with patch("tooling.pretio_crawler.adapters.cl_super10.http_get_text", return_value=render([row], [image(ean)])), \
+             patch("tooling.pretio_crawler.adapters.cl_super10._image_live", return_value=False):
+            self.assertEqual(adapter.fetch(REPO_ROOT, date(2026, 12, 25)), [])
+
     def test_guardian_parses_discounts_cleans_seo_name_and_skips_expired(self):
         adapter = IdGuardianAdapter()
         locs = canonical_country_location(REPO_ROOT, "ID")
