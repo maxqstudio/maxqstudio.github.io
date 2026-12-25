@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-20261224T205800Z",
-  "generated_at": "2026-12-24T20:58:00Z",
+  "revision": "pretio-global-CO-20261225T035808Z",
+  "generated_at": "2026-12-25T03:58:08Z",
   "items": [
     {
       "id": "olimpica-co-2330173",
@@ -16,7 +16,7 @@
       "currency": "COP",
       "image_url": "https://www.mabeglobal.com/medias/515Wx515H-A-RMP415BCG-mabe-refrigerador-automatico-415L-Grafito-Frente.jpg?context=bWFzdGVyfGltYWdlc3wzMjg4NXxpbWFnZS9qcGVnfGFHTXhMMmczWVM4eE16UXhOVFl5TlRFMk1qYzRNaTgxTVRWWGVEVXhOVWhmUVY5U1RWQTBNVFZDUTBkZmJXRmlaVjl5WldaeWFXZGxjbUZrYjNKZllYVjBiMjFoZEdsamIxODBNVFZNWDBkeVlXWnBkRzlmUm5KbGJuUmxMbXB3Wnd8Njk1NzZlMWIxZGZmOGE3MzFhZTQ4Mjc1NjE3OTI4NjkxMjY3MmIxZjhhMzNkYTNkNDk0ZjYwMTcyYzJkMTVjNg",
       "source_url": "https://www.olimpica.com/nevera-no-frost-415-l-brutos-grafito-mabe-rmp415bcg/p",
-      "observed_at": "2026-12-24T09:07:16Z",
+      "observed_at": "2026-12-25T03:29:00Z",
       "valid_until": "2026-12-31",
       "package_size": "415 L",
       "locations": [
