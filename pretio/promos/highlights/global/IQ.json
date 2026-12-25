@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IQ",
   "currency": "IQD",
-  "revision": "pretio-global-IQ-20261224T063047Z",
-  "generated_at": "2026-12-24T06:30:47Z",
+  "revision": "pretio-global-IQ-20261225T023141Z",
+  "generated_at": "2026-12-25T02:31:41Z",
   "items": [
     {
       "id": "obs24-cosmeticca-iq-flamingo-razors",
@@ -16,7 +16,7 @@
       "currency": "IQD",
       "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/326561.jpg?v=1755821176&width=1946",
       "source_url": "https://cosmeticca-iraq.com/en/products/flamingo-razor-3-pcs",
-      "observed_at": "2026-12-24T06:30:47Z",
+      "observed_at": "2026-12-25T02:29:00Z",
       "locations": [
         {
           "type": "country",
@@ -36,7 +36,7 @@
       "currency": "IQD",
       "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/326571.jpg?v=1755820560&width=1946",
       "source_url": "https://cosmeticca-iraq.com/en/products/nail-clipper-qiang-ren",
-      "observed_at": "2026-12-24T06:30:47Z",
+      "observed_at": "2026-12-25T02:29:00Z",
       "locations": [
         {
           "type": "country",
@@ -55,7 +55,7 @@
       "currency": "IQD",
       "image_url": "https://cosmeticca-iraq.com/cdn/shop/files/SOLDEJANEIROSPRITS_SHINE41PERFUMEMIST30MLSET.png?v=1771831010&width=1946",
       "source_url": "https://cosmeticca-iraq.com/en/products/sol-de-janeiro-sprits-shine-4-1-perfume-mist-30-ml-set",
-      "observed_at": "2026-12-24T06:30:47Z",
+      "observed_at": "2026-12-25T02:29:00Z",
       "locations": [
         {
           "type": "country",
