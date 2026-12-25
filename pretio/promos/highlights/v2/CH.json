@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-highlights-v2-CH-20261224T073201Z",
-  "generated_at": "2026-12-24T07:32:01Z",
+  "revision": "pretio-highlights-v2-CH-20261225T032750Z",
+  "generated_at": "2026-12-25T03:27:50Z",
   "items": [
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
@@ -140,7 +140,7 @@
       "currency": "CHF",
       "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/b4d8daca087e724c0fba4501ead491d0/1/0/1025161_PSXX.jpg",
       "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
-      "observed_at": "2026-12-24T07:32:01Z",
+      "observed_at": "2026-12-25T02:33:00Z",
       "package_size": "240 g",
       "locations": [
         {
