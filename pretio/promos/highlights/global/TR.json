@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "TR",
   "currency": "TRY",
-  "revision": "pretio-global-TR-20261225T022905Z",
-  "generated_at": "2026-12-25T02:29:05Z",
+  "revision": "pretio-global-TR-20261225T210444Z",
+  "generated_at": "2026-12-25T21:04:44Z",
   "items": [
     {
       "id": "obs24-lezzet-tr-soup",
@@ -16,7 +16,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_7c69b68ffaf344f3989f1fc881af8b53~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.lezzetkapimda.com/product-page/6-l%C4%B1-avantaj-paketi-do%C4%9Fal-haz%C4%B1r-%C3%A7orbalar-6-x-660-ml",
-      "observed_at": "2026-12-25T02:03:00Z",
+      "observed_at": "2026-12-25T21:04:44Z",
       "package_size": "6 × 660 ml",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_9f74fef7d0d044f98371992520a06bea~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
       "source_url": "https://www.lezzetkapimda.com/product-page/frambuazl%C4%B1-cheesecake-160-g-12-dilim-kutu",
-      "observed_at": "2026-12-25T02:03:00Z",
+      "observed_at": "2026-12-25T21:04:44Z",
       "package_size": "12 × 160 g",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_bc7223397cbb4807b6558971897cd1ed~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.lezzetkapimda.com/product-page/premi%CC%87um-pasta-sultan-tatlisi-130-g-8-dilim",
-      "observed_at": "2026-12-25T02:03:00Z",
+      "observed_at": "2026-12-25T21:04:44Z",
       "package_size": "8 × 130 g",
       "locations": [
         {
