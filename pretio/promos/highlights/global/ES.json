@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ES",
   "currency": "EUR",
-  "revision": "pretio-global-ES-20261224T070239Z",
-  "generated_at": "2026-12-24T07:02:39Z",
+  "revision": "pretio-global-ES-20261225T030315Z",
+  "generated_at": "2026-12-25T03:03:15Z",
   "items": [
     {
       "id": "obs24-bioshi-es-boswena-prune",
@@ -16,7 +16,7 @@
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/3b1eac491125b310adaad3dcd339e2cf/pol_pl_Sliwka-suszona-1-kg-Boswena-105945_1.png.webp",
       "source_url": "https://bioshi.es/es/products/ciruela-pasa-1-kg-boswena-105945",
-      "observed_at": "2026-12-24T07:02:39Z",
+      "observed_at": "2026-12-25T02:32:00Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -36,7 +36,7 @@
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/136d37b2b7e30cfc5303cfce900544d1/pol_pl_Sos-sojowy-shoyu-z-dozownikiem-BIO-150-ml-Terrasana-101494_1.png.webp",
       "source_url": "https://bioshi.es/es/products/salsa-de-soja-shoyu-con-dosificador-bio-150-ml-terrasana-101494",
-      "observed_at": "2026-12-24T07:02:39Z",
+      "observed_at": "2026-12-25T02:32:00Z",
       "package_size": "150 ml",
       "locations": [
         {
@@ -56,7 +56,7 @@
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/82698db2a45754fcf271eafdda54a544/pol_pl_Weganska-czekolada-truskawkowa-BIO-80-g-Super-Fudgio-48709_1.jpg.webp",
       "source_url": "https://bioshi.es/es/products/chocolate-vegano-ecologico-de-fresa-80-g-super-fudgio-48709",
-      "observed_at": "2026-12-24T07:02:39Z",
+      "observed_at": "2026-12-25T02:32:00Z",
       "package_size": "80 g",
       "locations": [
         {
