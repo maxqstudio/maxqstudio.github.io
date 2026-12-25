@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ZA",
   "currency": "ZAR",
-  "revision": "pretio-global-ZA-4b078ed41a36f2f0185c863e",
-  "generated_at": "2026-12-24T17:00:54Z",
+  "revision": "pretio-global-ZA-20261225T093159Z",
+  "generated_at": "2026-12-25T09:31:59Z",
   "items": [
     {
       "id": "obs24-exclusively-food-za-cookies-milk",
@@ -16,7 +16,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2021/05/BEACON-COOKIES-N-MILK-SLAB-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/beacon-cookies-n-milk-slab-80g/",
-      "observed_at": "2026-12-24T17:00:54Z",
+      "observed_at": "2026-12-25T09:31:59Z",
       "package_size": "80 g",
       "locations": [
         {
@@ -37,7 +37,9 @@
           "city_code": "geonames:964420",
           "city": "Gqeberha"
         }
-      ]
+      ],
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-03"
     },
     {
       "id": "obs24-exclusively-food-za-forest-fruit-nut",
@@ -49,7 +51,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/BEACON-FOREST-FRUIT-AND-NUT-SLAB-80g-01.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-38/",
-      "observed_at": "2026-12-24T17:00:54Z",
+      "observed_at": "2026-12-25T09:31:59Z",
       "package_size": "80 g",
       "locations": [
         {
@@ -70,7 +72,9 @@
           "city_code": "geonames:964420",
           "city": "Gqeberha"
         }
-      ]
+      ],
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-03"
     },
     {
       "id": "obs24-exclusively-food-za-hazel-heaven",
@@ -82,7 +86,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/Beacon-Hazel-Heaven-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-39/",
-      "observed_at": "2026-12-24T17:00:54Z",
+      "observed_at": "2026-12-25T09:31:59Z",
       "package_size": "80 g",
       "locations": [
         {
@@ -103,7 +107,9 @@
           "city_code": "geonames:964420",
           "city": "Gqeberha"
         }
-      ]
+      ],
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-03"
     }
   ]
 }
