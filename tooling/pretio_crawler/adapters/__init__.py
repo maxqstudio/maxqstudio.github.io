@@ -1,6 +1,7 @@
 """Retailer adapter registry for Pretio daily highlights crawler."""
 from __future__ import annotations
 
+from .cl_super10 import ClSuper10Adapter
 from .de_aldi_nord import DeAldiNordAdapter
 from .id_guardian import IdGuardianAdapter
 from .id_tiptop import IdTipTopAdapter
@@ -10,6 +11,7 @@ ALL_ADAPTERS = [
     IdGuardianAdapter(),
     IdTipTopAdapter(),
     DeAldiNordAdapter(),
+    ClSuper10Adapter(),
     make_ch_lidl_adapter(),
     make_rs_lidl_adapter(),
 ]
