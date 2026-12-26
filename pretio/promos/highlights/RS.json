@@ -56,10 +56,26 @@
       "brand": "QUALITÉ SUISSE",
       "package_size": "1 kg",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
+    },
+    {
+      "id": "univerexport-rs-plazma-mlevena-2kg-20261225",
+      "catalog_id": "univerexport-rs-country",
+      "retailer": "Univerexport",
+      "product_name": "Keks mleveni Plazma 2 kg (akcija u objektima; zavisi od asortimana i lokalne cene)",
+      "brand": "Bambi",
+      "package_size": "2 kg",
+      "normal_price": "1699.99",
+      "promo_price": "1349.00",
+      "currency": "RSD",
+      "image_url": "https://www.plazma.rs/public/uploads/products/images/CCC0HtgMTVU0ciTy.png",
+      "source_url": "https://www.univerexport.rs/sr/akcije?card=univerexport-nedeljna-akcija2512",
+      "observed_at": "2026-12-26T05:01:52Z",
+      "valid_from": "2026-12-25",
+      "valid_until": "2026-12-31"
     }
   ],
-  "revision": "pretio-highlights-RS-20261225T010238Z",
-  "generated_at": "2026-12-25T01:02:38Z",
+  "revision": "pretio-highlights-RS-20261226T073035Z",
+  "generated_at": "2026-12-26T07:30:35Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",
