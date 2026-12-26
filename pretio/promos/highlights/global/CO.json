@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-20261225T125918Z",
-  "generated_at": "2026-12-25T12:59:18Z",
+  "revision": "pretio-global-CO-20261226T090729Z",
+  "generated_at": "2026-12-26T09:07:29Z",
   "items": [
     {
       "id": "olimpica-co-2330173",
@@ -28,17 +28,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-18241",
+      "id": "obs24-my-tienda-co-aranjuez-354",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Doritos Mega Queso 48 g (Aranjuez online)",
-      "normal_price": "2700",
-      "promo_price": "2295",
+      "product_name": "Yogur Zarzal Yogus 150 g × 6 unidades (Aranjuez online)",
+      "normal_price": "8300",
+      "promo_price": "6640",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189060006.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-25T12:59:18Z",
-      "package_size": "48 g",
+      "observed_at": "2026-12-26T09:07:29Z",
+      "package_size": "150 g × 6",
       "locations": [
         {
           "type": "city",
@@ -52,17 +52,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-18027",
+      "id": "obs24-my-tienda-co-aranjuez-94",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Papas Margarita Limón 36 g (Aranjuez online)",
-      "normal_price": "2800",
-      "promo_price": "2380",
+      "product_name": "Leche Zarzal Deslactosada 900 ml × 6 unidades (Aranjuez online)",
+      "normal_price": "27000",
+      "promo_price": "21600",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189056023.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630035.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-25T12:59:18Z",
-      "package_size": "36 g",
+      "observed_at": "2026-12-26T09:07:29Z",
+      "package_size": "900 ml × 6",
       "locations": [
         {
           "type": "city",
@@ -76,17 +76,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-12639",
+      "id": "obs24-my-tienda-co-aranjuez-92",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Cheetos Familiar 40 g (Aranjuez online)",
-      "normal_price": "2200",
-      "promo_price": "1870",
+      "product_name": "Leche Zarzal Entera 900 ml × 6 unidades (Aranjuez online)",
+      "normal_price": "25500",
+      "promo_price": "20400",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189057877.webp",
+      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630011.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-25T12:59:18Z",
-      "package_size": "40 g",
+      "observed_at": "2026-12-26T09:07:29Z",
+      "package_size": "900 ml × 6",
       "locations": [
         {
           "type": "city",
@@ -100,17 +100,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-13045",
+      "id": "obs24-my-tienda-co-aranjuez-23951",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Papas Margarita Mega Lonchera 22 units 558 g (Aranjuez online)",
-      "normal_price": "27900",
-      "promo_price": "23715",
+      "product_name": "Arroz Federal Artesano 1 kg (Aranjuez online)",
+      "normal_price": "10900",
+      "promo_price": "7630",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189226884.webp",
+      "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23951-a1f36016ce924834b4d105d5ae4a76f6-7709564202372%201000.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-25T12:59:18Z",
-      "package_size": "558 g",
+      "observed_at": "2026-12-26T09:07:29Z",
+      "package_size": "1 kg",
       "locations": [
         {
           "type": "city",
@@ -124,17 +124,17 @@
       ]
     },
     {
-      "id": "obs24-my-tienda-co-aranjuez-5028",
+      "id": "obs24-my-tienda-co-aranjuez-23953",
       "catalog_id": "mytienda-co-medellin-promotions",
       "retailer": "MyTienda",
-      "product_name": "Chokis Chocolatosas 19 g (Aranjuez online)",
-      "normal_price": "1900",
-      "promo_price": "1615",
+      "product_name": "Arroz Federal Artesano 500 g (Aranjuez online)",
+      "normal_price": "5500",
+      "promo_price": "3850",
       "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7702189011251.webp",
+      "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23953-7cf6a3a8ad7049f69746d79f39b19b50-7709564202341%20500.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-25T12:59:18Z",
-      "package_size": "19 g",
+      "observed_at": "2026-12-26T09:07:29Z",
+      "package_size": "500 g",
       "locations": [
         {
           "type": "city",
