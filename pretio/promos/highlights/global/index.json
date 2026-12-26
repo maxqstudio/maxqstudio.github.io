@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v4",
   "schema_version": 4,
-  "revision": "pretio-global-index-36bab00b5736b918dc192b9e",
+  "revision": "pretio-global-index-e0f7767628319143f95995ba",
   "countries": [
     {
       "code": "AE",
@@ -63,16 +63,16 @@
       "code": "ES",
       "document_id": "ES",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/ES.json",
-      "revision": "pretio-global-ES-20261226T082708Z",
-      "sha256": "f698e0785b0ac59449fa87ebbb82051d1d28a5e23ce82932b8877620657c7d5b",
+      "revision": "pretio-global-ES-1d5acaa2bce0c74b595e5d9b",
+      "sha256": "456ebdc67e342b3c688cf8736cf32b2a1b82a39187588ccf24da69694536192c",
       "timezone": "Europe/Madrid"
     },
     {
       "code": "ID",
       "document_id": "ID",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/ID.json",
-      "revision": "pretio-global-ID-475c323f185dab1d716ffdb0",
-      "sha256": "692653478ededa4469d855dcff847eaecc4be04d2fd4757e9279deab1a0ba658",
+      "revision": "pretio-global-ID-2d2ac40f38728c269e107946",
+      "sha256": "1b551d0131dbd499351fcbe1165f605871bde4e70794fae255f07de3d3d1bcb0",
       "timezone": "Asia/Jakarta"
     },
     {
@@ -87,8 +87,8 @@
       "code": "IQ",
       "document_id": "IQ",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/IQ.json",
-      "revision": "pretio-global-IQ-20261226T125921Z",
-      "sha256": "c8217aed2c9c77e64e7283832bc0b7fceb72b8c3a835e3ab0db37309f2bdb86f",
+      "revision": "pretio-global-IQ-f4428344d7753c565804b3f9",
+      "sha256": "2ed8d460aeaaafb37d2c31ffec54e7883bc9adcc69b1d8412817aaf4ffa2d3e0",
       "timezone": "Asia/Baghdad"
     },
     {
@@ -103,16 +103,16 @@
       "code": "MM",
       "document_id": "MM",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/MM.json",
-      "revision": "pretio-highlights-global-MM-20261226T110557Z",
-      "sha256": "87eb4835f1ba7b0ace1b4115a29c8436e24994e5fa874db00b31412911aa5056",
+      "revision": "pretio-global-MM-f33647eefd06ab90ccb91a66",
+      "sha256": "436e06634da2314199630e81616ca03f64e698fe689a9e715df980aedffc78a7",
       "timezone": "Asia/Yangon"
     },
     {
       "code": "MY",
       "document_id": "MY",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/MY.json",
-      "revision": "pretio-global-MY-00e1dfc3f7903bf07158b925",
-      "sha256": "39bc81d8225fedeb8d27d5901af125e6ee72c3591bcb4ad01bd60fd9a6900350",
+      "revision": "pretio-global-MY-3fc6fa9db87ff2a2ed2350c7",
+      "sha256": "3ba6cadf74291db03591e49ef7fe95a5a0e125e143a80b01d2fa105b43d1b5bf",
       "timezone": "Asia/Kuching"
     },
     {
@@ -143,8 +143,8 @@
       "code": "PH",
       "document_id": "PH",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/PH.json",
-      "revision": "pretio-global-PH-20261226T070243Z",
-      "sha256": "3058867a5767553cef700e8b17510121ffa2bd8a688067b67e1cbea2cd4a8804",
+      "revision": "pretio-global-PH-7fc1e2a57202ccf477147b60",
+      "sha256": "9ca59b1662eb55d6cfc6023ba3155c807c83760296a077a0e880660c01e0ee7e",
       "timezone": "Asia/Manila"
     },
     {
@@ -167,8 +167,8 @@
       "code": "PY",
       "document_id": "PY",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/PY.json",
-      "revision": "pretio-global-PY-20261226T080418Z",
-      "sha256": "3e40cf456456f4b73b3d2e4b191d4064122ef2e11e97d2edc36c20cafbb1ee54",
+      "revision": "pretio-global-PY-f48f8ca330cb9e00c3c6bee8",
+      "sha256": "b3b457ca0beee4749e8702d8d320c0d931bb6a06f601254420183542eabf1f9a",
       "timezone": "America/Asuncion"
     },
     {
@@ -191,8 +191,8 @@
       "code": "TR",
       "document_id": "TR",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/TR.json",
-      "revision": "pretio-global-TR-20261226T125921Z",
-      "sha256": "cbc7f84fc881c1afccdca9564742747c2628844fd47632b6c5d1cc093dd99bfa",
+      "revision": "pretio-global-TR-5e353c622a0ef30703c43304",
+      "sha256": "601bc6dea96002780fe99a7d43c6d093d610e281c5c6f6e440f5ffadac1558fe",
       "timezone": "Europe/Istanbul"
     },
     {

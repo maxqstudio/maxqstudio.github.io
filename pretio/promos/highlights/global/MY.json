@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-00e1dfc3f7903bf07158b925",
-  "generated_at": "2026-12-26T07:20:23Z",
+  "revision": "pretio-global-MY-3fc6fa9db87ff2a2ed2350c7",
+  "generated_at": "2026-12-26T18:09:29Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -42,7 +42,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_e168bf30e774438891615e2dc318a6b8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/strawberry-500g-pack",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -66,7 +66,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_040da984ba624158ae5efea1402353e8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/australia-avacado-pear-nos",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "1 pc",
       "locations": [
         {
@@ -90,7 +90,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_7b4b9fd13d57483b93be7b209df8b1c1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/endive-frisee-green-300-g",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -114,7 +114,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_0a4039bc0c5741aebcd5ee4608b87a19~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/mushroom-enoki-pack",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "1 pack",
       "locations": [
         {
@@ -138,7 +138,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_9bc74a1b69d2464b865a86cfe0062b93~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/hong-kong-cheng-bai-zai-500g",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "180 g",
       "locations": [
         {
@@ -162,7 +162,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_a066fa4635354083a8bf409f7e2cfb96~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
       "source_url": "https://www.cykfoodway.com/product-page/hong-kong-kai-lan-%E9%A6%99%E6%B8%AF%E8%8A%A5%E5%85%B0-200g",
-      "observed_at": "2026-12-26T07:20:15Z",
+      "observed_at": "2026-12-26T18:09:16Z",
       "package_size": "180 g",
       "locations": [
         {
