@@ -789,5 +789,35 @@ class FarmacenterAdapterTest(unittest.TestCase):
                 fetch.assert_not_called()
 
 
+class IloiloAdapterTest(unittest.TestCase):
+    def test_reviewed_discount_stock_and_scope(self):
+        from tooling.pretio_crawler.adapters.ph_iloilo import PhIloiloAdapter, REVIEWED, LOCATION, BASE
+        adapter=PhIloiloAdapter()
+        ident=next(iter(REVIEWED))
+        sku,pid,title,url,image,_,normal,promo=REVIEWED[ident]
+        doc={"@type":"Product","sku":sku,"name":title,"url":url,"image":image,
+             "offers":[{"@type":"Offer","url":url,"priceCurrency":"PHP","price":promo,
+                        "availability":"http://schema.org/InStock",
+                        "seller":{"url":BASE,"name":"Iloilo Supermart Online- Aton Guid ini!"},
+                        "priceSpecification":{"price":promo,"priceCurrency":"PHP"}}]}
+        page=(f'<h1 class="product_title entry-title">{title}</h1>'
+              '<script type="application/ld+json">'+json.dumps(doc)+'</script>'
+              '<p class="stock in-stock">5 in stock</p>'
+              '<p class="price"><span class="woocommerce-Price-amount amount"><bdi>'
+              '<span class="woocommerce-Price-currencySymbol">&#8369;</span>'+promo+'</bdi></span></p>'
+              f'<form class="cart" action="{url}" method="post"><input min="1" max="5" name="quantity" value="1">'
+              f'<button name="add-to-cart" value="{pid}">Add to cart</button></form>')
+        observed="2026-12-26T16:30:00Z"
+        row=adapter.parse(page,ident,observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),(ident,"180.00","65.00","PHP"))
+        self.assertEqual(row.locations,[LOCATION])
+        self.assertIsNone(row.valid_until)
+        for old,new in [("Save 115","Save 110"),("65.00","66.00"),("PHP","USD"),
+                        ("388086","999999"),('min="1"','min="2"'),("5 in stock","0 in stock"),
+                        ("Artboard-1Squares-2-1.jpg","other.jpg")]:
+            with self.subTest(old=old),self.assertRaises(ValueError):
+                adapter.parse(page.replace(old,new),ident,observed)
+
+
 if __name__ == "__main__":
     unittest.main()

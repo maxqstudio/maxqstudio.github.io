@@ -9,6 +9,7 @@ from .mm_myzaay import MmMyzaayAdapter
 from .iq_cosmeticca import IqCosmeticcaAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
+from .ph_iloilo import PhIloiloAdapter
 from .id_guardian import IdGuardianAdapter
 from .id_tiptop import IdTipTopAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
@@ -24,6 +25,7 @@ ALL_ADAPTERS = [
     IqCosmeticcaAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
+    PhIloiloAdapter(),
     make_ch_lidl_adapter(),
     make_rs_lidl_adapter(),
 ]
