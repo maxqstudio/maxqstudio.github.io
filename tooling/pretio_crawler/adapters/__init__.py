@@ -7,6 +7,7 @@ from .es_bioshi import EsBioshiAdapter
 from .my_cyk_penang import MyCykPenangAdapter
 from .mm_myzaay import MmMyzaayAdapter
 from .iq_cosmeticca import IqCosmeticcaAdapter
+from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .id_guardian import IdGuardianAdapter
 from .id_tiptop import IdTipTopAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
@@ -20,6 +21,7 @@ ALL_ADAPTERS = [
     MyCykPenangAdapter(),
     MmMyzaayAdapter(),
     IqCosmeticcaAdapter(),
+    TrLezzetkapimdaAdapter(),
     make_ch_lidl_adapter(),
     make_rs_lidl_adapter(),
 ]

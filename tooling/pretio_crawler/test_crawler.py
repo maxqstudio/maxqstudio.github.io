@@ -645,5 +645,79 @@ class CosmeticcaAdapterTest(unittest.TestCase):
                 fetch.assert_not_called()
 
 
+class LezzetkapimdaAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from urllib.parse import unquote
+        from tooling.pretio_crawler.adapters.tr_lezzetkapimda import BASE, APP_ID, REVIEWED
+        ident = next(iter(REVIEWED))
+        url,pid,vid,title,sku,image,_,_ = REVIEWED[ident]
+        slug = unquote(url.split("/product-page/", 1)[1])
+        inventory = {"status": "in_stock"}
+        variant = {"id":vid,"sku":sku or None,"isVisible":True,"optionsSelections":[],
+                   "availableForPreOrder":False,"subscriptionPlans":{"list":[]},
+                   "automaticDiscount":None,"surcharge":0,"inventory":inventory.copy(),
+                   "price":2870,"comparePrice":2700,"hasDiscount":True}
+        product = {"id":pid,"name":title,"sku":sku,"urlPart":slug,"currency":"TRY",
+                   "isVisible":True,"productType":"physical","options":[],"customTextFields":[],
+                   "fileFields":[],"subscriptionPlans":{"list":[],"oneTimePurchase":None},
+                   "productItems":[variant],"media":[{"fullUrl":image}],"isInStock":True,
+                   "inventory":inventory.copy(),"price":2870,"discountedPrice":2700,"comparePrice":2700}
+        doc = {"@type":"Product","name":title,"sku":sku or None,"image":[{"contentUrl":image}],
+               "offers":{"@type":"Offer","url":unquote(url),"priceCurrency":"TRY","price":"2700",
+                         "availability":"https://schema.org/InStock",
+                         "seller":{"@type":"Organization","name":"Lezzetkapımda.com","sameAs":BASE}}}
+        return ident, product, doc, slug
+
+    def page(self, product, doc, slug):
+        from tooling.pretio_crawler.adapters.tr_lezzetkapimda import APP_ID
+        warm = {"appsWarmupData":{APP_ID:{"productPage_TRY_"+slug:{"catalog":{"product":product}}}}}
+        return ('<script type="application/json" id="wix-warmup-data">'+json.dumps(warm)+'</script>'
+                '<script type="application/ld+json">'+json.dumps(doc)+'</script>')
+
+    def test_reviewed_city_exact_price_variant_and_image(self):
+        from tooling.pretio_crawler.adapters.tr_lezzetkapimda import TrLezzetkapimdaAdapter, LOCATION
+        ident,p,d,slug = self.fixture()
+        adapter = TrLezzetkapimdaAdapter()
+        observed = "2026-12-26T15:00:00Z"
+        row = adapter.parse(self.page(p,d,slug),ident,observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
+                         (ident,"2870","2700","TRY"))
+        self.assertEqual(row.locations,[LOCATION])
+        self.assertIsNone(row.valid_until)
+        for key,val in [("currency","USD"),("productItems",[]),("isInStock",False),("media",[]),
+                        ("comparePrice",2699),("options",["variant"])]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(self.page(dict(p,**{key:val}),d,slug),ident,observed)
+        for key,val in [("price","2699"),("availability","https://schema.org/OutOfStock"),("priceCurrency","USD")]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(self.page(p,dict(d,offers=dict(d["offers"],**{key:val})),slug),ident,observed)
+        with self.assertRaises(ValueError):
+            adapter.parse(self.page(dict(p,productItems=[dict(p["productItems"][0],hasDiscount=False)]),d,slug),ident,observed)
+
+    def test_unknown_prior_or_transport_error_does_not_partially_replace(self):
+        from tooling.pretio_crawler.adapters.tr_lezzetkapimda import TrLezzetkapimdaAdapter, LOCATION, LISTING
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        ident,p,d,slug = self.fixture()
+        adapter = TrLezzetkapimdaAdapter()
+        row = adapter.parse(self.page(p,d,slug),ident,"2026-12-26T15:00:00Z").to_v2_dict()
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            feed = root/"pretio/promos/highlights/global/TR.json"
+            feed.parent.mkdir(parents=True)
+            (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[
+                {"id":adapter.catalog_id,"locations":[LOCATION],"url":LISTING}]}))
+            feed.write_text(json.dumps({"items":[row]}))
+            module = "tooling.pretio_crawler.adapters.tr_lezzetkapimda"
+            with patch(module+".http_get_text",side_effect=OSError("unavailable")):
+                with self.assertRaises(OSError):
+                    adapter.fetch(root,date.today())
+            feed.write_text(json.dumps({"items":[dict(row,id="unreviewed")]}))
+            with patch(module+".http_get_text") as fetch:
+                with self.assertRaises(ValueError):
+                    adapter.fetch(root,date.today())
+                fetch.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
