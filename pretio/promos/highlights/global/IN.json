@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IN",
   "currency": "INR",
-  "revision": "pretio-global-IN-20261225T203456Z",
-  "generated_at": "2026-12-25T20:34:56Z",
+  "revision": "pretio-highlights-global-IN-20261226T123419Z",
+  "generated_at": "2026-12-26T12:34:19Z",
   "items": [
     {
       "id": "obs24-akkadi-in-rajamudi",
@@ -16,7 +16,7 @@
       "currency": "INR",
       "image_url": "https://static.wixstatic.com/media/34363f_1863601086fd4f309e7dfd6655b847d6~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.akkadiroots.com/product-page/rajamudi-rice-organic-1kg",
-      "observed_at": "2026-12-25T20:34:56Z",
+      "observed_at": "2026-12-26T12:34:19Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "INR",
       "image_url": "https://static.wixstatic.com/media/34363f_56a606d10cb34b9cac124d1b4db26a2d~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.akkadiroots.com/product-page/swarna-siri-sanna-rice-organic",
-      "observed_at": "2026-12-25T20:34:56Z",
+      "observed_at": "2026-12-26T12:34:19Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "INR",
       "image_url": "https://static.wixstatic.com/media/34363f_d6122ae822d145ac9647c03fce87ef60~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.akkadiroots.com/product-page/dadaji-ramaji-rice-hmt-rice-organic-1kg",
-      "observed_at": "2026-12-25T20:34:56Z",
+      "observed_at": "2026-12-26T12:34:19Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -88,7 +88,7 @@
       "currency": "INR",
       "image_url": "https://static.wixstatic.com/media/34363f_5353c3d4f9654f708227193397a58c81~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.akkadiroots.com/product-page/siddha-sanna-rice",
-      "observed_at": "2026-12-25T20:34:56Z",
+      "observed_at": "2026-12-26T12:34:19Z",
       "package_size": "1 kg",
       "locations": [
         {
