@@ -51,6 +51,44 @@ class BioshiTest(unittest.TestCase):
             with self.subTest(old=old):
                 self.assertIsNone(EsBioshiAdapter().parse_product(fixture().replace(old, new), URL, LOCATION, NOW))
 
+    def test_existing_offer_precedes_reordered_listing_and_uncertainty(self):
+        from datetime import date
+        from unittest.mock import patch
+        adapter = EsBioshiAdapter()
+        offer = adapter.parse_product(fixture(), URL, LOCATION, NOW)
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            feed = root / "pretio/promos/highlights/global/ES.json"
+            feed.parent.mkdir(parents=True)
+            feed.write_text(json.dumps({"items": [offer.to_v2_dict()]}))
+            listing = "".join(f'<a href="/es/products/fresh-{i}">a</a>' for i in range(100, 120))
+            calls = []
+            def lookup(url):
+                calls.append(url)
+                if url.endswith("?promocja=1"):
+                    return listing
+                return fixture() if url == URL else ""
+            module = "tooling.pretio_crawler.adapters.es_bioshi."
+            with patch(module+"canonical_country_location", return_value=LOCATION), patch(
+                    module+"http_get_text", side_effect=lookup), patch(module+"_image_live", return_value=True):
+                result = adapter.fetch(root, date.today())
+                self.assertEqual([x.id for x in result], [offer.id])
+                self.assertEqual(len(calls), 1+adapter.max_items)
+                self.assertIn(URL, calls)
+            for invalid in ["", fixture().replace("PVPR", "unknown").replace("5,00", "unknown")]:
+                with patch(module+"canonical_country_location", return_value=LOCATION), patch(
+                        module+"http_get_text", side_effect=lambda url: listing if url.endswith("?promocja=1") else invalid):
+                    with self.assertRaises(ValueError):
+                        adapter.fetch(root, date.today())
+            with patch(module+"canonical_country_location", return_value=LOCATION), patch(
+                    module+"http_get_text", side_effect=lambda url: listing if url.endswith("?promocja=1") else fixture()), patch(
+                    module+"_image_live", return_value=False):
+                with self.assertRaises(ValueError):
+                    adapter.fetch(root, date.today())
+            self.assertTrue(adapter.confirmed_ineligible(fixture().replace("InStock", "OutOfStock"), URL))
+            self.assertTrue(adapter.confirmed_ineligible(fixture().replace("5,00", "4,00"), URL))
+            self.assertFalse(adapter.confirmed_ineligible(fixture().replace('"EUR"', '"PLN"'), URL))
+
     @unittest.skipUnless(Path("/usr/share/zoneinfo/zone.tab").is_file(), "IANA tzdata required")
     def test_global_only_writer(self):
         from datetime import date

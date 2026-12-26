@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ES",
   "currency": "EUR",
-  "revision": "pretio-global-ES-0822c8983af6067d92d68d54",
-  "generated_at": "2026-12-26T07:20:23Z",
+  "revision": "pretio-global-ES-20261226T082708Z",
+  "generated_at": "2026-12-26T08:27:08Z",
   "items": [
     {
       "id": "obs24-bioshi-es-98927",
@@ -207,6 +207,25 @@
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/0666a83dc226a62921343cd7118a1c03/pol_pl_Bigos-wegetarianski-z-grzybami-BIO-500-g-Dary-Natury-47543_1.jpg",
       "source_url": "https://bioshi.es/es/products/bigos-vegetariano-con-setas-bio-500-g-dary-natury-47543",
       "observed_at": "2026-12-26T07:20:02Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-69643",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Bocaditos de maíz mini angelina zanahoria y manzana a partir de 7 meses sin gluten BIO 30 g – (online; prior 30-day low)",
+      "normal_price": "1.78",
+      "promo_price": "1.49",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/2c4fc5cd24054e3bd17b7a14c536687e/pol_pl_Chrupki-kukurydziane-mini-angelina-marchew-i-jablko-od-7-miesiaca-bezglutenowe-BIO-30-g-Little-Angel-69643_1.jpg",
+      "source_url": "https://bioshi.es/es/products/bocaditos-de-maiz-mini-angelina-zanahoria-y-manzana-a-partir-de-7-meses-sin-gluten-bio-30-g-little-angel-69643",
+      "observed_at": "2026-12-26T08:27:08Z",
       "locations": [
         {
           "type": "country",
