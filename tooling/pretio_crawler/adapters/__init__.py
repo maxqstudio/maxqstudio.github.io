@@ -12,6 +12,7 @@ from .py_farmacenter import PyFarmacenterAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
+from .co_mytienda import CoMytiendaAdapter
 from .id_guardian import IdGuardianAdapter
 from .id_tiptop import IdTipTopAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
@@ -30,6 +31,7 @@ ALL_ADAPTERS = [
     PhIloiloAdapter(),
     InAkkadiRootsAdapter(),
     PeMetroAdapter(),
+    CoMytiendaAdapter(),
     make_ch_lidl_adapter(),
     make_rs_lidl_adapter(),
 ]

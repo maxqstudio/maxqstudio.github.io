@@ -939,5 +939,46 @@ class MetroAdapterTest(unittest.TestCase):
                 a.parse(data,self.page(dict(state,**{key:val}),runtime),ident,row.observed_at)
 
 
+
+class MytiendaAdapterTest(unittest.TestCase):
+    def test_exact_branch_promo_card(self):
+        from tooling.pretio_crawler.adapters.co_mytienda import CoMytiendaAdapter, REVIEWED, LOCATION, _scope
+        a = CoMytiendaAdapter()
+        ident = next(iter(REVIEWED))
+        title, image, _, _ = REVIEWED[ident]
+        sku = ident.rsplit("-", 1)[-1]
+        scope = '<option selected style="color:black;" data-sede="MyTienda Aranjuez" data-idsede="7" value="7">'
+        scope += '<script>soloPromocionInicial: true,</script>'
+        _scope(scope)
+        for bad in [scope.replace('Aranjuez', 'Santa Fe'), scope.replace('value="7"', 'value="5"'),
+                    scope.replace('true', 'false')]:
+            with self.assertRaises(ValueError):
+                _scope(bad)
+        obj = json.dumps(dict(IdProducto=int(sku), Presentacion="UND", Precio=6640, CantUnidad=0))
+        card = (f'<div class="card h-100 product-container border-white product-card-modern" id="pruu{sku}" '
+                'data-presentacion="UND" data-perfil-tarjeta="MyTienda" data-agotado="">'
+                '<span class="badge position-absolute text-white bg-warning product-discount-modern">Promoci&#xF3;n</span>'
+                '<span class="badge position-absolute bg-danger text-white fw-bold">-20%</span>'
+                f'<img class="mt-2 card-img-top h-50" src="{image}">'
+                f'<p class="mb-1 fw-bolder producto-tarjeta-titulo">{title}</p>'
+                '<small class="text-muted">Antes:</small><span class="text-decoration-line-through text-muted">$8,300 UND</span>'
+                '<span class="text-danger fw-bold">$6,640 UND</span>'
+                f"<input type=\"number\" min=\"1\" value=\"1\" required data-oproducto='{obj}'>"
+                f'<button type="button" class="btn btn-danger mt-1 m-2  agregarcarrito" data-IdProducto="{sku}">Agregar</button>'
+                '</div>')
+        observed = "2026-12-26T21:30:00Z"
+        row = a.parse(card, ident, observed)
+        self.assertEqual((row.normal_price, row.promo_price, row.currency, row.locations),
+                         ("8300", "6640", "COP", [LOCATION]))
+        self.assertIsNone(row.valid_until)
+        for bad in [card+card, card.replace('data-agotado=""', 'data-agotado="true"'),
+                    card.replace('Antes:', 'MSRP:'), card.replace('6,640', '6,641'),
+                    card.replace('-20%', '-30%'), card.replace('7703022015504', '9999999999999'),
+                    card.replace('data-IdProducto="'+sku, 'data-IdProducto="999'),
+                    card.replace('value="1"', 'value="2"'), card.replace(title, 'wrong')]:
+            with self.assertRaises(ValueError):
+                a.parse(bad, ident, observed)
+
+
 if __name__ == "__main__":
     unittest.main()
