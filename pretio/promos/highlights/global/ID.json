@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-3a7100980b10fc0b116ef049",
-  "generated_at": "2026-12-26T07:20:23Z",
+  "revision": "pretio-global-ID-475c323f185dab1d716ffdb0",
+  "generated_at": "2026-12-26T10:32:55Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1159,6 +1159,33 @@
           "type": "country",
           "country_code": "ID",
           "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "hypermart-id-batam-formula-sensitive-active-care-3pcs-20261218",
+      "catalog_id": "hypermart-national-live",
+      "retailer": "Hypermart",
+      "product_name": "Formula Sensitive Active Care 2+1 (Batam; tebus min Rp50rb kec. rokok/alkohol/susu bayi 0-11bln; 1/SKU maks5; stok)",
+      "brand": "Formula",
+      "package_size": "3 pcs",
+      "normal_price": "24790",
+      "promo_price": "17900",
+      "currency": "IDR",
+      "image_url": "https://images.squarespace-cdn.com/content/v1/61f0adcd7140a649c016b88a/1690444032335-J8PY3MYQZDOBKMRNL8ES/Banner+SGF_New_Sensitive+Active+Care+3S.jpg?format=750w",
+      "source_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/BATAM-8.pdf#page=10",
+      "observed_at": "2026-12-26T10:32:55Z",
+      "valid_from": "2026-12-18",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "21",
+          "province": "Kepulauan Riau",
+          "city_code": "21.71",
+          "city": "Kota Batam"
         }
       ]
     }
