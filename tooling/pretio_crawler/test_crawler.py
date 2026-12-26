@@ -893,5 +893,51 @@ class IloiloAdapterTest(unittest.TestCase):
                 adapter.parse(page.replace(old,new),ident,observed)
 
 
+class MetroAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from tooling.pretio_crawler.adapters.pe_metro import REVIEWED
+        ident=next(iter(REVIEWED))
+        url,pid,ean,title,image,name=REVIEWED[ident]
+        sku,slug=ident.split("-")[-1],url.split("/")[-2]
+        key="Product:"+slug
+        n,q=21.9,16.9
+        offer={"ListPrice":n,"Price":q,"PriceWithoutDiscount":q,"AvailableQuantity":100,"IsAvailable":True,
+               **{k:[] for k in ("Teasers","PromotionTeasers","BuyTogether","DiscountHighLight","GiftSkuIds")}}
+        seller={"sellerId":"1","sellerName":"CENCOSUD RETAIL PERU S.A.","sellerDefault":True}
+        data=[{"productId":pid,"productName":title,"link":url,"items":[{"itemId":sku,"name":title,"ean":ean,
+                "measurementUnit":"un","unitMultiplier":1,"images":[{"imageUrl":image.replace("metroio.vtexassets.com","metroio.vteximg.com.br")}],
+                "sellers":[dict(seller,commertialOffer=offer,addToCartLink="https://www.metro.pe/checkout/cart/add?sku="+sku+"&qty=1&seller=1&price=1690")]}]}]
+        state={key:{"productId":pid,"productName":title,"linkText":slug,"items":[{"id":"sku"}]},
+               "sku":{"itemId":sku,"ean":ean,"measurementUnit":"un","unitMultiplier":1,"sellers":[{"id":"seller"}],"images":[{"id":"image"}]},
+               "seller":dict(seller,commertialOffer={"id":"offer"}),
+               "offer":{"AvailableQuantity":100,"teasers":[],"discountHighlights":[],"ListPrice":n,"Price":q,"spotPrice":q},
+               "$"+key+".priceRange.listPrice":{"lowPrice":n,"highPrice":n},
+               "$"+key+".priceRange.sellingPrice":{"lowPrice":q,"highPrice":q},"image":{"imageUrl":image}}
+        return ident,data,state,{"culture":{"currency":"PEN","country":"PER"}}
+
+    def page(self,state,runtime):
+        return '<template data-type="json" data-varname="__STATE__"><script>'+json.dumps(state)+'</script></template>'+(
+            '<template data-type="json" data-varname="__RUNTIME__"><script>'+json.dumps(runtime)+'</script></template>')
+
+    def test_metro_exact_price_and_currency(self):
+        from tooling.pretio_crawler.adapters.pe_metro import PeMetroAdapter,LOCATION
+        ident,data,state,runtime=self.fixture()
+        a=PeMetroAdapter()
+        row=a.parse(data,self.page(state,runtime),ident,"2026-12-26T20:00:00Z")
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency,row.locations),(ident,"21.90","16.90","PEN",[LOCATION]))
+        self.assertIsNone(row.valid_until)
+        from copy import deepcopy
+        for key,val in [("ListPrice",22),("AvailableQuantity",0),("Teasers",[{}]),("PriceWithoutDiscount",20)]:
+            bad=deepcopy(data)
+            bad[0]["items"][0]["sellers"][0]["commertialOffer"][key]=val
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                a.parse(bad,self.page(state,runtime),ident,row.observed_at)
+        with self.assertRaises(ValueError):
+            a.parse(data,self.page(state,{"culture":{"currency":"USD","country":"PER"}}),ident,row.observed_at)
+        for key,val in [("offer",dict(state["offer"],Price=16)),("image",{"imageUrl":"https://invalid.example/x.jpg"})]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                a.parse(data,self.page(dict(state,**{key:val}),runtime),ident,row.observed_at)
+
+
 if __name__ == "__main__":
     unittest.main()
