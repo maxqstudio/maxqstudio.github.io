@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MM",
   "currency": "MMK",
-  "revision": "pretio-global-MM-20261225T165720Z",
-  "generated_at": "2026-12-25T16:57:20Z",
+  "revision": "pretio-highlights-global-MM-20261226T110557Z",
+  "generated_at": "2026-12-26T11:05:57Z",
   "items": [
     {
       "id": "obs24-myzaay-mm-milla-milk-180ml-4pc",
@@ -16,7 +16,7 @@
       "currency": "MMK",
       "image_url": "https://myzaay.com/cdn/shop/products/Millamilk180x4pc.jpg?v=1646038503",
       "source_url": "https://myzaay.com/products/milla-sweetened-flavoured-milk-180ml-4pcs",
-      "observed_at": "2026-12-25T16:57:20Z",
+      "observed_at": "2026-12-26T11:05:57Z",
       "package_size": "4 × 180 ml",
       "locations": [
         {

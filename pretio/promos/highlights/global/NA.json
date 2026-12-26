@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-20261225T162940Z",
-  "generated_at": "2026-12-25T16:29:40Z",
+  "revision": "pretio-highlights-global-NA-20261226T110557Z",
+  "generated_at": "2026-12-26T11:05:57Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -16,7 +16,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
-      "observed_at": "2026-12-25T16:29:40Z",
+      "observed_at": "2026-12-26T11:05:57Z",
       "locations": [
         {
           "type": "country",
@@ -35,7 +35,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1554",
-      "observed_at": "2026-12-25T16:29:40Z",
+      "observed_at": "2026-12-26T11:05:57Z",
       "brand": "Russell Hobbs",
       "package_size": "36 L",
       "locations": [
