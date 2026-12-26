@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261225T080439Z",
-  "generated_at": "2026-12-25T08:04:39Z",
+  "revision": "pretio-highlights-v2-ID-20261226T040827Z",
+  "generated_at": "2026-12-26T04:08:27Z",
   "items": [
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
@@ -1135,6 +1135,30 @@
           "province": "Daerah Khusus Ibukota Jakarta",
           "city_code": "31.74",
           "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "alfamart-id-rexona-free-spirit-50ml-20261224",
+      "catalog_id": "alfamart-national-live",
+      "retailer": "Alfamart",
+      "product_name": "Rexona Free Spirit roll-on 50 ml (promo gerai; kecuali rest area/bandara/stasiun/pelabuhan)",
+      "brand": "Rexona",
+      "package_size": "50 ml",
+      "normal_price": "22500",
+      "promo_price": "18900",
+      "currency": "IDR",
+      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-158.png",
+      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
+      "observed_at": "2026-12-26T04:08:27Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-31",
+      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
         }
       ]
     }
