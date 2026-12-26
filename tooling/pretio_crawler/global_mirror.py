@@ -5,8 +5,9 @@ import hashlib
 import json
 import tempfile
 from pathlib import Path
+from datetime import datetime, timezone
 
-from .builder import _import_validators
+from .builder import _import_validators, _cap_items, _items_equivalent
 
 LEGACY_ZONE_DATA = "/usr/share/zoneinfo/zone.tab"
 
@@ -57,7 +58,7 @@ def legacy_union(root, as_of=None):
     return result
 
 
-def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGACY_ZONE_DATA)):
+def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGACY_ZONE_DATA), results=(), dry_run=False):
     """Stage, verify, then replace only changed global mirror bytes. No legacy edits."""
     v1, _ = _import_validators(root)
     import validate_global_highlights as global_val
@@ -72,11 +73,18 @@ def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGA
     old_index = json.loads(index_path.read_bytes()) if index_path.exists() else None
     old_entries = {row["code"]: row for row in old_index["countries"]} if old_index else {}
     zone_map = {cc: row["timezone"] for cc, row in old_entries.items()}
+    for result in results:
+        if result.status == "ok" and result.country not in source and result.country not in old_entries:
+            result.status, result.error = "error", "global market requires an existing verified index entry"
     for cc in source:
         zone_map.setdefault(cc, v1.TIMEZONE.get(cc))
         if not zone_map[cc]:
             raise ValueError(f"{cc}: explicit IANA timezone required")
     changed = {}
+    changes = {}
+    _, catalogs = v1.load_catalog(root)
+    currencies = global_val.load_global_currency(root, global_val.canonical_markets(root))
+    now = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     with tempfile.TemporaryDirectory(prefix="pretio-global-") as temp:
         staged = Path(temp)
         for cc, doc in source.items():
@@ -91,16 +99,50 @@ def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGA
             (staged / f"{cc}.json").write_bytes(raw)
             changed[f"{cc}.json"] = raw
         # Independently published nonlegacy markets are retained exactly, not mirrored.
-        for cc in old_entries.keys() - source.keys():
+        for cc in sorted(old_entries.keys() - source.keys()):
             path = directory / f"{cc}.json"
             payload, digest = global_val._payload(path)
             if digest != old_entries[cc]["sha256"] or payload["revision"] != old_entries[cc]["revision"]:
                 raise ValueError(f"{cc}: existing global-only feed binding mismatch")
             day = global_val.market_date(cc, zone_map[cc], zones, as_of)
             # Global-only manual/adapter records expire even on a legacy-only crawl.
-            kept = [row for row in payload["items"] if not v1.offer_expired(row, cc, day)]
-            if len(kept) != len(payload["items"]):
+            old_items = list(payload["items"])
+            kept = [row for row in old_items if not v1.offer_expired(row, cc, day)]
+            expired_removed = len(old_items) - len(kept)
+            for result in results:
+                if result.country != cc or result.status != "ok" or not result.offers:
+                    continue
+                key = (result.retailer, result.catalog_id)
+                incoming = [offer.to_v2_dict() for offer in result.offers
+                            if offer.country == cc and (offer.retailer, offer.catalog_id) == key]
+                if not incoming or len(incoming) != len(result.offers):
+                    result.status, result.error = "error", "global adapter scope mismatch"
+                    continue
+                try:
+                    candidate = {**payload, "items": incoming}
+                    global_val.validate_feed(root, candidate, cc, catalogs, currencies, day)
+                    for item in incoming:
+                        catalog = catalogs[item["catalog_id"]]
+                        if not all(any(global_val._catalog_contains_scope(rule, offer)
+                                       for rule in catalog["locations"]) for offer in item["locations"]):
+                            raise ValueError("global adapter offer exceeds catalog scope")
+                    other = [row for row in kept if (row["retailer"], row["catalog_id"]) != key]
+                    merged = _cap_items(other + incoming)
+                    if any(row not in merged for row in other):
+                        raise ValueError("global adapter would displace unrelated offers")
+                    global_val.validate_feed(root, {**payload, "items": merged}, cc, catalogs, currencies, day)
+                    if len(merged) * 2 < len(kept):
+                        raise ValueError("global adapter would remove more than half of active country items")
+                except (ValueError, KeyError, TypeError, global_val.Invalid) as exc:
+                    result.status, result.error = "error", f"global adapter rejected: {exc}"
+                    continue
+                kept = merged
+            dirty = not _items_equivalent(old_items, kept)
+            changes[cc] = {"before": len(old_items), "after": len(kept),
+                           "expired_removed": expired_removed, "changed": dirty}
+            if dirty:
                 payload["items"] = kept
+                payload["generated_at"] = now
                 payload["revision"] = f"pretio-global-{cc}-" + hashlib.sha256(_encode({k: v for k, v in payload.items() if k != "revision"})).hexdigest()[:24]
                 raw = _encode(payload)
                 changed[path.name] = raw
@@ -118,9 +160,11 @@ def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGA
             changed["index.json"] = index_raw
         # Candidate validated all countries, currency, scope, price, expiry and bindings.
         # Data before index, with the entire set committed as one PR.
-        directory.mkdir(parents=True, exist_ok=True)
-        for name, raw in changed.items():
-            (directory / name).write_bytes(raw)
-    global_val.validate_live_global(root, zones, as_of)
+        if not dry_run:
+            directory.mkdir(parents=True, exist_ok=True)
+            for name, raw in changed.items():
+                (directory / name).write_bytes(raw)
+    if not dry_run:
+        global_val.validate_live_global(root, zones, as_of)
     return {"enabled": True, "changed": bool(changed),
-            "countries": {cc: len(doc["items"]) for cc, doc in source.items()}}
+            "countries": {cc: len(doc["items"]) for cc, doc in source.items()}, "global_only": changes}

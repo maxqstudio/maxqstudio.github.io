@@ -323,17 +323,22 @@ def apply_crawler_results(
         }
         _write_json_lf(v2_index_path, v2_index)
 
+    global_changes = {}
     # Final strict validation pass on disk when not dry-run.
     if not dry_run:
         v1_val.validate(root, as_of=as_of, strict_expiry=True)
         if v2_index_entries:
             validate_live_v2(root, as_of=as_of)
         from .global_mirror import sync_legacy_mirror
-        sync_legacy_mirror(root, as_of=as_of)
+        global_changes = sync_legacy_mirror(root, as_of=as_of, results=results).get("global_only", {})
+    elif any(res.country not in currencies for res in results):
+        from .global_mirror import sync_legacy_mirror
+        global_changes = sync_legacy_mirror(root, as_of=as_of, results=results, dry_run=True).get("global_only", {})
 
     return {
         "generated_at": utc,
         "dry_run": dry_run,
         "v1": v1_changes,
         "v2": v2_changes,
+        "global_only": global_changes,
     }

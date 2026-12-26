@@ -115,6 +115,11 @@ def render_markdown_summary(
                 f"| `{cc}` | {info['before']} | {info['after']} | "
                 f"{info['expired_removed']} | {'yes' if info['changed'] else 'no'} |"
             )
+    if build_report.get("global_only"):
+        lines.extend(["", "### Feed Changes (global-only markets)", "| Country | Before | After | Expired Removed | Changed |",
+                      "|---|---:|---:|---:|---|"])
+        for cc, info in build_report["global_only"].items():
+            lines.append(f"| `{cc}` | {info['before']} | {info['after']} | {info['expired_removed']} | {'yes' if info['changed'] else 'no'} |")
     lines.append("")
     return "\n".join(lines)
 
