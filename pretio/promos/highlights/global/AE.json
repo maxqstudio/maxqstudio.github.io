@@ -3,55 +3,9 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-20261225T120023Z",
-  "generated_at": "2026-12-25T12:00:23Z",
+  "revision": "pretio-global-AE-16513cfe5518bd7ac5ce6b21",
+  "generated_at": "2026-12-26T12:05:33Z",
   "items": [
-    {
-      "id": "obs24-tamayuz-ae-syrian-olive-oil-1000-ml",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Syrian Olive Oil 1000 ml (Dubai online)",
-      "normal_price": "65.00",
-      "promo_price": "45.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/afb9bb3051.jpg",
-      "source_url": "https://tamayuztrading.com/product/syrian-olive-oil-1000-ml/",
-      "observed_at": "2026-12-25T12:00:23Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tamayuz-ae-apple-vinegar-500ml",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Apple Vinegar 500 ml (Dubai online)",
-      "normal_price": "12.00",
-      "promo_price": "9.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/5c608d4c69.jpg",
-      "source_url": "https://tamayuztrading.com/product/apple-vinegar-500ml/",
-      "observed_at": "2026-12-25T12:00:23Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
     {
       "id": "organic-foods-cafe-ae-5425003611124-20261231",
       "catalog_id": "organic-foods-cafe-ae-dubai-offers",
