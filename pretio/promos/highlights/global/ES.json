@@ -3,41 +3,20 @@
   "schema_version": 2,
   "country": "ES",
   "currency": "EUR",
-  "revision": "pretio-global-ES-20261225T213107Z",
-  "generated_at": "2026-12-25T21:31:07Z",
+  "revision": "pretio-global-ES-af41830f2084afb7b69dcdd1",
+  "generated_at": "2026-12-26T00:01:18Z",
   "items": [
     {
-      "id": "obs24-bioshi-es-terrasana-shoyu",
+      "id": "obs24-bioshi-es-98927",
       "catalog_id": "bioshi-es-ofertas",
       "retailer": "Bioshi",
-      "product_name": "Terrasana Shoyu Bio 150 ml (online; prior 30-day low)",
-      "normal_price": "7.41",
-      "promo_price": "5.79",
+      "product_name": "Rodajas de fresa liofilizada 500 g – Tola (online; prior 30-day low)",
+      "normal_price": "63.00",
+      "promo_price": "55.19",
       "currency": "EUR",
-      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/136d37b2b7e30cfc5303cfce900544d1/pol_pl_Sos-sojowy-shoyu-z-dozownikiem-BIO-150-ml-Terrasana-101494_1.png.webp",
-      "source_url": "https://bioshi.es/es/products/salsa-de-soja-shoyu-con-dosificador-bio-150-ml-terrasana-101494",
-      "observed_at": "2026-12-25T21:31:07Z",
-      "package_size": "150 ml",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ES",
-          "country": "Spain"
-        }
-      ]
-    },
-    {
-      "id": "obs24-bioshi-es-super-fudgio-strawberry",
-      "catalog_id": "bioshi-es-ofertas",
-      "retailer": "Bioshi",
-      "product_name": "Super Fudgio Chocolate de Fresa 80 g (online; prior 30-day low)",
-      "normal_price": "4.31",
-      "promo_price": "3.39",
-      "currency": "EUR",
-      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/w/640/hpeciai/82698db2a45754fcf271eafdda54a544/pol_pl_Weganska-czekolada-truskawkowa-BIO-80-g-Super-Fudgio-48709_1.jpg.webp",
-      "source_url": "https://bioshi.es/es/products/chocolate-vegano-ecologico-de-fresa-80-g-super-fudgio-48709",
-      "observed_at": "2026-12-25T21:31:07Z",
-      "package_size": "80 g",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/3d20ef92893d6b705fda46fad16ba26b/pol_pl_Liofilizowana-truskawka-plastry-500-g-Tola-98927_1.png",
+      "source_url": "https://bioshi.es/es/products/rodajas-de-fresa-liofilizada-500-g-tola-98927",
+      "observed_at": "2026-12-26T00:00:56Z",
       "locations": [
         {
           "type": "country",
@@ -50,14 +29,203 @@
       "id": "obs24-bioshi-es-tola-almonds-99313",
       "catalog_id": "bioshi-es-ofertas",
       "retailer": "Bioshi",
-      "product_name": "Tola Almendras tostadas-saladas 2 kg (online; prior 30-day low)",
+      "product_name": "Almendras tostadas-saladas 2 kg – Tola (online; prior 30-day low)",
       "normal_price": "38.55",
       "promo_price": "31.09",
       "currency": "EUR",
       "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/e45778d57c5bf601d00a62e820d7fe81/pol_pl_Migdaly-prazono-solone-2-kg-Tola-99313_1.png",
       "source_url": "https://bioshi.es/es/products/almendras-tostadas-saladas-2-kg-tola-99313",
-      "observed_at": "2026-12-25T21:31:07Z",
-      "package_size": "2 kg",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-100006",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Hoja de morera cortada 250 g – Tola (online; prior 30-day low)",
+      "normal_price": "5.26",
+      "promo_price": "4.69",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/87cdccf51676ca916136edc2b233f927/pol_pl_Lisc-morwy-krojony-250-g-Tola-100006_1.png",
+      "source_url": "https://bioshi.es/es/products/hoja-de-morera-cortada-250-g-tola-100006",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-97697",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Xilitol Danisco 250 g – Tola (online; prior 30-day low)",
+      "normal_price": "4.30",
+      "promo_price": "3.79",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/55eedc4a714d49278178fa881707d18d/pol_pl_Ksylitol-danisco-250-g-Tola-97697_1.png",
+      "source_url": "https://bioshi.es/es/products/xilitol-danisco-250-g-tola-97697",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-99951",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Cacahuetes con sabor a cebolla verde 500 g – Tola (online; prior 30-day low)",
+      "normal_price": "6.44",
+      "promo_price": "5.69",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/06e3be7ed628e6fcb04ceb77b9c0e5c9/pol_pl_Orzechy-ziemne-o-smaku-zielonej-cebulki-500-g-Tola-99951_1.png",
+      "source_url": "https://bioshi.es/es/products/cacahuetes-con-sabor-a-cebolla-verde-500-g-tola-99951",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-97783",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Ajo de oso 2 kg – Tola (online; prior 30-day low)",
+      "normal_price": "93.55",
+      "promo_price": "78.69",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/5e463e1a39e9623a311f58f43cc3e49c/pol_pl_Czosnek-niedzwiedzi-2-kg-Tola-97783_1.png",
+      "source_url": "https://bioshi.es/es/products/ajo-de-oso-2-kg-tola-97783",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-terrasana-shoyu",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Salsa de soja shoyu con dosificador Bio 150 ml – Terrasana (online; prior 30-day low)",
+      "normal_price": "7.41",
+      "promo_price": "5.79",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/136d37b2b7e30cfc5303cfce900544d1/pol_pl_Sos-sojowy-shoyu-z-dozownikiem-BIO-150-ml-Terrasana-101494_1.png",
+      "source_url": "https://bioshi.es/es/products/salsa-de-soja-shoyu-con-dosificador-bio-150-ml-terrasana-101494",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-84299",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Botella térmica para niños cerdito 320 ml – Chic-Mic (online; prior 30-day low)",
+      "normal_price": "19.37",
+      "promo_price": "15.19",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/9c946ccf79dadf2b7c9f8fd13349db9b/pol_pl_Butelka-termiczna-dla-dzieci-swinka-320-ml-Chic-Mic-84299_1.jpg",
+      "source_url": "https://bioshi.es/es/products/botella-termica-para-ninos-cerdito-320-ml-chic-mic-84299",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-52325",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Barra de frutos secos y frutas con cacao Kosmos sin gluten 70 g – Zmiany Zmiany (online; prior 30-day low)",
+      "normal_price": "2.10",
+      "promo_price": "1.69",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/13ba839ff7eef1c23c92cbd2226d1ee6/pol_pl_Baton-bakaliowy-z-kakao-Kosmos-bezglutenowy-70-g-Zmiany-Zmiany-52325_1.jpg",
+      "source_url": "https://bioshi.es/es/products/barra-de-frutos-secos-y-frutas-con-cacao-kosmos-sin-gluten-70-g-zmiany-zmiany-52325",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-super-fudgio-strawberry",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Chocolate vegano ecológico de fresa 80 g – Super Fudgio (online; prior 30-day low)",
+      "normal_price": "4.31",
+      "promo_price": "3.39",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/82698db2a45754fcf271eafdda54a544/pol_pl_Weganska-czekolada-truskawkowa-BIO-80-g-Super-Fudgio-48709_1.jpg",
+      "source_url": "https://bioshi.es/es/products/chocolate-vegano-ecologico-de-fresa-80-g-super-fudgio-48709",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-47543",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Bigos vegetariano con setas Bio 500 g – Dary Natury (online; prior 30-day low)",
+      "normal_price": "7.12",
+      "promo_price": "5.59",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/0666a83dc226a62921343cd7118a1c03/pol_pl_Bigos-wegetarianski-z-grzybami-BIO-500-g-Dary-Natury-47543_1.jpg",
+      "source_url": "https://bioshi.es/es/products/bigos-vegetariano-con-setas-bio-500-g-dary-natury-47543",
+      "observed_at": "2026-12-26T00:00:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ES",
+          "country": "Spain"
+        }
+      ]
+    },
+    {
+      "id": "obs24-bioshi-es-69643",
+      "catalog_id": "bioshi-es-ofertas",
+      "retailer": "Bioshi",
+      "product_name": "Bocaditos de maíz mini angelina zanahoria y manzana a partir de 7 meses sin gluten BIO 30 g – (online; prior 30-day low)",
+      "normal_price": "1.78",
+      "promo_price": "1.49",
+      "currency": "EUR",
+      "image_url": "https://storage.googleapis.com/bioshi-sklep-zdjecia/hpeciai/2c4fc5cd24054e3bd17b7a14c536687e/pol_pl_Chrupki-kukurydziane-mini-angelina-marchew-i-jablko-od-7-miesiaca-bezglutenowe-BIO-30-g-Little-Angel-69643_1.jpg",
+      "source_url": "https://bioshi.es/es/products/bocaditos-de-maiz-mini-angelina-zanahoria-y-manzana-a-partir-de-7-meses-sin-gluten-bio-30-g-little-angel-69643",
+      "observed_at": "2026-12-26T00:00:56Z",
       "locations": [
         {
           "type": "country",
