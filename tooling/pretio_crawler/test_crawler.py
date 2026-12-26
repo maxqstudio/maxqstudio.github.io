@@ -719,5 +719,75 @@ class LezzetkapimdaAdapterTest(unittest.TestCase):
                 fetch.assert_not_called()
 
 
+class FarmacenterAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from tooling.pretio_crawler.adapters.py_farmacenter import REVIEWED
+        ident = next(iter(REVIEWED))
+        sku,url,title,original,_,_,_,_ = REVIEWED[ident]
+        data = {"sku":{"fen":f"1:{sku}:{sku}:U:1","com":sku},
+                "producto":{"codigo":sku},"nombreCompleto":title,"nomPresentacion":"U",
+                "moneda":{"cod":"PYG","sim":"PYG"},"precioMonto":28369,
+                "variante":{"codigo":sku,"codigoCompleto":sku+sku,"nombre":"única",
+                            "nombreCompleto":title,"url":url,"ordenVariante":"1",
+                            "img":{"u":original},"tieneStock":True}}
+        return ident, data
+
+    def page(self, data):
+        sku = data["producto"]["codigo"]
+        return ('<div class="preciosWrapper" data-fn="fnRedondearDescuentos"><div class="precios">'
+                '<del class="precio lista"><span class="sim">PYG</span> <span class="monto">28.369</span></del>'
+                '<strong class="precio venta"><span class="sim">PYG</span> <span class="monto">14.185</span></strong></div></div>'
+                '<div id="_jsonDataFicha_">'+json.dumps(data)+'</div>'
+                '<form id="frmComprarArticulo" class="frmComprar">'
+                f'<input name="sku" value="1:{sku}:{sku}:U:1"><input name="qty" type="text" value="1">'
+                '<button id="btnComprar" type="submit" class="btn btn01" >Agregar</button></form>'
+                '<div class="precios"><del class="precio lista"><span class="sim">PYG</span><span class="monto">9.999</span></del>'
+                '<strong class="precio venta"><span class="sim">PYG</span><span class="monto">1.000</span></strong></div>')
+
+    def test_exact_reviewed_sale_ignores_related_item(self):
+        from tooling.pretio_crawler.adapters.py_farmacenter import PyFarmacenterAdapter, REVIEWED
+        ident,data = self.fixture()
+        adapter = PyFarmacenterAdapter()
+        observed = "2026-12-26T16:00:00Z"
+        row = adapter.parse(self.page(data),ident,observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
+                         (ident,"28369","14185","PYG"))
+        self.assertEqual(row.locations,REVIEWED[ident][-1])
+        self.assertIsNone(row.valid_until)
+        for key,val in [("precioMonto",28370),("moneda",{"cod":"USD"}),("nomPresentacion","pack")]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(self.page(dict(data,**{key:val})),ident,observed)
+        for key,val in [("img",{"u":"//example.test/other.jpg"}),("codigo","wrong"),("tieneStock",None)]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(self.page(dict(data,variante=dict(data["variante"],**{key:val}))),ident,observed)
+        self.assertIsNone(adapter.parse(self.page(dict(data,variante=dict(data["variante"],tieneStock=False))),ident,observed))
+        with self.assertRaises(ValueError):
+            adapter.parse(self.page(data).replace('value="1">','value="2">'),ident,observed)
+
+    def test_unreviewed_prior_and_transport_error_preserve_existing(self):
+        from tooling.pretio_crawler.adapters.py_farmacenter import PyFarmacenterAdapter, LOCATIONS, LISTING
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        adapter=PyFarmacenterAdapter()
+        ident,data=self.fixture()
+        row=adapter.parse(self.page(data),ident,"2026-12-26T16:00:00Z").to_v2_dict()
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            feed=root/"pretio/promos/highlights/global/PY.json"
+            feed.parent.mkdir(parents=True)
+            (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[
+                {"id":adapter.catalog_id,"locations":LOCATIONS,"url":LISTING}]}))
+            feed.write_text(json.dumps({"items":[row]}))
+            module="tooling.pretio_crawler.adapters.py_farmacenter"
+            with patch(module+".http_get_text",side_effect=OSError("unavailable")):
+                with self.assertRaises(OSError):
+                    adapter.fetch(root,date.today())
+            feed.write_text(json.dumps({"items":[dict(row,id="unreviewed")]}))
+            with patch(module+".http_get_text") as fetch:
+                with self.assertRaises(ValueError):
+                    adapter.fetch(root,date.today())
+                fetch.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
