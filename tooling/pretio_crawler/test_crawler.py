@@ -576,5 +576,74 @@ class MyzaayAdapterTest(unittest.TestCase):
                     adapter.fetch(root,date.today())
 
 
+
+class CosmeticcaAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from tooling.pretio_crawler.adapters.iq_cosmeticca import BASE, REVIEWED
+        handle = next(iter(REVIEWED))
+        ident, vid, sku, title, asset, _, _ = REVIEWED[handle]
+        url=BASE+"/en/products/"+handle
+        image=BASE+"/cdn/shop/files/"+asset
+        v={"id":vid,"sku":sku,"title":"Default Title","option1":"Default Title",
+           "option2":None,"option3":None,"available":True,"price":187500,
+           "compare_at_price":375000,"requires_selling_plan":False,"quantity_price_breaks":[],
+           "quantity_rule":{"min":1,"max":None,"increment":1}}
+        d={"vendor":"cosmeticca-iraq","handle":handle,"url":"/en/products/"+handle,"title":title,
+           "available":True,"price":187500,"compare_at_price":375000,"price_varies":False,
+           "compare_at_price_varies":False,"requires_selling_plan":False,
+           "featured_image":"//cdn.shopify.com/s/files/1/0608/8851/4691/files/"+asset,"variants":[v]}
+        offer={"sku":sku,"url":url+f"?variant={vid}","image":image,"priceCurrency":"IQD",
+               "price":1875,"availability":"https://schema.org/InStock"}
+        product={"@type":"Product","url":url,"sku":sku,"name":title,
+                 "brand":{"name":"cosmeticca-iraq"},"image":[image],
+                 "offers":{"@type":"AggregateOffer","priceCurrency":"IQD","offers":[offer]}}
+        return d,'<script type="application/ld+json">'+json.dumps(product)+'</script>',handle
+
+    def test_exact_variant_and_offer_evidence(self):
+        from tooling.pretio_crawler.adapters.iq_cosmeticca import IqCosmeticcaAdapter, LOCATION
+        d,page,handle=self.fixture()
+        adapter=IqCosmeticcaAdapter()
+        observed="2026-12-26T12:00:00Z"
+        row=adapter.parse(d,page,handle,observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
+                         ("obs24-cosmeticca-iq-flamingo-razors","3750","1875","IQD"))
+        self.assertEqual(row.locations,[LOCATION])
+        self.assertEqual(row.observed_at,observed)
+        self.assertIsNone(row.valid_until)
+        for old,new in [("IQD","USD"),("variant=45295039971459","variant=1"),
+                        ("1875","1700"),("InStock","OutOfStock")]:
+            with self.assertRaises(ValueError):
+                adapter.parse(d,page.replace(old,new),handle,observed)
+        for key,value in [("featured_image","//evil.example/img.jpg"),("price_varies",True),
+                          ("requires_selling_plan",True),("vendor","other")]:
+            with self.assertRaises(ValueError):
+                adapter.parse(dict(d,**{key:value}),page,handle,observed)
+        self.assertIsNone(adapter.parse(dict(d,available=False,variants=[dict(d["variants"][0],available=False)]),page,handle,observed))
+
+    def test_prior_catalog_unknown_or_network_error_is_not_partial_success(self):
+        from tooling.pretio_crawler.adapters.iq_cosmeticca import IqCosmeticcaAdapter, LOCATION, LISTING
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        adapter=IqCosmeticcaAdapter()
+        d,page,handle=self.fixture()
+        row=adapter.parse(d,page,handle,"2026-12-26T12:00:00Z").to_v2_dict()
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            feed=root/"pretio/promos/highlights/global/IQ.json"
+            feed.parent.mkdir(parents=True)
+            catalog=root/"pretio/promos/catalog_app.json"
+            catalog.write_text(json.dumps({"items":[{"id":adapter.catalog_id,"locations":[LOCATION],"url":LISTING}]}))
+            feed.write_text(json.dumps({"items":[row]}))
+            module="tooling.pretio_crawler.adapters.iq_cosmeticca"
+            with patch(module+".http_get_text",side_effect=OSError("unavailable")):
+                with self.assertRaises(OSError):
+                    adapter.fetch(root,date.today())
+            feed.write_text(json.dumps({"items":[dict(row,id="unreviewed")]}))
+            with patch(module+".http_get_text") as fetch:
+                with self.assertRaises(ValueError):
+                    adapter.fetch(root,date.today())
+                fetch.assert_not_called()
+
+
 if __name__ == "__main__":
     unittest.main()
