@@ -1,7 +1,7 @@
 {
   "currency": "EUR",
-  "revision": "pretio-highlights-DE-20261226T020720Z",
-  "generated_at": "2026-12-26T02:07:20Z",
+  "revision": "pretio-highlights-DE-20261226T135826Z",
+  "generated_at": "2026-12-26T13:58:26Z",
   "items": [
     {
       "id": "aldi-nord-de-10220890005-chipsfrisch",
@@ -402,21 +402,6 @@
       "observed_at": "2026-12-23T19:02:42Z",
       "valid_from": "2026-12-21",
       "valid_until": "2026-12-27"
-    },
-    {
-      "id": "obs24-aldi-sued-de-nutella-621449",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Nutella 750 + 75 g",
-      "brand": "FERRERO",
-      "package_size": "825 g",
-      "normal_price": "5.79",
-      "promo_price": "2.99",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/7defe3ec-3836-4fa5-b36e-bd55bd4364a4/Nutella%20750%20%2075%20g",
-      "source_url": "https://www.aldi-sued.de/produkt/ferrero-nutella-750-75-g-000000000000621449",
-      "observed_at": "2026-12-26T02:07:20Z",
-      "valid_from": "2026-12-21"
     }
   ],
   "schema": "pretio.product_highlights.v1",
