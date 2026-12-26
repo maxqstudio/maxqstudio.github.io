@@ -980,5 +980,40 @@ class MytiendaAdapterTest(unittest.TestCase):
                 a.parse(bad, ident, observed)
 
 
+
+class ExclusivelyFoodAdapterTest(unittest.TestCase):
+    def test_exact_product_price_and_campaign(self):
+        from datetime import date
+        from copy import deepcopy
+        from tooling.pretio_crawler.adapters.za_exclusively_food import ZaExclusivelyFoodAdapter, REVIEWED, LOCATIONS
+        a = ZaExclusivelyFoodAdapter()
+        ident = next(iter(REVIEWED))
+        url, sku, title, image, _ = REVIEWED[ident]
+        offer = {"@type":"Offer", "url":url, "priceCurrency":"ZAR",
+                 "seller":{"@type":"Organization", "name":"Exclusively Food", "url":"https://exclusivelyfood.co.za"},
+                 "availability":"https://schema.org/InStock", "price":"15.99",
+                 "priceSpecification":[{"@type":"UnitPriceSpecification", "price":"15.99","priceCurrency":"ZAR","validThrough":"2027-01-03"},
+                                       {"@type":"UnitPriceSpecification", "price":"17.50","priceCurrency":"ZAR","priceType":"https://schema.org/ListPrice"}],
+                 "validFrom":"2026-12-21T00:00:00+02:00", "validThrough":"2027-01-03T23:59:59+02:00", "priceValidUntil":"2027-01-03"}
+        product = {"@type":"Product","@id":url+"#product","url":url,"sku":sku,"name":title,"image":image,"offers":[offer]}
+        def page(product):
+            return '<script type="application/ld+json">'+json.dumps({"@graph":[product]})+'</script>' + ''.join(
+                '<meta property="'+key+'" content="'+value+'">' for key,value in
+                [("og:price:standard_amount","17.50"),("product:price:amount","15.99"),("product:sale_price:amount","15.99"),
+                 ("product:price:currency","ZAR"),("product:sale_price:currency","ZAR")])
+        observed="2026-12-26T23:30:00Z"
+        row=a.parse(page(product),ident,date(2026,12,27),observed)
+        self.assertEqual((row.normal_price,row.promo_price,row.currency,row.locations,row.valid_until),("17.50","15.99","ZAR",LOCATIONS,"2027-01-03"))
+        self.assertIsNone(a.parse(page(product),ident,date(2027,1,4),observed))
+        for key,value in [("sku","wrong"),("image","https://example.com/x.jpg")]:
+            with self.assertRaises(ValueError):
+                a.parse(page(dict(product,**{key:value})),ident,date(2026,12,27),observed)
+        for key,value in [("price","15.00"),("priceCurrency","USD"),("validThrough","2027-01-04T23:59:59+02:00")]:
+            bad=deepcopy(product)
+            bad["offers"][0][key]=value
+            with self.assertRaises(ValueError):
+                a.parse(page(bad),ident,date(2026,12,27),observed)
+
+
 if __name__ == "__main__":
     unittest.main()
