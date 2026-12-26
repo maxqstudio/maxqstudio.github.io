@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-20261225T090644Z",
-  "generated_at": "2026-12-25T09:06:44Z",
+  "revision": "pretio-global-MY-5e57b35a3b503238a96171c2",
+  "generated_at": "2026-12-26T03:03:51Z",
   "items": [
     {
       "id": "obs24-cyk-my-pg-10186",
@@ -16,7 +16,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_e168bf30e774438891615e2dc318a6b8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/strawberry-500g-pack",
-      "observed_at": "2026-12-25T09:06:44Z",
+      "observed_at": "2026-12-26T03:03:51Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_040da984ba624158ae5efea1402353e8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/australia-avacado-pear-nos",
-      "observed_at": "2026-12-25T09:06:44Z",
+      "observed_at": "2026-12-26T03:03:51Z",
       "package_size": "1 pc",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_7b4b9fd13d57483b93be7b209df8b1c1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/endive-frisee-green-300-g",
-      "observed_at": "2026-12-25T09:06:44Z",
+      "observed_at": "2026-12-26T03:03:51Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -88,7 +88,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_0a4039bc0c5741aebcd5ee4608b87a19~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/mushroom-enoki-pack",
-      "observed_at": "2026-12-25T09:06:44Z",
+      "observed_at": "2026-12-26T03:03:51Z",
       "package_size": "1 pack",
       "locations": [
         {
@@ -125,6 +125,54 @@
           "province": "Kuala Lumpur",
           "city_code": "geonames:1735161",
           "city": "Kuala Lumpur"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cyk-my-pg-11343",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Hong Kong Cheng Bai Zai 180 g (approx.) (George Town online)",
+      "normal_price": "6.00",
+      "promo_price": "4.80",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_9bc74a1b69d2464b865a86cfe0062b93~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.cykfoodway.com/product-page/hong-kong-cheng-bai-zai-500g",
+      "observed_at": "2026-12-26T03:03:51Z",
+      "package_size": "180 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-cyk-my-pg-11194",
+      "catalog_id": "cyk-foodway-my-penang",
+      "retailer": "CYK Foodway",
+      "product_name": "Hong Kong Kai Lan 180 g (approx.) (George Town online)",
+      "normal_price": "5.50",
+      "promo_price": "4.95",
+      "currency": "MYR",
+      "image_url": "https://static.wixstatic.com/media/a2369d_a066fa4635354083a8bf409f7e2cfb96~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
+      "source_url": "https://www.cykfoodway.com/product-page/hong-kong-kai-lan-%E9%A6%99%E6%B8%AF%E8%8A%A5%E5%85%B0-200g",
+      "observed_at": "2026-12-26T03:03:51Z",
+      "package_size": "180 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735106",
+          "city": "George Town"
         }
       ]
     }
