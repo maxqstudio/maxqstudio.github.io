@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-20261226T070243Z",
-  "generated_at": "2026-12-26T07:02:43Z",
+  "revision": "pretio-global-PH-7fc1e2a57202ccf477147b60",
+  "generated_at": "2026-12-26T18:09:29Z",
   "items": [
     {
       "id": "obs24-iloilo-ph-388086",
@@ -16,7 +16,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-1Squares-2-1.jpg",
       "source_url": "https://store.iloilosupermart.com/product/basin-green-yellow-big/",
-      "observed_at": "2026-12-26T07:02:43Z",
+      "observed_at": "2026-12-26T18:09:25Z",
       "locations": [
         {
           "type": "city",
@@ -39,7 +39,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-26T07:02:43Z",
+      "observed_at": "2026-12-26T18:09:25Z",
       "locations": [
         {
           "type": "city",
@@ -62,7 +62,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-26T07:02:43Z",
+      "observed_at": "2026-12-26T18:09:25Z",
       "locations": [
         {
           "type": "city",
