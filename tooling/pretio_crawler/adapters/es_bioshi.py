@@ -78,15 +78,75 @@ class EsBioshiAdapter:
             observed_at=observed_at, locations=locations,
         )
 
+    def confirmed_ineligible(self, page, url):
+        """Only exact product evidence can justify retiring a prior offer."""
+        match = PATH.fullmatch(url.removeprefix(BASE))
+        if not url.startswith(BASE + "/") or not match:
+            return False
+        try:
+            docs = [json.loads(x) for x in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S)]
+            products = [d for d in docs if isinstance(d, dict) and d.get("@type") == "Product"]
+            if len(products) != 1:
+                return False
+            p = products[0]
+            offer = p["offers"]
+            if (p["sku"] != match[1] or offer["@type"] != "Offer" or offer["url"] != url
+                    or offer["priceCurrency"] != "EUR"
+                    or offer["shippingDetails"]["shippingDestination"]["addressCountry"] != "ES"):
+                return False
+            if offer["availability"] == "https://schema.org/OutOfStock":
+                return True
+            if offer["availability"] != "https://schema.org/InStock":
+                return False
+            page = html.unescape(page)
+            history, prices = HISTORY.findall(page), PRICE.findall(page)
+            if len(history) != 1 or len(prices) != 1:
+                return False
+            normal, promo = (Decimal(x.replace(",", ".")) for x in (history[0], prices[0]))
+            return promo > 0 and Decimal(str(offer["price"])) == promo and (
+                normal <= promo or 100 * (normal - promo) < 5 * normal)
+        except (ValueError, KeyError, TypeError, ArithmeticError):
+            return False
+
     def fetch(self, root: Path, today: date):
-        urls = self.product_urls(http_get_text(URL))
         locations = canonical_country_location(root, self.country)
+        feed_path = root / "pretio/promos/highlights/global/ES.json"
+        prior = {}
+        if feed_path.exists():
+            for row in json.loads(feed_path.read_bytes())["items"]:
+                if row["catalog_id"] != self.catalog_id:
+                    continue
+                url = row["source_url"]
+                match = PATH.fullmatch(url.removeprefix(BASE))
+                if (not url.startswith(BASE + "/") or not match
+                        or row["locations"] != locations or row["retailer"] != self.retailer
+                        or row["id"] != LEGACY_IDS.get(match[1], f"obs24-bioshi-es-{match[1]}")
+                        or match[1] in prior):
+                    raise ValueError("Bioshi prior product identity mismatch")
+                prior[match[1]] = url
+        if len(prior) > self.max_items:
+            raise ValueError("Bioshi prior offers exceed adapter bound")
+        # Product listing order changes; always recheck published SKUs first.
+        queue = dict(prior)
+        for url in self.product_urls(http_get_text(URL)):
+            sku = PATH.fullmatch(url.removeprefix(BASE))[1]
+            queue.setdefault(sku, url)
         observed_at = utc_now_iso()
-        def fetch_one(url):
+
+        def fetch_one(task):
+            sku, url = task
             try:
-                offer = self.parse_product(http_get_text(url), url, locations, observed_at)
-                return offer if offer and _image_live(offer.image_url) else None
-            except (OSError, ValueError):
+                page = http_get_text(url)
+                offer = self.parse_product(page, url, locations, observed_at)
+                if offer and _image_live(offer.image_url):
+                    return offer
+                if sku in prior and not (offer is None and self.confirmed_ineligible(page, url)):
+                    raise ValueError("Bioshi prior product could not be verified")
                 return None
+            except (OSError, ValueError, KeyError, TypeError, ArithmeticError):
+                if sku in prior:
+                    raise
+                return None
+
         with ThreadPoolExecutor(max_workers=4) as pool:
-            return [o for o in pool.map(fetch_one, urls) if o]
+            return [o for o in pool.map(fetch_one, list(queue.items())[:self.max_items]) if o]
