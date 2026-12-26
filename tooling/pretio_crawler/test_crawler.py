@@ -12,6 +12,7 @@ from pathlib import Path
 
 from tooling.pretio_crawler.adapters.cl_super10 import ClSuper10Adapter, HEADING
 from tooling.pretio_crawler.adapters.de_aldi_nord import DeAldiNordAdapter
+from tooling.pretio_crawler.adapters.my_cyk_penang import MyCykPenangAdapter
 from tooling.pretio_crawler.adapters.id_guardian import IdGuardianAdapter
 from tooling.pretio_crawler.adapters.id_tiptop import IdTipTopAdapter, OUTLET_ID, rawamangun_location, _regular_catalog
 from tooling.pretio_crawler.adapters.lidl_schwarz import make_ch_lidl_adapter
@@ -27,6 +28,36 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_cyk_penang_only_fixed_own_price_city_and_exact_sku(self):
+        a = MyCykPenangAdapter()
+        sku = "PG-11343"
+        url = "https://www.cykfoodway.com/product-page/cheng-bai-zai"
+        img = "https://static.wixstatic.com/media/a2369d_9bc74a1b69d2464b865a86cfe0062b93~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg"
+        row = {"sku":sku, "currency":"MYR", "isInStock":True, "options":[], "priceRange":None, "price":6, "comparePrice":4.8, "urlPart":"cheng-bai-zai"}
+        def listing(r):
+            return f'<a href="{url}">product</a><script type="application/json" id="wix-warmup-data">{json.dumps({"rows":[r]})}</script>'
+        self.assertEqual(set(a.candidates(listing(row))), {sku})
+        for changes in ({"sku":"KL-11343"}, {"isInStock":False}, {"priceRange":{}}, {"options":[1]}, {"comparePrice":5.9}, {"urlPart":"../other"}):
+            self.assertEqual(a.candidates(listing({**row,**changes})), {})
+        p = {"@type":"Product", "sku":sku, "name":"Cheng Bai Zai", "image":[{"contentUrl":img}], "offers":{"@type":"Offer","url":url,"priceCurrency":"MYR","price":"4.80","availability":"https://schema.org/InStock","seller":{"name":"CYK Foodway","sameAs":"https://www.cykfoodway.com"}}}
+        pair = '<span data-hook="formatted-secondary-price" data-wix-original-price="MYR 6.00">MYR 6.00</span><span data-hook="formatted-primary-price" data-wix-price="MYR 4.80">MYR 4.80</span>'
+        def parse(doc, markup=pair):
+            return a.parse_product('<script type="application/ld+json">'+json.dumps(doc)+'</script><div data-hook="product-price">'+markup+'</div><div id="product-page-details-3"></div>',url,sku,"2026-12-26T03:00:00Z")
+        item = parse(p)
+        self.assertEqual((item.normal_price,item.promo_price,item.id),("6.00","4.80","obs24-cyk-my-pg-11343"))
+        self.assertFalse(item.is_countrywide)
+        self.assertEqual(item.locations[0]["city_code"],"geonames:1735106")
+        self.assertIsNone(parse(p, pair+'<span data-hook="price-range-from">From</span>'))
+        with self.assertRaises(ValueError):
+            parse({**p,"sku":"PG-99999"})
+        with self.assertRaises(ValueError):
+            parse(p,pair.replace("4.80","4.90"))
+        with self.assertRaises(ValueError):
+            parse({**p,"image":[{"contentUrl":"https://wrong.example/item.jpg"}]})
+        with self.assertRaises(ValueError):
+            parse({**p,"offers":{**p["offers"],"seller":{"name":"Other","sameAs":"https://other.example"}}})
+        self.assertIsNone(parse({**p,"offers":{**p["offers"],"availability":"https://schema.org/OutOfStock"}}))
+
     def test_super10_only_explicit_active_member_prices_and_exact_images(self):
         adapter = ClSuper10Adapter()
         ean = "7842216000190"
