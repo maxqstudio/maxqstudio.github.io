@@ -507,5 +507,74 @@ class DualFeedBuilderTests(unittest.TestCase):
         self.assertEqual(result[:-1], fresh[:19])
 
 
+
+class MyzaayAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from tooling.pretio_crawler.adapters.mm_myzaay import BASE
+        h="milla-sweetened-flavoured-milk-180ml-4pcs"
+        d={"vendor":"MyZAAY Supermarket","handle":h,"url":"/products/"+h,"title":"Milla Sweetened Flavoured Milk 180ml*4pcs",
+           "available":True,"price":365000,"compare_at_price":975000,"price_varies":False,
+           "compare_at_price_varies":False,"requires_selling_plan":False,
+           "featured_image":"//cdn.shopify.com/s/files/1/0521/4863/3751/products/Millamilk180x4pc.jpg?v=1646038503",
+           "variants":[{"id":41798077776023,"available":True,"title":"Default Title","option1":"Default Title",
+                        "option2":None,"option3":None,"price":365000,"compare_at_price":975000,
+                        "requires_selling_plan":False,"quantity_price_breaks":[],
+                        "quantity_rule":{"min":1,"max":None,"increment":1}}]}
+        offer={"@type":"Offer","url":"/products/"+h+"?variant=41798077776023","price":3650,
+               "priceCurrency":"MMK","availability":"https://schema.org/InStock"}
+        pd={"@type":"Product","url":"/products/"+h,"brand":{"name":"MyZAAY Supermarket"},"offers":[offer]}
+        return d,'<script type="application/ld+json">'+json.dumps(pd)+'</script>',BASE+"/products/"+h
+
+    def test_fixed_minor_unit_price_and_scope(self):
+        from tooling.pretio_crawler.adapters.mm_myzaay import MmMyzaayAdapter, CITY, candidates
+        d,page,url=self.fixture()
+        self.assertEqual(candidates({"products":[d]}),[url])
+        row=MmMyzaayAdapter().parse(d,page,url,"2026-12-26T10:00:00Z")
+        self.assertEqual((row.normal_price,row.promo_price,row.currency),("9750","3650","MMK"))
+        self.assertEqual(row.locations,[CITY])
+        self.assertIsNone(row.valid_until)
+        self.assertFalse(row.is_countrywide)
+        for old,new in [("MMK","USD"),("variant=41798077776023","variant=456"),("3650","3000")]:
+            with self.assertRaises(ValueError):
+                MmMyzaayAdapter().parse(d,page.replace(old,new),url,"2026-12-26T10:00:00Z")
+        for field,value in [("featured_image","https://evil.example/product.jpg"),("featured_image","https://cdn.shopify.com/s/files/1/0521/4863/3751/files/old-promo.jpg?v=123"),("price_varies",True)]:
+            with self.assertRaises(ValueError):
+                MmMyzaayAdapter().parse(dict(d,**{field:value}),page,url,"2026-12-26T10:00:00Z")
+        with self.assertRaises(ValueError):
+            MmMyzaayAdapter().parse(dict(d,title="Buy 2 Get 1 Free"),page,url,"2026-12-26T10:00:00Z")
+        self.assertIsNone(MmMyzaayAdapter().parse(dict(d,available=False,variants=[dict(d["variants"][0],available=False)]),page,url,"2026-12-26T10:00:00Z"))
+
+    def test_prior_retained_on_network_uncertainty(self):
+        from tooling.pretio_crawler.adapters.mm_myzaay import MmMyzaayAdapter, CITY, LISTING
+        from unittest.mock import patch
+        from tempfile import TemporaryDirectory
+        d,page,url=self.fixture()
+        adapter=MmMyzaayAdapter()
+        row=adapter.parse(d,page,url,"2026-12-26T10:00:00Z").to_v2_dict()
+        with TemporaryDirectory() as temp:
+            root=Path(temp)
+            catalog=root/"pretio/promos/catalog_app.json"
+            feed=root/"pretio/promos/highlights/global/MM.json"
+            feed.parent.mkdir(parents=True)
+            catalog.write_text(json.dumps({"items":[{"id":adapter.catalog_id,"url":LISTING,"locations":[CITY]}]}))
+            feed.write_text(json.dumps({"items":[row]}))
+            def fetch(u):
+                if u.startswith(LISTING):
+                    # Prior URL is deliberately absent in the listing.
+                    return json.dumps({"products":[{"vendor":"Other"}]})
+                if u==url+".js":
+                    return json.dumps(d)
+                if u==url:
+                    return page
+                raise AssertionError(u)
+            module="tooling.pretio_crawler.adapters.mm_myzaay"
+            with patch(module+".http_get_text",side_effect=fetch),patch(module+"._image_live",return_value=True):
+                out=adapter.fetch(root,date.today())
+                self.assertEqual([o.id for o in out],[row["id"]])
+            with patch(module+".http_get_text",side_effect=fetch),patch(module+"._image_live",return_value=False):
+                with self.assertRaises(ValueError):
+                    adapter.fetch(root,date.today())
+
+
 if __name__ == "__main__":
     unittest.main()
