@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-20261225T150023Z",
-  "generated_at": "2026-12-25T15:00:23Z",
+  "revision": "pretio-global-PE-36a553ac67d02535f7868878",
+  "generated_at": "2026-12-26T04:35:32Z",
   "items": [
     {
       "id": "obs24-metro-pe-39182755",
@@ -72,6 +72,29 @@
           "province": "Lima Province",
           "city_code": "geonames:3936456",
           "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "plazavea-pe-bells-panetone-20714398-20261214",
+      "catalog_id": "plazavea-pe-national",
+      "retailer": "Plaza Vea",
+      "product_name": "Panetón Premium BELL’S 800 g (precio folleto; regular web; máx. 5; hasta agotar stock)",
+      "brand": "BELL'S",
+      "package_size": "800 g",
+      "normal_price": "15.90",
+      "promo_price": "14.90",
+      "currency": "PEN",
+      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36951001-450-450/20714398.jpg",
+      "source_url": "https://catalogos.plazavea.com.pe/guia-de-compras/diciembre/especiales/SURTIDOS-NAVIDAD-3/1498",
+      "observed_at": "2026-12-26T04:35:32Z",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PE",
+          "country": "Peru"
         }
       ]
     }
