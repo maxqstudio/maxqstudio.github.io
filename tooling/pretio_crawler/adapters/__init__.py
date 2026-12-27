@@ -14,6 +14,7 @@ from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .pl_uchowanca import PlUchowancaAdapter
 from .pl_dht import PlDhtAdapter
+from .pl_gusto import PlGustoAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
 from .co_mytienda import CoMytiendaAdapter
@@ -38,6 +39,7 @@ ALL_ADAPTERS = [
     PhSouthstarAdapter(),
     PlUchowancaAdapter(),
     PlDhtAdapter(),
+    PlGustoAdapter(),
     InAkkadiRootsAdapter(),
     PeMetroAdapter(),
     CoMytiendaAdapter(),
