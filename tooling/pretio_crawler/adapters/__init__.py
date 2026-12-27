@@ -10,6 +10,7 @@ from .iq_cosmeticca import IqCosmeticcaAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
 from .ph_iloilo import PhIloiloAdapter
+from .ph_southstar import PhSouthstarAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
 from .co_mytienda import CoMytiendaAdapter
@@ -30,6 +31,7 @@ ALL_ADAPTERS = [
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
     PhIloiloAdapter(),
+    PhSouthstarAdapter(),
     InAkkadiRootsAdapter(),
     PeMetroAdapter(),
     CoMytiendaAdapter(),

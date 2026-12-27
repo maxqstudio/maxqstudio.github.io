@@ -1017,3 +1017,60 @@ class ExclusivelyFoodAdapterTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SouthstarAdapterTest(unittest.TestCase):
+    def test_reviewed_single_variant_and_fail_closed(self):
+        import copy
+        import json
+        from tooling.pretio_crawler.adapters.ph_southstar import PhSouthstarAdapter, REVIEWED, BASE, LOCATION
+        adapter = PhSouthstarAdapter()
+        sku = "96064"
+        pid, vid, slug, title, ver = REVIEWED[sku]
+        image = BASE + "/cdn/shop/files/" + sku + ".jpg?v=" + ver
+        cdn = "https://cdn.shopify.com/s/files/1/0257/1884/9583/files/" + sku + ".jpg?v=" + ver
+        variant = {"id": vid, "product_id": pid, "title": "Default Title", "sku": sku,
+                   "available": True, "price": "116.00", "compare_at_price": "145.00", "requires_shipping": True}
+        collection = {"products": [{"id": pid, "handle": slug, "title": title, "variants": [variant],
+                                    "images": [{"src": cdn, "product_id": pid}]}]}
+        detail = {"id": pid, "title": title, "handle": slug, "available": True,
+                  "price": 11600, "compare_at_price": 14500, "price_varies": False, "compare_at_price_varies": False,
+                  "requires_selling_plan": False, "selling_plan_groups": [],
+                  "featured_image": image.removeprefix("https:"), "images": [image.removeprefix("https:")],
+                  "variants": [{"id": vid, "sku": sku, "title": "Default Title", "available": True,
+                                "requires_shipping": True, "price": 11600, "compare_at_price": 14500,
+                                "requires_selling_plan": False, "selling_plan_allocations": [],
+                                "quantity_rule": {"min": 1, "max": None, "increment": 1}}]}
+        def page(d, regular="145.00"):
+            return ('<meta property="og:price:amount" content="116.00">'
+                    '<meta property="og:price:currency" content="PHP">'
+                    f'<meta property="og:image:secure_url" content="{image}">'
+                    f'<product-info data-url="/products/{slug}"><small class="price-item price-item--regular">₱{regular}</small></product-info>'
+                    '<script>product = ' + json.dumps(d, separators=(",", ":")) + ';</script>')
+        observed = "2026-12-27T05:57:23Z"
+        offer = adapter.parse(collection, page(detail), sku, observed)
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.locations, offer.image_url),
+                         ("145.00", "116.00", [LOCATION], image))
+        with self.assertRaises(ValueError):
+            adapter.parse(collection, page(detail, "150.00"), sku, observed)
+        with self.assertRaises(ValueError):
+            adapter.parse({"products": []}, page(detail), sku, observed)
+        wrong = copy.deepcopy(detail)
+        wrong["variants"][0]["requires_selling_plan"] = True
+        with self.assertRaises(ValueError):
+            adapter.parse(collection, page(wrong), sku, observed)
+        wrong = copy.deepcopy(collection)
+        wrong["products"][0]["variants"][0]["price"] = "115.00"
+        with self.assertRaises(ValueError):
+            adapter.parse(wrong, page(detail), sku, observed)
+        wrong = copy.deepcopy(collection)
+        wrong["products"][0]["images"][0]["src"] = "https://untrusted.example/image.jpg"
+        with self.assertRaises(ValueError):
+            adapter.parse(wrong, page(detail), sku, observed)
+        unavailable = copy.deepcopy(collection)
+        unavailable["products"][0]["variants"][0]["available"] = False
+        with self.assertRaises(ValueError):
+            adapter.parse(unavailable, page(detail), sku, observed)
+        out = copy.deepcopy(detail)
+        out["available"] = out["variants"][0]["available"] = False
+        self.assertIsNone(adapter.parse(unavailable, page(out), sku, observed))
