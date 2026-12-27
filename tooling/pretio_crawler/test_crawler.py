@@ -28,6 +28,38 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_uchowanca_exact_promo_card_detail_stock_and_omnibus(self):
+        from tooling.pretio_crawler.adapters.pl_uchowanca import PlUchowancaAdapter, REVIEWED, BASE
+        from html import escape
+        a = PlUchowancaAdapter()
+        for sku, (path, title, gtin, image, _) in REVIEWED.items():
+            listing = (f'<div data-product-id="{sku}" class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price">'
+                       f'<a href="{path}"><span class="productname">{escape(title)}</span></a>'
+                       f'<img data-src="{image.replace("_500_500/", "_300_300/")}?overlay=1">'
+                       '<p><em>2,35 zł</em></p><p class="price__regular">Cena regularna: <del class="price__inactive">3,49 zł</del></p>'
+                       '<strong class="price__inactive">3,49 zł</strong><form class="basket" action="/pl/basket/add/post" method="post">'
+                       '<span class="unit">szt.</span><button class="addtobasket btn btn-red" type="submit"></button></form></div>')
+            detail = (f'<meta property="og:title" content="{escape(title)}"><meta property="og:image" content="{BASE+image}">'
+                      f'<meta itemprop="sku" content="{gtin}"><em class="main-price color">2,35 zł</em>'
+                      '<p class="price__regular">Cena regularna: <del class="price__inactive">3,49 zł</del></p>'
+                      '<span class="none" itemprop="price">2.35</span><strong class="js__omnibus-price-gross price__inactive">3,49 zł</strong>'
+                      '<meta itemprop="priceCurrency" content="PLN"><link itemprop="availability" href="https://schema.org/InStock">')
+            parse = lambda l, d: a.parse(l, d, sku, "2026-12-27T09:30:00Z")
+            item = parse(listing, detail)
+            self.assertEqual((item.id, item.normal_price, item.promo_price), ("obs24-uchowanca-pl-"+sku, "3.49", "2.35"))
+            self.assertFalse(item.is_countrywide)
+            self.assertEqual(item.locations[0]["city_code"], "geonames:3103402")
+            for changed in (detail.replace(gtin, "wrong"), detail.replace(BASE+image, "https://other.example/x.png"),
+                            detail.replace("InStock", "OutOfStock"), detail.replace("PLN", "EUR"), detail.replace("2.35", "2.36")):
+                with self.assertRaises(ValueError):
+                    parse(listing, changed)
+            for changed in (listing.replace(path, "/other"), listing.replace("szt.", "kg"), listing+listing,
+                            listing.replace("data-product-id", "data-other-id"), listing.replace("2,35", "2,36")):
+                with self.assertRaises(ValueError):
+                    parse(changed, detail)
+            self.assertIsNone(parse(listing.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>'),
+                                    detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>')))
+
     def test_cyk_penang_only_fixed_own_price_city_and_exact_sku(self):
         a = MyCykPenangAdapter()
         sku = "PG-11343"
