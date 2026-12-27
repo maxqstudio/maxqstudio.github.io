@@ -112,7 +112,8 @@
     "promo.grandlucky.co.id",
     "westbornmarket.com",
     "southstardrug.com.ph",
-    "sklep.uchowanca.pl"
+    "sklep.uchowanca.pl",
+    "dhtonline.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3485,8 +3486,34 @@
           "city": "Bielsko-Biala"
         }
       ]
+    },
+    {
+      "id": "dht-online-pl-warsaw-promotions",
+      "merchant": "DHT Online",
+      "publisher": "DHT Kozicki",
+      "title": "Promocje DHT Online",
+      "summary": "Aktualne promocje sklepu internetowego DH Tarchomin; odbiór osobisty w Warszawie. Warunki dostawy i dostępność zależą od zamówienia.",
+      "coverage_type": "national",
+      "coverage_label": "Warsaw (online / odbiór)",
+      "content_type": "webview",
+      "url": "https://dhtonline.pl/pl/promotions",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T10:30:52Z",
+      "sort_order": 1013,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T093019Z",
+  "catalog_revision": "pretio-catalog-20261227T103143Z",
   "schema_version": 2
 }
