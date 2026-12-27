@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-highlights-global-NA-20261227T033531Z",
-  "generated_at": "2026-12-27T03:35:31Z",
+  "revision": "pretio-global-NA-ce1a4f44a8769adffb3754a1",
+  "generated_at": "2026-12-27T21:31:08Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -16,7 +16,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
-      "observed_at": "2026-12-27T02:06:16Z",
+      "observed_at": "2026-12-27T21:27:00Z",
       "locations": [
         {
           "type": "country",
@@ -35,28 +35,10 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1554",
-      "observed_at": "2026-12-27T02:06:16Z",
+      "observed_at": "2026-12-27T21:27:00Z",
       "brand": "Russell Hobbs",
       "package_size": "36 L",
       "locations": [
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354247",
-          "city": "Ondangwa"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354147",
-          "city": "Ongwediva"
-        },
         {
           "type": "city",
           "country_code": "NA",
@@ -78,7 +60,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6pcs_red_cookware_Lifestyle1_HR_a119.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1403",
-      "observed_at": "2026-12-27T02:06:16Z",
+      "observed_at": "2026-12-27T21:27:00Z",
       "locations": [
         {
           "type": "city",
@@ -88,24 +70,6 @@
           "province": "Oshana Region",
           "city_code": "geonames:3354247",
           "city": "Ondangwa"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354147",
-          "city": "Ongwediva"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354021",
-          "city": "Oshakati"
         }
       ]
     },
@@ -119,7 +83,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711549_Hisense_AX5100Q_5.1_Dolby_Atmos_Sound_Bar_Isolate_HR_107d.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1443",
-      "observed_at": "2026-12-27T03:35:31Z",
+      "observed_at": "2026-12-27T21:27:00Z",
       "brand": "Hisense",
       "locations": [
         {
@@ -130,60 +94,6 @@
           "province": "Zambezi Region",
           "city_code": "geonames:877178",
           "city": "Katima Mulilo"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354247",
-          "city": "Ondangwa"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354147",
-          "city": "Ongwediva"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354021",
-          "city": "Oshakati"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371208",
-          "province": "Oshikoto Region",
-          "city_code": "geonames:3352593",
-          "city": "Tsumeb"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371209",
-          "province": "Otjozondjupa Region",
-          "city_code": "geonames:3357114",
-          "city": "Grootfontein"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:8693188",
-          "province": "Kavango East",
-          "city_code": "geonames:3353383",
-          "city": "Rundu"
         }
       ]
     },
@@ -197,7 +107,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/0/708078_Hisense_40A4G_40inch_FHD_Smart_LED_Isolate_Web_f663.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
-      "observed_at": "2026-12-27T03:35:31Z",
+      "observed_at": "2026-12-27T21:27:00Z",
       "brand": "Hisense",
       "locations": [
         {

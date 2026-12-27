@@ -1282,3 +1282,57 @@ class RoZedAdapterTest(unittest.TestCase):
                         (card,page(product).replace("În stoc","Stoc epuizat"))]:
                 with self.assertRaises(ValueError):
                     adapter.parse(a,b,sku,obs)
+
+
+class NaBearesAdapterTest(unittest.TestCase):
+    def test_cash_price_stock_and_exact_product(self):
+        from html import escape
+        from tooling.pretio_crawler.adapters.na_beares import NaBearesAdapter, REVIEWED, LOCATION
+        a = NaBearesAdapter()
+        for sku, (pid, url, title, name, image) in REVIEWED.items():
+            with self.subTest(sku=sku):
+                price = (f'<span id="product-price-{pid}" data-price-amount="99.99" data-price-type="finalPrice">'
+                         '<span class="price">N$ 99.99</span></span>'
+                         '<span class="original-price"><span class="price-label">Was</span>'
+                         '<span class="price">N$ 129.99</span></span>')
+                listing = (f'<div id="product-item-info_{pid}"><img class="product-image-photo" '
+                           f'src="{escape(image)}"><a class="product-item-link" href="{url}">{title}</a>'
+                           + price + price + '</div>')
+                detail = (price + '<meta itemprop="price" content="99.99" />'
+                          '<meta itemprop="priceCurrency" content="NAD" />'
+                          '<div class="stock available" title="Availability"><span>In stock</span></div>'
+                          f'<div class="value" itemprop="sku">{sku}</div>'
+                          f'<h1 class="page-title"><span itemprop="name">{title}</span></h1>'
+                          '<div class="instore-stock-status-wrapper unavailable pending">')
+                obs = "2026-12-27T21:27:00Z"
+                offer = a.parse(listing, detail, sku, obs)
+                self.assertEqual((offer.product_name, offer.normal_price, offer.promo_price, offer.currency,
+                                  offer.locations, offer.image_url, offer.valid_until),
+                                 (name, "129.99", "99.99", "NAD", [LOCATION], image, None))
+                for l,d in [(listing+listing,detail),
+                            (listing.replace('129.99','130.99'),detail),
+                            (listing.replace(escape(image),'https://example.test/a.jpg'),detail),
+                            (listing,detail.replace('In stock','Out of stock')),
+                            (listing,detail.replace('NAD','USD')),
+                            (listing,detail.replace(sku,'999999')),
+                            (listing,detail.replace('99.99','100.99'))]:
+                    with self.assertRaises(ValueError):
+                        a.parse(l,d,sku,obs)
+                self.assertIsNone(a.parse(listing.replace('129.99','100.00'),detail.replace('129.99','100.00'),sku,obs))
+
+                # A cluster may be in stock while its specific branch has zero.
+                from tooling.pretio_crawler.adapters.na_beares import STOCK_API, REGIONAL_SKUS, CITY_LOCATIONS
+                config = {"Vaimo_LewisGroupStockProvider/js/store-switcher":
+                          {"stockApiUrl": STOCK_API + ":sku", "productSku": sku}}
+                detail += '<div class="store-switcher" data-mage-init=' + "'" + escape(json.dumps(config)) + "'>"
+                def branch(city, quantity):
+                    return {"country":"NA","city":city,"name":"Beares "+city,"is_in_stock":True,
+                            "location_quantities":[{"name":"Beares "+city,"quantity":quantity}]}
+                data = [branch("Ondangwa", 2), branch("Oshakati", 0)]
+                stock = a.verify_stock(offer, sku, detail, data)
+                self.assertEqual(stock.locations, [CITY_LOCATIONS["Ondangwa"]] if sku in REGIONAL_SKUS else [LOCATION])
+                self.assertIsNone(a.verify_stock(offer, sku, detail, [branch("Oshakati", 0)]))
+                with self.assertRaises(ValueError):
+                    a.verify_stock(offer, sku, detail, [])
+                with self.assertRaises(ValueError):
+                    a.verify_stock(offer, sku, detail.replace(STOCK_API,"https://example.test/"), data)
