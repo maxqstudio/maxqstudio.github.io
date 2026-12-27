@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-20261227T093057Z",
-  "generated_at": "2026-12-27T09:30:57Z",
+  "revision": "pretio-global-PL-20261227T103143Z",
+  "generated_at": "2026-12-27T10:31:43Z",
   "items": [
     {
       "id": "obs24-auchan-pl-00871064",
@@ -99,6 +99,29 @@
           "province": "Silesia",
           "city_code": "geonames:3103402",
           "city": "Bielsko-Biala"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-8635",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Churros 300 g (online, Warsaw pickup; 30-day low 12.99 PLN)",
+      "normal_price": "12.99",
+      "promo_price": "9.66",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
+      "observed_at": "2026-12-27T10:31:43Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
         }
       ]
     }
