@@ -117,7 +117,8 @@
     "toserbachandra.co.id",
     "exhealth.com.my",
     "sklep.gusto.pl",
-    "lorimermarket.ro"
+    "lorimermarket.ro",
+    "www.zed.com.ro"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3614,8 +3615,30 @@
           "city": "Paşcani"
         }
       ]
+    },
+    {
+      "id": "zed-ro-online-reduceri",
+      "merchant": "ZED",
+      "publisher": "ZED Retail",
+      "title": "Reduceri ZED România",
+      "summary": "Current online product discounts; delivery throughout Romania, shipping charges apply, subject to stock.",
+      "coverage_type": "national",
+      "coverage_label": "Romania (online delivery)",
+      "content_type": "webview",
+      "url": "https://www.zed.com.ro/collections/reduceri",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T20:03:08Z",
+      "sort_order": 1018,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T181007Z",
+  "catalog_revision": "pretio-catalog-20261227T200308Z",
   "schema_version": 2
 }
