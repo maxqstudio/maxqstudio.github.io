@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-61dc62af930f2f95aadc8f48",
-  "generated_at": "2026-12-27T23:02:47Z",
+  "revision": "pretio-global-PL-3527cec3b0840c39eeef1c09",
+  "generated_at": "2026-12-27T23:31:44Z",
   "items": [
     {
       "id": "obs24-uchowanca-pl-2266",
@@ -114,6 +114,33 @@
           "type": "country",
           "country_code": "PL",
           "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "auchan-pl-warsaw-00997333-20261228",
+      "catalog_id": "auchan-pl-warsaw-promotions",
+      "retailer": "Auchan",
+      "product_name": "Mleko UHT 2,0% Łaciate 1 l (Warszawa, online; min. zamówienie 100 zł)",
+      "normal_price": "3.78",
+      "promo_price": "2.95",
+      "currency": "PLN",
+      "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/e17a81d8-4090-4334-8602-4b583f26e3b2/500x500.webp",
+      "source_url": "https://zakupy.auchan.pl/products/mleko-uht-2-0-%C5%82aciate-1-l/00997333",
+      "observed_at": "2026-12-27T23:31:43Z",
+      "brand": "Łaciate",
+      "package_size": "1 L",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-01",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
         }
       ]
     }
