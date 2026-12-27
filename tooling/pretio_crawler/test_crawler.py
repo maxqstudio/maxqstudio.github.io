@@ -60,6 +60,12 @@ class CrawlerAdapterTests(unittest.TestCase):
                     parse(changed, detail)
             self.assertIsNone(parse(listing.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>'),
                                     detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>')))
+            for low in ("2,35", "2,40", "3,59"):
+                self.assertIsNone(parse(listing.replace('price__inactive">3,49 zł</strong>', f'price__inactive">{low} zł</strong>'),
+                                        detail.replace('price__inactive">3,49 zł</strong>', f'price__inactive">{low} zł</strong>')))
+            discounted = parse(listing.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'),
+                               detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
+            self.assertEqual(discounted.normal_price, "2.99")
 
     def test_uchowanca_exact_promo_card_detail_stock_and_omnibus(self):
         from tooling.pretio_crawler.adapters.pl_uchowanca import PlUchowancaAdapter, REVIEWED, BASE
@@ -92,6 +98,12 @@ class CrawlerAdapterTests(unittest.TestCase):
                     parse(changed, detail)
             self.assertIsNone(parse(listing.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>'),
                                     detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,29 zł</strong>')))
+            for low in ("2,35", "2,40", "3,59"):
+                self.assertIsNone(parse(listing.replace('price__inactive">3,49 zł</strong>', f'price__inactive">{low} zł</strong>'),
+                                        detail.replace('price__inactive">3,49 zł</strong>', f'price__inactive">{low} zł</strong>')))
+            discounted = parse(listing.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'),
+                               detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
+            self.assertEqual(discounted.normal_price, "2.99")
 
     def test_cyk_penang_only_fixed_own_price_city_and_exact_sku(self):
         a = MyCykPenangAdapter()

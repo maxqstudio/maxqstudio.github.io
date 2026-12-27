@@ -86,12 +86,14 @@ class PlUchowancaAdapter:
         availability = _one(r'<link itemprop="availability" href="([^"]+)"\s*/?>', section)
         if availability != "https://schema.org/InStock":
             raise ValueError("Euro Sklep stock uncertain")
-        normal, promo, low = prices
-        if not (normal > promo > 0 and promo <= low and (normal-promo)*100 >= normal*5):
+        regular, promo, low = prices
+        # Polish price-reduction claims must use the pre-promotion 30-day low.
+        # Do not publish zero/under-5% savings or an ambiguous reference.
+        if not (regular >= low > promo > 0 and (low-promo)*100 >= low*5):
             return None
         return CrawledOffer(id="obs24-uchowanca-pl-"+sku, catalog_id=self.catalog_id,
                             retailer=self.retailer, country="PL", product_name=f"{label} (online, Bielsko-Biała; 30-day low {low:.2f} PLN)",
-                            normal_price=f"{normal:.2f}", promo_price=f"{promo:.2f}", currency="PLN",
+                            normal_price=f"{low:.2f}", promo_price=f"{promo:.2f}", currency="PLN",
                             source_url=BASE+path, image_url=BASE+image, observed_at=observed, locations=[LOCATION.copy()])
 
     def fetch(self, root, today):
