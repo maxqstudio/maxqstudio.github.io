@@ -38,8 +38,8 @@
     {
       "code": "DE",
       "document_id": "DE",
-      "revision": "pretio-highlights-DE-20261226T230509Z",
-      "sha256": "df5e276d42ef2d2ff61e9442f43f5b9006254e66be46845074d9443520ae72f2",
+      "revision": "pretio-highlights-DE-20261227T230128Z",
+      "sha256": "69e4fd559c95db1fd8cd860076535fd9c6e4f95bf76a35275e311131454043fb",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/DE.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-27T18:30:48Z",
+  "revision": "2026-12-27T23:01:28Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }
