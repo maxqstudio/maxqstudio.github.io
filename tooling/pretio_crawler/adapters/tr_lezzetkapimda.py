@@ -73,7 +73,8 @@ class TrLezzetkapimdaAdapter:
         if (v.get("id") != vid or v.get("sku") != (sku or None)
                 or v.get("isVisible") is not True or v.get("optionsSelections") != []
                 or v.get("availableForPreOrder") is not False
-                or v.get("subscriptionPlans") != {"list": []}
+                # Wix can encode no variant plans as {} or an empty list.
+                or v.get("subscriptionPlans") not in ({}, {"list": []})
                 or v.get("automaticDiscount") is not None or v.get("surcharge") != 0):
             raise ValueError("Lezzetkapımda variant/requirements changed")
         docs = [json.loads(x) for x in re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', page, re.S)]
