@@ -116,7 +116,8 @@
     "dhtonline.pl",
     "toserbachandra.co.id",
     "exhealth.com.my",
-    "sklep.gusto.pl"
+    "sklep.gusto.pl",
+    "lorimermarket.ro"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3587,8 +3588,34 @@
           "country": "Poland"
         }
       ]
+    },
+    {
+      "id": "lorimer-ro-pascani-promotii",
+      "merchant": "LORIMER",
+      "publisher": "LORIMER Supermarket",
+      "title": "Promoții LORIMER Pașcani",
+      "summary": "Oferte lunare ale supermarketurilor LORIMER; în magazinele din Pașcani, în limita stocului disponibil.",
+      "coverage_type": "national",
+      "coverage_label": "Pașcani, Iași County (in-store)",
+      "content_type": "webview",
+      "url": "https://lorimermarket.ro/promotii/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T18:10:07Z",
+      "sort_order": 1017,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T160139Z",
+  "catalog_revision": "pretio-catalog-20261227T181007Z",
   "schema_version": 2
 }
