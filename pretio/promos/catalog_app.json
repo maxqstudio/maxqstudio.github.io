@@ -111,7 +111,8 @@
     "organicfoodsandcafe.com",
     "promo.grandlucky.co.id",
     "westbornmarket.com",
-    "southstardrug.com.ph"
+    "southstardrug.com.ph",
+    "sklep.uchowanca.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3458,8 +3459,34 @@
           "country": "Philippines"
         }
       ]
+    },
+    {
+      "id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "merchant": "Euro Sklep u Chowańca",
+      "publisher": "Euro Sklep u Chowańca",
+      "title": "Promocje Euro Sklep u Chowańca",
+      "summary": "Aktualne promocje sklepu internetowego z odbiorem w Bielsku-Białej (Cieszyńska 394). Dostawa, ceny i dostępność zależą od zamówienia.",
+      "coverage_type": "national",
+      "coverage_label": "Bielsko-Biała (online / odbiór)",
+      "content_type": "webview",
+      "url": "https://sklep.uchowanca.pl/pl/promotions",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T09:30:19Z",
+      "sort_order": 1012,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T055723Z",
+  "catalog_revision": "pretio-catalog-20261227T093019Z",
   "schema_version": 2
 }

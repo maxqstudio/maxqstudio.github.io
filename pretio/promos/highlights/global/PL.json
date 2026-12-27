@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-20261225T103654Z",
-  "generated_at": "2026-12-25T10:36:54Z",
+  "revision": "pretio-global-PL-20261227T093057Z",
+  "generated_at": "2026-12-27T09:30:57Z",
   "items": [
     {
       "id": "obs24-auchan-pl-00871064",
@@ -55,6 +55,52 @@
       ],
       "valid_from": "2026-12-17",
       "valid_until": "2026-12-27"
+    },
+    {
+      "id": "obs24-uchowanca-pl-2266",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
+      "normal_price": "3.49",
+      "promo_price": "2.35",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
+      "observed_at": "2026-12-27T09:30:50Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
+    },
+    {
+      "id": "obs24-uchowanca-pl-43075",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Hellmann’s Roasted Garlic Mayonnaise 250 ml (online, Bielsko-Biała; 30-day low 3.99 PLN)",
+      "normal_price": "4.99",
+      "promo_price": "3.99",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_37629_500_500/Hellmanns---Majonez-smakowy-Roasted-Garlic---250-ml.png",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Hellmanns-sos-majonezowy-garlic-250-ml/43075",
+      "observed_at": "2026-12-27T09:30:57Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
     }
   ]
 }
