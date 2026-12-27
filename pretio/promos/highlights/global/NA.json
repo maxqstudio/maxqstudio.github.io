@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-highlights-global-NA-20261227T020616Z",
-  "generated_at": "2026-12-27T02:06:16Z",
+  "revision": "pretio-highlights-global-NA-20261227T033531Z",
+  "generated_at": "2026-12-27T03:35:31Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -106,6 +106,104 @@
           "province": "Oshana Region",
           "city_code": "geonames:3354021",
           "city": "Oshakati"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-711549",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Hisense AX5100Q 5.1 Dolby Atmos Sound Bar with Subwoofer (cash; while stocks last)",
+      "normal_price": "4999.99",
+      "promo_price": "1999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711549_Hisense_AX5100Q_5.1_Dolby_Atmos_Sound_Bar_Isolate_HR_107d.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1443",
+      "observed_at": "2026-12-27T03:35:31Z",
+      "brand": "Hisense",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:1090052",
+          "province": "Zambezi Region",
+          "city_code": "geonames:877178",
+          "city": "Katima Mulilo"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354247",
+          "city": "Ondangwa"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354147",
+          "city": "Ongwediva"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354021",
+          "city": "Oshakati"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371208",
+          "province": "Oshikoto Region",
+          "city_code": "geonames:3352593",
+          "city": "Tsumeb"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371209",
+          "province": "Otjozondjupa Region",
+          "city_code": "geonames:3357114",
+          "city": "Grootfontein"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:8693188",
+          "province": "Kavango East",
+          "city_code": "geonames:3353383",
+          "city": "Rundu"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-708078",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Hisense 40-inch Full HD Smart TV 40A4G (cash; check store stock)",
+      "normal_price": "6999.99",
+      "promo_price": "5999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/0/708078_Hisense_40A4G_40inch_FHD_Smart_LED_Isolate_Web_f663.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
+      "observed_at": "2026-12-27T03:35:31Z",
+      "brand": "Hisense",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
         }
       ]
     }
