@@ -1,0 +1,895 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-27",
+  "entries": [
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-27",
+      "kind": "improvement",
+      "en": {
+        "title": "Clearer Workspace comment cards and bilingual changelog",
+        "items": [
+          "Grouped each Workspace comment and its replies inside clear thread cards with a left accent bar for replies and flat Reply, Edit, and Delete buttons.",
+          "Applied matching card separation to Version history in both Light and Dark mode with improved border contrast.",
+          "Rebuilt the Changelog into full English and Indonesian pages with complete day-one history for Max Q Tools and Max Cam Scanner (Android)."
+        ]
+      },
+      "id": {
+        "title": "Kartu komentar Workspace lebih jelas dan catatan perubahan bilingual",
+        "items": [
+          "Mengelompokkan setiap komentar Workspace beserta balasannya ke dalam kartu thread terpisah dengan garis aksen kiri untuk balasan dan tombol Balas, Edit, serta Hapus yang rapi.",
+          "Menerapkan kartu pemisah yang seragam pada Riwayat versi di Mode Terang maupun Mode Gelap dengan kontras border yang lebih jelas.",
+          "Merombak halaman Catatan perubahan menjadi bilingual penuh (Inggris dan Indonesia) dengan riwayat lengkap sejak hari pertama untuk Max Q Tools dan Max Cam Scanner (Android)."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-26",
+      "kind": "improvement",
+      "en": {
+        "title": "Faster studios, smoother Google sign-in, and stronger security",
+        "items": [
+          "Faster page loading across the site and studios by caching static assets and loading heavy PDF tools only when needed.",
+          "Removed the brief sign-in screen flash when signing in with Google toward Workspace.",
+          "Kept account session refresh bound to the active tab session and authorized Workspace PDF drafts before opening them in PDF Studio.",
+          "General security hardening and dependency updates across the web app."
+        ]
+      },
+      "id": {
+        "title": "Studio lebih cepat, login Google lebih mulus, dan peningkatan keamanan",
+        "items": [
+          "Halaman situs dan studio terbuka lebih cepat berkat caching aset statis dan pemuatan alat PDF besar hanya saat dibutuhkan.",
+          "Menghilangkan kilatan layar masuk singkat saat login dengan Google menuju Workspace.",
+          "Menjaga pembaruan sesi akun tetap terikat pada sesi aktif dan memverifikasi draft PDF Workspace sebelum dibuka di PDF Studio.",
+          "Penguatan keamanan umum dan pembaruan komponen di seluruh aplikasi web."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.3.1",
+      "date": "2026-12-24",
+      "kind": "security",
+      "en": {
+        "title": "Lighter previews, OCR memory fixes, and security improvements",
+        "items": [
+          "Reduced memory usage when rendering scanned previews and running on-device text recognition on large photos.",
+          "Improved app startup stability and remote configuration reliability.",
+          "Clarified AI Mode disclosures and improved security protections."
+        ]
+      },
+      "id": {
+        "title": "Pratinjau lebih ringan, perbaikan memori OCR, dan peningkatan keamanan",
+        "items": [
+          "Mengurangi penggunaan memori saat menampilkan pratinjau hasil scan dan membaca teks di perangkat untuk foto berukuran besar.",
+          "Meningkatkan stabilitas pembukaan aplikasi dan keandalan konfigurasi.",
+          "Memperjelas informasi penggunaan Mode AI serta memperkuat perlindungan keamanan."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-19",
+      "kind": "feature",
+      "en": {
+        "title": "Workspace comments, version history, notifications, and friends",
+        "items": [
+          "Added file comments, version history, and co-owner rollback right inside the web Workspace.",
+          "Added header notifications with an unread dot that jump directly to sign requests or comment threads.",
+          "Simplified the PDF signing flow to one Save action for placing sign boxes across pages with a unified signer list.",
+          "Added profile name and photo editing, friends, invite privacy controls, blocklist, Workspace invitations, and file management.",
+          "Improved layout and Workspace PDF compatibility on older Android browsers."
+        ]
+      },
+      "id": {
+        "title": "Komentar Workspace, riwayat versi, notifikasi, dan teman",
+        "items": [
+          "Menambahkan komentar file, riwayat versi, dan rollback co-owner langsung di Workspace web.",
+          "Menambahkan notifikasi di header dengan tanda belum dibaca yang langsung membuka permintaan tanda tangan atau komentar terkait.",
+          "Menyederhanakan alur tanda tangan PDF menjadi satu tombol Simpan untuk menaruh kotak tanda tangan di semua halaman.",
+          "Menambahkan pengaturan nama dan foto profil, daftar teman, privasi undangan, daftar blokir, undangan Workspace, dan pengelolaan file.",
+          "Memperbaiki tampilan dan kompatibilitas PDF Workspace pada browser Android versi lama."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-18",
+      "kind": "improvement",
+      "en": {
+        "title": "Saved signatures, one-row toolbars, and Account parity",
+        "items": [
+          "Added saved signatures, self-signing, signer order, and read-only view mode for Workspace PDFs.",
+          "Unified studio canvas controls into scrollable single-row toolbars with pinned Show Tools and Download buttons.",
+          "Made the mobile PDF annotation menu more compact and stabilized scrolling across long documents.",
+          "Matched the Account screen plans and usage bars with the mobile app, and refined email two-step verification.",
+          "Cleared the unsaved-changes leave warning as soon as a studio document is emptied."
+        ]
+      },
+      "id": {
+        "title": "Tanda tangan tersimpan, toolbar satu baris, dan penyelarasan Akun",
+        "items": [
+          "Menambahkan tanda tangan tersimpan, tanda tangan sendiri, urutan penanda tangan, dan mode lihat saja untuk PDF Workspace.",
+          "Menyeragamkan tombol kanvas studio ke satu baris yang dapat digeser dengan tombol Tampilkan Alat dan Unduh tetap di sisi kanan.",
+          "Membuat menu anotasi PDF di ponsel lebih ringkas dan menstabilkan scroll pada dokumen panjang.",
+          "Menyelaraskan tampilan paket dan batang pemakaian di halaman Akun dengan aplikasi, serta menyempurnakan verifikasi 2 langkah email.",
+          "Menghapus peringatan perubahan belum disimpan segera setelah isi dokumen di studio dikosongkan."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-17",
+      "kind": "feature",
+      "en": {
+        "title": "Max Cam Scanner accounts, shared Workspaces, and PDF markup",
+        "items": [
+          "Added optional sign-in to access shared Max Cam Scanner Workspaces on the web and save edited PDFs back as new versions.",
+          "Added Pen and Highlighter markup tools in PDF Studio.",
+          "Connected optional AI Mode in Document to Excel and Document to Word to your account (limited on Free plans)."
+        ]
+      },
+      "id": {
+        "title": "Akun Max Cam Scanner, Workspace bersama, dan alat coret PDF",
+        "items": [
+          "Menambahkan login opsional untuk membuka Workspace bersama Max Cam Scanner di web dan menyimpan PDF hasil edit sebagai versi baru.",
+          "Menambahkan alat Pena dan Stabilo di PDF Studio.",
+          "Menghubungkan Mode AI opsional di Document to Excel dan Document to Word ke akun Anda (terbatas untuk paket Free)."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.9",
+      "date": "2026-12-17",
+      "kind": "security",
+      "en": {
+        "title": "Email two-step verification polish",
+        "items": [
+          "Improved sign-in and sign-out screen flows after entering an email two-step verification code.",
+          "Refined resend wait timing and general account security protections."
+        ]
+      },
+      "id": {
+        "title": "Penyempurnaan verifikasi 2 langkah lewat email",
+        "items": [
+          "Memperbaiki alur layar masuk dan keluar setelah memasukkan kode verifikasi 2 langkah email.",
+          "Menyempurnakan waktu tunggu kirim ulang kode serta peningkatan keamanan akun."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.8",
+      "date": "2026-12-17",
+      "kind": "feature",
+      "en": {
+        "title": "Bigger Free plan, one-tap signing, and version change summaries",
+        "items": [
+          "Expanded the Free plan to 5 GB storage, unlimited workspaces, and up to 5 members per workspace.",
+          "Enabled AI Mode on Free accounts with limited usage visible on the Account screen.",
+          "Added a main signature option to tap a signature box or fill all your assigned boxes at once.",
+          "Displayed file names in every editor and showed what changed in each version history entry.",
+          "Tightened member access controls and added general security improvements."
+        ]
+      },
+      "id": {
+        "title": "Paket Free lebih besar, tanda tangan sekali ketuk, dan ringkasan perubahan versi",
+        "items": [
+          "Memperbesar paket Free menjadi storage 5 GB, workspace tanpa batas, dan hingga 5 anggota per workspace.",
+          "Membuka Mode AI untuk akun Free dengan pemakaian terbatas yang dapat dipantau di halaman Akun.",
+          "Menambahkan tanda tangan utama untuk mengisi kotak tanda tangan dengan sekali ketuk atau sekaligus.",
+          "Menampilkan nama file di setiap editor dan ringkasan perubahan pada riwayat versi.",
+          "Memperketat hak akses anggota dan menghadirkan peningkatan keamanan umum."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.7",
+      "date": "2026-12-16",
+      "kind": "improvement",
+      "en": {
+        "title": "Persistent signature boxes and reliable version rollback",
+        "items": [
+          "Preserved signature boxes across saved versions and kept existing signatures intact when saving.",
+          "Updated the signature checklist immediately after signing and restored save notes and change summaries.",
+          "Made version rollback more reliable and added clearer update notices for older app builds.",
+          "Fixed file deletion permissions for co-owners."
+        ]
+      },
+      "id": {
+        "title": "Kotak tanda tangan tersimpan di tiap versi dan rollback lebih andal",
+        "items": [
+          "Menyimpan kotak tanda tangan di setiap versi dan menjaga tanda tangan yang sudah ada saat menyimpan.",
+          "Memperbarui daftar tanda tangan langsung setelah menandatangani serta mengembalikan catatan simpan dan ringkasan perubahan.",
+          "Membuat rollback versi lebih andal dan menambahkan pemberitahuan pembaruan untuk aplikasi versi lama.",
+          "Memperbaiki izin penghapusan file untuk co-owner."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.5",
+      "date": "2026-12-15",
+      "kind": "feature",
+      "en": {
+        "title": "Android push notifications",
+        "items": [
+          "Delivered in-app Workspace comments, mentions, and signature requests as Android push notifications."
+        ]
+      },
+      "id": {
+        "title": "Notifikasi push di HP",
+        "items": [
+          "Semua notifikasi Workspace seperti komentar, mention, dan permintaan tanda tangan kini tampil sebagai notifikasi di HP."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-14",
+      "kind": "improvement",
+      "en": {
+        "title": "Continuous PDF scroll and precision annotations",
+        "items": [
+          "Replaced single-page PDF flipping with smooth continuous vertical scrolling across desktop and mobile.",
+          "Rebuilt text annotations to start on one line and grow or shrink automatically as you type or delete.",
+          "Auto-trimmed drawn signatures and refined resize handles so they never cover your text."
+        ]
+      },
+      "id": {
+        "title": "Scroll vertikal penuh PDF dan anotasi lebih presisi",
+        "items": [
+          "Mengganti perpindahan halaman PDF satu per satu dengan scroll vertikal berkelanjutan di desktop maupun ponsel.",
+          "Memperbaiki kotak teks anotasi agar mulai dari satu baris dan otomatis membesar atau mengecil saat mengetik dan menghapus.",
+          "Memotong ruang kosong tanda tangan gambar secara otomatis dan merapikan titik ubah ukuran agar tidak menutupi teks."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.4",
+      "date": "2026-12-14",
+      "kind": "improvement",
+      "en": {
+        "title": "Safer shared editing and sign request controls",
+        "items": [
+          "Blocked deleting workspaces or files while someone is actively editing them.",
+          "Allowed editors, co-owners, and owners to revoke pending signature requests.",
+          "Showed clear explanations when a file exceeds the upload limit and added a Partially signed status for re-requested signers."
+        ]
+      },
+      "id": {
+        "title": "Edit bersama lebih aman dan kontrol permintaan tanda tangan",
+        "items": [
+          "Mencegah penghapusan workspace atau file saat sedang diedit anggota lain.",
+          "Mengizinkan editor, co-owner, dan owner membatalkan permintaan tanda tangan yang masih menunggu.",
+          "Menampilkan penjelasan jelas saat file melebihi batas unggahan dan menambahkan status Sebagian ditandatangani."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.2",
+      "date": "2026-12-13",
+      "kind": "feature",
+      "en": {
+        "title": "Per-document signing order and clearer Save vs Export",
+        "items": [
+          "Added per-document signing order with drag-to-reorder controls.",
+          "Separated local Export from Workspace Save as for clearer file handling.",
+          "Added labels on signature boxes and streamlined self-signing in order."
+        ]
+      },
+      "id": {
+        "title": "Urutan tanda tangan per dokumen dan pemisahan Save & Export",
+        "items": [
+          "Menambahkan urutan tanda tangan per dokumen yang dapat diatur dengan geser.",
+          "Memisahkan Export lokal dan Save as ke Workspace agar lebih jelas.",
+          "Menambahkan label pada kotak tanda tangan dan merapikan tanda tangan sendiri sesuai urutan."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.1",
+      "date": "2026-12-13",
+      "kind": "feature",
+      "en": {
+        "title": "Signature boxes, signer checklist, and pinch-to-zoom",
+        "items": [
+          "Added dedicated signature boxes and a checklist showing who has signed.",
+          "Added pinch-to-zoom and plus/minus buttons in the PDF viewer.",
+          "Replaced generic loading spinners with clear progress indicators."
+        ]
+      },
+      "id": {
+        "title": "Kotak tanda tangan, daftar penanda tangan, dan cubit untuk zoom",
+        "items": [
+          "Menambahkan kotak tanda tangan serta daftar siapa saja yang sudah menandatangani.",
+          "Menambahkan cubit untuk zoom dan tombol plus/minus di penampil PDF.",
+          "Mengganti ikon loading biasa dengan indikator progres yang lebih jelas."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.2.0",
+      "date": "2026-12-12",
+      "kind": "security",
+      "en": {
+        "title": "Plans screen polish and account security",
+        "items": [
+          "Improved the plans screen layout while pricing details load.",
+          "Strengthened account security protections."
+        ]
+      },
+      "id": {
+        "title": "Tampilan paket lebih rapi dan keamanan akun",
+        "items": [
+          "Merapikan tampilan halaman paket saat rincian harga sedang dimuat.",
+          "Memperkuat perlindungan keamanan akun."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.1.9",
+      "date": "2026-12-11",
+      "kind": "improvement",
+      "en": {
+        "title": "Android 15 edge-to-edge display",
+        "items": [
+          "Updated system bars and safe spacing for full-screen edge-to-edge display on Android 15.",
+          "General stability and security improvements."
+        ]
+      },
+      "id": {
+        "title": "Tampilan layar penuh Android 15",
+        "items": [
+          "Menyesuaikan bilah sistem dan ruang aman untuk tampilan layar penuh pada Android 15.",
+          "Peningkatan stabilitas dan keamanan umum."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-30",
+      "kind": "improvement",
+      "en": {
+        "title": "Responsive bilingual buttons and OCR loading polish",
+        "items": [
+          "Adjusted localized button labels so they fit narrow phone screens without clipping.",
+          "Improved browser OCR loading reliability and studio alignment."
+        ]
+      },
+      "id": {
+        "title": "Tombol bilingual responsif dan perbaikan pemuatan OCR",
+        "items": [
+          "Menyesuaikan label tombol di kedua bahasa agar pas di layar ponsel kecil tanpa terpotong.",
+          "Meningkatkan keandalan pemuatan OCR di browser dan kerapian tata letak studio."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-27",
+      "kind": "feature",
+      "en": {
+        "title": "In-tab drafts across all 10 studios and contrast polish",
+        "items": [
+          "Added temporary same-tab drafts across all 10 studios so work survives switching pages, with a leave warning while unsaved changes exist.",
+          "Refined Cam Scanner Before/After framing, added mobile tabs and scroll-docked Download in Barcode Studio, and tightened OCR notices.",
+          "Fixed Dark Mode contrast on the footer, dividers, and active highlight controls."
+        ]
+      },
+      "id": {
+        "title": "Draft sementara di semua 10 studio dan perbaikan kontras",
+        "items": [
+          "Menambahkan draft sementara di tab yang sama pada seluruh 10 studio agar pekerjaan tetap aman saat pindah halaman, disertai peringatan sebelum menutup tab.",
+          "Merapikan bingkai Sebelum/Sesudah di Cam Scanner, menambahkan tab mobile dan tombol Unduh otomatis di Barcode Studio, serta meringkas pesan OCR.",
+          "Memperbaiki kontras Mode Gelap pada footer, garis pemisah, dan tombol sorotan aktif."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-26",
+      "kind": "feature",
+      "en": {
+        "title": "Video Editor Studio and 10 technical studio guides",
+        "items": [
+          "Launched Video Editor Studio for recording from your webcam or opening local clips, trimming, and downloading on-device.",
+          "Published 10 bilingual technical guides explaining the workflows and formats behind each studio.",
+          "Improved image picker compatibility and photo decoding on older Android browsers."
+        ]
+      },
+      "id": {
+        "title": "Video Editor Studio dan 10 panduan teknis studio",
+        "items": [
+          "Meluncurkan Video Editor Studio untuk merekam dari webcam atau membuka video lokal, memotong klip, dan mengunduh langsung di perangkat.",
+          "Menerbitkan 10 panduan teknis bilingual yang menjelaskan alur kerja dan format di balik setiap studio.",
+          "Meningkatkan kompatibilitas pemilihan dan pemuatan gambar pada browser Android versi lama."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.1.8",
+      "date": "2026-11-26",
+      "kind": "improvement",
+      "en": {
+        "title": "Smoother comments, notifications, and Excel merged cells",
+        "items": [
+          "Improved the comments screen, signature checklist, and request cancellation controls.",
+          "Placed newest notifications at the top with more reliable read status.",
+          "Fixed merged-cell layout in Excel exports and opened signature options immediately."
+        ]
+      },
+      "id": {
+        "title": "Komentar lebih nyaman, notifikasi, dan perbaikan sel gabungan Excel",
+        "items": [
+          "Membuat layar komentar, daftar tanda tangan, dan tombol batal permintaan lebih nyaman digunakan.",
+          "Menampilkan notifikasi terbaru di paling atas dengan status sudah dibaca yang lebih andal.",
+          "Memperbaiki tata letak sel gabungan pada ekspor Excel dan langsung membuka pilihan tanda tangan."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.1.7",
+      "date": "2026-11-26",
+      "kind": "improvement",
+      "en": {
+        "title": "Faster Workspace startup and background sync",
+        "items": [
+          "Opened shared Workspaces faster with smoother background syncing.",
+          "Added helpful reminders when a newer app update is available."
+        ]
+      },
+      "id": {
+        "title": "Workspace terbuka lebih cepat dan sinkronisasi latar belakang",
+        "items": [
+          "Membuka Workspace bersama lebih cepat dengan sinkronisasi latar belakang yang lebih halus.",
+          "Menambahkan pengingat saat pembaruan aplikasi terbaru tersedia."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-25",
+      "kind": "feature",
+      "en": {
+        "title": "Full bilingual studios and guides library",
+        "items": [
+          "Completed English and Indonesian interfaces and practical guides across every studio.",
+          "Refreshed studio layouts with sticky controls and cleaner navigation across desktop and mobile."
+        ]
+      },
+      "id": {
+        "title": "Semua studio dan pusat panduan bilingual penuh",
+        "items": [
+          "Menyelesaikan antarmuka dan panduan praktis dalam Bahasa Inggris dan Bahasa Indonesia untuk seluruh studio.",
+          "Menyegarkan tata letak studio dengan kontrol tetap dan navigasi yang lebih rapi di desktop maupun ponsel."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.1.5",
+      "date": "2026-11-24",
+      "kind": "improvement",
+      "en": {
+        "title": "Faster plan loading, password reset, and Team benefits",
+        "items": [
+          "Loaded plan status and account data faster and fixed a blank screen issue during email sign-in.",
+          "Enabled password change inside the app and password reset before sign-in.",
+          "Prevented duplicate subscriptions when switching plans and applied full Team benefits to every Team member.",
+          "Restored Unsaved and Saved filters in Documents and strengthened login security."
+        ]
+      },
+      "id": {
+        "title": "Muat paket lebih cepat, reset kata sandi, dan manfaat paket Team",
+        "items": [
+          "Memuat status paket dan data akun lebih cepat serta memperbaiki layar kosong saat masuk dengan email.",
+          "Menambahkan ubah kata sandi dari dalam aplikasi dan reset kata sandi sebelum masuk.",
+          "Mencegah langganan ganda saat berganti paket dan memastikan semua anggota Team menerima manfaat penuh.",
+          "Mengembalikan filter Belum disimpan dan Tersimpan di Dokumen serta meningkatkan keamanan login."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.1.0",
+      "date": "2026-11-16",
+      "kind": "feature",
+      "en": {
+        "title": "Resume Workspace edits and role-based read-only mode",
+        "items": [
+          "Allowed resuming an active Workspace editing session after reopening the app.",
+          "Limited editing to Owners, Co-owners, and Editors while keeping Viewers and Commenters read-only.",
+          "Automatically replaced outdated cached edits whenever a newer Workspace version arrives."
+        ]
+      },
+      "id": {
+        "title": "Lanjutkan sesi edit Workspace dan pembatasan peran",
+        "items": [
+          "Dapat melanjutkan sesi edit Workspace setelah membuka ulang aplikasi.",
+          "Membatasi akses edit untuk Owner, Co-owner, dan Editor; Viewer dan Commenter tetap hanya baca.",
+          "Otomatis mengganti edit cache lama ketika tersedia versi Workspace yang lebih baru."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.9",
+      "date": "2026-11-16",
+      "kind": "feature",
+      "en": {
+        "title": "Unified notifications and live editor presence",
+        "items": [
+          "Combined all notifications into a single scrolling list with loading progress on Workspace actions.",
+          "Kept Workspace files cached separately from local Documents and added Save to Device for standalone copies.",
+          "Showed who is currently editing a shared file."
+        ]
+      },
+      "id": {
+        "title": "Satu daftar notifikasi dan indikator siapa yang sedang mengedit",
+        "items": [
+          "Menggabungkan semua notifikasi ke satu daftar dengan indikator proses saat memuat Workspace.",
+          "Memisahkan cache file Workspace dari Dokumen lokal serta menyediakan Simpan ke Perangkat.",
+          "Menampilkan siapa yang sedang mengedit file bersama."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.8",
+      "date": "2026-11-15",
+      "kind": "feature",
+      "en": {
+        "title": "Drafts, Saved Documents, search, and OCR vs AI choice",
+        "items": [
+          "Replaced Recent with Drafts and Saved Documents, plus local saving from Image, PDF, Word, and Excel editors.",
+          "Added name search and file-type filters across both local files and Workspace.",
+          "Let users choose local OCR or AI Mode before converting scanned text."
+        ]
+      },
+      "id": {
+        "title": "Draft, Dokumen Tersimpan, pencarian, dan pilihan OCR atau Mode AI",
+        "items": [
+          "Mengganti Recent menjadi Draft dan Dokumen Tersimpan, ditambah simpan lokal dari editor Gambar, PDF, Word, dan Excel.",
+          "Menambahkan pencarian nama dan filter jenis file baik lokal maupun di Workspace.",
+          "Memungkinkan pemilihan OCR lokal atau Mode AI sebelum mengonversi teks hasil scan."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.4",
+      "date": "2026-11-13",
+      "kind": "feature",
+      "en": {
+        "title": "Unified Image Editor and continuous PDF scrolling",
+        "items": [
+          "Combined scan, camera, and photo tools into one Image Editor with crop, filters, and page ordering.",
+          "Added full vertical scrolling, thumbnails, page jumping, and watermarks in the PDF editor.",
+          "Updated drafts to show actual format, file name, and real previews."
+        ]
+      },
+      "id": {
+        "title": "Satu Image Editor terpadu dan scroll semua halaman PDF",
+        "items": [
+          "Menyatukan alat scan, kamera, dan foto ke satu Image Editor dengan potong, filter, dan atur urutan.",
+          "Menambahkan scroll vertikal penuh, thumbnail, lompat halaman, dan watermark di editor PDF.",
+          "Menampilkan format, nama file, dan pratinjau asli pada daftar Draft."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-11",
+      "kind": "improvement",
+      "en": {
+        "title": "Clipboard image paste and Cam Scanner Enhance",
+        "items": [
+          "Allowed pasting images directly from the clipboard into studios.",
+          "Added quick Enhance controls in Cam Scanner and unified dialogs and phone QR screens across studios."
+        ]
+      },
+      "id": {
+        "title": "Tempel gambar dari clipboard dan alat Enhance Cam Scanner",
+        "items": [
+          "Dapat menempel gambar langsung dari clipboard ke dalam studio.",
+          "Menambahkan kontrol Enhance di Cam Scanner serta menyeragamkan dialog dan tampilan QR ponsel di semua studio."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-10",
+      "kind": "improvement",
+      "en": {
+        "title": "Single Extract flow for OCR or AI Mode",
+        "items": [
+          "Combined extraction into one Extract popup in Document to Word and Document to Excel to choose local OCR or AI Mode.",
+          "Added temporary tab drafts across core studios so accidental navigation does not lose progress."
+        ]
+      },
+      "id": {
+        "title": "Satu tombol Ekstrak untuk OCR atau Mode AI",
+        "items": [
+          "Menyatukan proses ekstraksi ke satu tombol Ekstrak di Document to Word dan Document to Excel untuk memilih OCR lokal atau Mode AI.",
+          "Menambahkan draft sementara di studio inti agar pekerjaan tidak hilang saat berpindah halaman."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-09",
+      "kind": "improvement",
+      "en": {
+        "title": "Unified upload limits and lighter mobile OCR",
+        "items": [
+          "Standardized clear file-size popups across studios with support for up to 10 MB images and 20 MB / 100-page PDFs.",
+          "Made on-device OCR lighter on phones and tightened mobile studio controls."
+        ]
+      },
+      "id": {
+        "title": "Batas ukuran file seragam dan OCR lebih ringan di HP",
+        "items": [
+          "Menyeragamkan popup batas ukuran file yang jelas di semua studio hingga 10 MB untuk gambar dan 20 MB / 100 halaman untuk PDF.",
+          "Membuat OCR di perangkat lebih ringan di ponsel serta merapikan kontrol mobile."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-07",
+      "kind": "feature",
+      "en": {
+        "title": "Rebrand to Max Q Tools and phone camera capture",
+        "items": [
+          "Rebranded the website to Max Q Tools with a fresh logo, icon set, and Cam Scanner front and center.",
+          "Added Use phone capture via QR code so scanned photos arrive end-to-end encrypted on desktop, ready for Word, Excel, or PDF."
+        ]
+      },
+      "id": {
+        "title": "Nama baru Max Q Tools dan fitur pakai HP sebagai kamera",
+        "items": [
+          "Berganti nama menjadi Max Q Tools dengan logo dan ikon baru serta menempatkan Cam Scanner sebagai alat utama.",
+          "Menambahkan fitur pakai kamera HP lewat kode QR dengan pengiriman terenkripsi langsung ke desktop untuk dilanjut ke Word, Excel, atau PDF."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.2",
+      "date": "2026-11-07",
+      "kind": "feature",
+      "en": {
+        "title": "Friends, in-app invites, and Pro, Max, and Team plans",
+        "items": [
+          "Added in-app invites, a friends list, invite privacy choices, and blocking for people or workspaces.",
+          "Introduced Pro, Max, and Team subscription plans with the new mascot icon."
+        ]
+      },
+      "id": {
+        "title": "Teman, undangan di aplikasi, dan paket Pro, Max, dan Team",
+        "items": [
+          "Menambahkan undangan langsung di aplikasi, daftar teman, privasi undangan, serta blokir orang atau workspace.",
+          "Menghadirkan paket langganan Pro, Max, dan Team bersama ikon maskot baru."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.1",
+      "date": "2026-11-07",
+      "kind": "feature",
+      "en": {
+        "title": "PDF zoom, version diffs, fonts, and logo watermarks",
+        "items": [
+          "Added pinch-to-zoom while signing and annotating PDFs.",
+          "Highlighted version differences in green and red, added font choices for PDF/Word/Excel, and supported logo watermarks.",
+          "Included a quick sample-document tour and ensured only one editor modifies a shared file at a time."
+        ]
+      },
+      "id": {
+        "title": "Zoom PDF, perbedaan versi, font, dan watermark logo",
+        "items": [
+          "Menambahkan zoom cubit saat menandatangani dan memberi anotasi pada PDF.",
+          "Menampilkan perbedaan antar versi dengan warna hijau dan merah, pilihan font untuk PDF/Word/Excel, serta watermark logo.",
+          "Menyertakan tur singkat dengan dokumen contoh dan menjaga satu editor aktif per file bersama."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-06",
+      "kind": "feature",
+      "en": {
+        "title": "Cam Scanner and Vector Studio",
+        "items": [
+          "Launched browser-local Cam Scanner for webcam or photo capture with perspective straightening and clean PDF export.",
+          "Launched Vector Studio for drawing SVG shapes, filling enclosed regions, and exporting crisp icons."
+        ]
+      },
+      "id": {
+        "title": "Cam Scanner dan Vector Studio",
+        "items": [
+          "Meluncurkan Cam Scanner di browser untuk memotret atau membuka foto dokumen, meluruskan sudut, dan mengekspor PDF rapi.",
+          "Meluncurkan Vector Studio untuk menggambar bentuk SVG, mengisi warna bidang tertutup, dan mengekspor ikon tajam."
+        ]
+      }
+    },
+    {
+      "product": "max-cam-scanner",
+      "version": "1.0.0",
+      "date": "2026-11-06",
+      "kind": "launch",
+      "en": {
+        "title": "First release of Max Cam Scanner",
+        "items": [
+          "Scan paper with the camera or import photos and PDFs, then export to PDF, Word, or Excel.",
+          "Read text offline on your phone, and sign, annotate, or watermark PDFs.",
+          "Collaborate in shared Workspaces with roles, comments, mentions, signature requests, and version history in English and Indonesian."
+        ]
+      },
+      "id": {
+        "title": "Rilis pertama Max Cam Scanner",
+        "items": [
+          "Scan kertas dengan kamera atau impor foto dan PDF, lalu ekspor ke PDF, Word, atau Excel.",
+          "Baca teks tanpa internet langsung di HP, serta tanda tangani, beri anotasi, dan watermark pada PDF.",
+          "Kolaborasi di Workspace bersama lengkap dengan peran, komentar, mention, permintaan tanda tangan, dan riwayat versi dalam Bahasa Inggris dan Indonesia."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-05",
+      "kind": "feature",
+      "en": {
+        "title": "Document to Word, Invoice Generator, and Batch Barcodes",
+        "items": [
+          "Replaced Text Studio with Document to Word featuring local OCR, editable paragraphs, DOCX export, and direct reading for digital PDFs.",
+          "Launched A4 Invoice Generator with automatic totals, tax, discounts, CSV export, and PDF download.",
+          "Added Batch mode in Barcode Studio for up to 20 codes at once with ZIP, SVG, and PDF downloads."
+        ]
+      },
+      "id": {
+        "title": "Document to Word, Invoice Generator, dan Barcode Batch",
+        "items": [
+          "Mengganti Text Studio dengan Document to Word lengkap dengan OCR lokal, paragraf yang dapat diedit, ekspor DOCX, dan pembacaan langsung PDF digital.",
+          "Meluncurkan Invoice Generator A4 dengan hitung otomatis, pajak, diskon, ekspor CSV, dan unduhan PDF.",
+          "Menambahkan mode Batch di Barcode Studio untuk membuat hingga 20 kode sekaligus dengan unduhan ZIP, SVG, dan PDF."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-04",
+      "kind": "feature",
+      "en": {
+        "title": "Mobile QR PDF signing and unified toolbars",
+        "items": [
+          "Added Mobile QR signing so desktop users can draw smooth signatures on their phone without uploading the PDF.",
+          "Unified canvas toolbars across studios and added camera flash controls on supported devices."
+        ]
+      },
+      "id": {
+        "title": "Tanda tangan PDF lewat HP via QR dan toolbar seragam",
+        "items": [
+          "Menambahkan tanda tangan lewat HP via kode QR agar pengguna desktop bisa menggambar tanda tangan dengan mulus tanpa mengunggah PDF.",
+          "Menyeragamkan toolbar kanvas di semua studio dan menambahkan kontrol flash kamera pada perangkat yang mendukung."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-03",
+      "kind": "feature",
+      "en": {
+        "title": "Light and Dark mode",
+        "items": [
+          "Added a global Light and Dark mode toggle that keeps document previews clear and legible."
+        ]
+      },
+      "id": {
+        "title": "Mode terang dan gelap",
+        "items": [
+          "Menambahkan sakelar Mode Terang dan Mode Gelap global dengan pratinjau dokumen tetap jelas."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-11-02",
+      "kind": "feature",
+      "en": {
+        "title": "Browser-local OCR for Document to Excel",
+        "items": [
+          "Added on-device text recognition in Document to Excel so scanned tables can be extracted privately in the browser with optional AI fallback."
+        ]
+      },
+      "id": {
+        "title": "OCR lokal di browser untuk Document to Excel",
+        "items": [
+          "Menambahkan pengenalan teks langsung di perangkat pada Document to Excel agar tabel hasil scan dapat diekstrak secara privat di browser dengan opsi AI."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-10-30",
+      "kind": "feature",
+      "en": {
+        "title": "Document to Excel Studio",
+        "items": [
+          "Launched Document to Excel to turn scanned tables, receipts, and PDFs into editable spreadsheets with XLSX and CSV download."
+        ]
+      },
+      "id": {
+        "title": "Studio Document to Excel",
+        "items": [
+          "Meluncurkan Document to Excel untuk mengubah tabel hasil scan, struk, dan PDF menjadi spreadsheet yang dapat diedit dengan unduhan XLSX dan CSV."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-10-18",
+      "kind": "feature",
+      "en": {
+        "title": "PDF Studio",
+        "items": [
+          "Launched PDF Studio to combine, reorder, rotate, split, watermark, number, annotate, and sign PDFs locally in your browser."
+        ]
+      },
+      "id": {
+        "title": "PDF Studio",
+        "items": [
+          "Meluncurkan PDF Studio untuk menggabung, mengurutkan, memutar, memecah, memberi watermark, nomor halaman, anotasi, dan tanda tangan PDF langsung di browser."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-10-13",
+      "kind": "feature",
+      "en": {
+        "title": "Image Studio and Print Studio",
+        "items": [
+          "Launched Image Studio to resize, compress, crop, rotate, and convert photos directly on your device.",
+          "Launched Print Studio to arrange exact 2x3, 3x4, 4x6 cm, and passport photo sheets for home printing."
+        ]
+      },
+      "id": {
+        "title": "Image Studio dan Print Studio",
+        "items": [
+          "Meluncurkan Image Studio untuk mengubah ukuran, mengompres, memotong, memutar, dan mengonversi foto langsung di perangkat.",
+          "Meluncurkan Print Studio untuk menyusun ukuran pas foto 2x3, 3x4, 4x6 cm, dan paspor siap cetak di rumah."
+        ]
+      }
+    },
+    {
+      "product": "max-q-tools",
+      "date": "2026-10-12",
+      "kind": "launch",
+      "en": {
+        "title": "Initial launch of Max Q Tools",
+        "items": [
+          "Opened Max Q Tools with browser-local Barcode Studio and Text Studio so everyday paperwork stays on your device."
+        ]
+      },
+      "id": {
+        "title": "Peluncuran awal Max Q Tools",
+        "items": [
+          "Peluncuran pertama Max Q Tools dengan Barcode Studio dan Text Studio yang berjalan langsung di browser agar dokumen tetap di perangkat Anda."
+        ]
+      }
+    }
+  ]
+}
