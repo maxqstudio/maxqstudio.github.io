@@ -109,7 +109,8 @@
     "cosmeticca-iraq.com",
     "bioshi.es",
     "organicfoodsandcafe.com",
-    "promo.grandlucky.co.id"
+    "promo.grandlucky.co.id",
+    "westbornmarket.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3381,8 +3382,61 @@
           "city": "Kota Administrasi Jakarta Selatan"
         }
       ]
+    },
+    {
+      "id": "westborn-market-us-michigan",
+      "merchant": "Westborn Market",
+      "publisher": "Westborn Market",
+      "title": "Westborn Market — Red Tag Sale",
+      "summary": "Current weekly official store sale flyer; covers the Metro Detroit locations in Berkley, Dearborn, Livonia and Plymouth. Store availability may vary. Open the Red Tag Sale link on the retailer homepage.",
+      "coverage_type": "national",
+      "coverage_label": "Michigan — Berkley, Dearborn, Livonia, Plymouth",
+      "content_type": "webview",
+      "url": "https://westbornmarket.com/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T02:31:32Z",
+      "sort_order": 1010,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4985744",
+          "city": "Berkley"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4990510",
+          "city": "Dearborn"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4999837",
+          "city": "Livonia"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:5006059",
+          "city": "Plymouth"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261225T080439Z",
+  "catalog_revision": "pretio-catalog-20261227T023132Z",
   "schema_version": 2
 }
