@@ -7,9 +7,9 @@
       "date": "2026-12-27",
       "kind": "feature",
       "en": {
-        "title": "Cleaner navigation menu, smoother Account loading, six new guides, and comment cards",
+        "title": "Compact header menu, sitewide notifications, smoother Account loading, six new guides, and comment cards",
         "items": [
-          "Simplified the header to a single menu button across desktop and mobile, grouping Account, Workspace shortcuts, Notifications, tools, theme, and language in one place.",
+          "Simplified the header to a single menu button across desktop and mobile with a compact, flat menu (no nested cards) holding Account, Workspace shortcuts, sitewide Notifications for signed-in visitors, tools, theme, and language.",
           "Replaced gradual section loading on the Account page with a full-layout skeleton that reveals your profile, usage bars, and plans together once ready, and fixed narrow-screen usage bar layout.",
           "Added instant category filters and search on the Guides library, plus six new English and Indonesian guides covering team PDF review, thermal receipts and glossy scans, local OCR versus AI Mode, portal submission checklists, small-business barcode labels, and browser document security.",
           "Refreshed site copy, updated Privacy Policy and Terms of Use to match current workspace and AI features, balanced the Android app showcase layout, and added a Meet the developer profile on About.",
@@ -18,9 +18,9 @@
         ]
       },
       "id": {
-        "title": "Menu navigasi lebih ringkas, muat Akun lebih mulus, enam panduan baru, dan kartu komentar",
+        "title": "Menu header ringkas, notifikasi di semua halaman, muat Akun lebih mulus, enam panduan baru, dan kartu komentar",
         "items": [
-          "Menyederhanakan header menjadi satu tombol menu di desktop maupun mobile yang memuat Akun, pintasan Workspace, Notifikasi, semua alat, tema, dan bahasa di satu tempat.",
+          "Menyederhanakan header menjadi satu tombol menu di desktop maupun mobile dengan tampilan datar yang ringkas (tanpa kartu bertumpuk) berisi Akun, pintasan Workspace, Notifikasi di seluruh halaman untuk pengguna yang sudah masuk, semua alat, tema, dan bahasa.",
           "Mengganti pemuatan bertahap di halaman Akun dengan tampilan skeleton utuh yang menampilkan profil, bilah pemakaian, dan paket secara serentak setelah siap, serta memperbaiki tata letak bilah pemakaian di layar menengah.",
           "Menambahkan filter kategori dan pencarian cepat di halaman Panduan beserta enam panduan baru (Indonesia dan Inggris) tentang kolaborasi PDF tim, pemindaian struk termal dan dokumen mengilap, perbandingan OCR lokal vs Mode AI, checklist kirim PDF, label barcode UMKM, dan keamanan dokumen di browser.",
           "Memperbarui redaksi halaman, menyelaraskan Kebijakan Privasi dan Ketentuan Penggunaan dengan fitur workspace serta Mode AI terkini, merapikan tata letak promo aplikasi Android, dan menambahkan profil pengembang di halaman Tentang.",
