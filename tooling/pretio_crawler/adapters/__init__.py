@@ -5,6 +5,7 @@ from .cl_super10 import ClSuper10Adapter
 from .de_aldi_nord import DeAldiNordAdapter
 from .es_bioshi import EsBioshiAdapter
 from .my_cyk_penang import MyCykPenangAdapter
+from .my_exhealth import MyExHealthAdapter
 from .mm_myzaay import MmMyzaayAdapter
 from .iq_cosmeticca import IqCosmeticcaAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
@@ -28,6 +29,7 @@ ALL_ADAPTERS = [
     ClSuper10Adapter(),
     EsBioshiAdapter(),
     MyCykPenangAdapter(),
+    MyExHealthAdapter(),
     MmMyzaayAdapter(),
     IqCosmeticcaAdapter(),
     TrLezzetkapimdaAdapter(),
