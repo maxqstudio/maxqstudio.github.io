@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-20261227T123732Z",
-  "generated_at": "2026-12-27T12:37:32Z",
+  "revision": "pretio-global-PL-20261227T160139Z",
+  "generated_at": "2026-12-27T16:01:39Z",
   "items": [
     {
       "id": "obs24-auchan-pl-00871064",
@@ -99,6 +99,48 @@
           "province": "Mazovia",
           "city_code": "geonames:756135",
           "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-gusto-pl-bor010",
+      "catalog_id": "gusto-pl-online-promotions",
+      "retailer": "Gusto",
+      "product_name": "Borówki żelki 100 g (online; dostawa dodatkowo)",
+      "normal_price": "4.33",
+      "promo_price": "3.46",
+      "currency": "PLN",
+      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
+      "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
+      "observed_at": "2026-12-27T16:01:39Z",
+      "brand": "Gusto",
+      "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-gusto-pl-korek010",
+      "catalog_id": "gusto-pl-online-promotions",
+      "retailer": "Gusto",
+      "product_name": "Koreczki żelki 100 g (online; dostawa dodatkowo)",
+      "normal_price": "4.33",
+      "promo_price": "3.25",
+      "currency": "PLN",
+      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
+      "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
+      "observed_at": "2026-12-27T16:01:39Z",
+      "brand": "Gusto",
+      "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
         }
       ]
     }

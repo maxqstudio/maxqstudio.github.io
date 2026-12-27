@@ -115,7 +115,8 @@
     "sklep.uchowanca.pl",
     "dhtonline.pl",
     "toserbachandra.co.id",
-    "exhealth.com.my"
+    "exhealth.com.my",
+    "sklep.gusto.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3564,8 +3565,30 @@
           "city": "Bayan Lepas"
         }
       ]
+    },
+    {
+      "id": "gusto-pl-online-promotions",
+      "merchant": "Gusto",
+      "publisher": "Gusto",
+      "title": "Promocje Gusto — sklep internetowy",
+      "summary": "Aktualne promocje oficjalnego sklepu producenta żelków. Sprzedaż online; koszty dostawy i dostępność zależą od zamówienia.",
+      "coverage_type": "national",
+      "coverage_label": "Polska (online)",
+      "content_type": "webview",
+      "url": "https://sklep.gusto.pl/pl/promotions",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T16:01:39Z",
+      "sort_order": 1016,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T133135Z",
+  "catalog_revision": "pretio-catalog-20261227T160139Z",
   "schema_version": 2
 }
