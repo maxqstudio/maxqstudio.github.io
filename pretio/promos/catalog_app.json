@@ -114,7 +114,8 @@
     "southstardrug.com.ph",
     "sklep.uchowanca.pl",
     "dhtonline.pl",
-    "toserbachandra.co.id"
+    "toserbachandra.co.id",
+    "exhealth.com.my"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3537,8 +3538,34 @@
           "province": "Lampung"
         }
       ]
+    },
+    {
+      "id": "ex-excellence-health-my-bayan-lepas-promos",
+      "merchant": "EX Excellence Health",
+      "publisher": "EX Excellence Health",
+      "title": "Special Promotion Products — EX Excellence Health",
+      "summary": "Official online organic grocery Special Promotion Products section; Bayan Lepas, Penang. Delivery and availability depend on location; free delivery over RM100 in selected Penang areas.",
+      "coverage_type": "national",
+      "coverage_label": "Bayan Lepas, Penang (online)",
+      "content_type": "webview",
+      "url": "https://exhealth.com.my/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T13:31:35Z",
+      "sort_order": 1015,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735102",
+          "city": "Bayan Lepas"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T120237Z",
+  "catalog_revision": "pretio-catalog-20261227T133135Z",
   "schema_version": 2
 }
