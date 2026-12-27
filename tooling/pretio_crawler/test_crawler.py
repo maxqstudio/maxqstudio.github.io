@@ -1151,3 +1151,41 @@ class SouthstarAdapterTest(unittest.TestCase):
         out = copy.deepcopy(detail)
         out["available"] = out["variants"][0]["available"] = False
         self.assertIsNone(adapter.parse(unavailable, page(out), sku, observed))
+
+
+class MyExHealthAdapterTest(unittest.TestCase):
+    def test_reviewed_offer_and_fail_closed(self):
+        from tooling.pretio_crawler.adapters.my_exhealth import MyExHealthAdapter, REVIEWED, BASE, LOCATION
+        adapter = MyExHealthAdapter()
+        for sku, (slug, img, title, _, size) in REVIEWED.items():
+            with self.subTest(sku=sku):
+                url = BASE + 'product/' + slug + '/'
+                image = BASE + 'wp-content/uploads/2024/04/' + img
+                def prices(old='51.20', new='47.40'):
+                    return (f'<del aria-hidden="true"><span>&#82;&#77;</span>{old}</del>'
+                            f'<ins aria-hidden="true"><span>&#82;&#77;</span>{new}</ins>')
+                home = ('<h2>Special Promotion Products</h2><ul class="products columns-4">'
+                        f'<li class="sale instock purchasable product-type-simple"><a href="{url}">'
+                        f'<img srcset="{image} 1000w"></a><h2 class="woocommerce-loop-product__title">{title}</h2>'
+                        + prices() + '</li></ul>')
+                product = {'@type':'Product','sku':sku,'name':title,'url':url,'image':image,
+                           'offers':[{'@type':'Offer','url':url,'priceCurrency':'MYR','price':'47.40',
+                                      'priceSpecification':{'priceCurrency':'MYR','price':'47.40'},
+                                      'availability':'http://schema.org/InStock','seller':{'url':BASE.rstrip('/')},
+                                      'priceValidUntil':'2027-12-31'}]}
+                detail = ('<script type="application/ld+json">' + json.dumps(product) + '</script>'
+                          f'<img class="wp-post-image" data-src="{image}"><p class="price">' + prices() + '</p>')
+                obs = '2026-12-27T14:35:00Z'
+                offer = adapter.parse(home, detail, sku, obs)
+                self.assertEqual((offer.id,offer.normal_price,offer.promo_price,offer.currency,offer.locations,offer.package_size,offer.valid_until),
+                                 ('obs24-exhealth-my-'+sku.lower(),'51.20','47.40','MYR',[LOCATION],size,None))
+                for a,b in [(home.replace('Special Promotion Products','All Products'),detail),
+                            (home.replace('instock','outofstock'),detail),
+                            (home.replace('51.20','50.20'),detail),
+                            (home,detail.replace('InStock','OutOfStock')),
+                            (home,detail.replace('47.40','46.40')),
+                            (home,detail.replace('wp-post-image','unrelated')),
+                            (home,detail.replace('MYR','USD'))]:
+                    with self.assertRaises(ValueError):
+                        adapter.parse(a,b,sku,obs)
+                self.assertIsNone(adapter.parse(home.replace('51.20','48.00'),detail.replace('51.20','48.00'),sku,obs))
