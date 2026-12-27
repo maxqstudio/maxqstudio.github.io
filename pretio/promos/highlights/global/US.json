@@ -3,7 +3,62 @@
   "schema_version": 2,
   "country": "US",
   "currency": "USD",
-  "revision": "pretio-global-US-e6889501d03d6c77dfef15e0",
-  "generated_at": "2026-12-27T00:32:35Z",
-  "items": []
+  "revision": "pretio-highlights-global-US-20261227T023132Z",
+  "generated_at": "2026-12-27T02:31:32Z",
+  "items": [
+    {
+      "id": "westborn-koeze-cream-nut-17oz-20261224",
+      "catalog_id": "westborn-market-us-michigan",
+      "retailer": "Westborn Market",
+      "product_name": "Koeze Cream Nut Natural Smooth Peanut Butter 17 oz (in-store; check stock)",
+      "normal_price": "7.99",
+      "promo_price": "5.49",
+      "currency": "USD",
+      "image_url": "https://koeze.com/media/catalog/product/cache/7642cdf8b1b86e89cb5d3e15a79f6333/3/0/30341_100_year_creamnut_smooth.jpg",
+      "source_url": "https://westbornmarket.com/media/home-page/26_FullAd_Dec24.pdf",
+      "observed_at": "2026-12-27T02:31:32Z",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-29",
+      "brand": "Koeze",
+      "package_size": "17 oz",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4985744",
+          "city": "Berkley"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4990510",
+          "city": "Dearborn"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:4999837",
+          "city": "Livonia"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-MI",
+          "province": "Michigan",
+          "city_code": "geonames:5006059",
+          "city": "Plymouth"
+        }
+      ]
+    }
+  ]
 }
