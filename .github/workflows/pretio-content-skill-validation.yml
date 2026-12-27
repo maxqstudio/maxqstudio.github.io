@@ -48,7 +48,7 @@ jobs:
           python tooling/pretio_public_content/validate.py
           if [ -f pretio/promos/highlights/v2/index.json ]; then
             python -m tooling.pretio_crawler.runner --validate-v2-only
-            python -m tooling.pretio_crawler.runner --validate-global-only
+            python -m tooling.pretio_crawler.runner --validate-global-only --require-legacy-mirror
           fi
       - name: Enforce expiry on catalog URL rotations in pull requests
         if: github.event_name == 'pull_request'
