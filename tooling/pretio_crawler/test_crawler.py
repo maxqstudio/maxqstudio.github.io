@@ -1243,3 +1243,42 @@ class MyExHealthAdapterTest(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         adapter.parse(a,b,sku,obs)
                 self.assertIsNone(adapter.parse(home.replace('51.20','48.00'),detail.replace('51.20','48.00'),sku,obs))
+
+
+class RoZedAdapterTest(unittest.TestCase):
+    def test_reviewed_single_item_discount_fail_closed(self):
+        import json
+        from tooling.pretio_crawler.adapters.ro_zed import RoZedAdapter, REVIEWED, BASE, LOCATION
+        adapter = RoZedAdapter()
+        for sku, (slug, title, brand, size, barcode, image_id) in REVIEWED.items():
+            path = "/products/" + slug
+            url = BASE + path
+            image = f"{BASE}/img/{image_id[:2]}/{image_id}-800.webp"
+            obs = "2026-12-27T20:03:08Z"
+            card = (f'<a class="line-clamp-2 min-h-12" href="{path}">{title}</a></div>'
+                    '<div class="mt-4 flex flex-col"><span class="text-ink type-price">64,99 lei</span>'
+                    '<s class="text-muted">87,99 lei</s>Cel mai mic preț din ultimele 30 de zile</div>'
+                    '<div class="relative mt-auto flex-none">')
+            product = {"@type":"Product","sku":sku,"name":title,"@id":url+"#product",
+                       "brand":{"@type":"Brand","name":brand},"image":[image],
+                       "offers":{"url":url,"availability":"https://schema.org/InStock","priceCurrency":"RON",
+                                 "price":"64.99","priceValidUntil":"2027-01-26",
+                                 "shippingDetails":{"shippingDestination":{"addressCountry":"RO"}}}}
+            if barcode:
+                product["gtin13"] = barcode
+            def page(p):
+                return ('<script type="application/ld+json">'+json.dumps(p)+'</script>'
+                        f'<h1>{title}</h1>64,99 lei 87,99 lei Prețul anterior, 87,99 lei, este cel mai mic preț din ultimele 30 de zile. În stoc Adaugă în coș')
+            row = adapter.parse(card, page(product), sku, obs)
+            self.assertEqual((row.normal_price,row.promo_price,row.image_url,row.locations,row.valid_until),
+                             ("87.99","64.99",image,[LOCATION],None))
+            for a,b in [(card.replace("87,99","88,99"),page(product)),
+                        (card.replace("Cel mai mic","Alt"),page(product)),
+                        (card,page(product).replace("InStock","OutOfStock")),
+                        (card,page(product).replace("RON","USD")),
+                        (card, page(product).replace(image,"https://untrusted.example/a.webp")),
+                        (card+card,page(product)),
+                        (card,page(product).replace("64.99","67.99")),
+                        (card,page(product).replace("În stoc","Stoc epuizat"))]:
+                with self.assertRaises(ValueError):
+                    adapter.parse(a,b,sku,obs)
