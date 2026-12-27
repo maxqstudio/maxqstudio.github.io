@@ -3,9 +3,549 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-e1e39e2baf817d51fcf4ea37",
-  "generated_at": "2026-12-27T07:19:49Z",
+  "revision": "pretio-global-ID-faf8b9dac69c279b641c3ce6",
+  "generated_at": "2026-12-27T07:57:45Z",
   "items": [
+    {
+      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige Tisu Wajah Travel Pack Gentle Pack (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5375",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "50LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505036"
+    },
+    {
+      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Tisu Wajah Gentle Touch Mini Soft Pack 2ply (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6475",
+      "promo_price": "3350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "120LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505135"
+    },
+    {
+      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Tisu Wajah Softpack Gente Touch 2ply (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12050",
+      "promo_price": "6350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "200LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505128"
+    },
+    {
+      "id": "tiptop-id-01294440101-mabell-sosis-single-mb-tempong",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mb Tempong (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "8050",
+      "promo_price": "4300",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01294440101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mb-tempong",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018184582"
+    },
+    {
+      "id": "tiptop-id-01274340102-mabell-sosis-single-mau-banget-gojucha",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Gojucha (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "8050",
+      "promo_price": "4300",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274340102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-gojucha",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "60GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018184377"
+    },
+    {
+      "id": "tiptop-id-01274310101-mabell-sosis-single-mau-banget-orginal",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Sosis Single Mau Banget Orginal (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "8050",
+      "promo_price": "4300",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01274310101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-orginal",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "65GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018184254"
+    },
+    {
+      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033545"
+    },
+    {
+      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033309"
+    },
+    {
+      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sayuran Jamur Enoki Rrc (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "4450",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "100GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997229179148"
+    },
+    {
+      "id": "tiptop-id-01092780102-mabell-chicken-nugget",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Nugget (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "47825",
+      "promo_price": "25950",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01092780102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181727"
+    },
+    {
+      "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Power Plus Lavender (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00941650101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-power-plus-lavender",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033071"
+    },
+    {
+      "id": "tiptop-id-00941640101-harpic-toilet-clean-power-plus-citrus-botol",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Toilet Clean Power Plus Citrus Botol (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00941640101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-toilet-clean-power-plus-citrus-botol",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033095"
+    },
+    {
+      "id": "tiptop-id-00211620102-harpic-pembersih-toilet-power-plus-10x-advanced-orig",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Pembersih Toilet Power Plus 10x Advanced Original (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00211620102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-pembersih-toilet-power-plus-10x-advanced-original",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033002"
+    },
+    {
+      "id": "tiptop-id-01092780101-mabell-chicken-nugget",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Nugget (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "24500",
+      "promo_price": "13500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01092780101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "250GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181710"
+    },
+    {
+      "id": "tiptop-id-01227210102-mabell-chicken-nugget-bentuk-bubble",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Nugget Bentuk Bubble (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "52400",
+      "promo_price": "28950",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01227210102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget-bentuk-bubble",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "450GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018183691"
+    },
+    {
+      "id": "tiptop-id-01092830101-mabell-chicken-karaage-ayam-karage",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Karaage Ayam Karage (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "55025",
+      "promo_price": "30500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01092830101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-karaage-ayam-karage",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181949"
+    },
+    {
+      "id": "tiptop-id-01092820101-mabell-chicken-spicy-wing-sayam-ayam-berbumbu",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Spicy Wing Sayam Ayam Berbumbu (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "60250",
+      "promo_price": "33500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01092820101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-spicy-wing-sayam-ayam-berbumbu",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181666"
+    },
+    {
+      "id": "tiptop-id-01227210101-mabell-chicken-nugget-bentuk-bubble",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Mabell Chicken Nugget Bentuk Bubble (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26550",
+      "promo_price": "14950",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01227210101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget-bentuk-bubble",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "220GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018183684"
+    },
+    {
+      "id": "tiptop-id-01217270101-gebooyku-nuget-ayam-stick",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Gebooyku Nuget Ayam Stick (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "36675",
+      "promo_price": "20925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01217270101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-stick",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181765"
+    },
+    {
+      "id": "tiptop-id-01152040101-gebooyku-nuget-ayam-original",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Gebooyku Nuget Ayam Original (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "36675",
+      "promo_price": "20925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01152040101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-original",
+      "observed_at": "2026-12-27T07:56:34Z",
+      "package_size": "500GR",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997018181741"
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
@@ -465,546 +1005,6 @@
           "country": "Indonesia"
         }
       ]
-    },
-    {
-      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Wajah Travel Pack Gentle Pack (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "5375",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "50LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505036"
-    },
-    {
-      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Gentle Touch Mini Soft Pack 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6475",
-      "promo_price": "3350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "120LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505135"
-    },
-    {
-      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Softpack Gente Touch 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12050",
-      "promo_price": "6350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "200LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505128"
-    },
-    {
-      "id": "tiptop-id-01294440101-mabell-sosis-single-mb-tempong",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Sosis Single Mb Tempong (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "8050",
-      "promo_price": "4300",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01294440101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mb-tempong",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "60GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018184582"
-    },
-    {
-      "id": "tiptop-id-01274340102-mabell-sosis-single-mau-banget-gojucha",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Sosis Single Mau Banget Gojucha (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "8050",
-      "promo_price": "4300",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01274340102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-gojucha",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "60GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018184377"
-    },
-    {
-      "id": "tiptop-id-01274310101-mabell-sosis-single-mau-banget-orginal",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Sosis Single Mau Banget Orginal (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "8050",
-      "promo_price": "4300",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01274310101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-sosis-single-mau-banget-orginal",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "65GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018184254"
-    },
-    {
-      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033545"
-    },
-    {
-      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033309"
-    },
-    {
-      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Sayuran Jamur Enoki Rrc (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "4450",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "100GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997229179148"
-    },
-    {
-      "id": "tiptop-id-01092780102-mabell-chicken-nugget",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Nugget (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "47825",
-      "promo_price": "25950",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01092780102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "500GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181727"
-    },
-    {
-      "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Power Plus Lavender (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941650101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-power-plus-lavender",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033071"
-    },
-    {
-      "id": "tiptop-id-00941640101-harpic-toilet-clean-power-plus-citrus-botol",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Toilet Clean Power Plus Citrus Botol (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941640101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-toilet-clean-power-plus-citrus-botol",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033095"
-    },
-    {
-      "id": "tiptop-id-00211620102-harpic-pembersih-toilet-power-plus-10x-advanced-orig",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Pembersih Toilet Power Plus 10x Advanced Original (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00211620102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-pembersih-toilet-power-plus-10x-advanced-original",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033002"
-    },
-    {
-      "id": "tiptop-id-01092780101-mabell-chicken-nugget",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Nugget (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "24500",
-      "promo_price": "13500",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01092780101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "250GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181710"
-    },
-    {
-      "id": "tiptop-id-01227210102-mabell-chicken-nugget-bentuk-bubble",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Nugget Bentuk Bubble (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "52400",
-      "promo_price": "28950",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01227210102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget-bentuk-bubble",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "450GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018183691"
-    },
-    {
-      "id": "tiptop-id-01092830101-mabell-chicken-karaage-ayam-karage",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Karaage Ayam Karage (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "55025",
-      "promo_price": "30500",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01092830101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-karaage-ayam-karage",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "500GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181949"
-    },
-    {
-      "id": "tiptop-id-01092820101-mabell-chicken-spicy-wing-sayam-ayam-berbumbu",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Spicy Wing Sayam Ayam Berbumbu (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "60250",
-      "promo_price": "33500",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01092820101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-spicy-wing-sayam-ayam-berbumbu",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "500GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181666"
-    },
-    {
-      "id": "tiptop-id-01227210101-mabell-chicken-nugget-bentuk-bubble",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Mabell Chicken Nugget Bentuk Bubble (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26550",
-      "promo_price": "14950",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01227210101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/mabell-chicken-nugget-bentuk-bubble",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "220GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018183684"
-    },
-    {
-      "id": "tiptop-id-01217270101-gebooyku-nuget-ayam-stick",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Gebooyku Nuget Ayam Stick (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "36675",
-      "promo_price": "20925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01217270101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-stick",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "500GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181765"
-    },
-    {
-      "id": "tiptop-id-01152040101-gebooyku-nuget-ayam-original",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Gebooyku Nuget Ayam Original (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "36675",
-      "promo_price": "20925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01152040101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/gebooyku-nuget-ayam-original",
-      "observed_at": "2026-12-26T19:05:42Z",
-      "package_size": "500GR",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997018181741"
     },
     {
       "catalog_id": "superindo-national-live",
