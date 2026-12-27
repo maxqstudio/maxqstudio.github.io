@@ -5,20 +5,26 @@
     {
       "product": "max-q-tools",
       "date": "2026-12-27",
-      "kind": "improvement",
+      "kind": "feature",
       "en": {
-        "title": "Clearer Workspace comment cards and bilingual changelog",
+        "title": "Cleaner navigation menu, smoother Account loading, six new guides, and comment cards",
         "items": [
-          "Grouped each Workspace comment and its replies inside clear thread cards with a left accent bar for replies and flat Reply, Edit, and Delete buttons.",
-          "Applied matching card separation to Version history in both Light and Dark mode with improved border contrast.",
+          "Simplified the header to a single menu button across desktop and mobile, grouping Account, Workspace shortcuts, Notifications, tools, theme, and language in one place.",
+          "Replaced gradual section loading on the Account page with a full-layout skeleton that reveals your profile, usage bars, and plans together once ready, and fixed narrow-screen usage bar layout.",
+          "Added instant category filters and search on the Guides library, plus six new English and Indonesian guides covering team PDF review, thermal receipts and glossy scans, local OCR versus AI Mode, portal submission checklists, small-business barcode labels, and browser document security.",
+          "Refreshed site copy, updated Privacy Policy and Terms of Use to match current workspace and AI features, balanced the Android app showcase layout, and added a Meet the developer profile on About.",
+          "Grouped each Workspace comment and its replies inside clear thread cards with a left accent bar for replies and flat Reply, Edit, and Delete buttons, matching Version history in Light and Dark mode.",
           "Rebuilt the Changelog into full English and Indonesian pages with complete day-one history for Max Q Tools and Max Cam Scanner (Android)."
         ]
       },
       "id": {
-        "title": "Kartu komentar Workspace lebih jelas dan catatan perubahan bilingual",
+        "title": "Menu navigasi lebih ringkas, muat Akun lebih mulus, enam panduan baru, dan kartu komentar",
         "items": [
-          "Mengelompokkan setiap komentar Workspace beserta balasannya ke dalam kartu thread terpisah dengan garis aksen kiri untuk balasan dan tombol Balas, Edit, serta Hapus yang rapi.",
-          "Menerapkan kartu pemisah yang seragam pada Riwayat versi di Mode Terang maupun Mode Gelap dengan kontras border yang lebih jelas.",
+          "Menyederhanakan header menjadi satu tombol menu di desktop maupun mobile yang memuat Akun, pintasan Workspace, Notifikasi, semua alat, tema, dan bahasa di satu tempat.",
+          "Mengganti pemuatan bertahap di halaman Akun dengan tampilan skeleton utuh yang menampilkan profil, bilah pemakaian, dan paket secara serentak setelah siap, serta memperbaiki tata letak bilah pemakaian di layar menengah.",
+          "Menambahkan filter kategori dan pencarian cepat di halaman Panduan beserta enam panduan baru (Indonesia dan Inggris) tentang kolaborasi PDF tim, pemindaian struk termal dan dokumen mengilap, perbandingan OCR lokal vs Mode AI, checklist kirim PDF, label barcode UMKM, dan keamanan dokumen di browser.",
+          "Memperbarui redaksi halaman, menyelaraskan Kebijakan Privasi dan Ketentuan Penggunaan dengan fitur workspace serta Mode AI terkini, merapikan tata letak promo aplikasi Android, dan menambahkan profil pengembang di halaman Tentang.",
+          "Mengelompokkan setiap komentar Workspace beserta balasannya ke dalam kartu thread terpisah dengan garis aksen kiri untuk balasan dan tombol Balas, Edit, serta Hapus yang rapi, selaras dengan Riwayat versi di Mode Terang maupun Mode Gelap.",
           "Merombak halaman Catatan perubahan menjadi bilingual penuh (Inggris dan Indonesia) dengan riwayat lengkap sejak hari pertama untuk Max Q Tools dan Max Cam Scanner (Android)."
         ]
       }
