@@ -3,9 +3,32 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-20261226T093509Z",
-  "generated_at": "2026-12-26T09:35:09Z",
+  "revision": "pretio-global-PE-17f541aeba086aeb3ba7cdf5",
+  "generated_at": "2026-12-27T04:06:59Z",
   "items": [
+    {
+      "id": "plazavea-pe-bells-panetone-20714398-20261214",
+      "catalog_id": "plazavea-pe-national",
+      "retailer": "Plaza Vea",
+      "product_name": "Panetón Premium BELL’S 800 g (precio folleto; regular web; máx. 5; hasta agotar stock)",
+      "brand": "BELL'S",
+      "package_size": "800 g",
+      "normal_price": "15.90",
+      "promo_price": "14.90",
+      "currency": "PEN",
+      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36951001-450-450/20714398.jpg",
+      "source_url": "https://catalogos.plazavea.com.pe/guia-de-compras/diciembre/especiales/SURTIDOS-NAVIDAD-3/1498",
+      "observed_at": "2026-12-26T04:35:32Z",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-27",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PE",
+          "country": "Peru"
+        }
+      ]
+    },
     {
       "id": "obs24-metro-pe-39182755",
       "catalog_id": "metro-pe-online-catalogs",
@@ -16,7 +39,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/613493/930925-01-69631.jpg?v=638979609773630000",
       "source_url": "https://www.metro.pe/paneton-con-chispas-sabor-chocolate-cuisine-co-caja-500g/p",
-      "observed_at": "2026-12-26T09:35:09Z",
+      "observed_at": "2026-12-27T04:06:07Z",
       "locations": [
         {
           "type": "city",
@@ -39,7 +62,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/592330/5365-01-18527.jpg?v=638854329783030000",
       "source_url": "https://www.metro.pe/paneton-tradicional-metro-bolsa-800g/p",
-      "observed_at": "2026-12-26T09:35:09Z",
+      "observed_at": "2026-12-27T04:06:07Z",
       "locations": [
         {
           "type": "city",
@@ -62,7 +85,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/627404/771276003-1-51945.jpg?v=639035877855500000",
       "source_url": "https://www.metro.pe/queso-crema-con-sauco-delice-150g-771276003/p",
-      "observed_at": "2026-12-26T09:35:09Z",
+      "observed_at": "2026-12-27T04:06:07Z",
       "locations": [
         {
           "type": "city",
@@ -72,29 +95,6 @@
           "province": "Lima Province",
           "city_code": "geonames:3936456",
           "city": "Lima"
-        }
-      ]
-    },
-    {
-      "id": "plazavea-pe-bells-panetone-20714398-20261214",
-      "catalog_id": "plazavea-pe-national",
-      "retailer": "Plaza Vea",
-      "product_name": "Panetón Premium BELL’S 800 g (precio folleto; regular web; máx. 5; hasta agotar stock)",
-      "brand": "BELL'S",
-      "package_size": "800 g",
-      "normal_price": "15.90",
-      "promo_price": "14.90",
-      "currency": "PEN",
-      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36951001-450-450/20714398.jpg",
-      "source_url": "https://catalogos.plazavea.com.pe/guia-de-compras/diciembre/especiales/SURTIDOS-NAVIDAD-3/1498",
-      "observed_at": "2026-12-26T04:35:32Z",
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-27",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PE",
-          "country": "Peru"
         }
       ]
     }

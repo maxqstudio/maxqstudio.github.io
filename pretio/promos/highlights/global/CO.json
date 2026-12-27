@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-20261226T090729Z",
-  "generated_at": "2026-12-26T09:07:29Z",
+  "revision": "pretio-global-CO-36bf4f043c94f19829af3050",
+  "generated_at": "2026-12-27T04:06:59Z",
   "items": [
     {
       "id": "olimpica-co-2330173",
@@ -37,7 +37,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-26T09:07:29Z",
+      "observed_at": "2026-12-27T04:06:41Z",
       "package_size": "150 g × 6",
       "locations": [
         {
@@ -61,7 +61,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630035.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-26T09:07:29Z",
+      "observed_at": "2026-12-27T04:06:41Z",
       "package_size": "900 ml × 6",
       "locations": [
         {
@@ -85,7 +85,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630011.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-26T09:07:29Z",
+      "observed_at": "2026-12-27T04:06:41Z",
       "package_size": "900 ml × 6",
       "locations": [
         {
@@ -109,7 +109,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23951-a1f36016ce924834b4d105d5ae4a76f6-7709564202372%201000.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-26T09:07:29Z",
+      "observed_at": "2026-12-27T04:06:41Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -133,7 +133,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23953-7cf6a3a8ad7049f69746d79f39b19b50-7709564202341%20500.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-26T09:07:29Z",
+      "observed_at": "2026-12-27T04:06:41Z",
       "package_size": "500 g",
       "locations": [
         {
