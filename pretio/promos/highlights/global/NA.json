@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-highlights-global-NA-20261226T110557Z",
-  "generated_at": "2026-12-26T11:05:57Z",
+  "revision": "pretio-highlights-global-NA-20261227T020616Z",
+  "generated_at": "2026-12-27T02:06:16Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -16,7 +16,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
-      "observed_at": "2026-12-26T11:05:57Z",
+      "observed_at": "2026-12-27T02:06:16Z",
       "locations": [
         {
           "type": "country",
@@ -35,14 +35,77 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1554",
-      "observed_at": "2026-12-26T11:05:57Z",
+      "observed_at": "2026-12-27T02:06:16Z",
       "brand": "Russell Hobbs",
       "package_size": "36 L",
       "locations": [
         {
-          "type": "country",
+          "type": "city",
           "country_code": "NA",
-          "country": "Namibia"
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354247",
+          "city": "Ondangwa"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354147",
+          "city": "Ongwediva"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354021",
+          "city": "Oshakati"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-711543",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Jamie 6-piece cookware set (cash; while stocks last)",
+      "normal_price": "1299.99",
+      "promo_price": "999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6pcs_red_cookware_Lifestyle1_HR_a119.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1403",
+      "observed_at": "2026-12-27T02:06:16Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354247",
+          "city": "Ondangwa"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354147",
+          "city": "Ongwediva"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354021",
+          "city": "Oshakati"
         }
       ]
     }
