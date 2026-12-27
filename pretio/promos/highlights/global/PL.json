@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-20261227T160139Z",
-  "generated_at": "2026-12-27T16:01:39Z",
+  "revision": "pretio-global-PL-46c86193ef1702be7ee1bf89",
+  "generated_at": "2026-12-27T18:30:49Z",
   "items": [
     {
       "id": "obs24-auchan-pl-00871064",
@@ -66,7 +66,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
       "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-27T09:30:50Z",
+      "observed_at": "2026-12-27T18:30:08Z",
       "locations": [
         {
           "type": "city",
@@ -89,7 +89,30 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-27T10:31:43Z",
+      "observed_at": "2026-12-27T18:30:17Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-11370",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Sweet Potato Fries 450 g (online, Warsaw pickup; 30-day low 19.99 PLN)",
+      "normal_price": "19.99",
+      "promo_price": "16.36",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
+      "observed_at": "2026-12-27T18:30:21Z",
       "locations": [
         {
           "type": "city",
@@ -112,7 +135,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
-      "observed_at": "2026-12-27T16:01:39Z",
+      "observed_at": "2026-12-27T18:30:28Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [
@@ -133,7 +156,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
-      "observed_at": "2026-12-27T16:01:39Z",
+      "observed_at": "2026-12-27T18:30:32Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [

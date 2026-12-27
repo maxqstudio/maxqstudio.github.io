@@ -3,8 +3,8 @@
     {
       "code": "ID",
       "document_id": "ID",
-      "revision": "pretio-highlights-ID-20261227T071949Z",
-      "sha256": "dc3e2bbd68dd8aa76a385321b0e41a674895b3dda661b9242bbba512a7344fd3",
+      "revision": "pretio-highlights-ID-20261227T183048Z",
+      "sha256": "ad20e62b939588c0ab025af0c78df8bf85b4a1694110538ff6bfdae62edd6509",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/ID.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-27T08:29:11Z",
+  "revision": "2026-12-27T18:30:48Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }
