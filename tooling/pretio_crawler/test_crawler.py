@@ -795,6 +795,14 @@ class LezzetkapimdaAdapterTest(unittest.TestCase):
         adapter = TrLezzetkapimdaAdapter()
         observed = "2026-12-26T15:00:00Z"
         row = adapter.parse(self.page(p,d,slug),ident,observed)
+        variant = p["productItems"][0]
+        empty_plans = dict(p, productItems=[dict(variant, subscriptionPlans={})])
+        self.assertEqual(adapter.parse(self.page(empty_plans,d,slug),ident,observed), row)
+        for plans in (None, {"list":[{"id":"subscription"}]}, {"list":[], "unknown":True}):
+            with self.subTest(plans=plans), self.assertRaises(ValueError):
+                adapter.parse(self.page(dict(p,productItems=[dict(variant,subscriptionPlans=plans)]),d,slug),ident,observed)
+        with self.assertRaises(ValueError):
+            adapter.parse(self.page(dict(empty_plans,subscriptionPlans={"list":[{"id":"subscription"}],"oneTimePurchase":None}),d,slug),ident,observed)
         self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
                          (ident,"2870","2700","TRY"))
         self.assertEqual(row.locations,[LOCATION])
@@ -869,6 +877,14 @@ class AkkadiRootsAdapterTest(unittest.TestCase):
         adapter = InAkkadiRootsAdapter()
         observed = "2026-12-26T15:00:00Z"
         row = adapter.parse(self.page(p,d,slug),ident,observed)
+        variant = p["productItems"][0]
+        empty_plans = dict(p, productItems=[dict(variant, subscriptionPlans={})])
+        self.assertEqual(adapter.parse(self.page(empty_plans,d,slug),ident,observed), row)
+        for plans in (None, {"list":[{"id":"subscription"}]}, {"list":[], "unknown":True}):
+            with self.subTest(plans=plans), self.assertRaises(ValueError):
+                adapter.parse(self.page(dict(p,productItems=[dict(variant,subscriptionPlans=plans)]),d,slug),ident,observed)
+        with self.assertRaises(ValueError):
+            adapter.parse(self.page(dict(empty_plans,subscriptionPlans={"list":[{"id":"subscription"}],"oneTimePurchase":None}),d,slug),ident,observed)
         self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
                          (ident,"2870","2700","INR"))
         self.assertEqual(row.locations,[LOCATION])
