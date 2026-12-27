@@ -28,6 +28,44 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_gusto_reviewed_promo_identity_pln_stock_and_reference(self):
+        from tooling.pretio_crawler.adapters.pl_gusto import PlGustoAdapter, REVIEWED
+        a = PlGustoAdapter()
+        for pid, (path, title, sku, image_id, filename, label) in REVIEWED.items():
+            image = f"/environment/cache/images/productGfx_{image_id}_300_300/{filename}"
+            listing = (f'<div data-product-id="{pid}" data-producer="Gusto" class="product product_view-extended s-grid-3 product-main-wrap unit-price-info product_with-lowest-price">'
+                       f'<a href="{path}"><span class="productname">{title}</span></a><img data-src-alt="{image}">'
+                       '<p><em>3,25 zł</em></p><p class="price__regular">Cena regularna: <del class="price__inactive">4,33 zł</del></p>'
+                       '<strong class="js__omnibus-price-gross price__inactive">4,33 zł</strong>'
+                       '<form class="basket" action="/pl/basket/add/post" method="post"><span class="unit">szt.</span>'
+                       '<button class="addtobasket btn btn-red" type="submit"></button></form></div>')
+            detail = (f'<meta property="og:title" content="{title}"><meta itemprop="sku" content="{sku}">'
+                      f'<link itemprop="image" href="/userdata/public/gfx/{image_id}/{filename}">'
+                      '<em class="main-price color">3,25 zł</em><del>4,33 zł</del>'
+                      '<span class="none" itemprop="price">3.25</span><strong class="js__omnibus-price">4,33 zł</strong>'
+                      '<meta itemprop="priceCurrency" content="PLN"><link itemprop="availability" href="https://schema.org/InStock">'
+                      f'<input value="{pid}" name="product_id"><button type="submit" class="addtobasket btn btn-red"></button>')
+            parse = lambda l, d: a.parse(l, d, pid, "2026-12-27T16:30:00Z")
+            result = parse(listing, detail)
+            self.assertEqual((result.id, result.normal_price, result.promo_price), ("obs24-gusto-pl-"+sku.lower(), "4.33", "3.25"))
+            self.assertTrue(result.is_countrywide)
+            self.assertEqual(result.package_size, "100 g")
+            self.assertIsNone(result.valid_until)
+            for bad in (detail.replace(sku, "UNKNOWN"), detail.replace(filename, "wrong.jpg"), detail.replace("InStock", "OutOfStock"),
+                        detail.replace("PLN", "EUR"), detail.replace("3.25", "3.26")):
+                with self.assertRaises(ValueError):
+                    parse(listing, bad)
+            for bad in (listing + listing, listing.replace(path, "/wrong"), listing.replace("szt.", "kg"),
+                        listing.replace("3,25", "3,26"), listing.replace('data-src-alt', 'data-src')):
+                with self.assertRaises(ValueError):
+                    parse(bad, detail)
+            for low in ("3,25", "3,30", "4,50"):
+                self.assertIsNone(parse(listing.replace('price__inactive">4,33 zł</strong>', f'price__inactive">{low} zł</strong>'),
+                                         detail.replace('js__omnibus-price">4,33 zł</strong>', f'js__omnibus-price">{low} zł</strong>')))
+            lower = parse(listing.replace('price__inactive">4,33 zł</strong>', 'price__inactive">3,95 zł</strong>'),
+                          detail.replace('js__omnibus-price">4,33 zł</strong>', 'js__omnibus-price">3,95 zł</strong>'))
+            self.assertEqual(lower.normal_price, "3.95")
+
     def test_dht_exact_promo_card_detail_stock_and_omnibus(self):
         from tooling.pretio_crawler.adapters.pl_dht import PlDhtAdapter, REVIEWED, BASE
         from html import escape
