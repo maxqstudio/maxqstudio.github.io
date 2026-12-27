@@ -58,6 +58,29 @@ def legacy_union(root, as_of=None):
     return result
 
 
+
+def validate_legacy_mirror_consistency(root, as_of=None):
+    """Reject global legacy-market offers that a subsequent sync would overwrite.
+
+    The global file is a projection of v1/v2 for these markets, not an independent
+    source. Compare full items including observation timestamps and location rules.
+    This check is for publication CI, not the watcher's expiration/pruning trigger.
+    """
+    source = legacy_union(root, as_of)
+    directory = root / "pretio/promos/highlights/global"
+    for cc, expected in source.items():
+        path = directory / f"{cc}.json"
+        if not path.is_file():
+            raise ValueError(f"{cc}: global legacy mirror missing")
+        actual = json.loads(path.read_bytes())
+        if actual["items"] != expected["items"]:
+            raise ValueError(
+                f"{cc}: global legacy mirror differs from v1/v2; "
+                "publish national offers in v1/v2 and regional offers in v2 first"
+            )
+    return len(source)
+
+
 def sync_legacy_mirror(root, *, as_of=None, initialize=False, zone_tab=Path(LEGACY_ZONE_DATA), results=(), dry_run=False):
     """Stage, verify, then replace only changed global mirror bytes. No legacy edits."""
     v1, _ = _import_validators(root)

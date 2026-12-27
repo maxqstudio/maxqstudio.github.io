@@ -7,7 +7,9 @@ import unittest
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
-from tooling.pretio_crawler.global_mirror import legacy_union, sync_legacy_mirror
+from tooling.pretio_crawler.global_mirror import (
+    legacy_union, sync_legacy_mirror, validate_legacy_mirror_consistency,
+)
 from tooling.pretio_crawler import watcher
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -17,6 +19,8 @@ ZONE_TAB = Path("/usr/share/zoneinfo/zone.tab")
 @unittest.skipUnless(ZONE_TAB.is_file(), "IANA tzdata required for global publisher")
 class GlobalMirrorTest(unittest.TestCase):
     def setUp(self):
+        from tooling.pretio_crawler.builder import _import_validators
+        _import_validators(ROOT)
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
@@ -52,6 +56,40 @@ class GlobalMirrorTest(unittest.TestCase):
         self.assertEqual(before, self.legacy_digest())
         self.assertFalse(sync_legacy_mirror(self.root, as_of=self.as_of)["changed"])
         self.assertEqual(before, self.legacy_digest())
+
+    def test_publication_gate_rejects_global_only_legacy_market_offer(self):
+        sync_legacy_mirror(self.root, as_of=self.as_of, initialize=True)
+        self.assertEqual(validate_legacy_mirror_consistency(self.root, self.as_of), 7)
+        directory = self.root / "pretio/promos/highlights/global"
+        path = directory / "US.json"
+        doc = json.loads(path.read_bytes())
+        catalog = next(x for x in json.loads((self.root / "pretio/promos/catalog_app.json").read_bytes())["items"]
+                       if x["id"] == "westborn-market-us-michigan")
+        doc["items"].append({
+            "id": "fixture-unmirrored-us", "catalog_id": catalog["id"], "retailer": catalog["merchant"],
+            "product_name": "Synthetic regional fixture", "currency": "USD",
+            "normal_price": "10", "promo_price": "8",
+            "image_url": "https://westbornmarket.com/fixture.png", "source_url": catalog["url"],
+            "observed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "valid_until": (self.as_of + timedelta(days=1)).isoformat(),
+            "locations": [catalog["locations"][0]],
+        })
+        # Rebuild the global index: mere schema/hash validity cannot detect this.
+        path.write_text(json.dumps(doc), encoding="utf-8")
+        from tooling.pretio_crawler.builder import _import_validators
+        _import_validators(self.root)
+        from validate_global_highlights import build_candidate_index, load_zone_table, validate_live_global
+        index = directory / "index.json"
+        zones = {x["code"]: x["timezone"] for x in json.loads(index.read_bytes())["countries"]}
+        with tempfile.TemporaryDirectory() as temp:
+            staged = Path(temp) / "stage"
+            shutil.copytree(directory, staged)
+            (staged / "index.json").unlink()
+            build_candidate_index(self.root, staged, zones, load_zone_table(ZONE_TAB), self.as_of)
+            shutil.copyfile(staged / "index.json", index)
+        validate_live_global(self.root, load_zone_table(ZONE_TAB), self.as_of)
+        with self.assertRaisesRegex(ValueError, "US: global legacy mirror differs"):
+            validate_legacy_mirror_consistency(self.root, self.as_of)
 
     def test_managed_global_undated_pruned_without_legacy_drop(self):
         sync_legacy_mirror(self.root, as_of=self.as_of, initialize=True)

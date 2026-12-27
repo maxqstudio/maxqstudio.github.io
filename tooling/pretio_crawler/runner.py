@@ -142,6 +142,8 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--validate-v2-only", action="store_true")
     parser.add_argument("--validate-global-only", action="store_true")
+    parser.add_argument("--require-legacy-mirror", action="store_true",
+                        help="Also check v1/v2 mirror consistency in global publication CI")
     parser.add_argument(
         "--prune-only",
         action="store_true",
@@ -150,14 +152,19 @@ def main() -> int:
     parser.add_argument("--summary-md", type=Path, default=None)
     args = parser.parse_args()
 
+    if args.require_legacy_mirror and not args.validate_global_only:
+        parser.error("--require-legacy-mirror requires --validate-global-only")
+
     if args.validate_global_only:
         from .builder import _import_validators
-        from .global_mirror import LEGACY_ZONE_DATA
+        from .global_mirror import LEGACY_ZONE_DATA, validate_legacy_mirror_consistency
         _import_validators(args.root)
         from validate_global_highlights import load_zone_table, validate_live_global
         path = args.root / "pretio/promos/highlights/global/index.json"
         if path.exists():
             report = validate_live_global(args.root, load_zone_table(Path(LEGACY_ZONE_DATA)), args.as_of)
+            if args.require_legacy_mirror:
+                validate_legacy_mirror_consistency(args.root, args.as_of)
             print(json.dumps({"status": "VALID_GLOBAL", "countries": len(report["countries"])}, indent=2))
         else:
             print(json.dumps({"status": "GLOBAL_NOT_ENABLED"}))

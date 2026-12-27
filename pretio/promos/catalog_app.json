@@ -2984,7 +2984,7 @@
       "content_type": "webview",
       "url": "https://tamayuztrading.com/",
       "source_type": "official_retailer",
-      "last_verified_at": "2026-12-23T23:05:26Z",
+      "last_verified_at": "2026-12-27T03:00:51Z",
       "status": "active",
       "sort_order": 977,
       "locations": [
@@ -3010,7 +3010,7 @@
       "content_type": "webview",
       "url": "https://www.beares.co.na/promotions",
       "source_type": "official_retailer",
-      "last_verified_at": "2026-12-23T23:34:45Z",
+      "last_verified_at": "2026-12-27T03:35:31Z",
       "status": "active",
       "sort_order": 978,
       "locations": [
@@ -3437,6 +3437,6 @@
       ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T023132Z",
+  "catalog_revision": "pretio-catalog-20261227T033531Z",
   "schema_version": 2
 }
