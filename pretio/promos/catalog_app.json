@@ -110,7 +110,8 @@
     "bioshi.es",
     "organicfoodsandcafe.com",
     "promo.grandlucky.co.id",
-    "westbornmarket.com"
+    "westbornmarket.com",
+    "southstardrug.com.ph"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3435,8 +3436,30 @@
           "city": "Plymouth"
         }
       ]
+    },
+    {
+      "id": "southstar-drug-ph-payday-sale",
+      "merchant": "Southstar Drug",
+      "publisher": "Southstar Drug",
+      "title": "Southstar Drug Payday Sale",
+      "summary": "Official online payday offers. Nationwide online delivery; shipping charges and stock availability may vary.",
+      "coverage_type": "national",
+      "coverage_label": "Philippines (online)",
+      "content_type": "webview",
+      "url": "https://southstardrug.com.ph/collections/end-of-month-payday-sale",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T05:57:23Z",
+      "sort_order": 1011,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PH",
+          "country": "Philippines"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T033531Z",
+  "catalog_revision": "pretio-catalog-20261227T055723Z",
   "schema_version": 2
 }
