@@ -113,7 +113,8 @@
     "westbornmarket.com",
     "southstardrug.com.ph",
     "sklep.uchowanca.pl",
-    "dhtonline.pl"
+    "dhtonline.pl",
+    "toserbachandra.co.id"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3512,8 +3513,32 @@
           "city": "Warsaw"
         }
       ]
+    },
+    {
+      "id": "chandra-superstore-id-lampung-promos",
+      "merchant": "Chandra Superstore",
+      "publisher": "CV Chandra Perdana Abadi",
+      "title": "Promo Supermarket Chandra",
+      "summary": "Katalog mingguan dan bulanan resmi Chandra Superstore dan Chamart; cek gerai peserta dan periode pada masing-masing penawaran.",
+      "coverage_type": "national",
+      "coverage_label": "Lampung",
+      "content_type": "webview",
+      "url": "https://toserbachandra.co.id/promo-supermarket",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-27T12:02:06Z",
+      "sort_order": 1014,
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "18",
+          "province": "Lampung"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T103143Z",
+  "catalog_revision": "pretio-catalog-20261227T120237Z",
   "schema_version": 2
 }
