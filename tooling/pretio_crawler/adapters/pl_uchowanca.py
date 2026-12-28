@@ -56,10 +56,41 @@ class PlUchowancaAdapter:
     retailer = "Euro Sklep u Chowańca"
     max_items = len(REVIEWED)
 
+    @staticmethod
+    def _cards(listing, sku):
+        cards = re.split(r'data-product-id="([0-9]+)"', listing)
+        return [cards[i + 1] for i in range(1, len(cards), 2) if cards[i] == sku and 'class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"' in cards[i + 1][:400]]
+
+    def promotion_pages(self):
+        # Promotions move between pages. Follow only exact numeric links
+        # advertised by the official listing, with a bounded request budget.
+        pending = {1}
+        seen = set()
+        found = {}
+        while pending and len(seen) < 10 and len(found) < len(REVIEWED):
+            number = min(pending)
+            pending.remove(number)
+            if seen:
+                time.sleep(1.1)
+            listing = http_get_text(LISTING if number == 1 else f"{LISTING}/{number}")
+            seen.add(number)
+            for sku in REVIEWED:
+                matches = self._cards(listing, sku)
+                if len(matches) > 1:
+                    raise ValueError("Euro Sklep exact promotion membership ambiguous")
+                if matches and sku not in found:
+                    found[sku] = listing
+            for link in re.findall(r'href="/pl/promotions/([1-9][0-9]?)"', listing):
+                page = int(link)
+                if page <= 10 and page not in seen:
+                    pending.add(page)
+        if set(found) != set(REVIEWED):
+            raise ValueError("Euro Sklep exact promotion membership uncertain")
+        return found
+
     def parse(self, listing, page, sku, observed):
         path, title, gtin, image, label = REVIEWED[sku]
-        cards = re.split(r'data-product-id="([0-9]+)"', listing)
-        matches = [cards[i + 1] for i in range(1, len(cards), 2) if cards[i] == sku and 'class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"' in cards[i + 1][:400]]
+        matches = self._cards(listing, sku)
         if len(matches) != 1:
             raise ValueError("Euro Sklep exact promotion membership uncertain")
         card = matches[0]
@@ -107,12 +138,12 @@ class PlUchowancaAdapter:
                     or row["locations"] != [LOCATION]):
                 raise ValueError("Euro Sklep unreviewed prior item")
         # Retailer's robots crawl-delay and request-rate: no parallel calls.
-        listing = http_get_text(LISTING)
+        listings = self.promotion_pages()
         offers = []
         for sku, (path, _, _, _, _) in REVIEWED.items():
             time.sleep(1.1)
             page = http_get_text(BASE+path)
-            item = self.parse(listing, page, sku, utc_now_iso())
+            item = self.parse(listings[sku], page, sku, utc_now_iso())
             if item:
                 time.sleep(1.1)
                 if not _image_live(item.image_url):
