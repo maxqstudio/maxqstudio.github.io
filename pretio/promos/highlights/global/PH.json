@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-44d54ad1b0754eb572f0f23e",
-  "generated_at": "2026-12-28T21:34:43Z",
+  "revision": "pretio-global-PH-feedd8fcdb28ce04a94a810f",
+  "generated_at": "2026-12-28T23:26:37Z",
   "items": [
     {
       "id": "obs24-iloilo-ph-388086",
@@ -16,7 +16,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-1Squares-2-1.jpg",
       "source_url": "https://store.iloilosupermart.com/product/basin-green-yellow-big/",
-      "observed_at": "2026-12-28T21:33:10Z",
+      "observed_at": "2026-12-28T23:24:50Z",
       "locations": [
         {
           "type": "city",
@@ -39,7 +39,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-28T21:33:10Z",
+      "observed_at": "2026-12-28T23:24:50Z",
       "locations": [
         {
           "type": "city",
@@ -62,7 +62,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-28T21:33:10Z",
+      "observed_at": "2026-12-28T23:24:50Z",
       "locations": [
         {
           "type": "city",
@@ -85,7 +85,7 @@
       "currency": "PHP",
       "image_url": "https://southstardrug.com.ph/cdn/shop/files/96064.jpg?v=1768295550",
       "source_url": "https://southstardrug.com.ph/products/sola-foundation-primer-natural-beige-7ml-sachet",
-      "observed_at": "2026-12-28T21:33:11Z",
+      "observed_at": "2026-12-28T23:24:51Z",
       "locations": [
         {
           "type": "country",
@@ -104,7 +104,7 @@
       "currency": "PHP",
       "image_url": "https://southstardrug.com.ph/cdn/shop/files/96066.jpg?v=1768295408",
       "source_url": "https://southstardrug.com.ph/products/sola-liquid-cushion-foundation-sand-beige-7ml-sachet",
-      "observed_at": "2026-12-28T21:33:11Z",
+      "observed_at": "2026-12-28T23:24:51Z",
       "locations": [
         {
           "type": "country",
