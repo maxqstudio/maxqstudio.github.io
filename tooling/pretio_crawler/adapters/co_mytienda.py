@@ -37,6 +37,10 @@ REVIEWED = {'obs24-my-tienda-co-aranjuez-354': ('YOGUR ZARZAL YOGUS X 150 GR X 6
                                        'https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23951-a1f36016ce924834b4d105d5ae4a76f6-7709564202372%201000.webp',
                                        'Arroz Federal Artesano 1 kg (Aranjuez online)',
                                        '1 kg'),
+ 'obs24-my-tienda-co-aranjuez-23949': ('ARROZ FEDERAL ARTESANO *2500G',
+                                       'https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23949-9373e3a422394fb39c95a0e5064bdb23-7709564202303%202500.webp',
+                                       'Arroz Federal Artesano 2.5 kg (Aranjuez online)',
+                                       '2.5 kg'),
  'obs24-my-tienda-co-aranjuez-23953': ('ARROZ FEDERAL ARTESANO *500G',
                                        'https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23953-7cf6a3a8ad7049f69746d79f39b19b50-7709564202341%20500.webp',
                                        'Arroz Federal Artesano 500 g (Aranjuez online)',
@@ -83,6 +87,21 @@ def _image_key(url):
     # Host casing is irrelevant, but path and query must match the reviewed
     # product image exactly; no redirects or other image variants.
     return p.scheme, p.netloc.lower(), p.path, p.query, p.fragment
+
+
+def _complete_search(data):
+    """Prove that a public promotion search returned all matching cards."""
+    if not isinstance(data, dict) or not isinstance(data.get("html"), str):
+        raise ValueError("MyTienda search schema changed")
+    counts = [data.get(key) for key in ("totalResultados", "cantidadPagina", "cantidadAcumulada")]
+    if any(type(n) is not int or n < 0 for n in counts) or len(set(counts)) != 1 or data.get("hayMas") is not False:
+        raise ValueError("MyTienda incomplete promotion search")
+    page = data["html"]
+    cards = re.findall(r'<div class="card h-100 product-container border-white product-card-modern"\s+id="pruu([0-9]+)"', page)
+    all_ids = re.findall(r'id="pruu([0-9]+)"', page)
+    if len(cards) != counts[0] or len(set(cards)) != len(cards) or cards != all_ids:
+        raise ValueError("MyTienda result-card count or identity differs")
+    return page, set(cards)
 
 
 def _money(text):
@@ -155,17 +174,23 @@ class CoMytiendaAdapter:
             raise ValueError("MyTienda branch selection failed")
         _scope(_request(opener, LISTING))
         pages = []
+        present_skus = set()
         for term in ("ZARZAL", "ARROZ FEDERAL ARTESANO"):
             payload = dict(Nombre=term, IdCategoria="", IdGrupoCategoria="", OrdenarPor="default",
                            OrdenDireccion="asc", PrecioMinimo="", PrecioMaximo="", SoloPromocion="true",
                            IdProveedor="", IdMarca="", PaginaActual=1)
             data = json.loads(_request(opener, BASE+"/Tienda/ListarProductoNombre", payload))
-            if not isinstance(data, dict) or not isinstance(data.get("html"), str):
-                raise ValueError("MyTienda search schema changed")
-            pages.append(data["html"])
+            page, skus = _complete_search(data)
+            if present_skus & skus:
+                raise ValueError("MyTienda duplicate search result")
+            pages.append(page)
+            present_skus.update(skus)
         _scope(_request(opener, LISTING))
         observed = utc_now_iso()
-        result = [self.parse("".join(pages), ident, observed) for ident in REVIEWED]
+        # A missing SKU is no longer a promotion only if both searches
+        # completed with matching server counts and verified branch scope.
+        result = [self.parse("".join(pages), ident, observed) for ident in REVIEWED
+                  if ident.rsplit("-", 1)[-1] in present_skus]
         result = [row for row in result if row is not None]
         if any(not _image_live(row.image_url) for row in result):
             raise ValueError("MyTienda image unavailable")

@@ -1090,6 +1090,18 @@ class MetroAdapterTest(unittest.TestCase):
 
 
 class MytiendaAdapterTest(unittest.TestCase):
+    def test_complete_search_allows_authoritative_absence_only(self):
+        from tooling.pretio_crawler.adapters.co_mytienda import _complete_search
+        card = '<div class="card h-100 product-container border-white product-card-modern" id="pruu354">'
+        data = dict(html=card, totalResultados=1, cantidadPagina=1, cantidadAcumulada=1, hayMas=False)
+        self.assertEqual(_complete_search(data), (card, {"354"}))
+        self.assertNotIn("92", _complete_search(data)[1])
+        for bad in [dict(data, hayMas=True), dict(data, totalResultados=2),
+                    dict(data, cantidadPagina=True), dict(data, html=card+card),
+                    dict(data, html=card.replace("product-card-modern", "changed"))]:
+            with self.assertRaises(ValueError):
+                _complete_search(bad)
+
     def test_exact_branch_promo_card(self):
         from tooling.pretio_crawler.adapters.co_mytienda import CoMytiendaAdapter, REVIEWED, LOCATION, _scope
         a = CoMytiendaAdapter()
