@@ -477,11 +477,23 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual(offers[0].normal_price, "2.49")
         self.assertEqual(offers[0].promo_price, "1.49")
 
+    @staticmethod
+    def _lidl_store_fixture(country="CH", start_day="2026-12-05", end_day="2026-12-11"):
+        from datetime import datetime, time
+        from zoneinfo import ZoneInfo
+        zone = "Europe/Zurich" if country == "CH" else "Europe/Belgrade"
+        start = int(datetime.combine(date.fromisoformat(start_day), time(0), ZoneInfo(zone)).timestamp())
+        end = int(datetime.combine(date.fromisoformat(end_day), time(23,59,59), ZoneInfo(zone)).timestamp())
+        return {"store": True, "timezoneId": zone, "storeStartDate": start, "storeEndDate": end,
+                "stockAvailability": {"badgeInfoV2": [{"validFrom": start, "validUntil": end,
+                    "badges": [{"type": "IN_STORE_TODAY_DATE_RANGE"}]}]}}
+
     def test_lidl_schwarz_parses_data_grid_data_and_skips_uvp(self):
         adapter = make_ch_lidl_adapter()
         locs = canonical_country_location(REPO_ROOT, "CH")
         item_ok = json.dumps(
             {
+                **self._lidl_store_fixture(),
                 "productId": 10062852,
                 "fullTitle": "Romatomaten",
                 "canonicalUrl": "/p/de-CH/romatomaten/p10062852",
@@ -489,19 +501,22 @@ class CrawlerAdapterTests(unittest.TestCase):
                 "price": {
                     "price": 1.89,
                     "packaging": {"text": "500 g"},
-                    "discount": {"deletedPrice": 2.45},
+                    "currencyCode": "CHF",
+                    "discount": {"deletedPrice": 2.45, "fromRecommendedPrice": False},
                 },
             }
         ).replace('"', "&quot;")
         item_uvp = json.dumps(
             {
+                **self._lidl_store_fixture(),
                 "productId": 99999999,
                 "fullTitle": "UVP Toaster",
                 "canonicalUrl": "/p/de-CH/toaster/p99999999",
                 "image": "https://imgproxy-retcat.assets.schwarz/uvp.png",
                 "price": {
                     "price": 19.99,
-                    "discount": {"deletedPrice": 39.99, "isRecommendedPrice": True},
+                    "currencyCode": "CHF",
+                    "discount": {"deletedPrice": 39.99, "fromRecommendedPrice": True, "isRecommendedPrice": True},
                 },
             }
         ).replace('"', "&quot;")
@@ -514,12 +529,34 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual(offers[0].normal_price, "2.45")
         self.assertEqual(offers[0].promo_price, "1.89")
         self.assertEqual(offers[0].currency, "CHF")
+        self.assertEqual((offers[0].valid_from, offers[0].valid_until), ("2026-12-05", "2026-12-11"))
 
+
+    def test_lidl_schwarz_rejects_future_stale_and_mismatched_badges(self):
+        from html import escape
+        from tooling.pretio_crawler.adapters.lidl_schwarz import make_rs_lidl_adapter
+        adapter = make_rs_lidl_adapter()
+        locs = canonical_country_location(REPO_ROOT, "RS")
+        item = {**self._lidl_store_fixture("RS", "2026-12-31", "2027-01-06"),
+                "productId": 11000539, "fullTitle": "Rice", "canonicalUrl": "/p/rice/p11000539",
+                "image": "https://www.lidl.rs/assets/example.png",
+                "price": {"price": 159.99, "currencyCode": "RSD",
+                          "discount": {"deletedPrice": 198.49, "fromRecommendedPrice": False}}}
+        parse = lambda x, now: adapter.parse_html('<div data-grid-data="' + escape(json.dumps(x), quote=True) + '"></div>',
+                                                  locations=locs, observed_at=now)
+        self.assertEqual(parse(item, "2026-12-28T21:34:00Z"), [])
+        self.assertEqual(parse(item, "2026-12-30T22:59:59Z"), [])
+        self.assertEqual(parse(item, "2027-01-06T23:00:00Z"), [])
+        self.assertEqual(parse(item, "2026-12-30T23:00:00Z")[0].valid_until, "2027-01-06")
+        for bad in ({**item, "store": False}, {**item, "storeEndDate": None},
+                    {**item, "timezoneId": "UTC"}, {**item, "stockAvailability": {}}):
+            self.assertEqual(parse(bad, "2026-12-31T01:00:00Z"), [])
 
     def test_lidl_ch_keeps_multibuy_condition_only_with_matching_pack_quantity(self):
         adapter = make_ch_lidl_adapter()
         locs = canonical_country_location(REPO_ROOT, "CH")
         item = {
+            **self._lidl_store_fixture(),
             "productId": 10063369,
             "fullTitle": "Example retailer bundle",
             "canonicalUrl": "/p/de-CH/example/p10063369",
@@ -527,7 +564,8 @@ class CrawlerAdapterTests(unittest.TestCase):
             "multipack": False,
             "price": {
                 "price": 31.96,
-                "discount": {"deletedPrice": 47.94, "discountText": "4+2\u00a0gratis"},
+                "currencyCode": "CHF",
+                "discount": {"deletedPrice": 47.94, "fromRecommendedPrice": False, "discountText": "4+2\u00a0gratis"},
             },
         }
         for description, expected in [
