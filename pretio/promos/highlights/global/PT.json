@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-70fad21df25bebc711b6988b",
-  "generated_at": "2026-12-28T00:33:48Z",
+  "revision": "pretio-global-PT-562d08b29655455dbc709721",
+  "generated_at": "2026-12-28T23:37:17Z",
   "items": [
     {
       "id": "auchan-pt-3987993",
@@ -132,58 +132,6 @@
       ]
     },
     {
-      "id": "continente-pt-9067633",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Requeijão Tradicional Plantury 180 g (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "4.99",
-      "promo_price": "3.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw0740a238/images/col/906/9067633-frente.png?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/requeijao-tradicional-plantury-9067633.html",
-      "observed_at": "2026-12-25T18:02:41Z",
-      "valid_from": "2026-12-18",
-      "valid_until": "2027-01-01",
-      "package_size": "180 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
-        }
-      ]
-    },
-    {
-      "id": "continente-pt-8885335",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Queijo de Cabra Fatiado Continente 150 g (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "2.19",
-      "promo_price": "1.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw934bfe2f/images/col/888/8885335-frente.jpg?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/queijo-de-cabra-fatiado-continente-8885335.html",
-      "observed_at": "2026-12-25T18:02:41Z",
-      "valid_from": "2026-12-15",
-      "valid_until": "2026-12-28",
-      "package_size": "150 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
-        }
-      ]
-    },
-    {
       "id": "lidl-pt-11036284-20261228",
       "catalog_id": "lidl-pt-country",
       "retailer": "Lidl",
@@ -269,6 +217,85 @@
           "type": "country",
           "country_code": "PT",
           "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8172627",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Aspirador Sólidos e Líquidos 20L Boost (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "79.99",
+      "promo_price": "39.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw40ee59d8/images/col/817/8172627-frente.jpg?sw=2000&sh=2000",
+      "source_url": "https://www.continente.pt/produto/aspirador-solidos-e-liquidos-20l-boost-8172627.html",
+      "observed_at": "2026-12-28T23:37:16Z",
+      "brand": "Boost",
+      "valid_from": "2026-01-02",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8520894",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Jogo PS5 EA Sports FC 26 Playstation (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "79.99",
+      "promo_price": "39.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwdd6bd7c2/images/col/852/8520894-frente1.jpg?sw=2000&sh=2000",
+      "source_url": "https://www.continente.pt/produto/jogo-ps5-ea-sports-fc-26-playstation-8520894.html",
+      "observed_at": "2026-12-28T23:37:16Z",
+      "brand": "Playstation",
+      "valid_from": "2026-11-03",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-9067633",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Requeijão Tradicional Plantury 180 g (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "4.99",
+      "promo_price": "3.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw0740a238/images/col/906/9067633-frente.png?sw=2000&sh=2000",
+      "source_url": "https://www.continente.pt/produto/requeijao-tradicional-plantury-9067633.html",
+      "observed_at": "2026-12-28T23:37:16Z",
+      "brand": "Plantury",
+      "package_size": "180 g",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-01",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
         }
       ]
     }
