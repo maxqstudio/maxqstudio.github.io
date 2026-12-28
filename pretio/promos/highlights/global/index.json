@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v4",
   "schema_version": 4,
-  "revision": "pretio-global-index-c8292e73efaa5de2f35ba25c",
+  "revision": "pretio-global-index-51ac4d929127d1efac439293",
   "countries": [
     {
       "code": "AE",
@@ -47,8 +47,8 @@
       "code": "EC",
       "document_id": "EC",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/EC.json",
-      "revision": "pretio-global-EC-d1eab31e8b4b3b758a2b37fa",
-      "sha256": "6e82787bafa800fdb5d1dee9cfb67074ac459fcfd84bac33456fca9c847475a0",
+      "revision": "pretio-global-EC-d233524d47939e6939c82fc3",
+      "sha256": "97504a25170e5ff6fd142d4dc338860e63c45600eda3f41d6c5084a928201d0d",
       "timezone": "America/Guayaquil"
     },
     {
@@ -127,8 +127,8 @@
       "code": "PE",
       "document_id": "PE",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/PE.json",
-      "revision": "pretio-global-PE-1091cf55acda4b50fc11037f",
-      "sha256": "348d3ef30462469526ee99a2f5a88726d0882903364f8acb8fa0dc0718100f93",
+      "revision": "pretio-global-PE-964284ed398dd5d40e285639",
+      "sha256": "6cbcaa5ed2f6ed6bccf56c1382b3336b6230d5529f6cfb06884fcf56b021f648",
       "timezone": "America/Lima"
     },
     {
