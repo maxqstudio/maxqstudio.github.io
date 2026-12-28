@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-82b6536fd69ed5c781b22c22",
-  "generated_at": "2026-12-28T08:16:09Z",
+  "revision": "pretio-global-CO-3d12ef5f763cf74e084a44d3",
+  "generated_at": "2026-12-28T17:05:18Z",
   "items": [
     {
       "id": "olimpica-co-2330173",
@@ -37,7 +37,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-28T08:15:59Z",
+      "observed_at": "2026-12-28T17:04:59Z",
       "package_size": "150 g × 6",
       "locations": [
         {
@@ -61,31 +61,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630035.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-28T08:15:59Z",
-      "package_size": "900 ml × 6",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CO",
-          "country": "Colombia",
-          "province_code": "geonames:3689815",
-          "province": "Antioquia",
-          "city_code": "geonames:3674962",
-          "city": "Medellín"
-        }
-      ]
-    },
-    {
-      "id": "obs24-my-tienda-co-aranjuez-92",
-      "catalog_id": "mytienda-co-medellin-promotions",
-      "retailer": "MyTienda",
-      "product_name": "Leche Zarzal Entera 900 ml × 6 unidades (Aranjuez online)",
-      "normal_price": "25500",
-      "promo_price": "20400",
-      "currency": "COP",
-      "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630011.webp",
-      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-28T08:15:59Z",
+      "observed_at": "2026-12-28T17:04:59Z",
       "package_size": "900 ml × 6",
       "locations": [
         {
@@ -109,8 +85,32 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23951-a1f36016ce924834b4d105d5ae4a76f6-7709564202372%201000.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-28T08:15:59Z",
+      "observed_at": "2026-12-28T17:04:59Z",
       "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CO",
+          "country": "Colombia",
+          "province_code": "geonames:3689815",
+          "province": "Antioquia",
+          "city_code": "geonames:3674962",
+          "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "obs24-my-tienda-co-aranjuez-23949",
+      "catalog_id": "mytienda-co-medellin-promotions",
+      "retailer": "MyTienda",
+      "product_name": "Arroz Federal Artesano 2.5 kg (Aranjuez online)",
+      "normal_price": "26900",
+      "promo_price": "18830",
+      "currency": "COP",
+      "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23949-9373e3a422394fb39c95a0e5064bdb23-7709564202303%202500.webp",
+      "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
+      "observed_at": "2026-12-28T17:04:59Z",
+      "package_size": "2.5 kg",
       "locations": [
         {
           "type": "city",
@@ -133,7 +133,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23953-7cf6a3a8ad7049f69746d79f39b19b50-7709564202341%20500.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2026-12-28T08:15:59Z",
+      "observed_at": "2026-12-28T17:04:59Z",
       "package_size": "500 g",
       "locations": [
         {
