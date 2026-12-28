@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RO",
   "currency": "RON",
-  "revision": "pretio-highlights-ro-20261227T200308Z",
-  "generated_at": "2026-12-27T20:03:08Z",
+  "revision": "pretio-global-RO-732957b29ce4a4790b7b8269",
+  "generated_at": "2026-12-28T07:41:38Z",
   "items": [
     {
       "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
@@ -143,27 +143,6 @@
       ]
     },
     {
-      "id": "obs24-zed-ro-zp-ptpxnx88n4",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Lindt Lindor asortate, 337 g – praline (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "37.99",
-      "promo_price": "34.17",
-      "currency": "RON",
-      "source_url": "https://www.zed.com.ro/products/lindt-lindor-asortate-337-g-praline",
-      "image_url": "https://www.zed.com.ro/img/97/9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9-800.webp",
-      "observed_at": "2026-12-27T20:03:08Z",
-      "brand": "Lindt",
-      "package_size": "337 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
-        }
-      ]
-    },
-    {
       "id": "obs24-zed-ro-e8700216804936",
       "catalog_id": "zed-ro-online-reduceri",
       "retailer": "ZED",
@@ -171,9 +150,9 @@
       "normal_price": "87.99",
       "promo_price": "64.99",
       "currency": "RON",
-      "source_url": "https://www.zed.com.ro/products/ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936",
       "image_url": "https://www.zed.com.ro/img/50/50719a9074cd1447a3113cb1ac41346ff777ae1b102c9017bf6320967bb09898-800.webp",
-      "observed_at": "2026-12-27T20:03:08Z",
+      "source_url": "https://www.zed.com.ro/products/ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936",
+      "observed_at": "2026-12-28T07:40:43Z",
       "brand": "Ariel",
       "package_size": "65 capsules",
       "locations": [
@@ -193,9 +172,9 @@
       "normal_price": "28.99",
       "promo_price": "21.99",
       "currency": "RON",
-      "source_url": "https://www.zed.com.ro/products/ground-coffee-kronung-alintaroma-250-g",
       "image_url": "https://www.zed.com.ro/img/0a/0a3177847d188013829f002dc3e18ac91c55157990c33c777db6d256356eb50b-800.webp",
-      "observed_at": "2026-12-27T20:03:08Z",
+      "source_url": "https://www.zed.com.ro/products/ground-coffee-kronung-alintaroma-250-g",
+      "observed_at": "2026-12-28T07:40:46Z",
       "brand": "Jacobs",
       "package_size": "250 g",
       "locations": [
@@ -206,6 +185,27 @@
         }
       ],
       "barcode": "5941200003482"
+    },
+    {
+      "id": "obs24-zed-ro-zp-ptpxnx88n4",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Lindt Lindor asortate, 337 g – praline (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "37.99",
+      "promo_price": "34.17",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/97/9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9-800.webp",
+      "source_url": "https://www.zed.com.ro/products/lindt-lindor-asortate-337-g-praline",
+      "observed_at": "2026-12-28T07:40:49Z",
+      "brand": "Lindt",
+      "package_size": "337 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
     }
   ]
 }
