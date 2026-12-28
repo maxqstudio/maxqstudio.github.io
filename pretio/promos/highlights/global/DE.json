@@ -3,9 +3,84 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-72525560de1bb6aa6f21aea2",
-  "generated_at": "2026-12-28T21:34:42Z",
+  "revision": "pretio-global-DE-c90562cf06b29d5c46166102",
+  "generated_at": "2026-12-28T22:35:22Z",
   "items": [
+    {
+      "id": "obs24-aldi-sued-de-558708001-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Milk Friends 200 g, Vollmilchschokolade (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "2.29",
+      "promo_price": "1.89",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/50903943-206c-4b26-956f-487ecb49cc64/Milk%20Friends%20200%20g%20Vollmilchschokolade",
+      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-friends-200-g-vollmilchschokolade-000000000558708001",
+      "observed_at": "2026-12-28T22:35:22Z",
+      "brand": "CHOCEUR",
+      "package_size": "200 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
+    {
+      "id": "obs24-aldi-sued-de-683168001-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Milk Jumbo 150 g, Milch-Haselnuss (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.69",
+      "promo_price": "1.15",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/3afee900-f10e-4782-aa6b-12d99e29e2e5/Milk%20Jumbo%20150%20g%20MilchHaselnuss",
+      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-jumbo-150-g-milch-haselnuss-000000000683168001",
+      "observed_at": "2026-12-28T22:35:22Z",
+      "brand": "CHOCEUR",
+      "package_size": "150 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
+    {
+      "id": "obs24-aldi-sued-de-211639-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Pizzateig 550 g (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.29",
+      "promo_price": "0.99",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/a4d02c58-dc7d-445b-b152-dbc708b436f4/Pizzateig%20550%20g",
+      "source_url": "https://www.aldi-sued.de/produkt/cucina-pizzateig-550-g-000000000000211639",
+      "observed_at": "2026-12-28T22:35:22Z",
+      "brand": "CUCINA",
+      "package_size": "550 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
     {
       "id": "aldi-nord-de-10025690003-saltletts-sticks",
       "catalog_id": "aldi-nord-de-country",
@@ -524,58 +599,6 @@
           "type": "country",
           "country_code": "DE",
           "country": "Germany"
-        }
-      ]
-    },
-    {
-      "id": "obs24-aldi-sued-de-187146001-muelheim",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Mini-Brötchen 250 g, Natur (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
-      "normal_price": "1.49",
-      "promo_price": "1.39",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/144776f8-19ca-4214-a3ad-649b7c81111f/MiniBrtchen%20250%20g%20Natur",
-      "source_url": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-natur-000000000187146001",
-      "observed_at": "2026-12-28T00:59:50Z",
-      "brand": "LE GUSTO",
-      "package_size": "250 g",
-      "valid_from": "2026-12-28",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "DE",
-          "country": "Germany",
-          "province_code": "DE-NW",
-          "province": "Nordrhein-Westfalen",
-          "city_code": "geonames:2867838",
-          "city": "Mülheim"
-        }
-      ]
-    },
-    {
-      "id": "obs24-aldi-sued-de-187146002-muelheim",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Mini-Brötchen 250 g, Käse (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
-      "normal_price": "1.49",
-      "promo_price": "1.39",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/d8808fa5-9c7d-4fd9-b575-a431c44def42/MiniBrtchen%20250%20g%20Kse",
-      "source_url": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-kaese-000000000187146002",
-      "observed_at": "2026-12-28T00:59:50Z",
-      "brand": "LE GUSTO",
-      "package_size": "250 g",
-      "valid_from": "2026-12-28",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "DE",
-          "country": "Germany",
-          "province_code": "DE-NW",
-          "province": "Nordrhein-Westfalen",
-          "city_code": "geonames:2867838",
-          "city": "Mülheim"
         }
       ]
     },
