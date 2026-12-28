@@ -17,8 +17,8 @@
     {
       "code": "RS",
       "document_id": "RS",
-      "revision": "pretio-highlights-RS-20261228T143540Z",
-      "sha256": "9af667e6bdf90dbc0e1191e614824b2ddb67c2d22bfafc5996d1949786ec4e9e",
+      "revision": "pretio-highlights-RS-20261228T180654Z",
+      "sha256": "fd8d5e6e6dce90df346b7711b87198c89836faad4436e87e5c3e50352b58be71",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/RS.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-28T14:35:40Z",
+  "revision": "2026-12-28T18:06:54Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }
