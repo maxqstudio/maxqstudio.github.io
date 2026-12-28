@@ -28,6 +28,60 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_lidl_de_exact_national_online_offer(self):
+        from html import escape
+        from tooling.pretio_crawler.adapters.de_lidl import DeLidlAdapter, REVIEWED, BASE
+        loc = canonical_country_location(REPO_ROOT, "DE")
+        a = DeLidlAdapter()
+        for sku, (slug, title, name, image_file) in REVIEWED.items():
+            image = BASE + "/assets/" + image_file
+            price = {"oldPrice": 24.99, "price": 17.99, "currencyCode": "EUR",
+                     "variantsHaveDifferentPrices": False, "startDate": "2026-12-24T23:00Z",
+                     "endDate": "2027-01-10T22:59:59Z", "endDateExclusive": "2027-01-10T23:00Z",
+                     "discount": {"deletedPrice": 24.99, "fromRecommendedPrice": False,
+                                  "fromNormalPriceForLidlPlus": False, "showFrom": False,
+                                  "showUpTo": False, "showDiscount": True}}
+            item = {"productId": sku, "fullTitle": title, "canonicalUrl": f"/p/{slug}/p{sku}",
+                    "image": image, "imageList_V1": [{"image": image}], "isUsedProduct": False,
+                    "multipack": False, "timezoneId": "Europe/Berlin", "preventSelling": False,
+                    "online": True, "price": price,
+                    "stockAvailability": {"onlineAvailable": True, "minOrderableQuantity": 1},
+                    "zones": {"DE1": {"id": "DE1", "zone": "DE National", "currentPrice": deepcopy(price),
+                                     "statusOnlineActual": "ONLINE",
+                                     "deliveryCharges": {"freeDelivery": False, "homeDeliveryCharge": 5.95}}}}
+            render = lambda rows: '<div data-grid-data="' + escape(json.dumps(rows), quote=True) + '"></div>'
+            parse = lambda rows, now="2026-12-28T21:30:00Z": a.parse_html(render(rows), sku, locations=loc, observed_at=now)
+            result = parse([item])
+            self.assertEqual((result.id, result.normal_price, result.promo_price), (f"lidl-de-{sku}", "24.99", "17.99"))
+            self.assertEqual((result.valid_from, result.valid_until), ("2026-12-25", "2027-01-10"))
+            self.assertEqual(result.product_name, name + " (online; zzgl. Versand)")
+            self.assertTrue(result.is_countrywide)
+            self.assertIsNone(parse([item], "2027-01-10T23:00:00Z"))
+            self.assertIsNone(parse([item], "2026-12-24T22:59:59Z"))
+            for key, val in (("fromRecommendedPrice", True), ("fromNormalPriceForLidlPlus", True), ("showFrom", True)):
+                bad = deepcopy(item)
+                bad["price"]["discount"][key] = val
+                bad["zones"]["DE1"]["currentPrice"] = deepcopy(bad["price"])
+                self.assertIsNone(parse([bad]))
+            bad = deepcopy(item)
+            bad["stockAvailability"]["onlineAvailable"] = False
+            self.assertIsNone(parse([bad]))
+            for key, val in (("image", "https://evil.test/wrong.png"), ("canonicalUrl", "/p/wrong"), ("fullTitle", "wrong"),
+                             ("timezoneId", "UTC"), ("preventSelling", True)):
+                bad = {**item, key: val}
+                with self.assertRaises(ValueError):
+                    parse([bad])
+            bad = deepcopy(item)
+            bad["zones"]["DE1"]["currentPrice"]["price"] = 18.99
+            with self.assertRaises(ValueError):
+                parse([bad])
+            bad = deepcopy(item)
+            del bad["stockAvailability"]["onlineAvailable"]
+            with self.assertRaises(ValueError):
+                parse([bad])
+            with self.assertRaises(ValueError):
+                parse([item, item])
+
     def test_gusto_reviewed_promo_identity_pln_stock_and_reference(self):
         from tooling.pretio_crawler.adapters.pl_gusto import PlGustoAdapter, REVIEWED
         a = PlGustoAdapter()
