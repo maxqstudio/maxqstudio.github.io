@@ -3,32 +3,9 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-25c810c2a3ed71f7277601dc",
-  "generated_at": "2026-12-28T08:16:09Z",
+  "revision": "pretio-global-PL-6ed1d0c3f747d2f063b66518",
+  "generated_at": "2026-12-28T09:06:25Z",
   "items": [
-    {
-      "id": "obs24-uchowanca-pl-2266",
-      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
-      "retailer": "Euro Sklep u Chowańca",
-      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
-      "normal_price": "3.49",
-      "promo_price": "2.35",
-      "currency": "PLN",
-      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
-      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-27T18:30:08Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:3337497",
-          "province": "Silesia",
-          "city_code": "geonames:3103402",
-          "city": "Bielsko-Biala"
-        }
-      ]
-    },
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
       "catalog_id": "auchan-pl-warsaw-promotions",
@@ -141,6 +118,29 @@
           "type": "country",
           "country_code": "PL",
           "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-uchowanca-pl-2266",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
+      "normal_price": "3.49",
+      "promo_price": "2.35",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
+      "observed_at": "2026-12-28T09:06:15Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
         }
       ]
     }
