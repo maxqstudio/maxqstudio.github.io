@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-highlights-global-AE-20261227T030051Z",
-  "generated_at": "2026-12-27T03:00:51Z",
+  "revision": "pretio-global-AE-6369d035d29e8968f30177dd",
+  "generated_at": "2026-12-28T03:02:18Z",
   "items": [
     {
       "id": "organic-foods-cafe-ae-5425003611124-20261231",
@@ -44,78 +44,6 @@
       "observed_at": "2026-12-24T19:31:01Z",
       "valid_until": "2026-12-31",
       "package_size": "2 pcs",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tamayuz-ae-apple-vinegar-500ml",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Apple Vinegar 500 ml (Dubai online)",
-      "normal_price": "12.00",
-      "promo_price": "9.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/5c608d4c69.jpg",
-      "source_url": "https://tamayuztrading.com/product/apple-vinegar-500ml/",
-      "observed_at": "2026-12-27T03:00:51Z",
-      "package_size": "500 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tamayuz-ae-rose-water-400ml",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Rose Water 400 ml (Dubai online)",
-      "normal_price": "8.00",
-      "promo_price": "5.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/d09b58b34e.jpg",
-      "source_url": "https://tamayuztrading.com/product/rose-water-400ml-local/",
-      "observed_at": "2026-12-27T03:00:51Z",
-      "package_size": "400 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tamayuz-ae-saffron-syrup-natural-650ml",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Saffron Syrup Natural 650 ml (Dubai online)",
-      "normal_price": "29.00",
-      "promo_price": "24.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/68cd52c9f4.jpg",
-      "source_url": "https://tamayuztrading.com/product/saffron-syrup-natural-650m/",
-      "observed_at": "2026-12-27T03:00:51Z",
-      "package_size": "650 ml",
       "locations": [
         {
           "type": "city",
