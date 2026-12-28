@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-c73a8ec5660292468f7e057e",
-  "generated_at": "2026-12-28T07:41:38Z",
+  "revision": "pretio-global-NA-579e60392d7b35801fe1aded",
+  "generated_at": "2026-12-28T16:07:19Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -16,7 +16,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
-      "observed_at": "2026-12-28T07:40:53Z",
+      "observed_at": "2026-12-28T16:06:15Z",
       "locations": [
         {
           "type": "country",
@@ -35,7 +35,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1554",
-      "observed_at": "2026-12-28T07:41:00Z",
+      "observed_at": "2026-12-28T16:06:25Z",
       "brand": "Russell Hobbs",
       "package_size": "36 L",
       "locations": [
@@ -60,7 +60,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6pcs_red_cookware_Lifestyle1_HR_a119.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1403",
-      "observed_at": "2026-12-28T07:41:07Z",
+      "observed_at": "2026-12-28T16:06:35Z",
       "locations": [
         {
           "type": "city",
@@ -83,7 +83,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711549_Hisense_AX5100Q_5.1_Dolby_Atmos_Sound_Bar_Isolate_HR_107d.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1443",
-      "observed_at": "2026-12-28T07:41:13Z",
+      "observed_at": "2026-12-28T16:06:44Z",
       "brand": "Hisense",
       "locations": [
         {
@@ -107,7 +107,7 @@
       "currency": "NAD",
       "image_url": "https://www.beares.co.na/api/catalog/product/7/0/708078_Hisense_40A4G_40inch_FHD_Smart_LED_Isolate_Web_f663.jpg?width=312&height=207&store=en_na&image-type=small_image",
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
-      "observed_at": "2026-12-28T07:41:20Z",
+      "observed_at": "2026-12-28T16:06:59Z",
       "brand": "Hisense",
       "locations": [
         {
