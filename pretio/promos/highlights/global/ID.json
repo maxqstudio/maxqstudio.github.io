@@ -3,9 +3,87 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-260101e34508e7a843e52890",
-  "generated_at": "2026-12-28T08:16:09Z",
+  "revision": "pretio-global-ID-592794af0f0520d5fe11c158",
+  "generated_at": "2026-12-28T11:02:58Z",
   "items": [
+    {
+      "id": "grandlucky-id-hortex-apple-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Apple Juice 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-hortex-apple-garden-mint-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Apple Garden Mint 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-GARDEN-MINT-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-hortex-blackcurrant-nectar-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Blackcurrant Nectar 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-BLACKCURRANT-NECTAR-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
