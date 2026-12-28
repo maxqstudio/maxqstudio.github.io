@@ -9,6 +9,14 @@ const activeCatalogs = JSON.parse(readFileSync('pretio/promos/catalog_app.json',
 const activeCatalogCount = activeCatalogs.length;
 const activeCountryCount = new Set(activeCatalogs.flatMap(item => item.locations.map(loc => loc.country_code))).size;
 const catalogCountFor = code => activeCatalogs.filter(item => item.locations.some(loc => loc.country_code === code)).length;
+const globalDir = 'pretio/promos/highlights/global/';
+const globalIndex = JSON.parse(readFileSync(globalDir + 'index.json', 'utf8'));
+const globalOffers = globalIndex.countries.flatMap(({code}) =>
+  JSON.parse(readFileSync(globalDir + code + '.json', 'utf8')).items.map(item => ({...item, country_code: code})));
+const germanyOffer = globalOffers.find(item => item.country_code === 'DE' && item.valid_until && item.currency === 'EUR');
+assert.ok(germanyOffer, 'expected at least one dated German offer');
+const normalize = text => String(text || '').normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('en');
+const money = (value, currency) => new Intl.NumberFormat('en', {style: 'currency', currency}).format(Number(value));
 mkdirSync('artifacts/screenshots', { recursive: true });
 const browser = await chromium.launch({ headless: true });
 
@@ -41,12 +49,14 @@ try {
     assert.ok(links.every(x => x.href.startsWith('https://') && x.target === '_blank' && x.rel.includes('noopener')));
     await page.getByRole('tab', { name: /product highlights/i }).click();
     await page.waitForFunction(() => document.querySelectorAll('.highlight-card').length >= 1);
-    const solevitaCard = page.locator('.highlight-card', { hasText: 'Solevita Orangensaft 100%' }).first();
-    await solevitaCard.waitFor();
-    const solevitaText = await solevitaCard.innerText();
-    assert.match(solevitaText, /Solevita Orangensaft 100%/);
-    assert.match(solevitaText, /€1\.39/);
-    assert.match(solevitaText, /not a confirmed current offer/i);
+    const germanyCard = page.locator('.highlight-card').filter({
+      has: page.getByRole('heading', {name: germanyOffer.product_name, exact: true})
+    }).filter({has: page.locator('.price-now', {hasText: money(germanyOffer.promo_price, germanyOffer.currency)})}).first();
+    await germanyCard.waitFor();
+    assert.equal(await germanyCard.locator('h3').innerText(), germanyOffer.product_name);
+    assert.equal(await germanyCard.locator('.price-now').innerText(), money(germanyOffer.promo_price, germanyOffer.currency));
+    assert.equal(await germanyCard.locator('.price-old').innerText(), money(germanyOffer.normal_price, germanyOffer.currency));
+    assert.match(await germanyCard.innerText(), /not a confirmed current offer/i);
     assert.deepEqual(errors, []);
     await page.screenshot({ path: 'artifacts/screenshots/pretio-catalog-germany-desktop.png', fullPage: true });
     await page.close();
@@ -79,9 +89,16 @@ try {
       const summary = document.querySelector('#result-summary')?.textContent || '';
       return summary.startsWith('Showing ') && !document.querySelector('#results .loading');
     });
-    assert.ok(await page.locator('.highlight-card').count() >= 1, 'expected global highlights');
-    await page.locator('#search').fill('Solevita');
-    assert.equal(await page.locator('.highlight-card').count(), 1);
+    assert.equal(await page.locator('.highlight-card').count(), globalOffers.length, 'all indexed offers must render');
+    const query = germanyOffer.product_name;
+    const expected = globalOffers.filter(item => normalize([
+      item.product_name, item.retailer, item.brand, item.package_size, item.id
+    ].join(' ')).includes(normalize(query.trim())));
+    assert.ok(expected.length > 0 && expected.length < globalOffers.length, 'search must narrow results');
+    await page.locator('#search').fill(query);
+    assert.equal(await page.locator('.highlight-card').count(), expected.length);
+    assert.deepEqual((await page.locator('.highlight-card h3').allInnerTexts()).sort(),
+      expected.map(item => item.product_name).sort());
     assert.deepEqual(errors, []);
     await page.close();
   });
