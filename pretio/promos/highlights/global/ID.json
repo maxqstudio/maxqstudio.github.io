@@ -3,9 +3,1009 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-47eeb3c659eb26ba9ae6321b",
-  "generated_at": "2026-12-28T15:06:00Z",
+  "revision": "pretio-global-ID-daa9d68e5978d92644e4baf7",
+  "generated_at": "2026-12-28T22:01:15Z",
   "items": [
+    {
+      "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Melano CC Vitamin C Brightening Facial Wash 130gr",
+      "normal_price": "135000",
+      "promo_price": "69000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/2/3130296~1_20260916152709_5429.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/melano-cc-br-fw130-p-3130296.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "130gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3127687-bodibreze-edith-fragrance-brightening-body-serum-300ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Bodibreze Edith Fragrance Brightening Body Serum 300Ml",
+      "normal_price": "69000",
+      "promo_price": "41000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3127687~1_20260122103940_1651.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/bodibreze-edith-fragrance-brightening-body-serum-300ml-p-3127687.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "300Ml",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-30",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3116992-la-roche-posay-effaclar-salicylic-acid-serum-30ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "La Roche Posay Effaclar Salicylic Acid Serum 30Ml",
+      "normal_price": "800500",
+      "promo_price": "480000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/93/3116992~1_20261001174316_6557.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/la-roche-posay-effaclar-salicylic-acid-serum-30ml-p-3116992.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "30Ml",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-30",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3120303-noroid-soothing-lotion-pelembab-kulit-kering-200ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Noroid Soothing Lotion Pelembab Kulit Kering 200Ml",
+      "normal_price": "265000",
+      "promo_price": "159000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/53/3120303~1_20260721120134_8295.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/noroid-soothing-lotion-pelembab-kulit-kering-200ml-p-3120303.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "200Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130139-boost-protekid-suplemen-kesehatan-anak-vitamin-c-d3-zinc",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "BOOST Protekid Suplemen Kesehatan Anak Vitamin C & D3, Zinc Rasa Apel - Sirup 60 ml",
+      "normal_price": "55500",
+      "promo_price": "33500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/20/3130139~1_20260908122235_6201.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/boost-p-vitc-d3-z-60-p-3130139.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "60 ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130118-mop-mother-of-pearl-unbothered-demi-matte-cushion-15gr-n",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "MOP Mother Of Pearl - Unbothered Demi-Matte Cushion 15gr - [NEW] N15 Pearl",
+      "normal_price": "259000",
+      "promo_price": "157500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/68/3130118~1_20260824145323_7312.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n15-15g-p-3130118.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "15gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130117-mop-mother-of-pearl-unbothered-demi-matte-cushion-15gr-n",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "MOP Mother Of Pearl - Unbothered Demi-Matte Cushion 15gr - [NEW] N10 Oat",
+      "normal_price": "259000",
+      "promo_price": "157500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3130117~1_20260824145253_9920.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n10-15g-p-3130117.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "15gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3120304-noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Noroid Soothing Cream Pelembab Kulit Kemerahan Ringan 80Ml",
+      "normal_price": "225000",
+      "promo_price": "138000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/86/3120304~1_20260721120141_7178.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80ml-p-3120304.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "80Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3124073-skintiflc-instant-glowing-first-serum-spray-100ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Skintiflc - Instant Glowing First Serum Spray 100Ml",
+      "normal_price": "171000",
+      "promo_price": "107500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/17/3124073~1_20261001172641_5368.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/skintiflc-instant-glowing-first-serum-spray-100ml-radiance-booster-centella-kulit-lebih-halus-lembab-p-3124073.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "100Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3113024-azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Cicamide Barrier Sunscreen Moisturiser Spf35 Pa+++ 40Gr",
+      "normal_price": "39500",
+      "promo_price": "26000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/88/3113024~1_20261001172639_3102.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa-40gr-p-3113024.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
+      "normal_price": "69000",
+      "promo_price": "46000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "300Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3108309-labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscre",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Labore Physical Sunscreen Spf 50 Pa++++ 30Ml - Mineral Sunscreen Wajah Non-Comedogenic Untuk Perlindungan Dari Sinar Uva",
+      "normal_price": "187000",
+      "promo_price": "125000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3108309~1_20260803111714_3558.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscreen-wajah-non-comedogenic-untuk-perlindungan-dari-sinar-uva-dan-uvb-p-3108309.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "30Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3100048-emina-sun-battle-bright-glow-spf-35-pa-50ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Emina Sun Battle Bright Glow Spf 35 Pa+++ 50Ml",
+      "normal_price": "36500",
+      "promo_price": "24500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/50/3100048~1_20261001195852_7254.jpeg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
+      "source_url": "https://guardianindonesia.co.id/emina-sun-battle-bright-glow-spf-35-pa-50ml-p-3100048.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3108306-labore-biomerepair-barrier-revive-cream-50ml-krim-pelemb",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Labore Biomerepair Barrier Revive Cream 50Ml - Krim Pelembab Kulit Sensitif",
+      "normal_price": "221000",
+      "promo_price": "148500",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/26/3108306~1_20261001172632_9479.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/labore-biomerepair-barrier-revive-cream-50ml-krim-pelembab-kulit-sensitif-p-3108306.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3109671-azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kul",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf45 Pa++++ Sunscreen Kulit Berminyak Berjerawat 50Ml",
+      "normal_price": "66000",
+      "promo_price": "45000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/22/3109671~1_20261001172636_8870.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kulit-berminyak-berjerawat-50ml-p-3109671.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "50Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3113025-azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Calm My Acne Sunscreen Moisturiser Spf35 Pa+++ 40Gr / Sunscreen Gel Untuk Kulit Berminyak Berjerawat Sensitif 40",
+      "normal_price": "39500",
+      "promo_price": "27000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/76/3113025~1_20261001172638_8794.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr-sunscreen-gel-untuk-kulit-berminyak-berjerawat-sensitif-40ml-p-3113025.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "40Gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3123836-azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf 45 Pa ++++ 110Ml",
+      "normal_price": "125000",
+      "promo_price": "87000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/42/3123836~1_20250321231911_1109.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
+      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml-p-3123836.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "110Ml",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130394-rose-all-day-lip-mousse-records-2-7gr-new-sonic-love",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Sonic Love",
+      "normal_price": "99000",
+      "promo_price": "69000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/92/3130394~1_20260918154127_4395.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/rad-l-m-sonic-love-p-3130394.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "2.7Gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130393-rose-all-day-lip-mousse-records-2-7gr-new-love-beat",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Love Beat",
+      "normal_price": "99000",
+      "promo_price": "69000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3130393~1_20260918154123_7377.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/rad-l-m-love-beat-p-3130393.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "2.7Gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "guardian-id-3130392-rose-all-day-lip-mousse-records-2-7gr-new-downtown-muse",
+      "catalog_id": "guardian-id-country",
+      "retailer": "Guardian",
+      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Downtown Muse",
+      "normal_price": "99000",
+      "promo_price": "69000",
+      "currency": "IDR",
+      "image_url": "https://guardianindonesia.co.id/media/catalog/product/9/3130392~1_20260918154121_2854.png?format=jpeg",
+      "source_url": "https://guardianindonesia.co.id/rad-l-m-dow-t-muse-p-3130392.html",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "2.7Gr",
+      "valid_from": "2026-12-23",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "tiptop-id-01272400102-coca-cola-soft-drink-original-pet",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Coca Cola Soft Drink Original Pet (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5825",
+      "promo_price": "4000",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01272400102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/coca-cola-soft-drink-original-pet",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "390ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992761002015"
+    },
+    {
+      "id": "tiptop-id-01213200102-acne-med-facial-wash-for-oily-skin-facial-wash",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Acne Med Facial Wash For Oily Skin Facial Wash (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "32850",
+      "promo_price": "22850",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01213200102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/acne-med-facial-wash-for-oily-skin-facial-wash",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "100GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8995232702124"
+    },
+    {
+      "id": "tiptop-id-00373900104-sensodyne-pasta-gigi-fresh-mint",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sensodyne Pasta Gigi Fresh Mint (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "43175",
+      "promo_price": "31475",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00373900104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sensodyne-pasta-gigi-fresh-mint",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "160GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992695705167"
+    },
+    {
+      "id": "tiptop-id-01035790103-cussons-baby-hair-lotion-candle-nut-celery",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Cussons Baby Hair Lotion Candle Nut & Celery (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "40650",
+      "promo_price": "29650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01035790103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cussons-baby-hair-lotion-candle-nut-celery",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998103011875"
+    },
+    {
+      "id": "tiptop-id-00933190102-total-care-mouthwash-natural-anti-bacterial-lemon-he",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Total Care Mouthwash Natural Anti Bacterial Lemon Herbs (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "17000",
+      "promo_price": "12425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00933190102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-lemon-herbs",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8999908255907"
+    },
+    {
+      "id": "tiptop-id-00933180102-total-care-mouthwash-natural-anti-bacterial-cool-min",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Total Care Mouthwash Natural Anti Bacterial Cool Mint (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "17000",
+      "promo_price": "12425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00933180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-cool-mint",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8999908205704"
+    },
+    {
+      "id": "tiptop-id-01263250102-derma-angel-acne-patch-night-absorbent",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Derma Angel Acne Patch Night Absorbent (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "28575",
+      "promo_price": "21431",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01263250102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/derma-angel-acne-patch-night-absorbent",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "12'S",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4719745505126"
+    },
+    {
+      "id": "tiptop-id-00008580102-huki-cotton-buds-adult-pure",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Huki Cotton Buds Adult Pure (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6450",
+      "promo_price": "4925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00008580102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/huki-cotton-buds-adult-pure",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "100'S",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8991003065061"
+    },
+    {
+      "id": "tiptop-id-00384920103-johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Johnson's Baby Wash Top To Toe Hair & Body Baby Bath (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "19150",
+      "promo_price": "14650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00384920103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "9556006012093"
+    },
+    {
+      "id": "tiptop-id-00567940103-johnsons-baby-bath-milk-rice-hair-body-reffill",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Johnsons Baby Bath Milk+rice Hair & Body Reffill (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "31875",
+      "promo_price": "24625",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00567940103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnsons-baby-bath-milk-rice-hair-body-reffill",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "375ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8850007090267"
+    },
+    {
+      "id": "tiptop-id-01224640102-pantene-shampo-perawatan-rambut-rontok-pump",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Pantene Shampo Perawatan Rambut Rontok Pump (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "144900",
+      "promo_price": "112450",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01224640102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/pantene-shampo-perawatan-rambut-rontok-pump",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "750ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430401111"
+    },
+    {
+      "id": "tiptop-id-01225840106-sedaap-kecap-manis-pouch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sedaap Kecap Manis Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "24675",
+      "promo_price": "19425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01225840106a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sedaap-kecap-manis-pouch",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "1000GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998866202848"
+    },
+    {
+      "id": "tiptop-id-00491890104-cleo-air-mineral-pet",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Cleo Air Mineral Pet (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5575",
+      "promo_price": "4425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00491890104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cleo-air-mineral-pet",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "1500ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8996129800640"
+    },
+    {
+      "id": "tiptop-id-01232180102-syuga-minyak-zaitun",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Syuga Minyak Zaitun (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "50025",
+      "promo_price": "40020",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01232180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/syuga-minyak-zaitun",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998183909260"
+    },
+    {
+      "id": "tiptop-id-00117210102-viva-face-milk-cleanser-mengandung-emollient",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Viva Face Milk Cleanser Mengandung Emollient (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "13125",
+      "promo_price": "10500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00117210102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-milk-cleanser-mengandung-emollient",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992796011235"
+    },
+    {
+      "id": "tiptop-id-00117180102-viva-face-tonic",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Viva Face Tonic (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12075",
+      "promo_price": "9660",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00117180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-tonic",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992796011433"
+    },
+    {
+      "id": "tiptop-id-00467440114-taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Taro Net Snack Petualangan Seaweed Rasa Rumput Laut (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "7750",
+      "promo_price": "6225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00467440114a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "62GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997032680275"
+    },
+    {
+      "id": "tiptop-id-00467430114-taro-net-snack-petualangan-potato-barbecue-rasa-kent",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Taro Net Snack Petualangan Potato Barbecue Rasa Kentang Barbekyu (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "7750",
+      "promo_price": "6225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00467430114a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-potato-barbecue-rasa-kentang-barbekyu",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "62GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997032680299"
+    },
+    {
+      "id": "tiptop-id-00799770103-ciptadent-pasta-gigi-maxi-complete-5",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Ciptadent Pasta Gigi Maxi Complete 5 (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "11250",
+      "promo_price": "9075",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00799770103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ciptadent-pasta-gigi-maxi-complete-5",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "190GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998866105071"
+    },
+    {
+      "id": "tiptop-id-00097720106-ciptadent-pasta-gigi-fresh-mint-maxi-plus",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Ciptadent Pasta Gigi Fresh Mint Maxi Plus (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "11250",
+      "promo_price": "9075",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00097720106a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ciptadent-pasta-gigi-fresh-mint-maxi-plus",
+      "observed_at": "2026-12-28T22:00:15Z",
+      "package_size": "190GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998866181082"
+    },
     {
       "id": "chandra-haan-brownies-pouch-230g-20261125",
       "catalog_id": "chandra-superstore-id-lampung-promos",
@@ -80,1006 +1080,6 @@
           "province": "Lampung"
         }
       ]
-    },
-    {
-      "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Melano CC Vitamin C Brightening Facial Wash 130gr",
-      "normal_price": "135000",
-      "promo_price": "69000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/2/3130296~1_20260916152709_5429.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/melano-cc-br-fw130-p-3130296.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "130gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3127687-bodibreze-edith-fragrance-brightening-body-serum-300ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Bodibreze Edith Fragrance Brightening Body Serum 300Ml",
-      "normal_price": "69000",
-      "promo_price": "41000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3127687~1_20260122103940_1651.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/bodibreze-edith-fragrance-brightening-body-serum-300ml-p-3127687.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "300Ml",
-      "valid_from": "2026-12-27",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3116992-la-roche-posay-effaclar-salicylic-acid-serum-30ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "La Roche Posay Effaclar Salicylic Acid Serum 30Ml",
-      "normal_price": "800500",
-      "promo_price": "480000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/93/3116992~1_20261001174316_6557.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/la-roche-posay-effaclar-salicylic-acid-serum-30ml-p-3116992.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "30Ml",
-      "valid_from": "2026-12-27",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3120303-noroid-soothing-lotion-pelembab-kulit-kering-200ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Noroid Soothing Lotion Pelembab Kulit Kering 200Ml",
-      "normal_price": "265000",
-      "promo_price": "159000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/53/3120303~1_20260721120134_8295.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/noroid-soothing-lotion-pelembab-kulit-kering-200ml-p-3120303.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "200Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130139-boost-protekid-suplemen-kesehatan-anak-vitamin-c-d3-zinc",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "BOOST Protekid Suplemen Kesehatan Anak Vitamin C & D3, Zinc Rasa Apel - Sirup 60 ml",
-      "normal_price": "55500",
-      "promo_price": "33500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/20/3130139~1_20260908122235_6201.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/boost-p-vitc-d3-z-60-p-3130139.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "60 ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130118-mop-mother-of-pearl-unbothered-demi-matte-cushion-15gr-n",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "MOP Mother Of Pearl - Unbothered Demi-Matte Cushion 15gr - [NEW] N15 Pearl",
-      "normal_price": "259000",
-      "promo_price": "157500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/68/3130118~1_20260824145323_7312.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n15-15g-p-3130118.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "15gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130117-mop-mother-of-pearl-unbothered-demi-matte-cushion-15gr-n",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "MOP Mother Of Pearl - Unbothered Demi-Matte Cushion 15gr - [NEW] N10 Oat",
-      "normal_price": "259000",
-      "promo_price": "157500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3130117~1_20260824145253_9920.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/mop-udm-cus-n10-15g-p-3130117.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "15gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3120304-noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Noroid Soothing Cream Pelembab Kulit Kemerahan Ringan 80Ml",
-      "normal_price": "225000",
-      "promo_price": "138000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/86/3120304~1_20260721120141_7178.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/noroid-soothing-cream-pelembab-kulit-kemerahan-ringan-80ml-p-3120304.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "80Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3124073-skintiflc-instant-glowing-first-serum-spray-100ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Skintiflc - Instant Glowing First Serum Spray 100Ml",
-      "normal_price": "171000",
-      "promo_price": "107500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/17/3124073~1_20261001172641_5368.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/skintiflc-instant-glowing-first-serum-spray-100ml-radiance-booster-centella-kulit-lebih-halus-lembab-p-3124073.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "100Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3113024-azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Azarine Cicamide Barrier Sunscreen Moisturiser Spf35 Pa+++ 40Gr",
-      "normal_price": "39500",
-      "promo_price": "26000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/88/3113024~1_20261001172639_3102.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/azarine-cicamide-barrier-sunscreen-moisturiser-spf35-pa-40gr-p-3113024.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "40Gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Bodibreze Leona Fragrance Brightening Body Serum 300Ml",
-      "normal_price": "69000",
-      "promo_price": "46000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/52/3128175~1_20260122105619_3640.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/bodibreze-leona-fragrance-brightening-body-serum-300ml-p-3128175.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "300Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3108309-labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscre",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Labore Physical Sunscreen Spf 50 Pa++++ 30Ml - Mineral Sunscreen Wajah Non-Comedogenic Untuk Perlindungan Dari Sinar Uva",
-      "normal_price": "187000",
-      "promo_price": "125000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/46/3108309~1_20260803111714_3558.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/labore-physical-sunscreen-spf-50-pa-30ml-mineral-sunscreen-wajah-non-comedogenic-untuk-perlindungan-dari-sinar-uva-dan-uvb-p-3108309.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "30Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3100048-emina-sun-battle-bright-glow-spf-35-pa-50ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Emina Sun Battle Bright Glow Spf 35 Pa+++ 50Ml",
-      "normal_price": "36500",
-      "promo_price": "24500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/50/3100048~1_20261001195852_7254.jpeg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
-      "source_url": "https://guardianindonesia.co.id/emina-sun-battle-bright-glow-spf-35-pa-50ml-p-3100048.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "50Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3108306-labore-biomerepair-barrier-revive-cream-50ml-krim-pelemb",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Labore Biomerepair Barrier Revive Cream 50Ml - Krim Pelembab Kulit Sensitif",
-      "normal_price": "221000",
-      "promo_price": "148500",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/26/3108306~1_20261001172632_9479.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/labore-biomerepair-barrier-revive-cream-50ml-krim-pelembab-kulit-sensitif-p-3108306.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "50Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3109671-azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kul",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf45 Pa++++ Sunscreen Kulit Berminyak Berjerawat 50Ml",
-      "normal_price": "66000",
-      "promo_price": "45000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/22/3109671~1_20261001172636_8870.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf45-pa-sunscreen-kulit-berminyak-berjerawat-50ml-p-3109671.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "50Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3113025-azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Azarine Calm My Acne Sunscreen Moisturiser Spf35 Pa+++ 40Gr / Sunscreen Gel Untuk Kulit Berminyak Berjerawat Sensitif 40",
-      "normal_price": "39500",
-      "promo_price": "27000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/76/3113025~1_20261001172638_8794.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/azarine-calm-my-acne-sunscreen-moisturiser-spf35-pa-40gr-sunscreen-gel-untuk-kulit-berminyak-berjerawat-sensitif-40ml-p-3113025.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "40Gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3123836-azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Azarine Hydrasoothe Sunscreen Gel Spf 45 Pa ++++ 110Ml",
-      "normal_price": "125000",
-      "promo_price": "87000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/42/3123836~1_20250321231911_1109.jpg?optimize=high&bg-color=255,255,255&fit=bounds&height=&width=",
-      "source_url": "https://guardianindonesia.co.id/azarine-hydrasoothe-sunscreen-gel-spf-45-pa-110ml-p-3123836.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "110Ml",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130394-rose-all-day-lip-mousse-records-2-7gr-new-sonic-love",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Sonic Love",
-      "normal_price": "99000",
-      "promo_price": "69000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/92/3130394~1_20260918154127_4395.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/rad-l-m-sonic-love-p-3130394.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "2.7Gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130393-rose-all-day-lip-mousse-records-2-7gr-new-love-beat",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Love Beat",
-      "normal_price": "99000",
-      "promo_price": "69000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/27/3130393~1_20260918154123_7377.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/rad-l-m-love-beat-p-3130393.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "2.7Gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "guardian-id-3130392-rose-all-day-lip-mousse-records-2-7gr-new-downtown-muse",
-      "catalog_id": "guardian-id-country",
-      "retailer": "Guardian",
-      "product_name": "Rose All Day Lip Mousse Records 2.7Gr - [NEW] Downtown Muse",
-      "normal_price": "99000",
-      "promo_price": "69000",
-      "currency": "IDR",
-      "image_url": "https://guardianindonesia.co.id/media/catalog/product/9/3130392~1_20260918154121_2854.png?format=jpeg",
-      "source_url": "https://guardianindonesia.co.id/rad-l-m-dow-t-muse-p-3130392.html",
-      "observed_at": "2026-12-28T14:28:54Z",
-      "package_size": "2.7Gr",
-      "valid_from": "2026-12-23",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://guardianindonesia.co.id/venia-static-assets/icons/icon-192x192.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Wajah Travel Pack Gentle Pack (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "5375",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "50LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505036"
-    },
-    {
-      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Gentle Touch Mini Soft Pack 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6475",
-      "promo_price": "3350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "120LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505135"
-    },
-    {
-      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Softpack Gente Touch 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12050",
-      "promo_price": "6350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "200LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505128"
-    },
-    {
-      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033545"
-    },
-    {
-      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033309"
-    },
-    {
-      "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Power Plus Lavender (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941650101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-power-plus-lavender",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033071"
-    },
-    {
-      "id": "tiptop-id-00941640101-harpic-toilet-clean-power-plus-citrus-botol",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Toilet Clean Power Plus Citrus Botol (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941640101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-toilet-clean-power-plus-citrus-botol",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033095"
-    },
-    {
-      "id": "tiptop-id-00211620102-harpic-pembersih-toilet-power-plus-10x-advanced-orig",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Pembersih Toilet Power Plus 10x Advanced Original (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00211620102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-pembersih-toilet-power-plus-10x-advanced-original",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033002"
-    },
-    {
-      "id": "tiptop-id-01286420101-favour-multipurpose-towel",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Multipurpose Towel (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12050",
-      "promo_price": "6925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286420101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-multipurpose-towel",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "160LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163705016"
-    },
-    {
-      "id": "tiptop-id-01286400101-favour-prestige-tisu-mini-soft",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Mini Soft (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "7550",
-      "promo_price": "4375",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286400101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-mini-soft",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "80LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505029"
-    },
-    {
-      "id": "tiptop-id-01286380101-favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Pop Up 2ply Gentle Touch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6950",
-      "promo_price": "4125",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286380101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "200LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505111"
-    },
-    {
-      "id": "tiptop-id-01234800101-montiss-tissu-jumbo-pack-1000-s",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Montiss Tissu Jumbo Pack 1000's (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "38950",
-      "promo_price": "23475",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01234800101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/montiss-tissu-jumbo-pack-1000-s",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "1000'S",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163402137"
-    },
-    {
-      "id": "tiptop-id-01027230101-olay-face-care-regenerist-micro-sculpting-cream-nigh",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Face Care Regenerist Micro-sculpting Cream Night (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "314550",
-      "promo_price": "205250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01027230101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-micro-sculpting-cream-night",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "50GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430558754"
-    },
-    {
-      "id": "tiptop-id-00830700101-olay-regenerist-micro-sc-cream",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Regenerist Micro Sc.cream (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "314550",
-      "promo_price": "205250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00830700101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-regenerist-micro-sc-cream",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "50GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430242875"
-    },
-    {
-      "id": "tiptop-id-01286390101-favour-prestige-tisu-wajah-softpack-gentle-and-soft",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Wajah Softpack Gentle And Soft 3ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "16875",
-      "promo_price": "11025",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286390101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-softpack-gentle-and-soft-3ply",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "160LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505012"
-    },
-    {
-      "id": "tiptop-id-01306410101-chitato-snack-kentang-rasa-beef-mala",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Chitato Snack Kentang Rasa Beef Mala (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "9525",
-      "promo_price": "6225",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01306410101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/chitato-snack-kentang-rasa-beef-mala",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "65GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "089686734065"
-    },
-    {
-      "id": "tiptop-id-01064710106-dettol-body-wash-antibacterial-lasting-fresh-refil",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Dettol Body Wash Antibacterial Lasting Fresh Refil (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27400",
-      "promo_price": "18425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01064710106a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/dettol-body-wash-antibacterial-lasting-fresh-refil",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "370GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560026806"
-    },
-    {
-      "id": "tiptop-id-00987430105-dettol-body-wash-re-energize-mandari-orange-refill",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Dettol Body Wash Re Energize Mandari Orange Refill (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27400",
-      "promo_price": "18425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00987430105a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/dettol-body-wash-re-energize-mandari-orange-refill",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "370GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560026707"
-    },
-    {
-      "id": "tiptop-id-00484910106-dettol-body-wash-cool-menthol-and-eucalyptus-refill",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Dettol Body Wash Cool Menthol And Eucalyptus Refill (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27400",
-      "promo_price": "18425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00484910106a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/dettol-body-wash-cool-menthol-and-eucalyptus-refill",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "370GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560026073"
-    },
-    {
-      "id": "tiptop-id-00377330105-dettol-body-wash-antibacterial-original-refil",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Dettol Body Wash Antibacterial Original Refil (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27400",
-      "promo_price": "18425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00377330105a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/dettol-body-wash-antibacterial-original-refil",
-      "observed_at": "2026-12-28T14:29:02Z",
-      "package_size": "370GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560026035"
     },
     {
       "id": "grandlucky-id-hortex-apple-1l",
