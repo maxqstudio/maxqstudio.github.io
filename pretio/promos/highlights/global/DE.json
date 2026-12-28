@@ -3,9 +3,61 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-cf3e28890ea58cbc79ed2be1",
-  "generated_at": "2026-12-27T23:28:59Z",
+  "revision": "pretio-global-DE-2631a9e51c7a1ce426ebd9c0",
+  "generated_at": "2026-12-28T00:59:50Z",
   "items": [
+    {
+      "id": "obs24-aldi-sued-de-187146001-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Mini-Brötchen 250 g, Natur (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.49",
+      "promo_price": "1.39",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/144776f8-19ca-4214-a3ad-649b7c81111f/MiniBrtchen%20250%20g%20Natur",
+      "source_url": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-natur-000000000187146001",
+      "observed_at": "2026-12-28T00:59:50Z",
+      "brand": "LE GUSTO",
+      "package_size": "250 g",
+      "valid_from": "2026-12-28",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
+    {
+      "id": "obs24-aldi-sued-de-187146002-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Mini-Brötchen 250 g, Käse (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.49",
+      "promo_price": "1.39",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/d8808fa5-9c7d-4fd9-b575-a431c44def42/MiniBrtchen%20250%20g%20Kse",
+      "source_url": "https://www.aldi-sued.de/produkt/le-gusto-mini-broetchen-250-g-kaese-000000000187146002",
+      "observed_at": "2026-12-28T00:59:50Z",
+      "brand": "LE GUSTO",
+      "package_size": "250 g",
+      "valid_from": "2026-12-28",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
     {
       "id": "aldi-nord-de-10025690003-saltletts-sticks",
       "catalog_id": "aldi-nord-de-country",
