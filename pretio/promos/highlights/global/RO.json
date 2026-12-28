@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RO",
   "currency": "RON",
-  "revision": "pretio-global-RO-9f384658572924f9411f22b0",
-  "generated_at": "2026-12-28T08:16:09Z",
+  "revision": "pretio-global-RO-eba04c140c073b2e1c475497",
+  "generated_at": "2026-12-28T14:35:41Z",
   "items": [
     {
       "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
@@ -152,7 +152,7 @@
       "currency": "RON",
       "image_url": "https://www.zed.com.ro/img/50/50719a9074cd1447a3113cb1ac41346ff777ae1b102c9017bf6320967bb09898-800.webp",
       "source_url": "https://www.zed.com.ro/products/ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936",
-      "observed_at": "2026-12-28T08:15:14Z",
+      "observed_at": "2026-12-28T14:32:38Z",
       "brand": "Ariel",
       "package_size": "65 capsules",
       "locations": [
@@ -174,7 +174,7 @@
       "currency": "RON",
       "image_url": "https://www.zed.com.ro/img/0a/0a3177847d188013829f002dc3e18ac91c55157990c33c777db6d256356eb50b-800.webp",
       "source_url": "https://www.zed.com.ro/products/ground-coffee-kronung-alintaroma-250-g",
-      "observed_at": "2026-12-28T08:15:16Z",
+      "observed_at": "2026-12-28T14:32:53Z",
       "brand": "Jacobs",
       "package_size": "250 g",
       "locations": [
@@ -196,7 +196,7 @@
       "currency": "RON",
       "image_url": "https://www.zed.com.ro/img/97/9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9-800.webp",
       "source_url": "https://www.zed.com.ro/products/lindt-lindor-asortate-337-g-praline",
-      "observed_at": "2026-12-28T08:15:19Z",
+      "observed_at": "2026-12-28T14:33:05Z",
       "brand": "Lindt",
       "package_size": "337 g",
       "locations": [

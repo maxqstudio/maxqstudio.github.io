@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-6ed1d0c3f747d2f063b66518",
-  "generated_at": "2026-12-28T09:06:25Z",
+  "revision": "pretio-global-PL-4d072ca0d7b0988543cc2bbc",
+  "generated_at": "2026-12-28T14:35:41Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -34,6 +34,29 @@
       ]
     },
     {
+      "id": "obs24-uchowanca-pl-2266",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
+      "normal_price": "3.49",
+      "promo_price": "2.35",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
+      "observed_at": "2026-12-28T14:31:35Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
+    },
+    {
       "id": "obs24-dht-pl-8635",
       "catalog_id": "dht-online-pl-warsaw-promotions",
       "retailer": "DHT Online",
@@ -43,7 +66,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-28T08:14:54Z",
+      "observed_at": "2026-12-28T14:31:52Z",
       "locations": [
         {
           "type": "city",
@@ -66,7 +89,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-28T08:14:58Z",
+      "observed_at": "2026-12-28T14:32:00Z",
       "locations": [
         {
           "type": "city",
@@ -89,7 +112,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
-      "observed_at": "2026-12-28T08:15:05Z",
+      "observed_at": "2026-12-28T14:32:12Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [
@@ -110,7 +133,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
-      "observed_at": "2026-12-28T08:15:10Z",
+      "observed_at": "2026-12-28T14:32:18Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [
@@ -118,29 +141,6 @@
           "type": "country",
           "country_code": "PL",
           "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "obs24-uchowanca-pl-2266",
-      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
-      "retailer": "Euro Sklep u Chowańca",
-      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
-      "normal_price": "3.49",
-      "promo_price": "2.35",
-      "currency": "PLN",
-      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
-      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-28T09:06:15Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:3337497",
-          "province": "Silesia",
-          "city_code": "geonames:3103402",
-          "city": "Bielsko-Biala"
         }
       ]
     }
