@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-20261225T180241Z",
-  "generated_at": "2026-12-25T18:02:41Z",
+  "revision": "pretio-global-PT-bb990f68f474471aee75293c",
+  "generated_at": "2026-12-28T00:01:31Z",
   "items": [
     {
       "id": "auchan-pt-3987993",
@@ -132,50 +132,6 @@
       ]
     },
     {
-      "id": "lidl-pt-11000845-20261221",
-      "catalog_id": "lidl-pt-country",
-      "retailer": "Lidl",
-      "product_name": "Dulano Selection Salame Italiano 100 g",
-      "normal_price": "2.49",
-      "promo_price": "2.09",
-      "currency": "EUR",
-      "image_url": "https://www.lidl.pt/assets/gcp5cfbda005baf494096f0cae4f016835e.png",
-      "source_url": "https://www.lidl.pt/p/dulano-selection-salame-italiano/p11000845",
-      "observed_at": "2026-12-24T01:35:17Z",
-      "valid_from": "2026-12-21",
-      "valid_until": "2026-12-27",
-      "package_size": "100 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PT",
-          "country": "Portugal"
-        }
-      ]
-    },
-    {
-      "id": "lidl-pt-11002278-20261221",
-      "catalog_id": "lidl-pt-country",
-      "retailer": "Lidl",
-      "product_name": "Purio Saco do Lixo FF Perfumado 30 L, 20 unid. (Lidl Plus required)",
-      "normal_price": "1.09",
-      "promo_price": "0.85",
-      "currency": "EUR",
-      "image_url": "https://www.lidl.pt/assets/gcp75544d17f03a46318689502ff9e4c6ea.png",
-      "source_url": "https://www.lidl.pt/p/purio-saco-do-lixo-ff-perfumado-30-l/p11002278",
-      "observed_at": "2026-12-24T01:35:17Z",
-      "valid_from": "2026-12-21",
-      "valid_until": "2026-12-27",
-      "package_size": "20 pcs × 30 L",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PT",
-          "country": "Portugal"
-        }
-      ]
-    },
-    {
       "id": "continente-pt-9067633",
       "catalog_id": "continente-pt-country",
       "retailer": "Continente",
@@ -224,6 +180,95 @@
           "province": "Lisbon",
           "city_code": "geonames:2267057",
           "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11036284-20261228",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Camarão Cozido 40/60 500 g (Com Lidl Plus; em loja, sujeito a stock)",
+      "normal_price": "5.99",
+      "promo_price": "4.79",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcp1aef5cce06c04c248857fb27f20d2ab6.png",
+      "source_url": "https://www.lidl.pt/p/camarao-cozido-40-60/p11036284",
+      "observed_at": "2026-12-28T00:01:30Z",
+      "package_size": "500 g",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11511096-20261228",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Camarão Cozido 30/40 500 g (Com Lidl Plus; em loja, sujeito a stock)",
+      "normal_price": "5.95",
+      "promo_price": "4.79",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcp4a66cca09a0348868be1dccad1301cd2.png",
+      "source_url": "https://www.lidl.pt/p/camarao-cozido-30-40/p11511096",
+      "observed_at": "2026-12-28T00:01:30Z",
+      "package_size": "500 g",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11139800-20261228",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Batata Frita Palha 300 g (em loja; sujeito a stock)",
+      "normal_price": "1.55",
+      "promo_price": "1.19",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcp8a9dd14a056d4f42b44d4fcaec317d85.png",
+      "source_url": "https://www.lidl.pt/p/sol-mar-batata-frita-palha/p11139800",
+      "observed_at": "2026-12-28T00:01:30Z",
+      "brand": "SOL&MAR",
+      "package_size": "300 g",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
+        }
+      ]
+    },
+    {
+      "id": "lidl-pt-11507444-20261228",
+      "catalog_id": "lidl-pt-country",
+      "retailer": "Lidl",
+      "product_name": "Camarão Cozido 60/80 1 kg (Com Lidl Plus; em loja, sujeito a stock)",
+      "normal_price": "10.99",
+      "promo_price": "8.69",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.pt/assets/gcpff5a32b3a89440338373cd0e18495c42.png",
+      "source_url": "https://www.lidl.pt/p/camarao-cozido-60-80/p11507444",
+      "observed_at": "2026-12-28T00:01:30Z",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PT",
+          "country": "Portugal"
         }
       ]
     }
