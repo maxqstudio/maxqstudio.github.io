@@ -4,12 +4,16 @@ from __future__ import annotations
 import html as html_mod
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timezone
+from zoneinfo import ZoneInfo
 from decimal import Decimal
 from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen
 
 from ..models import (
     CrawledOffer,
+    USER_AGENT,
     canonical_country_location,
     format_price,
     http_get_text,
@@ -17,6 +21,48 @@ from ..models import (
     truncate_text,
     utc_now_iso,
 )
+
+
+_STORE_ZONES = {"CH": "Europe/Zurich", "RS": "Europe/Belgrade"}
+
+
+def _active_store_dates(obj, country, observed_at):
+    zone_name = _STORE_ZONES[country]
+    start, end = obj.get("storeStartDate"), obj.get("storeEndDate")
+    if (type(start) is not int or type(end) is not int or obj.get("store") is not True
+            or obj.get("timezoneId") != zone_name or start > end):
+        return None
+    badges = (obj.get("stockAvailability") or {}).get("badgeInfoV2") or []
+    if not any(isinstance(b, dict) and b.get("validFrom") == start and b.get("validUntil") == end
+               and any(isinstance(x, dict) and x.get("type") == "IN_STORE_TODAY_DATE_RANGE"
+                       for x in b.get("badges", [])) for b in badges):
+        return None
+    try:
+        observed = datetime.fromisoformat(observed_at.replace("Z", "+00:00"))
+        if observed.tzinfo is None or not start <= observed.timestamp() <= end:
+            return None
+        zone = ZoneInfo(zone_name)
+        first = datetime.fromtimestamp(start, timezone.utc).astimezone(zone)
+        last = datetime.fromtimestamp(end, timezone.utc).astimezone(zone)
+        # Date-only feed must not extend a partial final day.
+        if (last.hour, last.minute, last.second) != (23, 59, 59):
+            return None
+        return first.date().isoformat(), last.date().isoformat()
+    except (ValueError, OSError, OverflowError):
+        return None
+
+
+def _image_live(url):
+    try:
+        with urlopen(Request(url, headers={"User-Agent": USER_AGENT, "Accept": "image/*"}), timeout=8) as r:
+            raw = r.read(16)
+            mime = r.headers.get_content_type()
+            return r.status == 200 and r.geturl() == url and (
+                (mime == "image/webp" and raw[:4] == b"RIFF" and raw[8:12] == b"WEBP")
+                or (mime in ("image/jpeg", "image/jpg") and raw.startswith(b"\xff\xd8\xff"))
+                or (mime == "image/png" and raw.startswith(b"\x89PNG\r\n\x1a\n")))
+    except Exception:
+        return False
 
 
 class LidlSchwarzAdapter:
@@ -63,8 +109,16 @@ class LidlSchwarzAdapter:
 
             price_obj = obj.get("price") or {}
             discount_obj = price_obj.get("discount") or {}
-            # Skip UVP/recommended retail prices; keep genuine own-price reductions.
-            if discount_obj.get("isRecommendedPrice") or price_obj.get("showRecommendedPrice"):
+            # These markets expose future weekly cards alongside today's discounts.
+            dates = _active_store_dates(obj, self.country, observed_at)
+            if dates is None:
+                continue
+            # Explicit own-price comparison only, not a member or suggested price.
+            if (discount_obj.get("fromRecommendedPrice") is not False
+                    or discount_obj.get("isRecommendedPrice") or price_obj.get("showRecommendedPrice")
+                    or discount_obj.get("fromNormalPriceForLidlPlus") is True
+                    or price_obj.get("currencyCode") != self.currency
+                    or price_obj.get("variantsHaveDifferentPrices") is True):
                 continue
 
             cur_val = price_obj.get("price")
@@ -87,12 +141,16 @@ class LidlSchwarzAdapter:
             image_url = str(obj.get("image") or "").strip()
             if not title or not canonical_path or not image_url.startswith("https://"):
                 continue
+            if urlsplit(image_url).hostname not in {urlsplit(self.base_url).hostname, "imgproxy-retcat.assets.schwarz"}:
+                continue
 
             source_url = (
                 canonical_path
                 if canonical_path.startswith("https://")
                 else f"{self.base_url}/{canonical_path.lstrip('/')}"
             )
+            if urlsplit(source_url).hostname != urlsplit(self.base_url).hostname or not source_url.startswith(self.base_url + "/p/"):
+                continue
             pid = re.sub(r"[^A-Za-z0-9_-]", "", str(obj.get("productId") or "")) or slugify(title, 24)
             offer_id = f"lidl-{self.country.lower()}-{pid}-{slugify(title, 48)}"[:128]
             if offer_id in seen_ids:
@@ -103,6 +161,16 @@ class LidlSchwarzAdapter:
             package_size = truncate_text(str(packaging), 48) if packaging else None
             if package_size == "":
                 package_size = None
+            if self.country == "CH" and package_size is None:
+                keyfacts = obj.get("keyfacts") or {}
+                size = keyfacts.get("supplementalDescription")
+                if isinstance(size, str) and re.fullmatch(r"\d+(?:\s*[–-]\s*\d+)?\s*[x×]\s*\d+\s*cm", size):
+                    package_size = truncate_text(size, 48)
+                else:
+                    size_match = re.search(r"<li>\s*Pro\s+(\d+(?:[.,]\d+)?\s*(?:ml|cl|l|g|kg))\s*</li>",
+                                           html_mod.unescape(str(keyfacts.get("description") or "")), re.I)
+                    if size_match:
+                        package_size = size_match[1]
 
             if self.country == "CH":
                 discount_text = str(discount_obj.get("discountText") or "")
@@ -148,6 +216,8 @@ class LidlSchwarzAdapter:
                     logo_url=self.logo_url,
                     observed_at=observed_at,
                     locations=locations,
+                    valid_from=dates[0],
+                    valid_until=dates[1],
                 )
             )
 
@@ -161,10 +231,7 @@ class LidlSchwarzAdapter:
         merged: dict[str, CrawledOffer] = {}
 
         for url in self.entry_urls:
-            try:
-                page_html = http_get_text(url, timeout=20, max_bytes=2_500_000)
-            except Exception:
-                continue
+            page_html = http_get_text(url, timeout=20, max_bytes=2_500_000)
             for offer in self.parse_html(
                 page_html, locations=locations, observed_at=observed_at
             ):
@@ -176,7 +243,11 @@ class LidlSchwarzAdapter:
             key=lambda o: (round(o.discount_ratio, 4), o.id),
             reverse=True,
         )
-        return ranked[: self.max_items]
+        selected = ranked[:self.max_items]
+        for offer in selected:
+            if not _image_live(offer.image_url):
+                raise ValueError(f"{self.name}: individual product image unavailable")
+        return selected
 
 
 def make_ch_lidl_adapter() -> LidlSchwarzAdapter:
