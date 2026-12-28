@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "EC",
   "currency": "USD",
-  "revision": "pretio-global-EC-8d481cab056e5fd7e6accda4",
-  "generated_at": "2026-12-28T05:27:16Z",
+  "revision": "pretio-global-EC-07b3626ba279593da3f37035",
+  "generated_at": "2026-12-28T23:39:16Z",
   "items": [
     {
       "id": "obs24-tia-ec-151983002",
@@ -12,11 +12,11 @@
       "retailer": "Tía",
       "product_name": "Xiaomi Redmi A5 4GB/128GB azul (web, tarjeta/efectivo)",
       "normal_price": "199.00",
-      "promo_price": "139.00",
+      "promo_price": "159.00",
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_151983002_1_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
       "source_url": "https://www.tia.com.ec/celular-redmi-a5-4gb-128gb-xiaomi-azul-151983002.html",
-      "observed_at": "2026-12-28T02:35:55Z",
+      "observed_at": "2026-12-28T23:39:15Z",
       "locations": [
         {
           "type": "country",
@@ -30,12 +30,12 @@
       "catalog_id": "tia-ec-ofertias",
       "retailer": "Tía",
       "product_name": "House TV 40 pulgadas Android 14 FHD ref. 0030 (web, tarjeta/efectivo)",
-      "normal_price": "259.00",
-      "promo_price": "199.00",
+      "normal_price": "279.00",
+      "promo_price": "209.00",
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_154849000_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
       "source_url": "https://www.tia.com.ec/televisor-40-android-14-fhd-house-tv-ref-0030-154849000.html",
-      "observed_at": "2026-12-28T02:35:55Z",
+      "observed_at": "2026-12-28T23:39:15Z",
       "locations": [
         {
           "type": "country",
