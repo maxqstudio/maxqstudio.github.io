@@ -3,9 +3,55 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-highlights-v2-DE-20261228T074138Z",
-  "generated_at": "2026-12-28T07:41:38Z",
+  "revision": "pretio-highlights-v2-DE-20261228T210524Z",
+  "generated_at": "2026-12-28T21:05:24Z",
   "items": [
+    {
+      "id": "lidl-de-100410726",
+      "catalog_id": "lidl-de-country",
+      "retailer": "Lidl",
+      "product_name": "SILVERCREST Vakuumierer SV 130 C7 (online; zzgl. Versand)",
+      "normal_price": "24.99",
+      "promo_price": "17.99",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.de/assets/gcp26c61731ba794a5fa4f00dbc1fedc1d3.png",
+      "source_url": "https://www.lidl.de/p/silvercrest-vakuumierer-kunststoff-sv-130-c7/p100410726",
+      "observed_at": "2026-12-28T21:05:24Z",
+      "brand": "SILVERCREST",
+      "valid_from": "2026-12-25",
+      "valid_until": "2027-01-10",
+      "logo_url": "https://www.lidl.de/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
+    {
+      "id": "lidl-de-100408539",
+      "catalog_id": "lidl-de-country",
+      "retailer": "Lidl",
+      "product_name": "SILVERCREST Milchaufschäumer SMSP 500 A1 (online; zzgl. Versand)",
+      "normal_price": "19.99",
+      "promo_price": "14.99",
+      "currency": "EUR",
+      "image_url": "https://www.lidl.de/assets/gcp8cebaeaebd1345a29cdc9dc69a48aea2.jpg",
+      "source_url": "https://www.lidl.de/p/silvercrest-milchaufschaeumer-smsp-500-a1/p100408539",
+      "observed_at": "2026-12-28T21:05:24Z",
+      "brand": "SILVERCREST",
+      "valid_from": "2026-12-25",
+      "valid_until": "2027-01-10",
+      "logo_url": "https://www.lidl.de/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "DE",
+          "country": "Germany"
+        }
+      ]
+    },
     {
       "id": "aldi-nord-de-10025690003-saltletts-sticks",
       "catalog_id": "aldi-nord-de-country",
