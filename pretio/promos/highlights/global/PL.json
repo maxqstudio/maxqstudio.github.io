@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-0bd8a3ddbae6a97253ce3096",
-  "generated_at": "2026-12-28T07:37:40Z",
+  "revision": "pretio-global-PL-35f58c44c2b937f499517bfa",
+  "generated_at": "2026-12-28T07:41:38Z",
   "items": [
     {
       "id": "obs24-uchowanca-pl-2266",
@@ -26,48 +26,6 @@
           "province": "Silesia",
           "city_code": "geonames:3103402",
           "city": "Bielsko-Biala"
-        }
-      ]
-    },
-    {
-      "id": "obs24-gusto-pl-bor010",
-      "catalog_id": "gusto-pl-online-promotions",
-      "retailer": "Gusto",
-      "product_name": "Borówki żelki 100 g (online; dostawa dodatkowo)",
-      "normal_price": "4.33",
-      "promo_price": "3.46",
-      "currency": "PLN",
-      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
-      "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
-      "observed_at": "2026-12-27T18:30:28Z",
-      "brand": "Gusto",
-      "package_size": "100 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "obs24-gusto-pl-korek010",
-      "catalog_id": "gusto-pl-online-promotions",
-      "retailer": "Gusto",
-      "product_name": "Koreczki żelki 100 g (online; dostawa dodatkowo)",
-      "normal_price": "4.33",
-      "promo_price": "3.25",
-      "currency": "PLN",
-      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
-      "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
-      "observed_at": "2026-12-27T18:30:32Z",
-      "brand": "Gusto",
-      "package_size": "100 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
         }
       ]
     },
@@ -108,7 +66,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-28T07:35:05Z",
+      "observed_at": "2026-12-28T07:40:22Z",
       "locations": [
         {
           "type": "city",
@@ -131,7 +89,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-28T07:35:11Z",
+      "observed_at": "2026-12-28T07:40:27Z",
       "locations": [
         {
           "type": "city",
@@ -141,6 +99,48 @@
           "province": "Mazovia",
           "city_code": "geonames:756135",
           "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-gusto-pl-bor010",
+      "catalog_id": "gusto-pl-online-promotions",
+      "retailer": "Gusto",
+      "product_name": "Borówki żelki 100 g (online; dostawa dodatkowo)",
+      "normal_price": "4.33",
+      "promo_price": "3.46",
+      "currency": "PLN",
+      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
+      "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
+      "observed_at": "2026-12-28T07:40:34Z",
+      "brand": "Gusto",
+      "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-gusto-pl-korek010",
+      "catalog_id": "gusto-pl-online-promotions",
+      "retailer": "Gusto",
+      "product_name": "Koreczki żelki 100 g (online; dostawa dodatkowo)",
+      "normal_price": "4.33",
+      "promo_price": "3.25",
+      "currency": "PLN",
+      "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
+      "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
+      "observed_at": "2026-12-28T07:40:39Z",
+      "brand": "Gusto",
+      "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
         }
       ]
     }

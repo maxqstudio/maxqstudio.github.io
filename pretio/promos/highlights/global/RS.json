@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-global-RS-059f0d337a00865af419706f",
-  "generated_at": "2026-12-28T07:37:39Z",
+  "revision": "pretio-global-RS-57990da69e5f7a8f33b571e8",
+  "generated_at": "2026-12-28T07:41:38Z",
   "items": [
     {
       "id": "lidl-rs-11000539-golden-sun-bio-pirina",
@@ -16,7 +16,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp66ce51a5560f43a190dfb01a699d237a.png",
       "source_url": "https://www.lidl.rs/p/golden-sun-bio-pirinac/p11000539",
-      "observed_at": "2026-12-28T07:37:33Z",
+      "observed_at": "2026-12-28T07:41:36Z",
       "brand": "GOLDEN SUN",
       "package_size": "500 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
@@ -38,7 +38,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp194c2c66ce9240419a88f668a911263f.png",
       "source_url": "https://www.lidl.rs/p/maitre-jean-pierre-kroasani/p11000797",
-      "observed_at": "2026-12-28T07:37:33Z",
+      "observed_at": "2026-12-28T07:41:36Z",
       "brand": "MAITRE JEAN-PIERRE",
       "package_size": "5 x 48 g",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
