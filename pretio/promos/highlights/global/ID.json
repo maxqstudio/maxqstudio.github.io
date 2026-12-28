@@ -3,9 +3,34 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-592794af0f0520d5fe11c158",
-  "generated_at": "2026-12-28T11:02:58Z",
+  "revision": "pretio-global-ID-14274b138572030239f58ca3",
+  "generated_at": "2026-12-28T13:11:17Z",
   "items": [
+    {
+      "id": "chandra-haan-brownies-pouch-230g-20261125",
+      "catalog_id": "chandra-superstore-id-lampung-promos",
+      "retailer": "Chandra Superstore",
+      "product_name": "Haan Brownies Pouch 230 g (Chandra & Chamart; cek stok)",
+      "normal_price": "21400",
+      "promo_price": "18200",
+      "currency": "IDR",
+      "image_url": "https://res.cloudinary.com/carnaf-id/image/upload/fl_progressive,fl_lossy,c_fill,q_auto:best,w_1200/haan/product/z8fspanuypmvgnkwx7yy.png",
+      "source_url": "https://toserbachandra.co.id/uploads/promotion/supermarket_ecatalog/MAILERCETAK_FAMILYTIME_25November2026s.d3Januari2027_251126103357.pdf",
+      "observed_at": "2026-12-28T13:11:17Z",
+      "brand": "Haan",
+      "package_size": "230 g",
+      "valid_from": "2026-11-25",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "18",
+          "province": "Lampung"
+        }
+      ]
+    },
     {
       "id": "grandlucky-id-hortex-apple-1l",
       "catalog_id": "grandlucky-id-jakarta-selatan",
