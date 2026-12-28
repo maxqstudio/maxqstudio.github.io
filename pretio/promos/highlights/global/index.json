@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v4",
   "schema_version": 4,
-  "revision": "pretio-global-index-e8f69dc866e3254ece13fb96",
+  "revision": "pretio-global-index-94ec392648c34b5babb05fbd",
   "countries": [
     {
       "code": "AE",
@@ -79,8 +79,8 @@
       "code": "IN",
       "document_id": "IN",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/IN.json",
-      "revision": "pretio-global-IN-86c2fa6230860975cdcb9b0f",
-      "sha256": "fb132d5e2da729d69edd4521516e57fe389341944982ffe3a666341ca150e987",
+      "revision": "pretio-global-IN-1656ff39f3214c8fc69bd463",
+      "sha256": "f4556e7566dc75da8957eab00643d3516a6d4e57433359295574dbff4d2db238",
       "timezone": "Asia/Kolkata"
     },
     {
@@ -119,8 +119,8 @@
       "code": "NA",
       "document_id": "NA",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/NA.json",
-      "revision": "pretio-global-NA-c73a8ec5660292468f7e057e",
-      "sha256": "537525278c66b22344d5d6c36f92fe02137148f6d40759041ebede508b2647b1",
+      "revision": "pretio-global-NA-579e60392d7b35801fe1aded",
+      "sha256": "a40d5a02b99ef3dc9cb434883da33ac0839de92ee7ac6c5cc888dffd37caed1d",
       "timezone": "Africa/Windhoek"
     },
     {
