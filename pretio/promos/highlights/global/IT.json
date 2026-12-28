@@ -3,51 +3,25 @@
   "schema_version": 2,
   "country": "IT",
   "currency": "EUR",
-  "revision": "pretio-global-IT-04cbb8506d1b3efdbac8f6e1",
-  "generated_at": "2026-12-24T01:59:58Z",
+  "revision": "pretio-global-IT-58af1077b1903fdac60c0ff3",
+  "generated_at": "2026-12-28T23:01:35Z",
   "items": [
     {
-      "id": "conad-it-sardinia-pomodori-secchi-270g-20261214",
+      "id": "conad-it-sardinia-cracker-leggeri-230g-20261229",
       "catalog_id": "conad-it-volantini",
       "retailer": "Conad",
-      "product_name": "Sapori & Dintorni Conad Pomodori secchi di Calabria sottolio 270 g (Carta Conad, selected Sardinia stores)",
-      "normal_price": "2.89",
-      "promo_price": "2.55",
+      "product_name": "Piacersi Conad Cracker Leggeri 230 g (Carta Conad; Olbia Via Galvani, Sestu Via Iglesias)",
+      "normal_price": "1.29",
+      "promo_price": "1.00",
       "currency": "EUR",
-      "image_url": "https://www.conad.it/assets/products/8003170098992/ID-Shot.jpeg/renditions/medium.jpeg",
-      "source_url": "https://www.conad.it/assets/common/volantini/cno/v20262/20262626psuperstoresardegna.pdf#page=20",
-      "observed_at": "2026-12-24T01:59:58Z",
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-28",
-      "package_size": "270 g",
+      "image_url": "https://www.conad.it/assets/products/8003170039490/ID-Shot.jpeg/renditions/medium.jpeg",
+      "source_url": "https://www.conad.it/assets/common/volantini/cno/v20262/20262627pconadsardegna.pdf?_u=4a23159ab09e9c88358b9454895c8277ceb76331#page=15",
+      "observed_at": "2026-12-28T23:01:34Z",
+      "brand": "Conad Piacersi",
+      "package_size": "230 g",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-05",
       "locations": [
-        {
-          "type": "city",
-          "country_code": "IT",
-          "country": "Italy",
-          "province_code": "geonames:2523228",
-          "province": "Sardinia",
-          "city_code": "geonames:2525473",
-          "city": "Cagliari"
-        },
-        {
-          "type": "city",
-          "country_code": "IT",
-          "country": "Italy",
-          "province_code": "geonames:2523228",
-          "province": "Sardinia",
-          "city_code": "geonames:2524533",
-          "city": "Iglesias"
-        },
-        {
-          "type": "city",
-          "country_code": "IT",
-          "country": "Italy",
-          "province_code": "geonames:2523228",
-          "province": "Sardinia",
-          "city_code": "geonames:3172154",
-          "city": "Nuoro"
-        },
         {
           "type": "city",
           "country_code": "IT",
@@ -63,17 +37,8 @@
           "country": "Italy",
           "province_code": "geonames:2523228",
           "province": "Sardinia",
-          "city_code": "geonames:2523665",
-          "city": "Quartu Sant'Elena"
-        },
-        {
-          "type": "city",
-          "country_code": "IT",
-          "country": "Italy",
-          "province_code": "geonames:2523228",
-          "province": "Sardinia",
-          "city_code": "geonames:3167096",
-          "city": "Sassari"
+          "city_code": "geonames:2523136",
+          "city": "Sestu"
         }
       ]
     }
