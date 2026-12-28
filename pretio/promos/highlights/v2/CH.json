@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-highlights-v2-CH-20261228T074138Z",
-  "generated_at": "2026-12-28T07:41:38Z",
+  "revision": "pretio-highlights-v2-CH-20261228T190432Z",
+  "generated_at": "2026-12-28T19:04:32Z",
   "items": [
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
@@ -16,7 +16,9 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/4kjTjv75tJCoCDBSj2Sn8XZeQeqHQPeYcTdJ--EOOSo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DRjdGNzg2QzVEODcyRjlBMUZBN0ZBODA/3QzhGRDVEMDlCQzM4QkQ1RTYwNTc1OTlEQjhGQzRFMjFEMDQ2OTVBLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/fendant-du-valais-aoc/p10064018",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
@@ -36,8 +38,10 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/drWd17j8spi-KHpQVYY49ucbDrzkwx5FsPBArmiUY58/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80M0Q0M0REMkI1MzA1OUNEQTM0RjFDMDk/zRjlBRjk5NDc1RkQ1MzcxQkYxOTNFNEQ1QTI2OUE5QkQyQkI0RTRDLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/allini-secco-rosato-bianco/p10064036",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
       "brand": "ALLINI",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
@@ -57,7 +61,9 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/Zg8Mnf8-5AO8ql5g80FCE18ThRfDAKCqviY6BpALSDQ/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMjBCMzVFMjQ3MDIyNzhCQ0RGMjNGNzB/GNjQwREI1M0M5ODMzOUJERjZDODYyMTcxNkU3RjQwM0U0NzZGRjY1LnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/mango/p10063932",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
@@ -77,8 +83,10 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/YiM1sHP4rCqd4rlTH658s3_IBZcmnjyexMkFL151GVg/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9EQzdFNDRBM0Q2N0IyNEE0QTE2QzU5QUE/1RjJDNDk4RUMzQTMyN0E0NzEyODY0NUM4MDg2RTYyMEEwRTgyRTlBLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063850",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
       "brand": "LIVARNO",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
@@ -98,8 +106,10 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/j-H_ivZPnYScYF_RoQhTOlKuXVPTC6chdheAyYlvm6U/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS80OEY2QzM2QUFGOTM1QjEyQTUyQjJCQ0J/EODYyNEMwRDU2OTVBREU4NDVBNjMyRjY1Rjg3RkNCNkJERkMyRkUyLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063848",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
       "brand": "LIVARNO",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
@@ -119,8 +129,10 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/Tqe_bRgxnebGnEQhFOmvj6kUkDsRRQT5zw58wFEHgF0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yQkIzODAxNDVFOTk5NjQwRENGMjNEMTI/wQkI2MUU2RUQ2MENGNjdDQzc0MjhDNkQxQjVBRkEwNkMzNERBRTlDLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/livarno-jersey-fixleintuch/p10063849",
-      "observed_at": "2026-12-28T07:41:35Z",
+      "observed_at": "2026-12-28T19:04:31Z",
       "brand": "LIVARNO",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png",
       "locations": [
         {
