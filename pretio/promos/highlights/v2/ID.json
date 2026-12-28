@@ -3,9 +3,84 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261228T143540Z",
-  "generated_at": "2026-12-28T14:35:40Z",
+  "revision": "pretio-highlights-v2-ID-20261228T150600Z",
+  "generated_at": "2026-12-28T15:06:00Z",
   "items": [
+    {
+      "id": "chandra-haan-brownies-pouch-230g-20261125",
+      "catalog_id": "chandra-superstore-id-lampung-promos",
+      "retailer": "Chandra Superstore",
+      "product_name": "Haan Brownies Pouch 230 g (Chandra & Chamart; cek stok)",
+      "normal_price": "21400",
+      "promo_price": "18200",
+      "currency": "IDR",
+      "image_url": "https://res.cloudinary.com/carnaf-id/image/upload/fl_progressive,fl_lossy,c_fill,q_auto:best,w_1200/haan/product/z8fspanuypmvgnkwx7yy.png",
+      "source_url": "https://toserbachandra.co.id/uploads/promotion/supermarket_ecatalog/MAILERCETAK_FAMILYTIME_25November2026s.d3Januari2027_251126103357.pdf",
+      "observed_at": "2026-12-28T13:11:17Z",
+      "brand": "Haan",
+      "package_size": "230 g",
+      "valid_from": "2026-11-25",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "18",
+          "province": "Lampung"
+        }
+      ]
+    },
+    {
+      "id": "chandra-nutrijell-coklat-20261125",
+      "catalog_id": "chandra-superstore-id-lampung-promos",
+      "retailer": "Chandra Superstore",
+      "product_name": "Nutrijell Coklat 30 g (Chandra & Chamart; cek stok)",
+      "normal_price": "7400",
+      "promo_price": "6900",
+      "currency": "IDR",
+      "image_url": "https://www.forisa.co.id/images/product/Nutrijell_variant_Coklat.png",
+      "source_url": "https://toserbachandra.co.id/uploads/promotion/supermarket_ecatalog/MAILERCETAK_FAMILYTIME_25November2026s.d3Januari2027_251126103357.pdf",
+      "observed_at": "2026-12-28T14:31:00Z",
+      "brand": "Nutrijell",
+      "package_size": "30 g",
+      "valid_from": "2026-11-25",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "18",
+          "province": "Lampung"
+        }
+      ]
+    },
+    {
+      "id": "chandra-nutrijell-kelapa-muda-20261125",
+      "catalog_id": "chandra-superstore-id-lampung-promos",
+      "retailer": "Chandra Superstore",
+      "product_name": "Nutrijell Kelapa Muda 15 g (Chandra & Chamart; cek stok)",
+      "normal_price": "6250",
+      "promo_price": "5800",
+      "currency": "IDR",
+      "image_url": "https://www.forisa.co.id/images/product/Nutrijell_variant_Kelap%20Muda.png",
+      "source_url": "https://toserbachandra.co.id/uploads/promotion/supermarket_ecatalog/MAILERCETAK_FAMILYTIME_25November2026s.d3Januari2027_251126103357.pdf",
+      "observed_at": "2026-12-28T14:31:00Z",
+      "brand": "Nutrijell",
+      "package_size": "15 g",
+      "valid_from": "2026-11-25",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "18",
+          "province": "Lampung"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
@@ -1005,31 +1080,6 @@
         }
       ],
       "barcode": "8993560026035"
-    },
-    {
-      "id": "chandra-haan-brownies-pouch-230g-20261125",
-      "catalog_id": "chandra-superstore-id-lampung-promos",
-      "retailer": "Chandra Superstore",
-      "product_name": "Haan Brownies Pouch 230 g (Chandra & Chamart; cek stok)",
-      "normal_price": "21400",
-      "promo_price": "18200",
-      "currency": "IDR",
-      "image_url": "https://res.cloudinary.com/carnaf-id/image/upload/fl_progressive,fl_lossy,c_fill,q_auto:best,w_1200/haan/product/z8fspanuypmvgnkwx7yy.png",
-      "source_url": "https://toserbachandra.co.id/uploads/promotion/supermarket_ecatalog/MAILERCETAK_FAMILYTIME_25November2026s.d3Januari2027_251126103357.pdf",
-      "observed_at": "2026-12-28T13:11:17Z",
-      "brand": "Haan",
-      "package_size": "230 g",
-      "valid_from": "2026-11-25",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "18",
-          "province": "Lampung"
-        }
-      ]
     },
     {
       "id": "grandlucky-id-hortex-apple-1l",
