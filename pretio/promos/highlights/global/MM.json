@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MM",
   "currency": "MMK",
-  "revision": "pretio-global-MM-d7915915019d9b6af92dae03",
-  "generated_at": "2026-12-28T08:16:09Z",
+  "revision": "pretio-global-MM-6a05c8524b934ea638c7399d",
+  "generated_at": "2026-12-28T14:35:41Z",
   "items": [
     {
       "id": "citymart-mm-premier-aharra-cereal-500g-20261217",
@@ -60,7 +60,7 @@
       "currency": "MMK",
       "image_url": "https://myzaay.com/cdn/shop/products/Millamilk180x4pc.jpg?v=1646038503",
       "source_url": "https://myzaay.com/products/milla-sweetened-flavoured-milk-180ml-4pcs",
-      "observed_at": "2026-12-28T08:14:39Z",
+      "observed_at": "2026-12-28T14:30:29Z",
       "package_size": "4 × 180 ml",
       "locations": [
         {
