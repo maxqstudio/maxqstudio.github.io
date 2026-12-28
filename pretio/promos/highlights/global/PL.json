@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-3527cec3b0840c39eeef1c09",
-  "generated_at": "2026-12-27T23:31:44Z",
+  "revision": "pretio-global-PL-0bd8a3ddbae6a97253ce3096",
+  "generated_at": "2026-12-28T07:37:40Z",
   "items": [
     {
       "id": "obs24-uchowanca-pl-2266",
@@ -26,52 +26,6 @@
           "province": "Silesia",
           "city_code": "geonames:3103402",
           "city": "Bielsko-Biala"
-        }
-      ]
-    },
-    {
-      "id": "obs24-dht-pl-8635",
-      "catalog_id": "dht-online-pl-warsaw-promotions",
-      "retailer": "DHT Online",
-      "product_name": "Aviko Churros 300 g (online, Warsaw pickup; 30-day low 12.99 PLN)",
-      "normal_price": "12.99",
-      "promo_price": "9.66",
-      "currency": "PLN",
-      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
-      "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-27T18:30:17Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:858787",
-          "province": "Mazovia",
-          "city_code": "geonames:756135",
-          "city": "Warsaw"
-        }
-      ]
-    },
-    {
-      "id": "obs24-dht-pl-11370",
-      "catalog_id": "dht-online-pl-warsaw-promotions",
-      "retailer": "DHT Online",
-      "product_name": "Aviko Sweet Potato Fries 450 g (online, Warsaw pickup; 30-day low 19.99 PLN)",
-      "normal_price": "19.99",
-      "promo_price": "16.36",
-      "currency": "PLN",
-      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
-      "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-27T18:30:21Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:858787",
-          "province": "Mazovia",
-          "city_code": "geonames:756135",
-          "city": "Warsaw"
         }
       ]
     },
@@ -132,6 +86,52 @@
       "package_size": "1 L",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-01",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-8635",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Churros 300 g (online, Warsaw pickup; 30-day low 12.99 PLN)",
+      "normal_price": "12.99",
+      "promo_price": "9.66",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
+      "observed_at": "2026-12-28T07:35:05Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-11370",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Sweet Potato Fries 450 g (online, Warsaw pickup; 30-day low 19.99 PLN)",
+      "normal_price": "19.99",
+      "promo_price": "16.36",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
+      "observed_at": "2026-12-28T07:35:11Z",
       "locations": [
         {
           "type": "city",
