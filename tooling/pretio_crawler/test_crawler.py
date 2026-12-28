@@ -143,6 +143,24 @@ class CrawlerAdapterTests(unittest.TestCase):
                                detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
             self.assertEqual(discounted.normal_price, "2.99")
 
+    def test_uchowanca_follows_bounded_official_pagination(self):
+        from tooling.pretio_crawler.adapters import pl_uchowanca as m
+        a = m.PlUchowancaAdapter()
+        def card(sku):
+            return f'<div data-product-id="{sku}" class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"></div>'
+        first = '<a href="/pl/promotions/2">2</a><a href="/pl/promotions/99">99</a><a href="https://evil.example/pl/promotions/3">bad</a>'
+        second = card("43075") + '<a href="/pl/promotions/3">3</a><a href="/pl/promotions/1">1</a>'
+        third = card("2266")
+        with patch.object(m, "http_get_text", side_effect=[first, second, third]) as get, patch.object(m.time, "sleep"):
+            self.assertEqual(a.promotion_pages(), {"43075": second, "2266": third})
+            self.assertEqual([call.args[0] for call in get.call_args_list], [m.LISTING, m.LISTING+"/2", m.LISTING+"/3"])
+        with patch.object(m, "http_get_text", side_effect=[first, second, "missing"]), patch.object(m.time, "sleep"):
+            with self.assertRaisesRegex(ValueError, "membership uncertain"):
+                a.promotion_pages()
+        with patch.object(m, "http_get_text", return_value=card("2266")*2), patch.object(m.time, "sleep"):
+            with self.assertRaisesRegex(ValueError, "membership ambiguous"):
+                a.promotion_pages()
+
     def test_cyk_penang_only_fixed_own_price_city_and_exact_sku(self):
         a = MyCykPenangAdapter()
         sku = "PG-11343"
