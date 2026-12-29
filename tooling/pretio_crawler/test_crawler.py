@@ -1552,3 +1552,62 @@ class ClSantaIsabelAdapterTest(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     a.parse(bad,key,loc,"2026-12-29T05:30:00Z")
             self.assertIsNone(a.parse(page(p).replace("InStock","OutOfStock"),key,loc,"2026-12-29T05:30:00Z"))
+
+
+class PfTahitiPasCherAdapterTest(unittest.TestCase):
+    def test_price_date_and_identity(self):
+        from datetime import date
+        from tooling.pretio_crawler.adapters.pf_tahiti_pas_cher import PfTahitiPasCherAdapter, REVIEWED, BASE, LOCATION
+        a = PfTahitiPasCherAdapter()
+        sku = "099096"
+        row_id, url = REVIEWED[sku]
+        p = {"@type":"Product","@id":url+"#product","url":url,"sku":sku,"name":"BOWLING BOIS",
+             "image":BASE+"/wp-content/uploads/099096.jpg",
+             "offers":[{"@type":"Offer","url":url,"priceCurrency":"XPF","price":"2490",
+                        "availability":"https://schema.org/InStock","priceValidUntil":"2026-12-31",
+                        "seller":{"name":"TAHITI PAS CHER","url":BASE},
+                        "priceSpecification":[
+                            {"@type":"UnitPriceSpecification","price":"2490","priceCurrency":"XPF","validThrough":"2026-12-31"},
+                            {"@type":"UnitPriceSpecification","price":"3290","priceCurrency":"XPF","priceType":"https://schema.org/ListPrice"}]}]}
+        def page():
+            return ('<script type="application/ld+json">'+json.dumps({"@graph":[p]})+'</script>'
+                '<del aria-hidden="true"><span class="woocommerce-Price-amount amount"><bdi>3290<span class="woocommerce-Price-currencySymbol" translate="no">F</span></bdi></span></del>'
+                '<ins aria-hidden="true"><span class="woocommerce-Price-amount amount"><bdi>2490<span class="woocommerce-Price-currencySymbol" translate="no">F</span></bdi></span></ins>'
+                '<p class="stock in-stock">En stock</p>')
+        today, observed = date(2026,12,29), "2026-12-29T07:30:00Z"
+        row = a.parse(page(), url, today, observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.valid_until,row.locations),
+                         (row_id,"3290","2490","2026-12-31",[LOCATION]))
+        self.assertIsNone(a.parse(page(),url,date(2027,1,1),observed))
+        self.assertIsNone(a.parse(page().replace("InStock","OutOfStock"),url,today,observed))
+        for bad in [page().replace("3290<span","3390<span"),page().replace("099096.jpg","199096.jpg"),
+                    page().replace('"priceCurrency": "XPF"','"priceCurrency": "USD"'),
+                    page().replace('TAHITI PAS CHER','Unknown')]:
+            with self.assertRaises(ValueError):
+                a.parse(bad,url,today,observed)
+
+    def test_access_failure_stops_new_discovery(self):
+        from datetime import date
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from urllib.error import HTTPError
+        from unittest.mock import patch
+        from tooling.pretio_crawler.adapters import pf_tahiti_pas_cher as m
+        a = m.PfTahitiPasCherAdapter()
+        urls = (m.BASE+"/boutique/a/one/", m.BASE+"/boutique/a/two/")
+        listing = "".join(f'<a href="{u}">item</a>' for u in urls)
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root/"pretio/promos/highlights/global").mkdir(parents=True)
+            (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[{"id":a.catalog_id,"url":m.CATALOG,"locations":[m.LOCATION]}]}))
+            (root/"pretio/promos/highlights/global/PF.json").write_text('{"items":[]}')
+            for code in (403, 429, 503):
+                with patch.object(m, "_page", side_effect=[listing, HTTPError(urls[0],code,"denied",None,None)]) as page, patch.object(m, "sleep"):
+                    with self.assertRaises(HTTPError):
+                        a.fetch(root,date(2026,12,29))
+                    self.assertEqual(page.call_count,2)
+            from types import SimpleNamespace
+            with patch.object(m,"_page", side_effect=[listing,"detail"]), patch.object(m,"sleep"), patch.object(a,"parse", return_value=SimpleNamespace(image_url=m.BASE+"/wp-content/uploads/099096.jpg")) as parse, patch.object(m,"_image_live",return_value=False):
+                with self.assertRaises(m._ImageUnavailable):
+                    a.fetch(root,date(2026,12,29))
+                self.assertEqual(parse.call_count,1)
