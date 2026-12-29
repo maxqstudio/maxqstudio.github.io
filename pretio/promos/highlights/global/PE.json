@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-0e9932eef04aebcd36ca2885",
-  "generated_at": "2026-12-28T23:26:37Z",
+  "revision": "pretio-global-PE-83e2ec35c3e00683b8c74158",
+  "generated_at": "2026-12-29T01:01:36Z",
   "items": [
     {
       "id": "obs24-metro-pe-39182755",
@@ -72,6 +72,50 @@
           "province": "Lima Province",
           "city_code": "geonames:3936456",
           "city": "Lima"
+        }
+      ]
+    },
+    {
+      "id": "plazavea-pe-12615056",
+      "catalog_id": "plazavea-pe-national",
+      "retailer": "Plaza Vea",
+      "product_name": "Mini Donuts Congelados POPPIES Trío Paquete 9un (precio folleto; regular web; max. 5 ud.)",
+      "normal_price": "18.90",
+      "promo_price": "17.90",
+      "currency": "PEN",
+      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36727069-450-450/20715427.jpg?v=639293246767070000",
+      "source_url": "https://catalogos.plazavea.com.pe/guia-de-compras/diciembre/especiales/Especial-A%C3%B1o-Nuevo/1512",
+      "observed_at": "2026-12-29T01:01:32Z",
+      "package_size": "9 un.",
+      "valid_from": "2026-12-26",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "country": "Peru",
+          "type": "country",
+          "country_code": "PE"
+        }
+      ]
+    },
+    {
+      "id": "plazavea-pe-10056688",
+      "catalog_id": "plazavea-pe-national",
+      "retailer": "Plaza Vea",
+      "product_name": "Cocktail Premium VALLEALTO Bolsa 250g (precio folleto; regular web; max. 5 ud.)",
+      "normal_price": "18.90",
+      "promo_price": "13.20",
+      "currency": "PEN",
+      "image_url": "https://plazavea.vteximg.com.br/arquivos/ids/36400144-450-450/20206091.jpg?v=639274182357900000",
+      "source_url": "https://catalogos.plazavea.com.pe/guia-de-compras/diciembre/especiales/Especial-A%C3%B1o-Nuevo/1512",
+      "observed_at": "2026-12-29T01:01:34Z",
+      "package_size": "250g",
+      "valid_from": "2026-12-26",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "country": "Peru",
+          "type": "country",
+          "country_code": "PE"
         }
       ]
     }
