@@ -1611,3 +1611,41 @@ class PfTahitiPasCherAdapterTest(unittest.TestCase):
                 with self.assertRaises(m._ImageUnavailable):
                     a.fetch(root,date(2026,12,29))
                 self.assertEqual(parse.call_count,1)
+
+
+class RoLorimerAdapterTest(unittest.TestCase):
+    def test_exact_reviewed_pdp_and_campaign(self):
+        import json
+        from datetime import date
+        from html import escape
+        from tooling.pretio_crawler.adapters.ro_lorimer import RoLorimerAdapter, REVIEWED, BASE, LOCATION, _dates
+        a=RoLorimerAdapter()
+        start,end=_dates("Oferte valabile în perioada 2 DECEMBRIE 2026 - 11 IANUARIE 2027, în limita stocului disponibil.")
+        self.assertEqual((start,end),(date(2026,12,2),date(2027,1,11)))
+        with self.assertRaises(ValueError):
+            _dates("Oferte valabile în perioada 2 DECEMBRIE 2026 - 11 IANUARIE 2028, în limita stocului disponibil.")
+        for sku,(slug,title,qty,filename,*_) in REVIEWED.items():
+            url=BASE+"/product/"+slug+"/"
+            image=BASE+"/wp-content/uploads/2026/12/"+filename
+            listing=f'<a href="{url}">product</a>'
+            p={"@type":"Product","@id":url+"#product","url":url,"sku":sku,"name":title,"description":"CANTITATE: "+qty,
+               "image":image,"offers":[{"url":url,"priceCurrency":"RON","price":"8.49","availability":"https://schema.org/InStock",
+               "seller":{"name":"LORIMER Supermarket »","url":BASE},
+               "priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"RON","price":"11.30","priceType":"https://schema.org/ListPrice"},
+               {"@type":"UnitPriceSpecification","priceCurrency":"RON","price":"8.49"}]}]}
+            detail='<script type="application/ld+json">'+json.dumps({"@graph":[p]})+'</script>'
+            detail+=f'<h1 class="product_title entry-title">{escape(title)}</h1><p class="price">'
+            for tag,v in [("del","11,30"),("ins","8,49")]:
+                detail+=f'<{tag} aria-hidden="true"><span class="amount"><bdi>{v}&nbsp;<span>lei</span></bdi></span></{tag}>'
+            detail+='</p><a href="'+BASE+'/product-category/promotii-lunare/" rel="tag">Monthly</a>'
+            args=(sku,start,end,"2026-12-29T15:30:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.valid_until,row.locations,row.image_url),("11.30","8.49","2027-01-11",[LOCATION],image))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            self.assertIsNone(a.parse(listing,detail.replace("ListPrice","OtherPrice"),*args))
+            for broken in [detail.replace("11,30","12,30"),detail.replace("RON","USD"),
+                           detail.replace(image,"https://example.com/a.png"),detail.replace("CANTITATE: ","OTHER: "),
+                           detail.replace('rel="tag"','rel="else"')]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,broken,*args)

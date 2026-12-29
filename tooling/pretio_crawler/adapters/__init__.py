@@ -20,6 +20,7 @@ from .pl_uchowanca import PlUchowancaAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
 from .ro_zed import RoZedAdapter
+from .ro_lorimer import RoLorimerAdapter
 from .na_beares import NaBearesAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
@@ -51,6 +52,7 @@ ALL_ADAPTERS = [
     PlDhtAdapter(),
     PlGustoAdapter(),
     RoZedAdapter(),
+    RoLorimerAdapter(),
     NaBearesAdapter(),
     InAkkadiRootsAdapter(),
     PeMetroAdapter(),
