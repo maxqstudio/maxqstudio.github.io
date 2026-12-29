@@ -1,4 +1,4 @@
-"""Refresh the three verified ZED online single-item promotions."""
+"""Refresh reviewed ZED online single-item promotions."""
 from __future__ import annotations
 
 import json
@@ -19,6 +19,8 @@ REVIEWED = {
     "E8700216804936": ("ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936", "Ariel All in One PODS Color, 65 spălări – detergent capsule", "Ariel", "65 capsules", "8700216804936", "50719a9074cd1447a3113cb1ac41346ff777ae1b102c9017bf6320967bb09898"),
     "E5941200003482": ("ground-coffee-kronung-alintaroma-250-g", "Jacobs Krönung Alintaroma, 250 g – cafea măcinată", "Jacobs", "250 g", "5941200003482", "0a3177847d188013829f002dc3e18ac91c55157990c33c777db6d256356eb50b"),
     "ZP-PTPXNX88N4": ("lindt-lindor-asortate-337-g-praline", "Lindt Lindor asortate, 337 g – praline", "Lindt", "337 g", None, "9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9"),
+    "ZP-YW6NNCG1PV": ("sanitary-pads-ultra-normal-size-1-40-pcs", "Always Ultra Normal, mărimea 1, 40 buc – absorbante", "Always", "40 pcs", None, "fc1e30e266422ef53bbf8ce002d5139c5abc5965c01590a617fb5682232f716a"),
+    "ZP-JQTCTC3TZZ": ("praline-375-grame", "Ferrero Rocher, 30 buc, 375 g – praline", "Ferrero Rocher", "375 g / 30 pcs", None, "c9d0a2dda302f17ce71b21ff7895f944d1e2cca830c6c7e04e730bbb0233cbdd"),
 }
 
 

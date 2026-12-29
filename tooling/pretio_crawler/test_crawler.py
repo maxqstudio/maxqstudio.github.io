@@ -1438,6 +1438,9 @@ class RoZedAdapterTest(unittest.TestCase):
         import json
         from tooling.pretio_crawler.adapters.ro_zed import RoZedAdapter, REVIEWED, BASE, LOCATION
         adapter = RoZedAdapter()
+        self.assertEqual(adapter.max_items, 5)
+        self.assertEqual(REVIEWED["ZP-YW6NNCG1PV"][3], "40 pcs")
+        self.assertEqual(REVIEWED["ZP-JQTCTC3TZZ"][3], "375 g / 30 pcs")
         for sku, (slug, title, brand, size, barcode, image_id) in REVIEWED.items():
             path = "/products/" + slug
             url = BASE + path
