@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RO",
   "currency": "RON",
-  "revision": "pretio-global-RO-260de6bcda3ffa902aa6f8e4",
-  "generated_at": "2026-12-29T11:37:25Z",
+  "revision": "pretio-global-RO-13a10e9db8724ca1c82f7098",
+  "generated_at": "2026-12-29T15:04:19Z",
   "items": [
     {
       "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
@@ -55,90 +55,6 @@
           "province": "Bucharest",
           "city_code": "geonames:683506",
           "city": "Bucharest"
-        }
-      ]
-    },
-    {
-      "id": "lorimer-ro-8005121214437",
-      "catalog_id": "lorimer-ro-pascani-promotii",
-      "retailer": "LORIMER",
-      "product_name": "Divella Cà Cao biscuiți 400 g (Pașcani; în limita stocului)",
-      "normal_price": "11.30",
-      "promo_price": "8.49",
-      "currency": "RON",
-      "source_url": "https://lorimermarket.ro/product/divella-biscuiti-ca-cao/",
-      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/divella-ca-cao.png",
-      "observed_at": "2026-12-27T18:10:07Z",
-      "valid_from": "2026-12-02",
-      "valid_until": "2027-01-11",
-      "brand": "Divella",
-      "package_size": "400 g",
-      "barcode": "8005121214437",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "RO",
-          "country": "Romania",
-          "province_code": "geonames:675809",
-          "province": "Iași County",
-          "city_code": "geonames:6945426",
-          "city": "Paşcani"
-        }
-      ]
-    },
-    {
-      "id": "lorimer-ro-5902802540225",
-      "catalog_id": "lorimer-ro-pascani-promotii",
-      "retailer": "LORIMER",
-      "product_name": "Luxia hârtie copt siliconată 10 coli (Pașcani; în limita stocului)",
-      "normal_price": "3.70",
-      "promo_price": "2.49",
-      "currency": "RON",
-      "source_url": "https://lorimermarket.ro/product/luxia-hartie-copt-siliconata/",
-      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/hartie-copt.png",
-      "observed_at": "2026-12-27T18:10:07Z",
-      "valid_from": "2026-12-02",
-      "valid_until": "2027-01-11",
-      "brand": "Luxia",
-      "package_size": "10 coli",
-      "barcode": "5902802540225",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "RO",
-          "country": "Romania",
-          "province_code": "geonames:675809",
-          "province": "Iași County",
-          "city_code": "geonames:6945426",
-          "city": "Paşcani"
-        }
-      ]
-    },
-    {
-      "id": "lorimer-ro-5941300011851",
-      "catalog_id": "lorimer-ro-pascani-promotii",
-      "retailer": "LORIMER",
-      "product_name": "Boromir cozonac cacao & rahat 500 g (Pașcani; în limita stocului)",
-      "normal_price": "16.90",
-      "promo_price": "15.49",
-      "currency": "RON",
-      "source_url": "https://lorimermarket.ro/product/boromir-cozonac-cacao-rahat/",
-      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/cozonac-rahat.png",
-      "observed_at": "2026-12-27T18:10:07Z",
-      "valid_from": "2026-12-02",
-      "valid_until": "2027-01-11",
-      "brand": "Boromir",
-      "package_size": "500 g",
-      "barcode": "5941300011851",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "RO",
-          "country": "Romania",
-          "province_code": "geonames:675809",
-          "province": "Iași County",
-          "city_code": "geonames:6945426",
-          "city": "Paşcani"
         }
       ]
     },
@@ -246,6 +162,144 @@
           "type": "country",
           "country_code": "RO",
           "country": "Romania"
+        }
+      ]
+    },
+    {
+      "id": "lorimer-ro-8005121214437",
+      "catalog_id": "lorimer-ro-pascani-promotii",
+      "retailer": "LORIMER",
+      "product_name": "Divella Cà Cao biscuiți 400 g (Pașcani; în limita stocului)",
+      "normal_price": "11.30",
+      "promo_price": "8.49",
+      "currency": "RON",
+      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/divella-ca-cao.png",
+      "source_url": "https://lorimermarket.ro/product/divella-biscuiti-ca-cao/",
+      "observed_at": "2026-12-27T18:10:07Z",
+      "brand": "Divella",
+      "package_size": "400 g",
+      "valid_from": "2026-12-02",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
+        }
+      ],
+      "barcode": "8005121214437"
+    },
+    {
+      "id": "lorimer-ro-5902802540225",
+      "catalog_id": "lorimer-ro-pascani-promotii",
+      "retailer": "LORIMER",
+      "product_name": "Luxia hârtie copt siliconată 10 coli (Pașcani; în limita stocului)",
+      "normal_price": "3.70",
+      "promo_price": "2.49",
+      "currency": "RON",
+      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/hartie-copt.png",
+      "source_url": "https://lorimermarket.ro/product/luxia-hartie-copt-siliconata/",
+      "observed_at": "2026-12-27T18:10:07Z",
+      "brand": "Luxia",
+      "package_size": "10 coli",
+      "valid_from": "2026-12-02",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
+        }
+      ],
+      "barcode": "5902802540225"
+    },
+    {
+      "id": "lorimer-ro-5941300011851",
+      "catalog_id": "lorimer-ro-pascani-promotii",
+      "retailer": "LORIMER",
+      "product_name": "Boromir cozonac cacao & rahat 500 g (Pașcani; în limita stocului)",
+      "normal_price": "16.90",
+      "promo_price": "15.49",
+      "currency": "RON",
+      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/cozonac-rahat.png",
+      "source_url": "https://lorimermarket.ro/product/boromir-cozonac-cacao-rahat/",
+      "observed_at": "2026-12-27T18:10:07Z",
+      "brand": "Boromir",
+      "package_size": "500 g",
+      "valid_from": "2026-12-02",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
+        }
+      ],
+      "barcode": "5941300011851"
+    },
+    {
+      "id": "lorimer-ro-4014400400007",
+      "catalog_id": "lorimer-ro-pascani-promotii",
+      "retailer": "LORIMER",
+      "product_name": "Toffifee bomboane 125 g (Pașcani; în limita stocului)",
+      "normal_price": "13.20",
+      "promo_price": "10.79",
+      "currency": "RON",
+      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/BOMB.TOFFIFEE-125G.png",
+      "source_url": "https://lorimermarket.ro/product/toffifee-bomboane/",
+      "observed_at": "2026-12-29T15:04:17Z",
+      "brand": "Toffifee",
+      "package_size": "125 g",
+      "valid_from": "2026-12-02",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
+        }
+      ]
+    },
+    {
+      "id": "lorimer-ro-5997347541318",
+      "catalog_id": "lorimer-ro-pascani-promotii",
+      "retailer": "LORIMER",
+      "product_name": "Mogyi popcorn unt 170 g (Pașcani; în limita stocului)",
+      "normal_price": "4.80",
+      "promo_price": "4.19",
+      "currency": "RON",
+      "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/popcorn-unt.png",
+      "source_url": "https://lorimermarket.ro/product/mogyi-porumb-unt/",
+      "observed_at": "2026-12-29T15:04:17Z",
+      "brand": "Mogyi",
+      "package_size": "170 g",
+      "valid_from": "2026-12-02",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:675809",
+          "province": "Iași County",
+          "city_code": "geonames:6945426",
+          "city": "Paşcani"
         }
       ]
     }
