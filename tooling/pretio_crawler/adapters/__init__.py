@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from .cl_super10 import ClSuper10Adapter
+from .cl_santaisabel import ClSantaIsabelAdapter
 from .de_aldi_nord import DeAldiNordAdapter
 from .de_lidl import DeLidlAdapter
 from .es_bioshi import EsBioshiAdapter
@@ -33,6 +34,7 @@ ALL_ADAPTERS = [
     DeAldiNordAdapter(),
     DeLidlAdapter(),
     ClSuper10Adapter(),
+    ClSantaIsabelAdapter(),
     EsBioshiAdapter(),
     EcTiaAdapter(),
     MyCykPenangAdapter(),
