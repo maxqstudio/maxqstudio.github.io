@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-75e33fe7282d435b91e2f1a4",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-global-MY-ed056a393c1861b33250020f",
+  "generated_at": "2026-12-29T21:33:27Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -29,54 +29,6 @@
           "province": "Kuala Lumpur",
           "city_code": "geonames:1735161",
           "city": "Kuala Lumpur"
-        }
-      ]
-    },
-    {
-      "id": "obs24-exhealth-my-c046",
-      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
-      "retailer": "EX Excellence Health",
-      "product_name": "Country Farm Organics Cold Pressed Unrefined Avocado Oil 250 ml (Bayan Lepas online; delivery varies)",
-      "normal_price": "51.20",
-      "promo_price": "47.40",
-      "currency": "MYR",
-      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/avocado3.png",
-      "source_url": "https://exhealth.com.my/product/c046-country-farm-organics-avocado-oil-250ml/",
-      "observed_at": "2026-12-29T08:23:53Z",
-      "package_size": "250 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "MY",
-          "country": "Malaysia",
-          "province_code": "geonames:1733047",
-          "province": "Penang",
-          "city_code": "geonames:1735102",
-          "city": "Bayan Lepas"
-        }
-      ]
-    },
-    {
-      "id": "obs24-exhealth-my-c008",
-      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
-      "retailer": "EX Excellence Health",
-      "product_name": "Country Farm Organics Wildflower Honey 1 kg (Bayan Lepas online; delivery varies)",
-      "normal_price": "47.90",
-      "promo_price": "42.20",
-      "currency": "MYR",
-      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/wflower-honey-single.png",
-      "source_url": "https://exhealth.com.my/product/country-farm-organics-wildflower-honey-1kg/",
-      "observed_at": "2026-12-29T08:23:54Z",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "MY",
-          "country": "Malaysia",
-          "province_code": "geonames:1733047",
-          "province": "Penang",
-          "city_code": "geonames:1735102",
-          "city": "Bayan Lepas"
         }
       ]
     },
@@ -221,6 +173,54 @@
           "province": "Penang",
           "city_code": "geonames:1735106",
           "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exhealth-my-c046",
+      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
+      "retailer": "EX Excellence Health",
+      "product_name": "Country Farm Organics Cold Pressed Unrefined Avocado Oil 250 ml (Bayan Lepas online; delivery varies)",
+      "normal_price": "51.20",
+      "promo_price": "47.40",
+      "currency": "MYR",
+      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/avocado3.png",
+      "source_url": "https://exhealth.com.my/product/c046-country-farm-organics-avocado-oil-250ml/",
+      "observed_at": "2026-12-29T21:33:08Z",
+      "package_size": "250 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735102",
+          "city": "Bayan Lepas"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exhealth-my-c008",
+      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
+      "retailer": "EX Excellence Health",
+      "product_name": "Country Farm Organics Wildflower Honey 1 kg (Bayan Lepas online; delivery varies)",
+      "normal_price": "47.90",
+      "promo_price": "42.20",
+      "currency": "MYR",
+      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/wflower-honey-single.png",
+      "source_url": "https://exhealth.com.my/product/country-farm-organics-wildflower-honey-1kg/",
+      "observed_at": "2026-12-29T21:33:12Z",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735102",
+          "city": "Bayan Lepas"
         }
       ]
     }
