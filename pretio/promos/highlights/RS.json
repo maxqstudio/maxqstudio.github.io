@@ -1,23 +1,6 @@
 {
   "items": [
     {
-      "id": "lidl-rs-11000797-maitre-jean-pierre-kroasani",
-      "catalog_id": "lidl-rs-country",
-      "retailer": "Lidl Srbija",
-      "product_name": "MAITRE JEAN-PIERRE Kroasani",
-      "normal_price": "217.49",
-      "promo_price": "179.99",
-      "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcp194c2c66ce9240419a88f668a911263f.png",
-      "source_url": "https://www.lidl.rs/p/maitre-jean-pierre-kroasani/p11000797",
-      "observed_at": "2026-12-28T21:58:46Z",
-      "brand": "MAITRE JEAN-PIERRE",
-      "package_size": "5 x 48 g",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30",
-      "logo_url": "https://www.lidl.rs/apple-touch-icon.png"
-    },
-    {
       "id": "lidl-rs-11214272-pilos-adriatikos-beli-sir",
       "catalog_id": "lidl-rs-country",
       "retailer": "Lidl Srbija",
@@ -27,7 +10,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcpc37898652e444cd1b3fec7422f46a619.png",
       "source_url": "https://www.lidl.rs/p/pilos-adriatikos-beli-sir/p11214272",
-      "observed_at": "2026-12-28T21:58:46Z",
+      "observed_at": "2026-12-29T08:25:33Z",
       "brand": "PILOS",
       "package_size": "550 g",
       "valid_from": "2026-12-28",
@@ -51,8 +34,8 @@
       "valid_until": "2026-12-31"
     }
   ],
-  "revision": "pretio-highlights-RS-20261228T215905Z",
-  "generated_at": "2026-12-28T21:59:05Z",
+  "revision": "pretio-highlights-RS-20261229T082534Z",
+  "generated_at": "2026-12-29T08:25:34Z",
   "schema_version": 1,
   "currency": "RSD",
   "country": "RS",
