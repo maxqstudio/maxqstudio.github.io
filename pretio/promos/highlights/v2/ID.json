@@ -3,9 +3,549 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261229T205231Z",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-highlights-v2-ID-20261229T213327Z",
+  "generated_at": "2026-12-29T21:33:27Z",
   "items": [
+    {
+      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033545"
+    },
+    {
+      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033309"
+    },
+    {
+      "id": "tiptop-id-01272400102-coca-cola-soft-drink-original-pet",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Coca Cola Soft Drink Original Pet (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5825",
+      "promo_price": "4000",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01272400102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/coca-cola-soft-drink-original-pet",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "390ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992761002015"
+    },
+    {
+      "id": "tiptop-id-01213200102-acne-med-facial-wash-for-oily-skin-facial-wash",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Acne Med Facial Wash For Oily Skin Facial Wash (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "32850",
+      "promo_price": "22850",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01213200102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/acne-med-facial-wash-for-oily-skin-facial-wash",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "100GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8995232702124"
+    },
+    {
+      "id": "tiptop-id-00373900104-sensodyne-pasta-gigi-fresh-mint",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sensodyne Pasta Gigi Fresh Mint (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "43175",
+      "promo_price": "31475",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00373900104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sensodyne-pasta-gigi-fresh-mint",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "160GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992695705167"
+    },
+    {
+      "id": "tiptop-id-01035790103-cussons-baby-hair-lotion-candle-nut-celery",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Cussons Baby Hair Lotion Candle Nut & Celery (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "40650",
+      "promo_price": "29650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01035790103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cussons-baby-hair-lotion-candle-nut-celery",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998103011875"
+    },
+    {
+      "id": "tiptop-id-00933190102-total-care-mouthwash-natural-anti-bacterial-lemon-he",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Total Care Mouthwash Natural Anti Bacterial Lemon Herbs (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "17000",
+      "promo_price": "12425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00933190102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-lemon-herbs",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8999908255907"
+    },
+    {
+      "id": "tiptop-id-00933180102-total-care-mouthwash-natural-anti-bacterial-cool-min",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Total Care Mouthwash Natural Anti Bacterial Cool Mint (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "17000",
+      "promo_price": "12425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00933180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-cool-mint",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8999908205704"
+    },
+    {
+      "id": "tiptop-id-01263250102-derma-angel-acne-patch-night-absorbent",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Derma Angel Acne Patch Night Absorbent (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "28575",
+      "promo_price": "21431",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01263250102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/derma-angel-acne-patch-night-absorbent",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "12'S",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4719745505126"
+    },
+    {
+      "id": "tiptop-id-00008580102-huki-cotton-buds-adult-pure",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Huki Cotton Buds Adult Pure (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6450",
+      "promo_price": "4925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00008580102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/huki-cotton-buds-adult-pure",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "100'S",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8991003065061"
+    },
+    {
+      "id": "tiptop-id-00384920103-johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Johnson's Baby Wash Top To Toe Hair & Body Baby Bath (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "19150",
+      "promo_price": "14650",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00384920103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "9556006012093"
+    },
+    {
+      "id": "tiptop-id-00567940103-johnsons-baby-bath-milk-rice-hair-body-reffill",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Johnsons Baby Bath Milk+rice Hair & Body Reffill (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "31875",
+      "promo_price": "24625",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00567940103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnsons-baby-bath-milk-rice-hair-body-reffill",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "375ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8850007090267"
+    },
+    {
+      "id": "tiptop-id-01224640102-pantene-shampo-perawatan-rambut-rontok-pump",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Pantene Shampo Perawatan Rambut Rontok Pump (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "144900",
+      "promo_price": "112450",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01224640102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/pantene-shampo-perawatan-rambut-rontok-pump",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "750ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430401111"
+    },
+    {
+      "id": "tiptop-id-01225840106-sedaap-kecap-manis-pouch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sedaap Kecap Manis Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "24675",
+      "promo_price": "19425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01225840106a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sedaap-kecap-manis-pouch",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "1000GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998866202848"
+    },
+    {
+      "id": "tiptop-id-00491890104-cleo-air-mineral-pet",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Cleo Air Mineral Pet (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5575",
+      "promo_price": "4425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00491890104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cleo-air-mineral-pet",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "1500ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8996129800640"
+    },
+    {
+      "id": "tiptop-id-01232180102-syuga-minyak-zaitun",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Syuga Minyak Zaitun (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "50025",
+      "promo_price": "40020",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01232180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/syuga-minyak-zaitun",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "250ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8998183909260"
+    },
+    {
+      "id": "tiptop-id-00117210102-viva-face-milk-cleanser-mengandung-emollient",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Viva Face Milk Cleanser Mengandung Emollient (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "13125",
+      "promo_price": "10500",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00117210102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-milk-cleanser-mengandung-emollient",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992796011235"
+    },
+    {
+      "id": "tiptop-id-00117180102-viva-face-tonic",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Viva Face Tonic (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12075",
+      "promo_price": "9660",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00117180102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-tonic",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "200ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8992796011433"
+    },
+    {
+      "id": "tiptop-id-00467440114-taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Taro Net Snack Petualangan Seaweed Rasa Rumput Laut (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "7750",
+      "promo_price": "6225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00467440114a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "62GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997032680275"
+    },
+    {
+      "id": "tiptop-id-00467430114-taro-net-snack-petualangan-potato-barbecue-rasa-kent",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Taro Net Snack Petualangan Potato Barbecue Rasa Kentang Barbekyu (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "7750",
+      "promo_price": "6225",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00467430114a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-potato-barbecue-rasa-kentang-barbekyu",
+      "observed_at": "2026-12-29T21:33:04Z",
+      "package_size": "62GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997032680299"
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
@@ -537,546 +1077,6 @@
           "country": "Indonesia"
         }
       ]
-    },
-    {
-      "id": "tiptop-id-01272400102-coca-cola-soft-drink-original-pet",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Coca Cola Soft Drink Original Pet (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "5825",
-      "promo_price": "4000",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01272400102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/coca-cola-soft-drink-original-pet",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "390ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8992761002015"
-    },
-    {
-      "id": "tiptop-id-01213200102-acne-med-facial-wash-for-oily-skin-facial-wash",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Acne Med Facial Wash For Oily Skin Facial Wash (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "32850",
-      "promo_price": "22850",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01213200102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/acne-med-facial-wash-for-oily-skin-facial-wash",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "100GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8995232702124"
-    },
-    {
-      "id": "tiptop-id-00373900104-sensodyne-pasta-gigi-fresh-mint",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Sensodyne Pasta Gigi Fresh Mint (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "43175",
-      "promo_price": "31475",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00373900104a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sensodyne-pasta-gigi-fresh-mint",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "160GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8992695705167"
-    },
-    {
-      "id": "tiptop-id-01035790103-cussons-baby-hair-lotion-candle-nut-celery",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Cussons Baby Hair Lotion Candle Nut & Celery (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "40650",
-      "promo_price": "29650",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01035790103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cussons-baby-hair-lotion-candle-nut-celery",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "200ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8998103011875"
-    },
-    {
-      "id": "tiptop-id-00933190102-total-care-mouthwash-natural-anti-bacterial-lemon-he",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Total Care Mouthwash Natural Anti Bacterial Lemon Herbs (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "17000",
-      "promo_price": "12425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00933190102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-lemon-herbs",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "250ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8999908255907"
-    },
-    {
-      "id": "tiptop-id-00933180102-total-care-mouthwash-natural-anti-bacterial-cool-min",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Total Care Mouthwash Natural Anti Bacterial Cool Mint (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "17000",
-      "promo_price": "12425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00933180102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/total-care-mouthwash-natural-anti-bacterial-cool-mint",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "250ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8999908205704"
-    },
-    {
-      "id": "tiptop-id-01263250102-derma-angel-acne-patch-night-absorbent",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Derma Angel Acne Patch Night Absorbent (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "28575",
-      "promo_price": "21431",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01263250102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/derma-angel-acne-patch-night-absorbent",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "12'S",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4719745505126"
-    },
-    {
-      "id": "tiptop-id-00008580102-huki-cotton-buds-adult-pure",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Huki Cotton Buds Adult Pure (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6450",
-      "promo_price": "4925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00008580102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/huki-cotton-buds-adult-pure",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "100'S",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8991003065061"
-    },
-    {
-      "id": "tiptop-id-00384920103-johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Johnson's Baby Wash Top To Toe Hair & Body Baby Bath (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "19150",
-      "promo_price": "14650",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00384920103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnson-s-baby-wash-top-to-toe-hair-body-baby-bath",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "200ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "9556006012093"
-    },
-    {
-      "id": "tiptop-id-00567940103-johnsons-baby-bath-milk-rice-hair-body-reffill",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Johnsons Baby Bath Milk+rice Hair & Body Reffill (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "31875",
-      "promo_price": "24625",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00567940103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/johnsons-baby-bath-milk-rice-hair-body-reffill",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "375ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8850007090267"
-    },
-    {
-      "id": "tiptop-id-01224640102-pantene-shampo-perawatan-rambut-rontok-pump",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Pantene Shampo Perawatan Rambut Rontok Pump (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "144900",
-      "promo_price": "112450",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01224640102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/pantene-shampo-perawatan-rambut-rontok-pump",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "750ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430401111"
-    },
-    {
-      "id": "tiptop-id-01225840106-sedaap-kecap-manis-pouch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Sedaap Kecap Manis Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "24675",
-      "promo_price": "19425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01225840106a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sedaap-kecap-manis-pouch",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "1000GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8998866202848"
-    },
-    {
-      "id": "tiptop-id-00491890104-cleo-air-mineral-pet",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Cleo Air Mineral Pet (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "5575",
-      "promo_price": "4425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00491890104a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/cleo-air-mineral-pet",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "1500ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8996129800640"
-    },
-    {
-      "id": "tiptop-id-01232180102-syuga-minyak-zaitun",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Syuga Minyak Zaitun (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "50025",
-      "promo_price": "40020",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01232180102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/syuga-minyak-zaitun",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "250ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8998183909260"
-    },
-    {
-      "id": "tiptop-id-00117210102-viva-face-milk-cleanser-mengandung-emollient",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Viva Face Milk Cleanser Mengandung Emollient (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "13125",
-      "promo_price": "10500",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00117210102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-milk-cleanser-mengandung-emollient",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "200ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8992796011235"
-    },
-    {
-      "id": "tiptop-id-00117180102-viva-face-tonic",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Viva Face Tonic (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12075",
-      "promo_price": "9660",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00117180102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/viva-face-tonic",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "200ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8992796011433"
-    },
-    {
-      "id": "tiptop-id-00467440114-taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Taro Net Snack Petualangan Seaweed Rasa Rumput Laut (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "7750",
-      "promo_price": "6225",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00467440114a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-seaweed-rasa-rumput-laut",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "62GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997032680275"
-    },
-    {
-      "id": "tiptop-id-00467430114-taro-net-snack-petualangan-potato-barbecue-rasa-kent",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Taro Net Snack Petualangan Potato Barbecue Rasa Kentang Barbekyu (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "7750",
-      "promo_price": "6225",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00467430114a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/taro-net-snack-petualangan-potato-barbecue-rasa-kentang-barbekyu",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "62GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997032680299"
-    },
-    {
-      "id": "tiptop-id-00799770103-ciptadent-pasta-gigi-maxi-complete-5",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Ciptadent Pasta Gigi Maxi Complete 5 (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "11250",
-      "promo_price": "9075",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00799770103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ciptadent-pasta-gigi-maxi-complete-5",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "190GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8998866105071"
-    },
-    {
-      "id": "tiptop-id-00097720106-ciptadent-pasta-gigi-fresh-mint-maxi-plus",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Ciptadent Pasta Gigi Fresh Mint Maxi Plus (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "11250",
-      "promo_price": "9075",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00097720106a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/ciptadent-pasta-gigi-fresh-mint-maxi-plus",
-      "observed_at": "2026-12-28T22:00:15Z",
-      "package_size": "190GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8998866181082"
     },
     {
       "id": "chandra-haan-brownies-pouch-230g-20261125",
