@@ -258,7 +258,10 @@ def make_ch_lidl_adapter() -> LidlSchwarzAdapter:
         retailer="Lidl Schweiz",
         currency="CHF",
         base_url="https://www.lidl.ch",
-        entry_urls=["https://www.lidl.ch/de"],
+        entry_urls=[
+            "https://www.lidl.ch/de",
+            "https://www.lidl.ch/h/de-CH/trockenobst-nuesse/h10096210",
+        ],
         logo_url="https://www.lidl.ch/apple-touch-icon.png",
     )
 
