@@ -2,6 +2,34 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "obs24-santaisabel-cl-1790810",
+      "catalog_id": "santaisabel-country-cl",
+      "retailer": "Santa Isabel",
+      "product_name": "Toalla de Papel Abolengo XL 100 m (online; verifica disponibilidad local)",
+      "normal_price": "4190",
+      "promo_price": "3290",
+      "currency": "CLP",
+      "image_url": "https://santaisabel.vtexassets.com/arquivos/ids/598119-250-250/Toalla-de-Papel-Abolengo-XL-100-m.jpg?v=639156709770230000",
+      "source_url": "https://www.santaisabel.cl/toalla-abolengo-xl-100-mt/p",
+      "observed_at": "2026-12-29T05:31:04Z",
+      "brand": "Abolengo",
+      "package_size": "100 m"
+    },
+    {
+      "id": "obs24-santaisabel-cl-2093265",
+      "catalog_id": "santaisabel-country-cl",
+      "retailer": "Santa Isabel",
+      "product_name": "Papel Higiénico Confort Doble Hoja Rendiplus 60 m 4 un. (online; verifica disponibilidad local)",
+      "normal_price": "3590",
+      "promo_price": "2990",
+      "currency": "CLP",
+      "image_url": "https://santaisabel.vtexassets.com/arquivos/ids/628660-250-250/PAPEL-HIGIENICO.jpg?v=639243963129600000",
+      "source_url": "https://www.santaisabel.cl/papel-higienico-2093265/p",
+      "observed_at": "2026-12-29T05:31:12Z",
+      "brand": "Confort",
+      "package_size": "4 un. x 60 m"
+    },
+    {
       "id": "super10-cl-7842216000190-20260923-club",
       "catalog_id": "super10-country-cl",
       "retailer": "Super10",
@@ -357,34 +385,6 @@
       "observed_at": "2026-12-24T21:02:22Z"
     },
     {
-      "id": "santaisabel-cl-1790810",
-      "catalog_id": "santaisabel-country-cl",
-      "retailer": "Santa Isabel",
-      "product_name": "Toalla de Papel Abolengo XL 100 m (online; verifica disponibilidad local)",
-      "brand": "Abolengo",
-      "package_size": "100 m",
-      "normal_price": "4190",
-      "promo_price": "3290",
-      "currency": "CLP",
-      "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/598119-900-900/Toalla-de-Papel-Abolengo-XL-100-m.jpg",
-      "source_url": "https://www.santaisabel.cl/toalla-abolengo-xl-100-mt/p",
-      "observed_at": "2026-12-24T21:36:20Z"
-    },
-    {
-      "id": "santaisabel-cl-2093265",
-      "catalog_id": "santaisabel-country-cl",
-      "retailer": "Santa Isabel",
-      "product_name": "Papel Higiénico Confort Doble Hoja Rendiplus 60 m 4 un. (online; verifica disponibilidad local)",
-      "brand": "Confort",
-      "package_size": "4 un. x 60 m",
-      "normal_price": "3590",
-      "promo_price": "2990",
-      "currency": "CLP",
-      "image_url": "https://santaisabel.vteximg.com.br/arquivos/ids/628660-900-900/PAPEL-HIGIENICO.jpg",
-      "source_url": "https://www.santaisabel.cl/papel-higienico-2093265/p",
-      "observed_at": "2026-12-24T21:36:20Z"
-    },
-    {
       "id": "lider-cl-00780290000546",
       "catalog_id": "lider-country-cl",
       "retailer": "Lider",
@@ -521,8 +521,8 @@
     }
   ],
   "country": "CL",
-  "generated_at": "2026-12-25T19:21:05Z",
+  "generated_at": "2026-12-29T05:31:14Z",
   "schema": "pretio.product_highlights.v1",
   "currency": "CLP",
-  "revision": "pretio-highlights-CL-20261225T192105Z"
+  "revision": "pretio-highlights-CL-20261229T053114Z"
 }

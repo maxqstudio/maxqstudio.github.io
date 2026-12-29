@@ -1524,3 +1524,28 @@ class NaBearesAdapterTest(unittest.TestCase):
                     a.verify_stock(offer, sku, detail, [])
                 with self.assertRaises(ValueError):
                     a.verify_stock(offer, sku, detail.replace(STOCK_API,"https://example.test/"), data)
+
+
+class ClSantaIsabelAdapterTest(unittest.TestCase):
+    def test_verified_price_stock_and_identity(self):
+        from tooling.pretio_crawler.adapters.cl_santaisabel import ClSantaIsabelAdapter, REVIEWED
+        a = ClSantaIsabelAdapter()
+        loc = [{"type":"country","country":"Chile","country_code":"CL"}]
+        for key,(url,sku,gtin,title,brand,size,image) in REVIEWED.items():
+            p = {"@type":"Product","@id":url,"url":url,"sku":sku,"gtin":gtin,"name":title,
+                 "brand":{"name":brand},"image":[image+"?v=123"],
+                 "offers":{"@type":"Offer","url":url,"priceCurrency":"CLP","price":2990,
+                           "itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock",
+                           "priceSpecification":[{"priceType":"https://schema.org/StrikethroughPrice","priceCurrency":"CLP","price":3590}]}}
+            def page(product):
+                return ('<script type="application/ld+json">'+json.dumps([product])+'</script>'
+                        '<div class="flex items-baseline text-neutral700 gap-2 md:gap-3 font-bold text-2xl lg:text-3xl mt-0">$<!-- -->2.990<span class="text-lg line-through text-grey-dark font-semibold text-2xl">$<!-- -->3.590</span></div>')
+            row = a.parse(page(p),key,loc,"2026-12-29T05:30:00Z")
+            self.assertEqual((row.id,row.normal_price,row.promo_price,row.valid_until,row.locations),
+                             ("obs24-santaisabel-cl-"+key,"3590","2990",None,loc))
+            for bad in [page(p).replace("3.590","3.690"),page(p).replace(sku,"invalid-sku"),
+                        page(p).replace(image,"https://example.org/untrusted.jpg"),
+                        page(p).replace('"priceCurrency": "CLP"','"priceCurrency": "USD"')]:
+                with self.assertRaises(ValueError):
+                    a.parse(bad,key,loc,"2026-12-29T05:30:00Z")
+            self.assertIsNone(a.parse(page(p).replace("InStock","OutOfStock"),key,loc,"2026-12-29T05:30:00Z"))
