@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PF",
   "currency": "XPF",
-  "revision": "pretio-global-PF-20261225T095825Z",
-  "generated_at": "2026-12-25T09:58:25Z",
+  "revision": "pretio-global-PF-b66f20e45386ad7dfe810267",
+  "generated_at": "2026-12-29T20:52:31Z",
   "items": [
     {
       "id": "obs24-tahiti-pas-cher-sapin-pop-up-blanc-rouge-1-5m",
@@ -14,17 +14,17 @@
       "normal_price": "3890",
       "promo_price": "2990",
       "currency": "XPF",
-      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/106808-247x247.png",
+      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/106808.png",
       "source_url": "https://www.tahitipascher.pf/boutique/deco-noel/sapins/sapin-pop-up-blanc-rouge-1-5m/",
-      "observed_at": "2026-12-25T09:58:25Z",
+      "observed_at": "2026-12-29T20:49:35Z",
+      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ],
-      "valid_until": "2026-12-31"
+      ]
     },
     {
       "id": "obs24-tahiti-pas-cher-miroir-ovale",
@@ -36,15 +36,15 @@
       "currency": "XPF",
       "image_url": "https://www.tahitipascher.pf/wp-content/uploads/102445.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/ameublement/miroir-ovale/",
-      "observed_at": "2026-12-25T09:58:25Z",
+      "observed_at": "2026-12-29T20:49:38Z",
+      "valid_until": "2027-01-04",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ],
-      "valid_until": "2027-01-04"
+      ]
     },
     {
       "id": "obs24-tahiti-pas-cher-bowling-bois",
@@ -54,17 +54,17 @@
       "normal_price": "3290",
       "promo_price": "2490",
       "currency": "XPF",
-      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/099096-247x247.jpg",
+      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/099096.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/plein-air-jouets/bowling-bois/",
-      "observed_at": "2026-12-25T09:58:25Z",
+      "observed_at": "2026-12-29T20:49:41Z",
+      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ],
-      "valid_until": "2026-12-31"
+      ]
     },
     {
       "id": "obs24-tahiti-pas-cher-jeux-de-constructions-la-ferme",
@@ -74,17 +74,17 @@
       "normal_price": "4990",
       "promo_price": "3990",
       "currency": "XPF",
-      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/100614-247x247.jpg",
+      "image_url": "https://www.tahitipascher.pf/wp-content/uploads/100614.jpg",
       "source_url": "https://www.tahitipascher.pf/boutique/jouets/creatif/jeux-de-constructions-la-ferme/",
-      "observed_at": "2026-12-25T09:58:25Z",
+      "observed_at": "2026-12-29T20:49:45Z",
+      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "country",
           "country_code": "PF",
           "country": "French Polynesia"
         }
-      ],
-      "valid_until": "2026-12-31"
+      ]
     }
   ]
 }
