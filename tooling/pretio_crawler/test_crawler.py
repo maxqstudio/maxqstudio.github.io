@@ -532,6 +532,31 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertEqual((offers[0].valid_from, offers[0].valid_until), ("2026-12-05", "2026-12-11"))
 
 
+    def test_lidl_ch_refreshes_home_and_nuts_category_without_future_offers(self):
+        from html import escape
+        adapter = make_ch_lidl_adapter()
+        def card(pid, title, start, end):
+            item = {**self._lidl_store_fixture("CH", start, end),
+                    "productId": pid, "fullTitle": title,
+                    "canonicalUrl": f"/p/de-CH/sample/p{pid}",
+                    "image": f"https://www.lidl.ch/assets/{pid}.png",
+                    "price": {"price": 2.49, "currencyCode": "CHF",
+                              "discount": {"deletedPrice": 2.99, "fromRecommendedPrice": False}}}
+            return '<div data-grid-data="' + escape(json.dumps(item), quote=True) + '"></div>'
+        home = card(10064018, "Home offer", "2026-12-23", "2026-12-29")
+        nuts = card(10063960, "Cashew kernels", "2026-12-23", "2026-12-29")
+        future = card(10064224, "Mini nut mix", "2026-12-30", "2027-01-06")
+        with patch("tooling.pretio_crawler.adapters.lidl_schwarz.http_get_text",
+                   side_effect=[home, home + nuts + future]) as get, \
+             patch("tooling.pretio_crawler.adapters.lidl_schwarz.utc_now_iso",
+                   return_value="2026-12-29T03:30:00Z"), \
+             patch("tooling.pretio_crawler.adapters.lidl_schwarz._image_live", return_value=True):
+            offers = adapter.fetch(REPO_ROOT, date(2026, 12, 29))
+        self.assertEqual([call.args[0] for call in get.call_args_list],
+                         ["https://www.lidl.ch/de", "https://www.lidl.ch/h/de-CH/trockenobst-nuesse/h10096210"])
+        self.assertEqual({o.product_name for o in offers}, {"Home offer", "Cashew kernels"})
+        self.assertEqual(len(offers), 2)
+
     def test_lidl_schwarz_rejects_future_stale_and_mismatched_badges(self):
         from html import escape
         from tooling.pretio_crawler.adapters.lidl_schwarz import make_rs_lidl_adapter
