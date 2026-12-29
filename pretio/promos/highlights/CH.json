@@ -1,7 +1,20 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20261229T033744Z",
+  "revision": "pretio-highlights-CH-20261229T090135Z",
   "items": [
+    {
+      "id": "obs24-lidl-sortiment-ch-1025161",
+      "catalog_id": "lidl-ch-country",
+      "retailer": "Lidl Schweiz",
+      "product_name": "Paw Patrol Frucht-Gummi Mini 240 g (Lidl Plus; while stocks last)",
+      "normal_price": "2.99",
+      "promo_price": "1.99",
+      "currency": "CHF",
+      "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/01ac656d42d771456e2ee4639e4ecea8/1/0/1025161_PSXX.jpg",
+      "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
+      "observed_at": "2026-12-29T09:01:04Z",
+      "package_size": "240 g"
+    },
     {
       "id": "lidl-ch-10064018-fendant-du-valais-aoc",
       "catalog_id": "lidl-ch-online-offers",
@@ -134,22 +147,9 @@
       "valid_from": "2026-12-23",
       "valid_until": "2026-12-29",
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
-    },
-    {
-      "id": "obs24-lidl-sortiment-ch-1025161",
-      "catalog_id": "lidl-ch-country",
-      "retailer": "Lidl Schweiz",
-      "product_name": "Paw Patrol Frucht-Gummi Mini 240 g (Lidl Plus; while stocks last)",
-      "normal_price": "2.99",
-      "promo_price": "1.99",
-      "currency": "CHF",
-      "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/01ac656d42d771456e2ee4639e4ecea8/1/0/1025161_PSXX.jpg",
-      "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
-      "observed_at": "2026-12-28T23:57:55Z",
-      "package_size": "240 g"
     }
   ],
-  "generated_at": "2026-12-29T03:37:44Z",
+  "generated_at": "2026-12-29T09:01:35Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
