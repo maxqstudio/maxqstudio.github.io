@@ -3,44 +3,27 @@
   "schema_version": 2,
   "country": "EC",
   "currency": "USD",
-  "revision": "pretio-global-EC-07b3626ba279593da3f37035",
-  "generated_at": "2026-12-28T23:39:16Z",
+  "revision": "pretio-global-EC-846cde245ed11b412121af61",
+  "generated_at": "2026-12-29T02:00:03Z",
   "items": [
     {
-      "id": "obs24-tia-ec-151983002",
+      "id": "tia-ec-oferwow-134618000",
       "catalog_id": "tia-ec-ofertias",
       "retailer": "Tía",
-      "product_name": "Xiaomi Redmi A5 4GB/128GB azul (web, tarjeta/efectivo)",
-      "normal_price": "199.00",
-      "promo_price": "159.00",
+      "product_name": "Furius amoladora 4 1/2 pulgadas 800W FG71 (web, tarjeta/efectivo)",
+      "normal_price": "49.00",
+      "promo_price": "24.90",
       "currency": "USD",
-      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_151983002_1_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
-      "source_url": "https://www.tia.com.ec/celular-redmi-a5-4gb-128gb-xiaomi-azul-151983002.html",
-      "observed_at": "2026-12-28T23:39:15Z",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/f/g/fg71.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
+      "source_url": "https://www.tia.com.ec/amoladora-4-1-2-800w-furius-ref-fg71-134618000.html",
+      "observed_at": "2026-12-29T01:59:57Z",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-10",
       "locations": [
         {
+          "country": "Ecuador",
           "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tia-ec-154849000",
-      "catalog_id": "tia-ec-ofertias",
-      "retailer": "Tía",
-      "product_name": "House TV 40 pulgadas Android 14 FHD ref. 0030 (web, tarjeta/efectivo)",
-      "normal_price": "279.00",
-      "promo_price": "209.00",
-      "currency": "USD",
-      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_154849000_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
-      "source_url": "https://www.tia.com.ec/televisor-40-android-14-fhd-house-tv-ref-0030-154849000.html",
-      "observed_at": "2026-12-28T23:39:15Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
+          "country_code": "EC"
         }
       ]
     },
@@ -54,56 +37,33 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_139096000-1.png_1739914652246.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/afeitadora-corporal-para-ducha-phillips-ref-0515-139096000.html",
-      "observed_at": "2026-12-28T05:03:37Z",
+      "observed_at": "2026-12-29T01:59:57Z",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-10",
       "locations": [
         {
+          "country": "Ecuador",
           "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
+          "country_code": "EC"
         }
       ]
     },
     {
-      "id": "tia-ec-oferwow-134618000",
+      "id": "obs24-tia-ec-151983002",
       "catalog_id": "tia-ec-ofertias",
       "retailer": "Tía",
-      "product_name": "Furius amoladora 4 1/2 pulgadas 800W FG71 (web, tarjeta/efectivo)",
-      "normal_price": "49.00",
-      "promo_price": "24.90",
+      "product_name": "Xiaomi Redmi A5 4GB/128GB azul (web, tarjeta/efectivo)",
+      "normal_price": "199.00",
+      "promo_price": "159.00",
       "currency": "USD",
-      "image_url": "https://www.tia.com.ec/media/catalog/product/f/g/fg71.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
-      "source_url": "https://www.tia.com.ec/amoladora-4-1-2-800w-furius-ref-fg71-134618000.html",
-      "observed_at": "2026-12-28T05:03:37Z",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-10",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_151983002_1_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
+      "source_url": "https://www.tia.com.ec/celular-redmi-a5-4gb-128gb-xiaomi-azul-151983002.html",
+      "observed_at": "2026-12-29T01:59:57Z",
       "locations": [
         {
+          "country": "Ecuador",
           "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
-        }
-      ]
-    },
-    {
-      "id": "tia-ec-oferwow-155084000",
-      "catalog_id": "tia-ec-ofertias",
-      "retailer": "Tía",
-      "product_name": "Indurama aire acondicionado inverter 12000 BTU ref. 3595 (web, tarjeta/efectivo)",
-      "normal_price": "399.00",
-      "promo_price": "339.00",
-      "currency": "USD",
-      "image_url": "https://www.tia.com.ec/media/catalog/product/a/c/ac_indurama_completo.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
-      "source_url": "https://www.tia.com.ec/aire-acondicionado-12000-btu-inverter-indurama-ref-3595-155084000.html",
-      "observed_at": "2026-12-28T05:03:37Z",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-10",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
+          "country_code": "EC"
         }
       ]
     },
@@ -117,14 +77,52 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_152922001_1.jpeg_1757450420734.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/armario-3-puertas-2-cajones-el-bosque-fit-3-2-cafe-152922001.html",
-      "observed_at": "2026-12-28T05:03:39Z",
+      "observed_at": "2026-12-29T02:00:01Z",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-10",
       "locations": [
         {
+          "country": "Ecuador",
           "type": "country",
-          "country_code": "EC",
-          "country": "Ecuador"
+          "country_code": "EC"
+        }
+      ]
+    },
+    {
+      "id": "obs24-tia-ec-154849000",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "House TV 40 pulgadas Android 14 FHD ref. 0030 (web, tarjeta/efectivo)",
+      "normal_price": "279.00",
+      "promo_price": "209.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_154849000_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
+      "source_url": "https://www.tia.com.ec/televisor-40-android-14-fhd-house-tv-ref-0030-154849000.html",
+      "observed_at": "2026-12-29T02:00:01Z",
+      "locations": [
+        {
+          "country": "Ecuador",
+          "type": "country",
+          "country_code": "EC"
+        }
+      ]
+    },
+    {
+      "id": "obs24-tia-ec-155084000",
+      "catalog_id": "tia-ec-ofertias",
+      "retailer": "Tía",
+      "product_name": "Indurama aire acondicionado inverter 12000 BTU ref. 3595 (web, tarjeta/efectivo)",
+      "normal_price": "399.00",
+      "promo_price": "329.00",
+      "currency": "USD",
+      "image_url": "https://www.tia.com.ec/media/catalog/product/a/c/ac_indurama_completo.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
+      "source_url": "https://www.tia.com.ec/aire-acondicionado-12000-btu-inverter-indurama-ref-3595-155084000.html",
+      "observed_at": "2026-12-29T02:00:01Z",
+      "locations": [
+        {
+          "country": "Ecuador",
+          "type": "country",
+          "country_code": "EC"
         }
       ]
     }
