@@ -1268,6 +1268,47 @@ class ExclusivelyFoodAdapterTest(unittest.TestCase):
                 a.parse(page(bad),ident,date(2026,12,27),observed)
 
 
+
+class EcTiaAdapterTest(unittest.TestCase):
+    def test_reviewed_product_price_and_dates(self):
+        import json
+        from datetime import date
+        from tooling.pretio_crawler.adapters.ec_tia import EcTiaAdapter, REVIEWED
+        sku = "155084000"
+        url, title, pid, image, *_ = REVIEWED[sku]
+        adapter = EcTiaAdapter()
+        product = {"@type": "Product", "sku": sku, "url": url, "name": title,
+                   "image": image.split("?")[0],
+                   "offers": {"@type": "Offer", "url": url, "priceCurrency": "USD",
+                              "price": "339.00", "priceValidUntil": "2030-01-01",
+                              "seller": {"name": "TIA"}, "availability": "https://schema.org/InStock",
+                              "itemCondition": "https://schema.org/NewCondition"}}
+        def html(p, promo="339,00", amount="339.00"):
+            return ('<script type="application/ld+json">' + json.dumps({"@graph": [p]}) + '</script>'
+                    + f'<form data-product-sku="{sku}"></form><div data-role="priceBox" data-product-id="{pid}">'
+                    + f'<span class="price-label">Precio habitual</span><span id="old-price-{pid}" data-price-amount="399.004001" data-price-type="oldPrice"><span class="price">$399,00</span></span>'
+                    + f'<span class="price-label">Precio Especial</span><span id="product-price-{pid}" data-price-amount="{amount}" data-price-type="finalPrice"><span class="price">${promo}</span></span>')
+        observed = "2026-12-29T02:00:00Z"
+        today = date(2026, 12, 29)
+        original = adapter.parse(html(product), sku, today, observed)
+        self.assertEqual(original.id, "tia-ec-oferwow-" + sku)
+        self.assertEqual(original.valid_until, "2027-01-10")
+        self.assertEqual(original.promo_price, "339.00")
+        product["offers"]["price"] = "329.00"
+        updated = adapter.parse(html(product, "329,00", "329.003501"), sku, today, observed)
+        self.assertEqual(updated.id, "obs24-tia-ec-" + sku)
+        self.assertIsNone(updated.valid_until)
+        self.assertEqual(updated.promo_price, "329.00")
+        with self.assertRaises(ValueError):
+            adapter.parse(html(product, "329,00", "330.00"), sku, today, observed)
+        product["offers"]["availability"] = "https://schema.org/OutOfStock"
+        with self.assertRaises(ValueError):
+            adapter.parse(html(product, "329,00", "329.00"), sku, today, observed)
+        product["offers"]["availability"] = "https://schema.org/InStock"
+        product["sku"] = "other"
+        with self.assertRaises(ValueError):
+            adapter.parse(html(product, "329,00", "329.00"), sku, today, observed)
+
 if __name__ == "__main__":
     unittest.main()
 
