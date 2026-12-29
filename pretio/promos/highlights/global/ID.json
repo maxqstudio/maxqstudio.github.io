@@ -3,9 +3,57 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-daa9d68e5978d92644e4baf7",
-  "generated_at": "2026-12-28T22:01:15Z",
+  "revision": "pretio-global-ID-7ea9598e772bdb4a231a8e4f",
+  "generated_at": "2026-12-29T05:00:42Z",
   "items": [
+    {
+      "id": "alfamart-id-rexona-free-spirit-50ml-20261224",
+      "catalog_id": "alfamart-national-live",
+      "retailer": "Alfamart",
+      "product_name": "Rexona Free Spirit roll-on 50 ml (promo gerai; kecuali rest area/bandara/stasiun/pelabuhan)",
+      "normal_price": "22500",
+      "promo_price": "18900",
+      "currency": "IDR",
+      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-158.png",
+      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
+      "observed_at": "2026-12-26T04:08:27Z",
+      "brand": "Rexona",
+      "package_size": "50 ml",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-31",
+      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
+    {
+      "id": "alfamart-id-frisian-flag-full-cream-946ml-20261224",
+      "catalog_id": "alfamart-national-live",
+      "retailer": "Alfamart",
+      "product_name": "Frisian Flag Susu UHT Full Cream 946 ml (harga iklan; cek harga dan stok gerai)",
+      "normal_price": "22500",
+      "promo_price": "19200",
+      "currency": "IDR",
+      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-329.png",
+      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
+      "observed_at": "2026-12-29T05:00:42Z",
+      "brand": "Frisian Flag",
+      "package_size": "946 ml",
+      "valid_from": "2026-12-24",
+      "valid_until": "2026-12-31",
+      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
@@ -1717,30 +1765,6 @@
           "province": "Nusa Tenggara Barat",
           "city_code": "geonames:1624997",
           "city": "Tanjung"
-        }
-      ]
-    },
-    {
-      "id": "alfamart-id-rexona-free-spirit-50ml-20261224",
-      "catalog_id": "alfamart-national-live",
-      "retailer": "Alfamart",
-      "product_name": "Rexona Free Spirit roll-on 50 ml (promo gerai; kecuali rest area/bandara/stasiun/pelabuhan)",
-      "brand": "Rexona",
-      "package_size": "50 ml",
-      "normal_price": "22500",
-      "promo_price": "18900",
-      "currency": "IDR",
-      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-158.png",
-      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
-      "observed_at": "2026-12-26T04:08:27Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
         }
       ]
     },
