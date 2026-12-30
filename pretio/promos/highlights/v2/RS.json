@@ -3,9 +3,77 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20261230T080553Z",
-  "generated_at": "2026-12-30T08:05:53Z",
+  "revision": "pretio-highlights-v2-RS-20261230T130222Z",
+  "generated_at": "2026-12-30T13:02:22Z",
   "items": [
+    {
+      "id": "univerexport-rs-plazma-mlevena-2kg-20261225",
+      "catalog_id": "univerexport-rs-country",
+      "retailer": "Univerexport",
+      "product_name": "Keks mleveni Plazma 2 kg (akcija u objektima; zavisi od asortimana i lokalne cene)",
+      "normal_price": "1699.99",
+      "promo_price": "1349.00",
+      "currency": "RSD",
+      "image_url": "https://www.plazma.rs/public/uploads/products/images/CCC0HtgMTVU0ciTy.png",
+      "source_url": "https://www.univerexport.rs/sr/akcije?card=univerexport-nedeljna-akcija2512",
+      "observed_at": "2026-12-26T05:01:52Z",
+      "brand": "Bambi",
+      "package_size": "2 kg",
+      "valid_from": "2026-12-25",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "univerexport-rs-latt-lt142-20261123",
+      "catalog_id": "univerexport-rs-country",
+      "retailer": "Univerexport",
+      "product_name": "Lätt Home inox mixing bowl with lid 5 L (selected stores; spend RSD 1,000; in-store only; check stock)",
+      "normal_price": "2999.00",
+      "promo_price": "1499.00",
+      "currency": "RSD",
+      "image_url": "https://latthome.es/cdn/shop/files/BowlM.jpg?v=1769428628&width=1920",
+      "source_url": "https://www.univerexport.rs/sr/akcije?card=univerexport-skarpa-preciznost-sa-svakim-rezom",
+      "observed_at": "2026-12-30T13:02:02Z",
+      "brand": "Lätt Home",
+      "package_size": "5 L",
+      "valid_from": "2026-11-23",
+      "valid_until": "2027-02-14",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "geonames:785958",
+          "province": "Central Serbia",
+          "city_code": "geonames:792680",
+          "city": "Belgrade"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-06",
+          "province": "Južnobački okrug",
+          "city_code": "RS-06:novi-sad",
+          "city": "Novi Sad"
+        },
+        {
+          "type": "city",
+          "country_code": "RS",
+          "country": "Serbia",
+          "province_code": "RS-01",
+          "province": "Severnobački okrug",
+          "city_code": "RS-01:subotica",
+          "city": "Subotica"
+        }
+      ]
+    },
     {
       "id": "obs24-biospajz-2201036",
       "catalog_id": "bio-spajz-rs-akcije",
@@ -252,29 +320,6 @@
           "province": "Nišavski okrug",
           "city_code": "RS-20:nis",
           "city": "Niš"
-        }
-      ]
-    },
-    {
-      "id": "univerexport-rs-plazma-mlevena-2kg-20261225",
-      "catalog_id": "univerexport-rs-country",
-      "retailer": "Univerexport",
-      "product_name": "Keks mleveni Plazma 2 kg (akcija u objektima; zavisi od asortimana i lokalne cene)",
-      "brand": "Bambi",
-      "package_size": "2 kg",
-      "normal_price": "1699.99",
-      "promo_price": "1349.00",
-      "currency": "RSD",
-      "image_url": "https://www.plazma.rs/public/uploads/products/images/CCC0HtgMTVU0ciTy.png",
-      "source_url": "https://www.univerexport.rs/sr/akcije?card=univerexport-nedeljna-akcija2512",
-      "observed_at": "2026-12-26T05:01:52Z",
-      "valid_from": "2026-12-25",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
         }
       ]
     }
