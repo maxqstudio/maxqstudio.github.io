@@ -17,6 +17,7 @@ from .py_farmacenter import PyFarmacenterAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .ph_global_pacific import PhGlobalPacificAdapter
+from .ae_anvve import AeAnvveAdapter
 from .pl_uchowanca import PlUchowancaAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
@@ -51,6 +52,7 @@ ALL_ADAPTERS = [
     PhIloiloAdapter(),
     PhSouthstarAdapter(),
     PhGlobalPacificAdapter(),
+    AeAnvveAdapter(),
     PlUchowancaAdapter(),
     PlDhtAdapter(),
     PlGustoAdapter(),

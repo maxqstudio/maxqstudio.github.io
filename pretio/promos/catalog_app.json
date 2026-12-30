@@ -120,7 +120,8 @@
     "lorimermarket.ro",
     "www.zed.com.ro",
     "magiakuchni.com",
-    "globalpacific.store"
+    "globalpacific.store",
+    "anvve.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3685,8 +3686,34 @@
           "province": "National Capital Region"
         }
       ]
+    },
+    {
+      "id": "anvve-ae-dubai-online-promotions",
+      "merchant": "Anvve",
+      "publisher": "Anvve Organic & Natural Store",
+      "title": "Anvve Organic & Natural Store — Offers (Dubai)",
+      "summary": "Official online grocery offers for Dubai. Free delivery on eligible Dubai orders from AED 150; delivery and stock subject to checkout.",
+      "coverage_type": "national",
+      "coverage_label": "Dubai (online)",
+      "content_type": "webview",
+      "url": "https://anvve.com/collections/sale",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T05:29:44Z",
+      "sort_order": 1021,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T045920Z",
+  "catalog_revision": "pretio-catalog-20261230T052944Z",
   "schema_version": 2
 }
