@@ -18,6 +18,7 @@ from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .ph_global_pacific import PhGlobalPacificAdapter
 from .ae_anvve import AeAnvveAdapter
+from .ae_organic_foods import AeOrganicFoodsAdapter
 from .pl_uchowanca import PlUchowancaAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
@@ -59,6 +60,7 @@ ALL_ADAPTERS = [
     PhSouthstarAdapter(),
     PhGlobalPacificAdapter(),
     AeAnvveAdapter(),
+    AeOrganicFoodsAdapter(),
     PlUchowancaAdapter(),
     PlDhtAdapter(),
     PlGustoAdapter(),
