@@ -3,9 +3,51 @@
   "schema_version": 2,
   "country": "US",
   "currency": "USD",
-  "revision": "pretio-highlights-v2-US-20261230T050051Z",
-  "generated_at": "2026-12-30T05:00:51Z",
+  "revision": "pretio-highlights-v2-US-20261230T090807Z",
+  "generated_at": "2026-12-30T09:08:07Z",
   "items": [
+    {
+      "id": "obs24-micasa-us-4032",
+      "catalog_id": "mi-casa-market-us-weekly",
+      "retailer": "Mi Casa Market",
+      "product_name": "Watermelon (per lb; approx. 5.4 lb each, check store pickup)",
+      "normal_price": "1.09",
+      "promo_price": "0.89",
+      "currency": "USD",
+      "image_url": "https://static.wixstatic.com/media/682241_79651edf8b284fd18970b3e4ab2c9d26~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.micasamarketusa.com/product-page/watermelon-sandia",
+      "observed_at": "2026-12-30T09:07:21Z",
+      "package_size": "per lb",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5803990",
+          "city": "Moses Lake"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5805879",
+          "city": "Othello"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5793832",
+          "city": "Ephrata"
+        }
+      ]
+    },
     {
       "id": "westborn-guggisberg-baby-swiss-deli-20261224",
       "catalog_id": "westborn-market-us-michigan",

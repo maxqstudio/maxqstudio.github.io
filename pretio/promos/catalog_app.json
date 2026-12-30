@@ -124,7 +124,8 @@
     "anvve.com",
     "looters.co.za",
     "www.momsharvest.in",
-    "www.biospajz.rs"
+    "www.biospajz.rs",
+    "www.micasamarketusa.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3781,8 +3782,52 @@
           "country": "Serbia"
         }
       ]
+    },
+    {
+      "id": "mi-casa-market-us-weekly",
+      "merchant": "Mi Casa Market",
+      "publisher": "Mi Casa Market",
+      "title": "Mi Casa Market — Weekly Specials",
+      "summary": "Official weekly specials and online pickup listing. For advertised prices, check availability at your selected Moses Lake, Othello or Ephrata location.",
+      "coverage_type": "national",
+      "coverage_label": "Washington — Moses Lake, Othello, Ephrata",
+      "content_type": "webview",
+      "url": "https://www.micasamarketusa.com/weekly-specials",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T09:07:21Z",
+      "sort_order": 1025,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5803990",
+          "city": "Moses Lake"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5805879",
+          "city": "Othello"
+        },
+        {
+          "type": "city",
+          "country_code": "US",
+          "country": "United States",
+          "province_code": "US-WA",
+          "province": "Washington",
+          "city_code": "geonames:5793832",
+          "city": "Ephrata"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T072815Z",
+  "catalog_revision": "pretio-catalog-20261230T090840Z",
   "schema_version": 2
 }
