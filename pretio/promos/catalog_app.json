@@ -123,7 +123,8 @@
     "globalpacific.store",
     "anvve.com",
     "looters.co.za",
-    "www.momsharvest.in"
+    "www.momsharvest.in",
+    "www.biospajz.rs"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3758,8 +3759,30 @@
           "country": "India"
         }
       ]
+    },
+    {
+      "id": "bio-spajz-rs-akcije",
+      "merchant": "Bio Špajz",
+      "publisher": "Bio Špajz",
+      "title": "Bio Špajz Online Promotions",
+      "summary": "Official online discounts. Delivery across Serbia; minimum order 1,000 RSD, delivery fees apply below free-shipping threshold.",
+      "coverage_type": "national",
+      "coverage_label": "Serbia (online; check shipping and stock)",
+      "content_type": "webview",
+      "url": "https://www.biospajz.rs/akcijski-proizvodi",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-30T07:28:15Z",
+      "status": "active",
+      "sort_order": 1024,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T063728Z",
+  "catalog_revision": "pretio-catalog-20261230T072815Z",
   "schema_version": 2
 }

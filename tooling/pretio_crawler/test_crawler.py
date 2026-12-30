@@ -1829,3 +1829,23 @@ class MomsHarvestAdapterTest(unittest.TestCase):
         self.assertIsNone(adapter.parse("",self.page(p,d,slug),ident,observed))
         with self.assertRaises(ValueError):
             adapter.parse(listing.replace("2,700.00","2,699.00"),self.page(p,d,slug),ident,observed)
+
+class TestRsBiospajz(unittest.TestCase):
+    def test_exact_price_stock_and_identity(self):
+        from .adapters.rs_biospajz import RsBiospajzAdapter, BASE, REVIEWED, LOCATION
+        a=RsBiospajzAdapter()
+        for slug,(sku,title,weight,filename) in REVIEWED.items():
+            path="/proizvod/"+slug
+            url=BASE+path
+            image=BASE+"/uploads/store/products/images/"+filename
+            listing=f'<a href="{path}">{title}<span class="price-old">520 RSD</span><span class="price-current">442 RSD</span><button aria-label="Dodaj u korpu">Dodaj</button></a>'
+            p={"@type":"Product","@id":url+"#product","url":url,"name":title,"sku":sku,"image":image,"brand":{"name":"Bio Špajz"},"weight":{"value":weight,"unitText":"g"},"offers":{"@type":"Offer","url":url,"price":442,"priceCurrency":"RSD","availability":"https://schema.org/InStock","seller":{"@id":BASE+"/#organization"}}}
+            detail='<script type="application/ld+json">'+json.dumps({"@graph":[p]})+'</script><span class="text-3xl font-bold text-[var(--color-primary)]">442 RSD</span><span class="text-lg text-gray-500 line-through">520 RSD</span> Dostupno <!--[-->(4 komada)<!--]--> PDV uključen'
+            args=(slug,"2026-12-30T07:28:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.locations,row.valid_until),("520.00","442.00",[LOCATION],None))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in [detail.replace('"RSD"','"EUR"'),detail.replace(image,"https://example.com/p.jpg"),detail.replace("442 RSD","440 RSD"),detail.replace("4 komada","0 komada"),detail.replace("PDV uključen","PDV nepoznat")]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)
