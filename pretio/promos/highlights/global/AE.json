@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-f1507a114a0e79e6f10bb20b",
-  "generated_at": "2026-12-30T05:30:07Z",
+  "revision": "pretio-global-AE-91ab15204533e3bd02210801",
+  "generated_at": "2026-12-30T08:02:24Z",
   "items": [
     {
       "id": "organic-foods-cafe-ae-5425003611124-20261231",
@@ -66,7 +66,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/Organic_bitter_Orange_Marmalade_305g.png?v=1785750584&width=1920",
       "source_url": "https://anvve.com/products/organic-bitter-orange-marmalade-305g?variant=46525324427366",
-      "observed_at": "2026-12-30T05:29:51Z",
+      "observed_at": "2026-12-30T07:59:49Z",
       "brand": "LoRUSSo",
       "package_size": "305 g",
       "locations": [
@@ -91,7 +91,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/EPLEBLOMSTEN_Apple_Raspberry_juice_750ml.jpg?v=1785750543&width=1920",
       "source_url": "https://anvve.com/products/epleblomsten-apple-raspberry-juice-750ml?variant=46525317578854",
-      "observed_at": "2026-12-30T05:29:57Z",
+      "observed_at": "2026-12-30T07:59:51Z",
       "brand": "Nordic Essence",
       "package_size": "750 ml",
       "locations": [
@@ -116,7 +116,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/Apple_and_Raspberry_Juice.jpg?v=1790433440&width=1920",
       "source_url": "https://anvve.com/products/apple-and-raspberry-juice-250ml?variant=46525316825190",
-      "observed_at": "2026-12-30T05:30:03Z",
+      "observed_at": "2026-12-30T07:59:54Z",
       "brand": "Nordic Essence",
       "package_size": "250 ml",
       "locations": [

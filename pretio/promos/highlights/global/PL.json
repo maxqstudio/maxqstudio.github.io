@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-88892ec0241bf6be4852d7d3",
-  "generated_at": "2026-12-30T04:29:45Z",
+  "revision": "pretio-global-PL-c7429ad6347227bf451be26e",
+  "generated_at": "2026-12-30T08:02:24Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -43,7 +43,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
       "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-29T20:50:47Z",
+      "observed_at": "2026-12-30T08:00:08Z",
       "locations": [
         {
           "type": "city",
@@ -66,7 +66,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-29T20:50:58Z",
+      "observed_at": "2026-12-30T08:00:19Z",
       "locations": [
         {
           "type": "city",
@@ -89,7 +89,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-29T20:51:03Z",
+      "observed_at": "2026-12-30T08:00:25Z",
       "locations": [
         {
           "type": "city",
@@ -112,7 +112,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1296_300_300/tlo-borowki-1x1-2.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Borowki-100g/171",
-      "observed_at": "2026-12-29T20:51:10Z",
+      "observed_at": "2026-12-30T08:00:32Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [
@@ -133,7 +133,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.gusto.pl/environment/cache/images/productGfx_1288_300_300/tlo-koreczki-1x1.jpg",
       "source_url": "https://sklep.gusto.pl/pl/p/Koreczki-100g/175",
-      "observed_at": "2026-12-29T20:51:15Z",
+      "observed_at": "2026-12-30T08:00:37Z",
       "brand": "Gusto",
       "package_size": "100 g",
       "locations": [
@@ -154,7 +154,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11341/Scatola_Panettone_Tradizionale-1000g-mk-.png",
       "source_url": "https://magiakuchni.com/-panettone-tradizionale-babka-wloska-id-712",
-      "observed_at": "2026-12-30T04:29:35Z",
+      "observed_at": "2026-12-30T08:00:45Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
@@ -177,7 +177,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11355/Babka-panettone-czekoladowa-Pan-Ducale-mk-.png",
       "source_url": "https://magiakuchni.com/pl/p/Babka-Panettone-z-czekolada-na-naturalnym-zakwasie-1-kg-Pan-Ducale/1988",
-      "observed_at": "2026-12-30T04:29:41Z",
+      "observed_at": "2026-12-30T08:00:50Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",

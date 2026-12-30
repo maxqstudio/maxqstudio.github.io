@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PE",
   "currency": "PEN",
-  "revision": "pretio-global-PE-89226eb436b1e985149c2a42",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-global-PE-04fa5eed2aa99e6a4f2e8605",
+  "generated_at": "2026-12-30T08:02:24Z",
   "items": [
     {
       "id": "plazavea-pe-12615056",
@@ -60,7 +60,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/613493/930925-01-69631.jpg?v=638979609773630000",
       "source_url": "https://www.metro.pe/paneton-con-chispas-sabor-chocolate-cuisine-co-caja-500g/p",
-      "observed_at": "2026-12-29T20:52:06Z",
+      "observed_at": "2026-12-30T08:01:42Z",
       "locations": [
         {
           "type": "city",
@@ -83,7 +83,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/592330/5365-01-18527.jpg?v=638854329783030000",
       "source_url": "https://www.metro.pe/paneton-tradicional-metro-bolsa-800g/p",
-      "observed_at": "2026-12-29T20:52:06Z",
+      "observed_at": "2026-12-30T08:01:42Z",
       "locations": [
         {
           "type": "city",
@@ -106,7 +106,7 @@
       "currency": "PEN",
       "image_url": "https://metroio.vtexassets.com/arquivos/ids/627404/771276003-1-51945.jpg?v=639035877855500000",
       "source_url": "https://www.metro.pe/queso-crema-con-sauco-delice-150g-771276003/p",
-      "observed_at": "2026-12-29T20:52:06Z",
+      "observed_at": "2026-12-30T08:01:42Z",
       "locations": [
         {
           "type": "city",

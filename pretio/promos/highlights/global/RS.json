@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-global-RS-7a49b8026e8f2c7f014e25a9",
-  "generated_at": "2026-12-30T07:29:30Z",
+  "revision": "pretio-global-RS-45325d82bda3c3c1bc9b2802",
+  "generated_at": "2026-12-30T08:05:53Z",
   "items": [
     {
       "id": "obs24-biospajz-2201036",
@@ -16,7 +16,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/2812-1794940740330.jpg",
       "source_url": "https://www.biospajz.rs/proizvod/puter-od-indijskog-oraha-190g-bio-spajz-2201036",
-      "observed_at": "2026-12-30T07:29:15Z",
+      "observed_at": "2026-12-30T08:05:36Z",
       "brand": "Bio Špajz",
       "package_size": "190 g",
       "locations": [
@@ -37,7 +37,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/urmin-secer-bio-200g-bio-spajz-694ff6f11825d.webp",
       "source_url": "https://www.biospajz.rs/proizvod/urmin-secer-bio-200g-bio-spajz",
-      "observed_at": "2026-12-30T07:29:21Z",
+      "observed_at": "2026-12-30T08:05:42Z",
       "brand": "Bio Špajz",
       "package_size": "200 g",
       "locations": [
@@ -58,7 +58,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz-67de8fc530fb4.webp",
       "source_url": "https://www.biospajz.rs/proizvod/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz",
-      "observed_at": "2026-12-30T07:29:28Z",
+      "observed_at": "2026-12-30T08:05:48Z",
       "brand": "Bio Špajz",
       "package_size": "100 g",
       "locations": [
