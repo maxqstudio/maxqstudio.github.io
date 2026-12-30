@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "TR",
   "currency": "TRY",
-  "revision": "pretio-global-TR-0a5b2824c9db028760c20342",
-  "generated_at": "2026-12-30T12:06:04Z",
+  "revision": "pretio-global-TR-73b6406c0ab3605e7bb95919",
+  "generated_at": "2026-12-30T20:21:56Z",
   "items": [
     {
       "id": "obs24-lezzet-tr-soup",
@@ -16,7 +16,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_7c69b68ffaf344f3989f1fc881af8b53~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.lezzetkapimda.com/product-page/6-l%C4%B1-avantaj-paketi-do%C4%9Fal-haz%C4%B1r-%C3%A7orbalar-6-x-660-ml",
-      "observed_at": "2026-12-30T07:59:38Z",
+      "observed_at": "2026-12-30T20:18:08Z",
       "package_size": "6 × 660 ml",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_9f74fef7d0d044f98371992520a06bea~mv2.webp/v1/fit/w_500,h_500,q_90/file.webp",
       "source_url": "https://www.lezzetkapimda.com/product-page/frambuazl%C4%B1-cheesecake-160-g-12-dilim-kutu",
-      "observed_at": "2026-12-30T07:59:38Z",
+      "observed_at": "2026-12-30T20:18:08Z",
       "package_size": "12 × 160 g",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "TRY",
       "image_url": "https://static.wixstatic.com/media/5a882e_bc7223397cbb4807b6558971897cd1ed~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.lezzetkapimda.com/product-page/premi%CC%87um-pasta-sultan-tatlisi-130-g-8-dilim",
-      "observed_at": "2026-12-30T07:59:38Z",
+      "observed_at": "2026-12-30T20:18:08Z",
       "package_size": "8 × 130 g",
       "locations": [
         {
@@ -88,7 +88,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Beyaz_Biberr.jpg?v=1751638565&width=1920",
       "source_url": "https://guzelgida.com/products/60-gr-organik-tane-beyaz-biber",
-      "observed_at": "2026-12-30T12:05:48Z",
+      "observed_at": "2026-12-30T20:21:49Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "60 g",
       "locations": [
@@ -109,7 +109,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Alic_Sirke_600_1400_1400.jpg?v=1751638488&width=1920",
       "source_url": "https://guzelgida.com/products/organik-alic-sirkesi-500-ml",
-      "observed_at": "2026-12-30T12:05:55Z",
+      "observed_at": "2026-12-30T20:21:51Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "500 ml",
       "locations": [
@@ -130,7 +130,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Elma_Sirke_600_1400_1400_c5b6168b-c894-4729-aa55-25787de84140.jpg?v=1751638489&width=1920",
       "source_url": "https://guzelgida.com/products/organik-elma-sirkesi-500-ml",
-      "observed_at": "2026-12-30T12:06:01Z",
+      "observed_at": "2026-12-30T20:21:54Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "500 ml",
       "locations": [

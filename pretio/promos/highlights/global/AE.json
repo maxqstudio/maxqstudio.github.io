@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-44aeca7025b193be5231cb58",
-  "generated_at": "2026-12-30T20:01:33Z",
+  "revision": "pretio-global-AE-e2bfc1e2361e9cef849d2fbe",
+  "generated_at": "2026-12-30T20:21:56Z",
   "items": [
     {
       "id": "obs24-anvve-46525324427366",
@@ -16,7 +16,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/Organic_bitter_Orange_Marmalade_305g.png?v=1785750584&width=1920",
       "source_url": "https://anvve.com/products/organic-bitter-orange-marmalade-305g?variant=46525324427366",
-      "observed_at": "2026-12-30T20:01:00Z",
+      "observed_at": "2026-12-30T20:18:18Z",
       "brand": "LoRUSSo",
       "package_size": "305 g",
       "locations": [
@@ -41,7 +41,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/EPLEBLOMSTEN_Apple_Raspberry_juice_750ml.jpg?v=1785750543&width=1920",
       "source_url": "https://anvve.com/products/epleblomsten-apple-raspberry-juice-750ml?variant=46525317578854",
-      "observed_at": "2026-12-30T20:01:06Z",
+      "observed_at": "2026-12-30T20:18:21Z",
       "brand": "Nordic Essence",
       "package_size": "750 ml",
       "locations": [
@@ -66,7 +66,7 @@
       "currency": "AED",
       "image_url": "https://anvve.com/cdn/shop/files/Apple_and_Raspberry_Juice.jpg?v=1790433440&width=1920",
       "source_url": "https://anvve.com/products/apple-and-raspberry-juice-250ml?variant=46525316825190",
-      "observed_at": "2026-12-30T20:01:12Z",
+      "observed_at": "2026-12-30T20:18:23Z",
       "brand": "Nordic Essence",
       "package_size": "250 ml",
       "locations": [
@@ -91,7 +91,7 @@
       "currency": "AED",
       "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/598fa392-48fd-11ec-b4fb-0a520340c4c4/6a587b88bf8d68.78424900.webp",
       "source_url": "https://organicfoodsandcafe.com/product/chiquita-organic-banana-pack",
-      "observed_at": "2026-12-30T20:01:19Z",
+      "observed_at": "2026-12-30T20:18:27Z",
       "package_size": "approx. 1 kg",
       "valid_until": "2027-01-31",
       "locations": [
@@ -116,7 +116,7 @@
       "currency": "AED",
       "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/b8988c71-c6d6-11ec-9db7-0a520340c4c4/6a587b46986aa9.82391552.webp",
       "source_url": "https://organicfoodsandcafe.com/product/organic-avocado-hass-2pcs",
-      "observed_at": "2026-12-30T20:01:19Z",
+      "observed_at": "2026-12-30T20:18:27Z",
       "package_size": "2 pcs",
       "valid_until": "2027-01-31",
       "locations": [
@@ -141,7 +141,7 @@
       "currency": "AED",
       "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/0e9759b1-fa6b-11ef-be46-0af88fd0d23d/67c973959adcd2.73441478.jpg",
       "source_url": "https://organicfoodsandcafe.com/product/strawberries-200g1",
-      "observed_at": "2026-12-30T20:01:24Z",
+      "observed_at": "2026-12-30T20:18:29Z",
       "package_size": "200 g",
       "valid_until": "2027-01-31",
       "locations": [
@@ -166,7 +166,7 @@
       "currency": "AED",
       "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/c6889637-dfda-11eb-af58-0a8b933a216c/6899a86c499d80.89684320.jpg",
       "source_url": "https://organicfoodsandcafe.com/product/organic-blueberries-125g1",
-      "observed_at": "2026-12-30T20:01:24Z",
+      "observed_at": "2026-12-30T20:18:28Z",
       "package_size": "125 g",
       "valid_until": "2027-01-31",
       "locations": [
@@ -191,7 +191,7 @@
       "currency": "AED",
       "image_url": "https://organic-public.s3.us-west-1.amazonaws.com/product/d9af4241-da2c-11eb-af58-0a8b933a216c/670bad5cbf1b22.73823078.jpg",
       "source_url": "https://organicfoodsandcafe.com/product/organic-french-beans-200g",
-      "observed_at": "2026-12-30T20:01:30Z",
+      "observed_at": "2026-12-30T20:18:30Z",
       "package_size": "200 g",
       "valid_until": "2027-01-31",
       "locations": [
