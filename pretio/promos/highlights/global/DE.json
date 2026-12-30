@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-b919de060f9694977072f180",
-  "generated_at": "2026-12-30T20:21:55Z",
+  "revision": "pretio-global-DE-fc482ea472aa5eef79f36119",
+  "generated_at": "2026-12-30T21:35:07Z",
   "items": [
     {
       "id": "aldi-nord-de-10025690003-saltletts-sticks",
@@ -538,7 +538,7 @@
       "currency": "EUR",
       "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/50903943-206c-4b26-956f-487ecb49cc64/Milk%20Friends%20200%20g%20Vollmilchschokolade",
       "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-friends-200-g-vollmilchschokolade-000000000558708001",
-      "observed_at": "2026-12-30T02:04:30Z",
+      "observed_at": "2026-12-30T21:35:07Z",
       "brand": "CHOCEUR",
       "package_size": "200 g",
       "locations": [
@@ -563,7 +563,7 @@
       "currency": "EUR",
       "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/3afee900-f10e-4782-aa6b-12d99e29e2e5/Milk%20Jumbo%20150%20g%20MilchHaselnuss",
       "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-jumbo-150-g-milch-haselnuss-000000000683168001",
-      "observed_at": "2026-12-30T02:04:30Z",
+      "observed_at": "2026-12-30T21:35:07Z",
       "brand": "CHOCEUR",
       "package_size": "150 g",
       "locations": [
@@ -588,7 +588,7 @@
       "currency": "EUR",
       "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/a4d02c58-dc7d-445b-b152-dbc708b436f4/Pizzateig%20550%20g",
       "source_url": "https://www.aldi-sued.de/produkt/cucina-pizzateig-550-g-000000000000211639",
-      "observed_at": "2026-12-30T02:04:30Z",
+      "observed_at": "2026-12-30T21:35:07Z",
       "brand": "CUCINA",
       "package_size": "550 g",
       "locations": [
