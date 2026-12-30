@@ -3,9 +3,49 @@
   "schema_version": 2,
   "country": "ZA",
   "currency": "ZAR",
-  "revision": "pretio-global-ZA-20261225T093159Z",
-  "generated_at": "2026-12-25T09:31:59Z",
+  "revision": "pretio-global-ZA-0fc745acdf2e9dab774feacb",
+  "generated_at": "2026-12-30T05:58:50Z",
   "items": [
+    {
+      "id": "obs24-looters-6001024103184",
+      "catalog_id": "looters-za-promotions",
+      "retailer": "Looters Warehouse",
+      "product_name": "Koo Mixed Vegetables In Brine 410 g (clearance; check best-before date, delivery extra)",
+      "normal_price": "14.90",
+      "promo_price": "9.90",
+      "currency": "ZAR",
+      "image_url": "https://looters.co.za/wp-content/uploads/2026/06/Koo-Mixed-Vegetables-In-Brine.webp",
+      "source_url": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
+      "observed_at": "2026-12-30T05:58:40Z",
+      "package_size": "410 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ZA",
+          "country": "South Africa"
+        }
+      ]
+    },
+    {
+      "id": "obs24-looters-9312631106428",
+      "catalog_id": "looters-za-promotions",
+      "retailer": "Looters Warehouse",
+      "product_name": "Dilmah Premium Ceylon Tea 200 g (clearance; check best-before date, delivery extra)",
+      "normal_price": "38.90",
+      "promo_price": "29.90",
+      "currency": "ZAR",
+      "image_url": "https://looters.co.za/wp-content/uploads/2026/11/Dilmah-Premium-Ceylon-Tea.webp",
+      "source_url": "https://looters.co.za/products/dilmah-premium-ceylon-tea/",
+      "observed_at": "2026-12-30T05:58:47Z",
+      "package_size": "200 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ZA",
+          "country": "South Africa"
+        }
+      ]
+    },
     {
       "id": "obs24-exclusively-food-za-cookies-milk",
       "catalog_id": "exclusively-food-za-specials",
