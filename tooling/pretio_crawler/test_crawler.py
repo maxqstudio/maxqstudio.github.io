@@ -1719,3 +1719,30 @@ class TestPhGlobalPacific(unittest.TestCase):
                         detail.replace(f'value="{vid}"','value="123"'),detail.replace(image,"https://example.com/photo.jpg")]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,bad,*args)
+
+class TestAeAnvve(unittest.TestCase):
+    def test_exact_sale_and_delivery_scope(self):
+        from .adapters.ae_anvve import AeAnvveAdapter, BASE, REVIEWED, LOCATION
+        a=AeAnvveAdapter()
+        for slug,(variant,name,brand,size,filename) in REVIEWED.items():
+            path="/products/"+slug
+            url=BASE+path+"?variant="+variant
+            image=BASE+"/cdn/shop/files/"+filename+"?v=1&width=1920"
+            listing=f'<product-card><a href="{path}">{name}</a> {brand} Add to cart Sale price AED 9.00 Regular price AED 18.00</product-card>'
+            d={"@type":"Product","@id":path+"#product","name":name,"url":BASE+path,"brand":{"name":brand},"image":image,
+               "offers":{"url":url,"priceCurrency":"AED","price":"9.00","availability":"http://schema.org/InStock"}}
+            detail='<script type="application/ld+json">'+json.dumps(d)+'</script>'
+            detail+=f'<input type="hidden" name="id" value="{variant}">'
+            prices='<price-list class="price-list price-list--product">Sale price AED 9.00 Regular price AED 18.00</price-list>'
+            detail+=prices+prices+"Across Dubai, Sharjah &amp; Abu Dhabi"
+            args=(slug,"2026-12-30T05:30:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.locations,row.source_url,row.valid_until),
+                             ("18.00","9.00",[LOCATION],url,None))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in [detail.replace("Across Dubai, Sharjah &amp; Abu Dhabi","Across Sharjah"),
+                        detail.replace('"AED"','"USD"'),detail.replace('AED 18.00','AED 20.00',1),
+                        detail.replace(f'value="{variant}"','value="1"'),detail.replace(image,"https://example.com/photo.png")]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)

@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-6369d035d29e8968f30177dd",
-  "generated_at": "2026-12-28T03:02:18Z",
+  "revision": "pretio-global-AE-f1507a114a0e79e6f10bb20b",
+  "generated_at": "2026-12-30T05:30:07Z",
   "items": [
     {
       "id": "organic-foods-cafe-ae-5425003611124-20261231",
@@ -44,6 +44,81 @@
       "observed_at": "2026-12-24T19:31:01Z",
       "valid_until": "2026-12-31",
       "package_size": "2 pcs",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525324427366",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "Organic bitter Orange Marmalade 305g (Dubai online; delivery extra where applicable)",
+      "normal_price": "60.00",
+      "promo_price": "48.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/Organic_bitter_Orange_Marmalade_305g.png?v=1785750584&width=1920",
+      "source_url": "https://anvve.com/products/organic-bitter-orange-marmalade-305g?variant=46525324427366",
+      "observed_at": "2026-12-30T05:29:51Z",
+      "brand": "LoRUSSo",
+      "package_size": "305 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525317578854",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "EPLEBLOMSTEN Apple & Raspberry Juice - Refreshing Fruit Drink, 750ml (Dubai online; delivery extra where applicable)",
+      "normal_price": "37.50",
+      "promo_price": "25.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/EPLEBLOMSTEN_Apple_Raspberry_juice_750ml.jpg?v=1785750543&width=1920",
+      "source_url": "https://anvve.com/products/epleblomsten-apple-raspberry-juice-750ml?variant=46525317578854",
+      "observed_at": "2026-12-30T05:29:57Z",
+      "brand": "Nordic Essence",
+      "package_size": "750 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525316825190",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "Apple and Raspberry Juice 250ml online (Dubai online; delivery extra where applicable)",
+      "normal_price": "18.00",
+      "promo_price": "9.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/Apple_and_Raspberry_Juice.jpg?v=1790433440&width=1920",
+      "source_url": "https://anvve.com/products/apple-and-raspberry-juice-250ml?variant=46525316825190",
+      "observed_at": "2026-12-30T05:30:03Z",
+      "brand": "Nordic Essence",
+      "package_size": "250 ml",
       "locations": [
         {
           "type": "city",
