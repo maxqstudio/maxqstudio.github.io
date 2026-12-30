@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "TR",
   "currency": "TRY",
-  "revision": "pretio-global-TR-27b73e51291c4ffd90dd1f26",
-  "generated_at": "2026-12-30T11:38:26Z",
+  "revision": "pretio-global-TR-0a5b2824c9db028760c20342",
+  "generated_at": "2026-12-30T12:06:04Z",
   "items": [
     {
       "id": "obs24-lezzet-tr-soup",
@@ -88,7 +88,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Beyaz_Biberr.jpg?v=1751638565&width=1920",
       "source_url": "https://guzelgida.com/products/60-gr-organik-tane-beyaz-biber",
-      "observed_at": "2026-12-30T11:37:31Z",
+      "observed_at": "2026-12-30T12:05:48Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "60 g",
       "locations": [
@@ -109,7 +109,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Alic_Sirke_600_1400_1400.jpg?v=1751638488&width=1920",
       "source_url": "https://guzelgida.com/products/organik-alic-sirkesi-500-ml",
-      "observed_at": "2026-12-30T11:37:31Z",
+      "observed_at": "2026-12-30T12:05:55Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "500 ml",
       "locations": [
@@ -130,7 +130,7 @@
       "currency": "TRY",
       "image_url": "https://guzelgida.com/cdn/shop/files/Elma_Sirke_600_1400_1400_c5b6168b-c894-4729-aa55-25787de84140.jpg?v=1751638489&width=1920",
       "source_url": "https://guzelgida.com/products/organik-elma-sirkesi-500-ml",
-      "observed_at": "2026-12-30T11:37:31Z",
+      "observed_at": "2026-12-30T12:06:01Z",
       "brand": "Güzel Ada Gıda",
       "package_size": "500 ml",
       "locations": [

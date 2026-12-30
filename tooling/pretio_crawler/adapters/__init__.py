@@ -36,6 +36,7 @@ from .id_tiptop import IdTipTopAdapter
 from .rs_biospajz import RsBiospajzAdapter
 from .us_micasa import UsMiCasaAdapter
 from .ch_mahler import ChMahlerAdapter
+from .tr_guzel import TrGuzelAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
 
 ALL_ADAPTERS = [
@@ -76,6 +77,7 @@ ALL_ADAPTERS = [
     RsBiospajzAdapter(),
     UsMiCasaAdapter(),
     ChMahlerAdapter(),
+    TrGuzelAdapter(),
 ]
 
 # Adapters whose code and tests stay in the repo but which the scheduled crawl
