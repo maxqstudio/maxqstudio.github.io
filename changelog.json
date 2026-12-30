@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-30",
   "entries": [
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-30",
+      "kind": "feature",
+      "en": {
+        "title": "Excel Studio, Docs Studio, multi-format Workspace editing, and personalized header menu",
+        "items": [
+          "Added Excel Studio and Docs Studio to open, view, and edit local .xlsx spreadsheets and .docx Word documents directly in your browser while preserving untouched formulas, styles, headers, tables, and media.",
+          "Expanded Workspace web support to all five Max Cam Scanner file types (PDF, DOCX, XLSX, JPG, and PNG) with matching edit locks, version history, comments, and Image Studio editing.",
+          "Added direct Save to Workspace actions from Document to Excel and Document to Word into Excel Studio and Docs Studio.",
+          "Updated the signed-in header menu to display your name instead of a generic Account label, unified the Account area background with a yellow Workspace button, and flattened the Signers loading skeleton.",
+          "Improved large document loading speed, mobile touch targets, session draft cleanup on sign-out and account switch, and archive safety checks."
+        ]
+      },
+      "id": {
+        "title": "Excel Studio, Docs Studio, edit multi-format di Workspace, dan menu header personal",
+        "items": [
+          "Menambahkan Excel Studio dan Docs Studio untuk membuka, melihat, serta mengedit file spreadsheet .xlsx dan dokumen Word .docx langsung di browser tanpa merusak rumus, gaya, header, tabel, maupun media yang tidak disentuh.",
+          "Memperluas dukungan Workspace web ke seluruh lima jenis file Max Cam Scanner (PDF, DOCX, XLSX, JPG, dan PNG) lengkap dengan kunci edit, riwayat versi, komentar, dan edit gambar di Image Studio.",
+          "Menambahkan tombol Simpan ke Workspace langsung dari Dokumen ke Excel dan Dokumen ke Word menuju Excel Studio dan Docs Studio.",
+          "Memperbarui menu header saat masuk agar menampilkan nama Anda alih-alih label Akun, menyelaraskan warna latar area Akun dengan tombol Workspace berwarna kuning, serta merapikan tampilan skeleton daftar penanda tangan.",
+          "Meningkatkan kecepatan muat dokumen besar, ukuran tombol sentuh mobile, pembersihan draft sesi saat keluar atau ganti akun, serta pemeriksaan keamanan arsip."
+        ]
+      }
+    },
     {
       "product": "max-q-tools",
       "date": "2026-12-27",
