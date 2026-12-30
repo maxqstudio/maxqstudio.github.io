@@ -125,7 +125,8 @@
     "looters.co.za",
     "www.momsharvest.in",
     "www.biospajz.rs",
-    "www.micasamarketusa.com"
+    "www.micasamarketusa.com",
+    "mahlerundco.ch"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3826,8 +3827,30 @@
           "city": "Ephrata"
         }
       ]
+    },
+    {
+      "id": "mahler-ch-monatsaktionen",
+      "merchant": "Mahler & Co.",
+      "publisher": "Mahler & Co.",
+      "title": "Mahler & Co. — Monatsaktionen",
+      "summary": "Official monthly Swiss online offers. Check shipping costs and delivery dates, especially over holidays. B-Post Eco is free from CHF 50; otherwise CHF 9.90.",
+      "coverage_type": "national",
+      "coverage_label": "Switzerland — online delivery",
+      "content_type": "webview",
+      "url": "https://mahlerundco.ch/de/799-monatsaktionen",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T10:30:04Z",
+      "sort_order": 1026,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T090840Z",
+  "catalog_revision": "pretio-catalog-20261230T103126Z",
   "schema_version": 2
 }
