@@ -1689,3 +1689,33 @@ class TestPlMagiaKuchni(unittest.TestCase):
                            detail.replace('"addressCountry": "PL"','"addressCountry": "DE"')]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,broken,*args)
+
+class TestPhGlobalPacific(unittest.TestCase):
+    def test_exact_metro_manila_variant_and_prices(self):
+        from .adapters.ph_global_pacific import PhGlobalPacificAdapter, BASE, REVIEWED, LOCATION
+        a=PhGlobalPacificAdapter()
+        for slug,(pid,vid,sku,name,filename) in REVIEWED.items():
+            path="/products/"+slug
+            url=BASE+path+"?variant="+vid
+            image=BASE+"/cdn/shop/files/"+filename+"?v=1&width=1024"
+            listing=(f'<product-card><a href="{path}">{name}</a> On sale Sale price From ₱350.00 '
+                     'Regular price ₱566.00</product-card>')
+            d={"@type":"Product","productID":int(pid),"name":name,"url":BASE+path,"sku":sku,
+               "weight":{"value":0.35},"image":{"url":image},
+               "offers":[{"url":url,"sku":sku,"name":"PER PIECE","priceCurrency":"PHP","price":350,
+                          "availability":"https://schema.org/InStock","priceValidUntil":"2027-01-09"}]}
+            detail='<script type="application/ld+json">'+json.dumps(d)+'</script>'
+            detail+=f'<div class="product" data-tags="BAKING CHOCOLATES,METRO-MANILA"><input type="hidden" name="id" value="{vid}">'
+            detail+=f'<price-list class="price-list price-list--lg "><sale-price form="product-form-{pid}-main">Sale price ₱350.00</sale-price>'
+            detail+=f'<compare-at-price form="product-form-{pid}-main">Regular price ₱566.00</compare-at-price></price-list>'
+            args=(slug,"2026-12-30T05:00:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.valid_until,row.locations,row.source_url),
+                             ("566.00","350.00",None,[LOCATION],url))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in [detail.replace("METRO-MANILA","METRO-CEBU"),detail.replace("PER PIECE","PER CASE"),
+                        detail.replace('"PHP"','"USD"'),detail.replace('₱566.00','₱567.00'),
+                        detail.replace(f'value="{vid}"','value="123"'),detail.replace(image,"https://example.com/photo.jpg")]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)
