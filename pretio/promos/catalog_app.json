@@ -126,7 +126,8 @@
     "www.momsharvest.in",
     "www.biospajz.rs",
     "www.micasamarketusa.com",
-    "mahlerundco.ch"
+    "mahlerundco.ch",
+    "guzelgida.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3849,8 +3850,30 @@
           "country": "Switzerland"
         }
       ]
+    },
+    {
+      "id": "guzel-ada-gida-tr-kampanyalar",
+      "merchant": "Güzel Ada Gıda",
+      "publisher": "Güzel Ada Gıda",
+      "title": "Güzel Ada Gıda — Güzel Kampanyalar",
+      "summary": "Official storefront campaign section, nationwide online delivery. Check shipping at checkout; free shipping from TRY 1,000, subject to current campaign.",
+      "coverage_type": "national",
+      "coverage_label": "Türkiye — online delivery",
+      "content_type": "webview",
+      "url": "https://guzelgida.com/shop",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T11:36:23Z",
+      "sort_order": 1027,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T103126Z",
+  "catalog_revision": "pretio-catalog-20261230T113755Z",
   "schema_version": 2
 }

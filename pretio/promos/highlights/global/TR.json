@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "TR",
   "currency": "TRY",
-  "revision": "pretio-global-TR-12c2fbfc5c1ea0cd96c3ea71",
-  "generated_at": "2026-12-30T08:02:24Z",
+  "revision": "pretio-global-TR-27b73e51291c4ffd90dd1f26",
+  "generated_at": "2026-12-30T11:38:26Z",
   "items": [
     {
       "id": "obs24-lezzet-tr-soup",
@@ -75,6 +75,69 @@
           "province": "Kocaeli",
           "city_code": "geonames:745028",
           "city": "İzmit"
+        }
+      ]
+    },
+    {
+      "id": "obs24-guzel-tr-8681161477904",
+      "catalog_id": "guzel-ada-gida-tr-kampanyalar",
+      "retailer": "Güzel Ada Gıda",
+      "product_name": "Organik Tane Beyaz Biber 60 Gr (online; check shipping)",
+      "normal_price": "487.89",
+      "promo_price": "394.61",
+      "currency": "TRY",
+      "image_url": "https://guzelgida.com/cdn/shop/files/Beyaz_Biberr.jpg?v=1751638565&width=1920",
+      "source_url": "https://guzelgida.com/products/60-gr-organik-tane-beyaz-biber",
+      "observed_at": "2026-12-30T11:37:31Z",
+      "brand": "Güzel Ada Gıda",
+      "package_size": "60 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
+        }
+      ]
+    },
+    {
+      "id": "obs24-guzel-tr-8681161477867",
+      "catalog_id": "guzel-ada-gida-tr-kampanyalar",
+      "retailer": "Güzel Ada Gıda",
+      "product_name": "Organik Alıç Sirkesi 500 Ml (online; check shipping)",
+      "normal_price": "710.43",
+      "promo_price": "586.53",
+      "currency": "TRY",
+      "image_url": "https://guzelgida.com/cdn/shop/files/Alic_Sirke_600_1400_1400.jpg?v=1751638488&width=1920",
+      "source_url": "https://guzelgida.com/products/organik-alic-sirkesi-500-ml",
+      "observed_at": "2026-12-30T11:37:31Z",
+      "brand": "Güzel Ada Gıda",
+      "package_size": "500 ml",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
+        }
+      ]
+    },
+    {
+      "id": "obs24-guzel-tr-8681161477287",
+      "catalog_id": "guzel-ada-gida-tr-kampanyalar",
+      "retailer": "Güzel Ada Gıda",
+      "product_name": "Organik Elma Sirkesi 500 Ml (online; check shipping)",
+      "normal_price": "710.43",
+      "promo_price": "586.53",
+      "currency": "TRY",
+      "image_url": "https://guzelgida.com/cdn/shop/files/Elma_Sirke_600_1400_1400_c5b6168b-c894-4729-aa55-25787de84140.jpg?v=1751638489&width=1920",
+      "source_url": "https://guzelgida.com/products/organik-elma-sirkesi-500-ml",
+      "observed_at": "2026-12-30T11:37:31Z",
+      "brand": "Güzel Ada Gıda",
+      "package_size": "500 ml",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
         }
       ]
     }
