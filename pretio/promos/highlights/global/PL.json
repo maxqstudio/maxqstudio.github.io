@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-b8689c922bb14e57db33ee53",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-global-PL-88892ec0241bf6be4852d7d3",
+  "generated_at": "2026-12-30T04:29:45Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -136,6 +136,52 @@
       "observed_at": "2026-12-29T20:51:15Z",
       "brand": "Gusto",
       "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "magia-kuchni-pl-733",
+      "catalog_id": "magia-kuchni-pl-online-promotions",
+      "retailer": "Magia Kuchni",
+      "product_name": "Babka Panettone Tradycyjne na naturalnym zakwasie 1 kg Pan Ducale (online; dostawa dodatkowo)",
+      "normal_price": "94.59",
+      "promo_price": "85.13",
+      "currency": "PLN",
+      "image_url": "https://magiakuchni.com/userdata/public/gfx/11341/Scatola_Panettone_Tradizionale-1000g-mk-.png",
+      "source_url": "https://magiakuchni.com/-panettone-tradizionale-babka-wloska-id-712",
+      "observed_at": "2026-12-30T04:29:35Z",
+      "brand": "Pan Ducale",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-11",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "magia-kuchni-pl-1988",
+      "catalog_id": "magia-kuchni-pl-online-promotions",
+      "retailer": "Magia Kuchni",
+      "product_name": "Babka Panettone z czekoladą na naturalnym zakwasie 1 kg Pan Ducale (online; dostawa dodatkowo)",
+      "normal_price": "99.89",
+      "promo_price": "89.90",
+      "currency": "PLN",
+      "image_url": "https://magiakuchni.com/userdata/public/gfx/11355/Babka-panettone-czekoladowa-Pan-Ducale-mk-.png",
+      "source_url": "https://magiakuchni.com/pl/p/Babka-Panettone-z-czekolada-na-naturalnym-zakwasie-1-kg-Pan-Ducale/1988",
+      "observed_at": "2026-12-30T04:29:41Z",
+      "brand": "Pan Ducale",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-11",
+      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "country",

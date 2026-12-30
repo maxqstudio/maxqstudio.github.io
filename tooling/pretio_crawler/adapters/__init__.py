@@ -19,6 +19,7 @@ from .ph_southstar import PhSouthstarAdapter
 from .pl_uchowanca import PlUchowancaAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
+from .pl_magia_kuchni import PlMagiaKuchniAdapter
 from .ro_zed import RoZedAdapter
 from .ro_lorimer import RoLorimerAdapter
 from .na_beares import NaBearesAdapter
@@ -51,6 +52,7 @@ ALL_ADAPTERS = [
     PlUchowancaAdapter(),
     PlDhtAdapter(),
     PlGustoAdapter(),
+    PlMagiaKuchniAdapter(),
     RoZedAdapter(),
     RoLorimerAdapter(),
     NaBearesAdapter(),
