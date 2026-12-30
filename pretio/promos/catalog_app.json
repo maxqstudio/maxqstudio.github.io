@@ -122,7 +122,8 @@
     "magiakuchni.com",
     "globalpacific.store",
     "anvve.com",
-    "looters.co.za"
+    "looters.co.za",
+    "www.momsharvest.in"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3735,8 +3736,30 @@
           "country": "South Africa"
         }
       ]
+    },
+    {
+      "id": "moms-harvest-in-sugar-alternatives",
+      "merchant": "Mom's Harvest",
+      "publisher": "Mom's Harvest",
+      "title": "Mom's Harvest Sugar Alternatives Offers",
+      "summary": "Official sugar-alternative product catalog with current discounts. Prepaid online delivery throughout India; confirm shipping cost at checkout.",
+      "coverage_type": "national",
+      "coverage_label": "India (online, prepaid)",
+      "content_type": "webview",
+      "url": "https://www.momsharvest.in/sugar-alternatives",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-30T06:37:28Z",
+      "status": "active",
+      "sort_order": 1023,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T055850Z",
+  "catalog_revision": "pretio-catalog-20261230T063728Z",
   "schema_version": 2
 }

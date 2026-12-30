@@ -1767,3 +1767,65 @@ class TestZaLooters(unittest.TestCase):
                         detail.replace(image,"https://example.com/other.webp"),detail.replace("14.90","15.90")]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,bad,*args)
+
+class MomsHarvestAdapterTest(unittest.TestCase):
+    def fixture(self):
+        from urllib.parse import unquote
+        from tooling.pretio_crawler.adapters.in_moms_harvest import BASE, APP_ID, REVIEWED
+        ident = next(iter(REVIEWED))
+        url,pid,vid,title,sku,image,_,_ = REVIEWED[ident]
+        slug = unquote(url.split("/product-page/", 1)[1])
+        inventory = {"status": "in_stock"}
+        variant = {"id":vid,"sku":sku or None,"isVisible":True,"optionsSelections":[],
+                   "availableForPreOrder":False,"subscriptionPlans":{"list":[]},
+                   "automaticDiscount":None,"surcharge":0,"inventory":inventory.copy(),
+                   "price":2870,"comparePrice":2700,"hasDiscount":True}
+        product = {"id":pid,"name":title,"sku":sku,"urlPart":slug,"currency":"INR",
+                   "isVisible":True,"productType":"physical","options":[],"customTextFields":[],
+                   "fileFields":[],"subscriptionPlans":{"list":[],"oneTimePurchase":None},
+                   "productItems":[variant],"media":[{"fullUrl":image}],"isInStock":True,
+                   "inventory":inventory.copy(),"price":2870,"discountedPrice":2700,"comparePrice":2700}
+        doc = {"@type":"Product","name":title,"sku":sku or None,"image":[{"contentUrl":image}],
+               "offers":{"@type":"Offer","url":unquote(url),"priceCurrency":"INR","price":"2700",
+                         "availability":"https://schema.org/InStock",
+                         "seller":{"@type":"Organization","name":"MOM'S HARVEST","sameAs":BASE}}}
+        return ident, product, doc, slug
+
+    def page(self, product, doc, slug):
+        from tooling.pretio_crawler.adapters.in_moms_harvest import APP_ID
+        warm = {"appsWarmupData":{APP_ID:{"productPage_INR_"+slug:{"catalog":{"product":product}}}}}
+        return ('<script type="application/json" id="wix-warmup-data">'+json.dumps(warm)+'</script>'
+                '<script type="application/ld+json">'+json.dumps(doc)+'</script>')
+
+    def test_national_exact_price_variant_and_image(self):
+        from tooling.pretio_crawler.adapters.in_moms_harvest import InMomsHarvestAdapter, LOCATION
+        ident,p,d,slug = self.fixture()
+        adapter = InMomsHarvestAdapter()
+        observed = "2026-12-26T15:00:00Z"
+        listing = f'<a href="{d["offers"]["url"]}">{p["name"]} Regular Price ₹2,870.00 Sale Price ₹2,700.00</a>'
+        row = adapter.parse(listing,self.page(p,d,slug),ident,observed)
+        variant = p["productItems"][0]
+        empty_plans = dict(p, productItems=[dict(variant, subscriptionPlans={})])
+        self.assertEqual(adapter.parse(listing,self.page(empty_plans,d,slug),ident,observed), row)
+        for plans in (None, {"list":[{"id":"subscription"}]}, {"list":[], "unknown":True}):
+            with self.subTest(plans=plans), self.assertRaises(ValueError):
+                adapter.parse(listing,self.page(dict(p,productItems=[dict(variant,subscriptionPlans=plans)]),d,slug),ident,observed)
+        with self.assertRaises(ValueError):
+            adapter.parse(listing,self.page(dict(empty_plans,subscriptionPlans={"list":[{"id":"subscription"}],"oneTimePurchase":None}),d,slug),ident,observed)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.currency),
+                         (ident,"2870","2700","INR"))
+        self.assertEqual(row.locations,[LOCATION])
+        self.assertIsNone(row.valid_until)
+        for key,val in [("currency","USD"),("productItems",[]),("isInStock",False),("media",[]),
+                        ("comparePrice",2699),("options",["variant"])]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(listing,self.page(dict(p,**{key:val}),d,slug),ident,observed)
+        for key,val in [("price","2699"),("availability","https://schema.org/OutOfStock"),("priceCurrency","USD")]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                adapter.parse(listing,self.page(p,dict(d,offers=dict(d["offers"],**{key:val})),slug),ident,observed)
+        with self.assertRaises(ValueError):
+            adapter.parse(listing,self.page(dict(p,productItems=[dict(p["productItems"][0],hasDiscount=False)]),d,slug),ident,observed)
+
+        self.assertIsNone(adapter.parse("",self.page(p,d,slug),ident,observed))
+        with self.assertRaises(ValueError):
+            adapter.parse(listing.replace("2,700.00","2,699.00"),self.page(p,d,slug),ident,observed)

@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IN",
   "currency": "INR",
-  "revision": "pretio-global-IN-b4333ca2b58d635697c4133f",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-global-IN-19ea7f24e84f76cd16584b6c",
+  "generated_at": "2026-12-30T06:38:31Z",
   "items": [
     {
       "id": "obs24-akkadi-in-rajamudi",
@@ -99,6 +99,46 @@
           "province": "Karnataka",
           "city_code": "geonames:1277333",
           "city": "Bengaluru"
+        }
+      ]
+    },
+    {
+      "id": "obs24-moms-harvest-450",
+      "catalog_id": "moms-harvest-in-sugar-alternatives",
+      "retailer": "Mom's Harvest",
+      "product_name": "Mom's Harvest Palm Jaggery 450 g (prepaid online; check shipping at checkout)",
+      "normal_price": "400",
+      "promo_price": "300",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/2532a8_1c5171737ebc4300a826e24bd00672b4~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.momsharvest.in/product-page/mom-s-harvest-organic-palm-jaggery-450-grams",
+      "observed_at": "2026-12-30T06:38:27Z",
+      "package_size": "450 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "obs24-moms-harvest-900",
+      "catalog_id": "moms-harvest-in-sugar-alternatives",
+      "retailer": "Mom's Harvest",
+      "product_name": "Mom's Harvest Palm Jaggery 900 g (prepaid online; check shipping at checkout)",
+      "normal_price": "800",
+      "promo_price": "600",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/4d9fcb_f819b2793ca44bdaa960178d6b6224a4~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.momsharvest.in/product-page/mom-s-harvest-organic-palm-jaggery-karupatti-900-grams-single-pack",
+      "observed_at": "2026-12-30T06:38:27Z",
+      "package_size": "900 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
         }
       ]
     }
