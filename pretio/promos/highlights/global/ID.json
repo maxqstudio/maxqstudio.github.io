@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-700835cae894352893991343",
-  "generated_at": "2026-12-30T17:07:08Z",
+  "revision": "pretio-global-ID-e96680cfadd5ba06b2f2f588",
+  "generated_at": "2026-12-30T18:03:42Z",
   "items": [
     {
       "id": "superindo-id-365-minyak-goreng-2l",
@@ -30,6 +30,222 @@
           "province": "Daerah Khusus Ibukota Jakarta",
           "city_code": "geonames:1642911",
           "city": "Jakarta"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-coca-cola-zero-vanila-1l",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "Coca-Cola Zero Sugar Vanila 1 L (maks. 4 botol)",
+      "normal_price": "10990",
+      "promo_price": "7500",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/COCA_COLA_SOFT_DRINK_ZERO_SUGAR_VANILA_BTL_1L.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "Coca-Cola",
+      "package_size": "1 L",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-soklin-lantai-lavender-1500g",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "So Klin Lantai Lavender Bloom 1.5 kg (maks. 4 pouch)",
+      "normal_price": "26190",
+      "promo_price": "16490",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SO_KLIN_PEMBERSIH_LANTAI_PCH_1500GR_(JENIS_TERTENTU)1.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "So Klin",
+      "package_size": "1.5 kg",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-sunlight-jeruk-nipis-1400g",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "Sunlight Jeruk Nipis 1400 g (maks. 4 pouch)",
+      "normal_price": "24490",
+      "promo_price": "18900",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SUNLIGHT_CAIRAN_PENCUCI_PIRING_JERUK_NIPIS,_ANTI_BAU_PCH_1400GR.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "Sunlight",
+      "package_size": "1400 g",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-monde-butter-cookies-908g",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "Monde Butter Cookies 908 g (khusus member; maks. 4 kaleng)",
+      "normal_price": "155990",
+      "promo_price": "129900",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/MONDE_BISCUIT_BUTTER_COOKIES_KLG_908GR.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "Monde",
+      "package_size": "908 g",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-rinso-cair-anti-noda-1450g",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "Rinso Detergen Cair Anti Noda Signature Perfume 1.45 kg (maks. 4 pouch)",
+      "normal_price": "36990",
+      "promo_price": "27900",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/RINSO_DETERGENT_CAIR_ANTI_NODA_PCH_1_45KG_(JENIS_TERTENTU).jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "Rinso",
+      "package_size": "1.45 kg",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
+        }
+      ]
+    },
+    {
+      "id": "superindo-id-dua-belibis-saus-cabe-535ml",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "Dua Belibis Saus Cabe 535 ml (maks. 4 botol)",
+      "normal_price": "43790",
+      "promo_price": "28900",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/DUA_BELIBIS_SAUS_CABE_BTL_535ML_new4.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat/",
+      "observed_at": "2026-12-30T18:03:42Z",
+      "brand": "Dua Belibis",
+      "package_size": "535 ml",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        },
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "16",
+          "province": "Sumatera Selatan",
+          "city_code": "16.71",
+          "city": "Kota Palembang"
         }
       ]
     },
