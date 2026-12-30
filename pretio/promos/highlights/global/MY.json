@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-d285b0fdcf4d23b666742231",
-  "generated_at": "2026-12-30T08:02:24Z",
+  "revision": "pretio-global-MY-a93eb07991e5608e2534f932",
+  "generated_at": "2026-12-30T14:06:57Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -221,6 +221,33 @@
           "province": "Penang",
           "city_code": "geonames:1735102",
           "city": "Bayan Lepas"
+        }
+      ]
+    },
+    {
+      "id": "giant-my-faber-triclick-07-20261126",
+      "catalog_id": "giant-my-promotions",
+      "retailer": "Giant",
+      "product_name": "Faber-Castell Tri Click 0.7 mm + leads (TMC Mesra Mall Kertih; 20% off; before price calculated from flyer; check stock)",
+      "normal_price": "5.90",
+      "promo_price": "4.72",
+      "currency": "MYR",
+      "image_url": "https://shop.faber-castell.com.my/cdn/shop/products/136003_Mechancial_20pencil_20Tri_20Click_200_7mm_20with_20leads_20Classic_20Colors_PM1_Office_64679.jpg?v=1757330954&width=1920",
+      "source_url": "https://wp.giant.com.my/wp-content/uploads/2026/11/Back-To-School-26-Nov-26-6-Jan-27.pdf#page=8",
+      "observed_at": "2026-12-30T14:05:23Z",
+      "brand": "Faber-Castell",
+      "package_size": "1 pencil + 1 lead tube",
+      "valid_from": "2026-11-26",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733036",
+          "province": "Terengganu",
+          "city_code": "geonames:1734316",
+          "city": "Kertih"
         }
       ]
     }
