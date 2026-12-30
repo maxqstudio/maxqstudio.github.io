@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-global-CH-3f4364ce72c2c06a37c0f814",
-  "generated_at": "2026-12-29T23:01:06Z",
+  "revision": "pretio-global-CH-fe52c6a2596ee3499172e32d",
+  "generated_at": "2026-12-30T00:28:20Z",
   "items": [
     {
       "id": "obs24-lidl-sortiment-ch-1025161",
@@ -16,7 +16,7 @@
       "currency": "CHF",
       "image_url": "https://sortiment.lidl.ch/media/catalog/product/cache/01ac656d42d771456e2ee4639e4ecea8/1/0/1025161_PSXX.jpg",
       "source_url": "https://sortiment.lidl.ch/de/catalog/product/view/id/22476/s/paw-patrol-frucht-gummi-mini-1025161/category/194/",
-      "observed_at": "2026-12-29T09:01:04Z",
+      "observed_at": "2026-12-30T00:27:39Z",
       "package_size": "240 g",
       "locations": [
         {
