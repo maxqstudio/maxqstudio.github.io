@@ -1649,3 +1649,43 @@ class RoLorimerAdapterTest(unittest.TestCase):
                            detail.replace('rel="tag"','rel="else"')]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,broken,*args)
+
+class TestPlMagiaKuchni(unittest.TestCase):
+    def test_exact_gross_price_campaign_and_rejections(self):
+        from .adapters.pl_magia_kuchni import PlMagiaKuchniAdapter, BASE, REVIEWED, LOCATION
+        from datetime import date
+        a = PlMagiaKuchniAdapter()
+        for sku, (path, title, filename) in REVIEWED.items():
+            image = BASE + "/userdata/public/gfx/" + filename
+            listing = (f'<product-tile product-id="{sku}" name="{title}" price="85.13" '
+                       f'producer="Pan Ducale" currency="PLN" list="roster-product-promotions-999">'
+                       f'<a href="{path}">product</a> Cena promocyjna 85,13 zł '
+                       'Cena regularna: 94,59 zł Najniższa cena: 94,59 zł</product-tile>')
+            docs = [{"name": title}, {"brand":{"name":"Pan Ducale"}}, {"image":[image]},
+                    {"potentialAction":{"seller":{"name":"Magia Kuchni"}}},
+                    {"offers":{"@id":path,"price":85.13,"priceCurrency":"PLN","valueAddedTaxIncluded":True,
+                               "validFrom":"2026-12-11","validThrough":"2026-12-31","priceValidUntil":"2026-12-31"}},
+                    {"offers":{"@id":path,"availability":"https://schema.org/InStock"}},
+                    {"offers":{"@id":path,"shippingDetails":[{"shippingDestination":{"addressCountry":"PL"}}]}}]
+            detail = "".join('<script type="application/ld+json">'+json.dumps(dict(d, **{"@id":path}))+'</script>' for d in docs)
+            detail += (f'<h-tab-panel name="price-gross-{sku}" class="js__product-price-gross">'
+                       f'<h-tab-panel class="js__product-price" name="shop-current-currency-{sku}">'
+                       '<span class="js__special-offer-price-value">85,13 zł</span>'
+                       'Najniższa cena z 30 dni przed obniżką:'
+                       '<span class="js__price__value_inactive">94,59 zł</span>'
+                       '<span class="js__special-offer-duration-value">Promocja trwa do 31 grudnia 2026</span>'
+                       '</h-tab-panel></h-tab-panel>')
+            args = (sku,date(2026,12,30),"2026-12-30T04:29:00Z")
+            row = a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.valid_until,row.locations,row.image_url),
+                             ("94.59","85.13","2026-12-31",[LOCATION],image))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            self.assertIsNone(a.parse(listing,detail,sku,date(2027,1,1),args[-1]))
+            self.assertIsNone(a.parse(listing,detail,sku,date(2026,12,10),args[-1]))
+            for broken in [detail.replace('85,13 zł','81,08 zł'),
+                           detail.replace('"PLN"','"EUR"'),detail.replace('"valueAddedTaxIncluded": true','"valueAddedTaxIncluded": false'),
+                           detail.replace('31 grudnia','30 grudnia'),detail.replace(image,'https://example.com/other.png'),
+                           detail.replace('"addressCountry": "PL"','"addressCountry": "DE"')]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,broken,*args)

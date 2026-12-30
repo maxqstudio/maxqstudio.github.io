@@ -118,7 +118,8 @@
     "exhealth.com.my",
     "sklep.gusto.pl",
     "lorimermarket.ro",
-    "www.zed.com.ro"
+    "www.zed.com.ro",
+    "magiakuchni.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3637,8 +3638,30 @@
           "country": "Romania"
         }
       ]
+    },
+    {
+      "id": "magia-kuchni-pl-online-promotions",
+      "merchant": "Magia Kuchni",
+      "publisher": "Magia Kuchni",
+      "title": "Magia Kuchni — aktualne promocje",
+      "summary": "Aktualne promocje sklepu internetowego. Dostawa w Polsce, koszty dostawy dodatkowo; dostępność zależy od zapasów.",
+      "coverage_type": "national",
+      "coverage_label": "Polska (online)",
+      "content_type": "webview",
+      "url": "https://magiakuchni.com/#slider-promotions-999",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T04:29:29Z",
+      "sort_order": 1019,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261227T200308Z",
+  "catalog_revision": "pretio-catalog-20261230T042929Z",
   "schema_version": 2
 }
