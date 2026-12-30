@@ -10,6 +10,8 @@
         "title": "Excel Studio, Docs Studio, multi-format Workspace editing, and personalized header menu",
         "items": [
           "Added Excel Studio and Docs Studio to open, view, and edit local .xlsx spreadsheets and .docx Word documents directly in your browser while preserving untouched formulas, styles, headers, tables, and media.",
+          "Upgraded Excel Studio with the Document to Excel toolbar, formula bar, bottom sheet tabs, interactive column and row drag-resize with double-click auto-fit, cell formatting (bold, italic, underline, alignment, wrap text), formatted Excel dates, range copy/cut/paste, and row or column deletion.",
+          "Upgraded Docs Studio with the Document to Word paper-page editor and formatting toolbar (copy/cut/paste, undo/redo, Normal/Heading 1/Heading 2, bold, italic, underline, bulleted and numbered lists, alignment, move, add, and delete paragraph) without the extractor panel.",
           "Expanded Workspace web support to all five Max Cam Scanner file types (PDF, DOCX, XLSX, JPG, and PNG) with matching edit locks, version history, comments, and Image Studio editing.",
           "Added direct Save to Workspace actions from Document to Excel and Document to Word into Excel Studio and Docs Studio.",
           "Updated the signed-in header menu to display your name instead of a generic Account label, unified the Account area background with a yellow Workspace button, and flattened the Signers loading skeleton.",
@@ -20,6 +22,8 @@
         "title": "Excel Studio, Docs Studio, edit multi-format di Workspace, dan menu header personal",
         "items": [
           "Menambahkan Excel Studio dan Docs Studio untuk membuka, melihat, serta mengedit file spreadsheet .xlsx dan dokumen Word .docx langsung di browser tanpa merusak rumus, gaya, header, tabel, maupun media yang tidak disentuh.",
+          "Memperbarui Excel Studio dengan toolbar Dokumen ke Excel, formula bar, tab lembar kerja di bagian bawah, ubah ukuran kolom dan baris dengan drag serta klik dua kali untuk pas otomatis, format sel (tebal, miring, garis bawah, perataan, bungkus teks), tampilan tanggal Excel yang terbaca, salin/potong/tempel rentang, dan hapus baris atau kolom.",
+          "Memperbarui Docs Studio dengan tampilan halaman kertas dan toolbar format Dokumen ke Word (salin/potong/tempel, urungkan/ulangi, Normal/Judul 1/Judul 2, tebal, miring, garis bawah, daftar poin dan bernomor, perataan, geser, tambah, serta hapus paragraf) tanpa panel ekstraktor.",
           "Memperluas dukungan Workspace web ke seluruh lima jenis file Max Cam Scanner (PDF, DOCX, XLSX, JPG, dan PNG) lengkap dengan kunci edit, riwayat versi, komentar, dan edit gambar di Image Studio.",
           "Menambahkan tombol Simpan ke Workspace langsung dari Dokumen ke Excel dan Dokumen ke Word menuju Excel Studio dan Docs Studio.",
           "Memperbarui menu header saat masuk agar menampilkan nama Anda alih-alih label Akun, menyelaraskan warna latar area Akun dengan tombol Workspace berwarna kuning, serta merapikan tampilan skeleton daftar penanda tangan.",
