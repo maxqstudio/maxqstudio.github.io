@@ -119,7 +119,8 @@
     "sklep.gusto.pl",
     "lorimermarket.ro",
     "www.zed.com.ro",
-    "magiakuchni.com"
+    "magiakuchni.com",
+    "globalpacific.store"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3660,8 +3661,32 @@
           "country": "Poland"
         }
       ]
+    },
+    {
+      "id": "global-pacific-ph-metro-manila-promotions",
+      "merchant": "Global Pacific",
+      "publisher": "Global Pacific Distribution Network Corporation",
+      "title": "Global Pacific Limited Time Offers — Metro Manila",
+      "summary": "Official online food and baking promotions. Select Metro Manila products; delivery charges apply, free delivery on qualifying orders from ₱5,000, subject to stock.",
+      "coverage_type": "national",
+      "coverage_label": "Metro Manila (online)",
+      "content_type": "webview",
+      "url": "https://globalpacific.store/collections/limited-time-offer",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-30T04:59:20Z",
+      "sort_order": 1020,
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T042929Z",
+  "catalog_revision": "pretio-catalog-20261230T045920Z",
   "schema_version": 2
 }

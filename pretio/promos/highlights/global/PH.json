@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-db4c2938dfd5765b3cf445a2",
-  "generated_at": "2026-12-29T20:52:31Z",
+  "revision": "pretio-global-PH-9f09d0eb5dbfcb3e925c0d4c",
+  "generated_at": "2026-12-30T04:59:41Z",
   "items": [
     {
       "id": "obs24-iloilo-ph-388086",
@@ -110,6 +110,52 @@
           "type": "country",
           "country_code": "PH",
           "country": "Philippines"
+        }
+      ]
+    },
+    {
+      "id": "obs24-global-pacific-berbc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
+      "normal_price": "566.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
+      "observed_at": "2026-12-30T04:59:32Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
+    },
+    {
+      "id": "obs24-global-pacific-berdcc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
+      "normal_price": "546.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
+      "observed_at": "2026-12-30T04:59:38Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
         }
       ]
     }
