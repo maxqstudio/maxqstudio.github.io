@@ -1949,3 +1949,37 @@ class TestTrGuzel(unittest.TestCase):
             with patch("tooling.pretio_crawler.adapters.tr_guzel._page",return_value="Türkiye'nin her yerine Yurtiçi Kargo"),patch("tooling.pretio_crawler.adapters.tr_guzel.sleep"),patch.object(a,"parse",return_value=None) as parse:
                 self.assertEqual(a.fetch(root,None),[])
                 self.assertEqual([c.args[2] for c in parse.call_args_list],list(REVIEWED))
+
+
+class TestAeOrganicFoods(unittest.TestCase):
+    def test_dates_stock_and_identity(self):
+        from .adapters.ae_organic_foods import AeOrganicFoodsAdapter, REVIEWED, CDN, LOCATION
+        import json
+        a = AeOrganicFoodsAdapter()
+        slug = "chiquita-organic-banana-pack"
+        uuid, sku, suffix, raw_name, name, size, filename = REVIEWED[slug]
+        row = {"id": uuid, "slug": slug, "name": raw_name, "sku": sku,
+               "notOrganic": False, "stock": 80, "minStockToSell": 1,
+               "price": 15.85, "images": [{"url": CDN+uuid+"/"+filename}],
+               "discount": {"start": "2026-12-01 20:00:00", "end": "2027-01-31 19:59:59", "price": 12.68}}
+        def page():
+            return "<script>self.__next_f.push("+json.dumps([1,json.dumps(row,separators=(",",":"))])+")</script>"
+        now = "2026-12-30T19:30:00Z"
+        offer = a.parse(page(), slug, now)
+        self.assertEqual(offer.id, f"organic-foods-cafe-ae-{sku}-{suffix}")
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.valid_until, offer.locations),
+                         ("15.85","12.68","2027-01-31",[LOCATION]))
+        self.assertIsNone(a.parse(page(), slug, "2027-01-31T20:00:00Z"))
+        self.assertIsNone(a.parse(page(), slug, "2026-11-30T19:00:00Z"))
+        row["stock"] = 0
+        self.assertIsNone(a.parse(page(), slug, now))
+        row["stock"] = 80
+        row["discount"]["price"] = 15.84
+        self.assertIsNone(a.parse(page(), slug, now))
+        row["discount"]["price"] = 12.68
+        row["discount"]["end"] = "2027-01-31 19:00:00"
+        with self.assertRaises(ValueError):
+            a.parse(page(), slug, now)
+        row["sku"] = "wrong"
+        with self.assertRaises(ValueError):
+            a.parse(page(), slug, now)
