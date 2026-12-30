@@ -1911,3 +1911,41 @@ class TestChMahler(unittest.TestCase):
             with patch("tooling.pretio_crawler.adapters.ch_mahler._page",return_value="schweizweit CHF 9.90 CHF 50.00"), patch("tooling.pretio_crawler.adapters.ch_mahler.sleep"), patch.object(a,"parse",return_value=None) as parse:
                 self.assertEqual(a.fetch(root,None),[])
                 self.assertEqual([call.args[2] for call in parse.call_args_list],list(REVIEWED))
+
+class TestTrGuzel(unittest.TestCase):
+    def test_campaign_identity_price_and_stock(self):
+        from .adapters.tr_guzel import TrGuzelAdapter, BASE, RETAILER, REVIEWED, LOCATION
+        a=TrGuzelAdapter()
+        for sku,(path,title,variant,size,filename) in REVIEWED.items():
+            image=BASE+"/cdn/shop/files/"+filename
+            url=BASE+"/products/"+path
+            prices='<span class="price__current">4.00TL</span><s class="price__was">5.00TL</s>'
+            card=f'<product-card><a href="/products/{path}">{title}<img src="{image}"></a><product-form data-variant-id="{variant}"><button data-add-to-cart-text="+ Sepete Ekle">İndirim</button></product-form>{prices}</product-card>'
+            listing='<h2>Güzel Kampanyalar</h2><carousel-slider>'+card+'</carousel-slider>'
+            doc={"@type":"Product","sku":sku,"name":title,"brand":{"name":RETAILER},"image":image,"offers":{"@type":"Offer","url":url+"?variant="+variant,"priceCurrency":"TRY","availability":"http://schema.org/InStock","price":"4.00"}}
+            detail='<script type="application/ld+json">'+json.dumps(doc)+'</script><div class="product-info__price"><div class="price price--on-sale"><div class="price__default">'+prices+'</div></div></div>'
+            args=(sku,"2026-12-30T12:03:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.id,row.normal_price,row.promo_price,row.locations,row.valid_until),("obs24-guzel-tr-"+sku,"5.00","4.00",[LOCATION],None))
+            self.assertIsNone(a.parse(listing.replace(card,""),detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in [detail.replace('"TRY"','"EUR"'),detail.replace(image,"https://example.com/image.jpg"),detail.replace("4.00TL","3.00TL"),detail.replace('"price": "4.00"','"price": "3.00"')]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)
+            with self.assertRaises(ValueError):
+                a.parse(listing.replace("Güzel Kampanyalar","Other"),detail,*args)
+            with self.assertRaises(ValueError):
+                a.parse(listing.replace(variant,"999"),detail,*args)
+
+    def test_fetch_scoped_dispatch(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from .adapters.tr_guzel import TrGuzelAdapter, LISTING, LOCATION, REVIEWED
+        a=TrGuzelAdapter()
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp); p=root/"pretio/promos/catalog_app.json";p.parent.mkdir(parents=True)
+            p.write_text(json.dumps({"items":[{"id":a.catalog_id,"url":LISTING,"locations":[LOCATION]}]}))
+            with patch("tooling.pretio_crawler.adapters.tr_guzel._page",return_value="Türkiye'nin her yerine Yurtiçi Kargo"),patch("tooling.pretio_crawler.adapters.tr_guzel.sleep"),patch.object(a,"parse",return_value=None) as parse:
+                self.assertEqual(a.fetch(root,None),[])
+                self.assertEqual([c.args[2] for c in parse.call_args_list],list(REVIEWED))
