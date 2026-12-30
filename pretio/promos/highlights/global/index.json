@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v4",
   "schema_version": 4,
-  "revision": "pretio-global-index-84f6420b9a8dc0b2fd30460b",
+  "revision": "pretio-global-index-e85cbcb97ef1aa73fd66fdef",
   "countries": [
     {
       "code": "AE",
@@ -71,8 +71,8 @@
       "code": "ID",
       "document_id": "ID",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/global/ID.json",
-      "revision": "pretio-global-ID-0c7c13541a065fbb5ac83a37",
-      "sha256": "596c9442a73a760e6ada65fc0b637214b786bbd2056b0bc15641ac1447fb5956",
+      "revision": "pretio-global-ID-700835cae894352893991343",
+      "sha256": "56cfd40517d12cf4932f7b5e5613de37655849f451ca7fa212d32bedf80e578e",
       "timezone": "Asia/Jakarta"
     },
     {

@@ -3,9 +3,141 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261230T082853Z",
-  "generated_at": "2026-12-30T08:28:53Z",
+  "revision": "pretio-highlights-v2-ID-20261230T170708Z",
+  "generated_at": "2026-12-30T17:07:08Z",
   "items": [
+    {
+      "id": "superindo-id-365-minyak-goreng-2l",
+      "catalog_id": "superindo-national-live",
+      "retailer": "Super Indo",
+      "product_name": "365 Minyak Goreng 2 L (maks. 2 pouch; tanpa pembelian tambahan)",
+      "normal_price": "42950",
+      "promo_price": "39900",
+      "currency": "IDR",
+      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/365_MINYAK_GORENG_PCH_2000ML.jpg",
+      "source_url": "https://www.superindo.co.id/promosi/promo-koran/",
+      "observed_at": "2026-12-30T17:07:08Z",
+      "brand": "365",
+      "package_size": "2 L",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "geonames:1642911",
+          "city": "Jakarta"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-hortex-apple-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Apple Juice 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-hortex-apple-garden-mint-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Apple Garden Mint 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-GARDEN-MINT-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-hortex-blackcurrant-nectar-1l",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Hortex Blackcurrant Nectar 1 L",
+      "normal_price": "44900",
+      "promo_price": "37900",
+      "currency": "IDR",
+      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-BLACKCURRANT-NECTAR-JUICE-1L.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
+      "observed_at": "2026-12-28T11:02:58Z",
+      "brand": "Hortex",
+      "package_size": "1 L",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
+    {
+      "id": "grandlucky-id-shine-barangan-medan-kg-20261230",
+      "catalog_id": "grandlucky-id-jakarta-selatan",
+      "retailer": "GrandLucky",
+      "product_name": "Shine Pisang Barangan Medan (per kg; Jakarta Selatan; selama stok tersedia)",
+      "normal_price": "25500",
+      "promo_price": "18900",
+      "currency": "IDR",
+      "image_url": "https://jakarta.willshine.id/files/Pisang%20Barangan.png",
+      "source_url": "https://promo.grandlucky.co.id/?slug=jatabek-super-deals-1798600967",
+      "observed_at": "2026-12-30T16:37:41Z",
+      "brand": "Shine",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-30",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.74",
+          "city": "Kota Administrasi Jakarta Selatan"
+        }
+      ]
+    },
     {
       "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
       "catalog_id": "tiptop-location-live",
@@ -140,33 +272,6 @@
         }
       ],
       "barcode": "8993560033309"
-    },
-    {
-      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Sayuran Jamur Enoki Rrc (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "4450",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
-      "observed_at": "2026-12-30T08:27:44Z",
-      "package_size": "100GR",
-      "valid_from": "2026-12-28",
-      "valid_until": "2026-12-30",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997229179148"
     },
     {
       "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
@@ -1154,399 +1259,6 @@
       ]
     },
     {
-      "id": "grandlucky-id-hortex-apple-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Apple Juice 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "id": "grandlucky-id-hortex-apple-garden-mint-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Apple Garden Mint 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-GARDEN-MINT-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "id": "grandlucky-id-hortex-blackcurrant-nectar-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Blackcurrant Nectar 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-BLACKCURRANT-NECTAR-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-anchor-nz-butter-200g",
-      "product_name": "Anchor NZ Butter Salted/Unsalted 200 g",
-      "normal_price": "86890",
-      "promo_price": "64900",
-      "package_size": "200 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/ANCHOR_NZ_BUTTER_SALTED,_UNSALTED_PCS_200GR.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-bango-kecap-manis-685g",
-      "product_name": "Bango Kecap Manis Refill 685 g (maks. 4 pouch)",
-      "normal_price": "25990",
-      "promo_price": "22000",
-      "package_size": "685 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/BANGO_KECAP_MANIS_REFILL_PCH_685GR.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-sunsilk-shampoo-320ml",
-      "product_name": "Sunsilk Shampoo Glossy Black/Silky Smooth/Anti Dandruff & Silky 320 ml (maks. 4 botol)",
-      "normal_price": "56990",
-      "promo_price": "36890",
-      "package_size": "320 ml",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SUNSILK_SHAMPOO_GLOSSY_BLACK,_SILKY_SMOOTH,_ANTI_DANDRUFF_SILKY_BTL_320ML2.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-kanzler-chicken-nugget-450g",
-      "product_name": "Kanzler Chicken Nugget/Crispy 450 g",
-      "normal_price": "53890",
-      "promo_price": "39500",
-      "package_size": "450 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/KANZLER_CHICKEN_NUGGET,_CHICKEN_CRISPY_PCK_450GR.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-soklin-softergent-1450g",
-      "product_name": "So Klin Softergent Liquid 1.45 kg (maks. 4 pouch)",
-      "normal_price": "35990",
-      "promo_price": "27900",
-      "package_size": "1.45 kg",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/SO_KLIN_SOFTERGENT_LIQUID_PCH_1_45KG1.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-rinso-detergen-1295g",
-      "product_name": "Rinso Detergen Bubuk Anti Noda 1295 g (maks. 4 pack)",
-      "normal_price": "34990",
-      "promo_price": "26900",
-      "package_size": "1295 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/RINSO_DETERGEN_BUBUK_ANTI_NODA_PCK_1295GR.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-mama-lemon-1500g",
-      "product_name": "Mama Lemon Jeruk Nipis/Total Clean 1500 g (maks. 4 pouch)",
-      "normal_price": "21290",
-      "promo_price": "16900",
-      "package_size": "1500 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/MAMA_LEMON_CAIRAN_PENCUCI_PIRING_JERUK_NIPIS,_TOTAL_CLEAN_PCH_1500GR.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-frisian-flag-kental-manis-535g",
-      "product_name": "Frisian Flag Kental Manis Putih/Cokelat 535 g (maks. 4 pouch)",
-      "normal_price": "18990",
-      "promo_price": "15490",
-      "package_size": "535 g",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/FRISIAN_FLAG_KENTAL_MANIS_VALUE_PACK_PUTIH_COKELAT_PCH_535GR1.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
-      "catalog_id": "superindo-national-live",
-      "retailer": "Super Indo",
-      "currency": "IDR",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "geonames:1642911",
-          "city": "Jakarta"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "16",
-          "province": "Sumatera Selatan",
-          "city_code": "16.71",
-          "city": "Kota Palembang"
-        }
-      ],
-      "source_url": "https://www.superindo.co.id/promosi/katalog-super-hemat",
-      "id": "superindo-id-365-minyak-goreng-2l",
-      "product_name": "365 Minyak Goreng 2 L (maks. 2 pouch)",
-      "normal_price": "42950",
-      "promo_price": "39900",
-      "package_size": "2 L",
-      "image_url": "https://www.superindo.co.id/images/penawaran-spesial/365_MINYAK_GORENG_PCH_2000ML.jpg",
-      "observed_at": "2026-12-23T17:03:38Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30"
-    },
-    {
       "id": "alfamidi-id-kusuka-original-180g-20261216",
       "catalog_id": "alfamidi-id-jakarta",
       "retailer": "Alfamidi",
@@ -1567,228 +1279,6 @@
           "country": "Indonesia",
           "province_code": "31",
           "province": "Daerah Khusus Ibukota Jakarta"
-        }
-      ]
-    },
-    {
-      "id": "indomaret-id-makarizo-amber-wood-100ml-20261224",
-      "catalog_id": "indomaret-national-live",
-      "retailer": "Indomaret",
-      "product_name": "Makarizo Hair Energy Scentsations Amber Wood 100 ml (Jawa, Bali, selected Lombok cities)",
-      "normal_price": "31900",
-      "promo_price": "26900",
-      "currency": "IDR",
-      "image_url": "https://makarizo.com/wp-content/uploads/2025/08/Hair-Energy-Scentsations-Amber-Wood-100mL-Imagery-20230404-1.png",
-      "source_url": "https://www.indomaret.co.id/wp-content/uploads/HMI-24Des.pdf#page=2",
-      "observed_at": "2026-12-24T11:58:54Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30",
-      "package_size": "100 ml",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "32",
-          "province": "Jawa Barat"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "33",
-          "province": "Jawa Tengah"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "34",
-          "province": "Daerah Istimewa Yogyakarta"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "35",
-          "province": "Jawa Timur"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "36",
-          "province": "Banten"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "51",
-          "province": "Bali"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1644131",
-          "city": "Gerung"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1635882",
-          "city": "Mataram"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1630662",
-          "city": "Praya"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1627957",
-          "city": "Selong"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1624997",
-          "city": "Tanjung"
-        }
-      ]
-    },
-    {
-      "id": "indomaret-id-makarizo-white-musk-100ml-20261224",
-      "catalog_id": "indomaret-national-live",
-      "retailer": "Indomaret",
-      "product_name": "Makarizo Hair Energy Scentsations White Musk 100 ml (Jawa, Bali, selected Lombok cities)",
-      "normal_price": "31900",
-      "promo_price": "26900",
-      "currency": "IDR",
-      "image_url": "https://makarizo.com/wp-content/uploads/2025/08/Hair-Energy-Scentsations-WM-100mL-Imagery-20220627-1.png",
-      "source_url": "https://www.indomaret.co.id/wp-content/uploads/HMI-24Des.pdf#page=2",
-      "observed_at": "2026-12-24T11:58:54Z",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-30",
-      "package_size": "100 ml",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "32",
-          "province": "Jawa Barat"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "33",
-          "province": "Jawa Tengah"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "34",
-          "province": "Daerah Istimewa Yogyakarta"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "35",
-          "province": "Jawa Timur"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "36",
-          "province": "Banten"
-        },
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "51",
-          "province": "Bali"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1644131",
-          "city": "Gerung"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1635882",
-          "city": "Mataram"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1630662",
-          "city": "Praya"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1627957",
-          "city": "Selong"
-        },
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "52",
-          "province": "Nusa Tenggara Barat",
-          "city_code": "geonames:1624997",
-          "city": "Tanjung"
         }
       ]
     },
