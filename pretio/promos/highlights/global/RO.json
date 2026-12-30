@@ -3,61 +3,9 @@
   "schema_version": 2,
   "country": "RO",
   "currency": "RON",
-  "revision": "pretio-global-RO-91c2f2f29d2040766c930d41",
-  "generated_at": "2026-12-30T08:02:24Z",
+  "revision": "pretio-global-RO-9e417afb40864377112d5a98",
+  "generated_at": "2026-12-30T12:37:45Z",
   "items": [
-    {
-      "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
-      "catalog_id": "kaufland-ro-weekly-offers",
-      "retailer": "Kaufland",
-      "product_name": "Jacobs Krönung Coffee Beans 1 kg (București-Colentina store)",
-      "normal_price": "89.99",
-      "promo_price": "64.99",
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8711000539330_RO_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Cafea_Revelion_&kloffer-articleID=00076733",
-      "observed_at": "2026-12-24T03:01:56Z",
-      "valid_from": "2026-12-23",
-      "valid_until": "2026-12-31",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "RO",
-          "country": "Romania",
-          "province_code": "geonames:683504",
-          "province": "Bucharest",
-          "city_code": "geonames:683506",
-          "city": "Bucharest"
-        }
-      ]
-    },
-    {
-      "id": "kaufland-ro-colentina-chillberry-white-chocolate-raspberries-150g-20261223",
-      "catalog_id": "kaufland-ro-weekly-offers",
-      "retailer": "Kaufland",
-      "product_name": "Chillberry White Chocolate Raspberries 150 g (București-Colentina store)",
-      "normal_price": "29.49",
-      "promo_price": "19.99",
-      "currency": "RON",
-      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20815987_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
-      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Deserturi_Revelion_&kloffer-articleID=20815987",
-      "observed_at": "2026-12-24T03:01:56Z",
-      "valid_from": "2026-12-23",
-      "valid_until": "2026-12-31",
-      "package_size": "150 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "RO",
-          "country": "Romania",
-          "province_code": "geonames:683504",
-          "province": "Bucharest",
-          "city_code": "geonames:683506",
-          "city": "Bucharest"
-        }
-      ]
-    },
     {
       "id": "obs24-zed-ro-e8700216804936",
       "catalog_id": "zed-ro-online-reduceri",
@@ -300,6 +248,85 @@
           "province": "Iași County",
           "city_code": "geonames:6945426",
           "city": "Paşcani"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-ro-colentina-jacobs-kronung-1kg-20261223",
+      "catalog_id": "kaufland-ro-weekly-offers",
+      "retailer": "Kaufland",
+      "product_name": "Jacobs Krönung Coffee Beans 1 kg (București-Colentina store)",
+      "normal_price": "89.99",
+      "promo_price": "64.99",
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/8711000539330_RO_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Cafea_Revelion_&kloffer-articleID=00076733",
+      "observed_at": "2026-12-24T03:01:56Z",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:683504",
+          "province": "Bucharest",
+          "city_code": "geonames:683506",
+          "city": "Bucharest"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-ro-colentina-chillberry-white-chocolate-raspberries-150g-20261223",
+      "catalog_id": "kaufland-ro-weekly-offers",
+      "retailer": "Kaufland",
+      "product_name": "Chillberry White Chocolate Raspberries 150 g (București-Colentina store)",
+      "normal_price": "29.49",
+      "promo_price": "19.99",
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/20815987_P-1?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261223_Deserturi_Revelion_&kloffer-articleID=20815987",
+      "observed_at": "2026-12-24T03:01:56Z",
+      "package_size": "150 g",
+      "valid_from": "2026-12-23",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:683504",
+          "province": "Bucharest",
+          "city_code": "geonames:683506",
+          "city": "Bucharest"
+        }
+      ]
+    },
+    {
+      "id": "kaufland-ro-roman-kbio-limes-250g-20261228",
+      "catalog_id": "kaufland-ro-weekly-offers",
+      "retailer": "Kaufland",
+      "product_name": "K-Bio Limes 4 bucăți / 250 g (Kaufland Card XTRA; Roman–Șoseaua de Centură; check stock)",
+      "normal_price": "11.99",
+      "promo_price": "7.99",
+      "currency": "RON",
+      "image_url": "https://kaufland.media.schwarz/is/image/schwarz/00139648_P?JGstbGVnYWN5LW9uc2l0ZS0yJA==",
+      "source_url": "https://www.kaufland.ro/oferte/prezentare-generala-oferte.html?kloffer-category=20261228_Kaufland_Card_XTRA_&kloffer-articleID=00139648",
+      "observed_at": "2026-12-30T12:37:14Z",
+      "brand": "K-Bio",
+      "package_size": "4 pcs / 250 g",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "RO",
+          "country": "Romania",
+          "province_code": "geonames:672460",
+          "province": "Neamț County",
+          "city_code": "geonames:668732",
+          "city": "Roman"
         }
       ]
     }
