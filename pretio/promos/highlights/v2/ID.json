@@ -3,9 +3,549 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261230T030722Z",
-  "generated_at": "2026-12-30T03:07:22Z",
+  "revision": "pretio-highlights-v2-ID-20261230T082853Z",
+  "generated_at": "2026-12-30T08:28:53Z",
   "items": [
+    {
+      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige Tisu Wajah Travel Pack Gentle Pack (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "5375",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505036"
+    },
+    {
+      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Tisu Wajah Gentle Touch Mini Soft Pack 2ply (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6475",
+      "promo_price": "3350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "120LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505135"
+    },
+    {
+      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Tisu Wajah Softpack Gente Touch 2ply (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12050",
+      "promo_price": "6350",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "200LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505128"
+    },
+    {
+      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033545"
+    },
+    {
+      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "26475",
+      "promo_price": "14250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "425ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033309"
+    },
+    {
+      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Sayuran Jamur Enoki Rrc (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "4450",
+      "promo_price": "2400",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "100GR",
+      "valid_from": "2026-12-28",
+      "valid_until": "2026-12-30",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8997229179148"
+    },
+    {
+      "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Power Plus Lavender (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00941650101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-power-plus-lavender",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033071"
+    },
+    {
+      "id": "tiptop-id-00941640101-harpic-toilet-clean-power-plus-citrus-botol",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Toilet Clean Power Plus Citrus Botol (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00941640101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-toilet-clean-power-plus-citrus-botol",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033095"
+    },
+    {
+      "id": "tiptop-id-00211620102-harpic-pembersih-toilet-power-plus-10x-advanced-orig",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Harpic Pembersih Toilet Power Plus 10x Advanced Original (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "27250",
+      "promo_price": "14925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00211620102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-pembersih-toilet-power-plus-10x-advanced-original",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "450ML",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993560033002"
+    },
+    {
+      "id": "tiptop-id-01286420101-favour-multipurpose-towel",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Multipurpose Towel (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "12050",
+      "promo_price": "6925",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286420101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-multipurpose-towel",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "160LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163705016"
+    },
+    {
+      "id": "tiptop-id-01286400101-favour-prestige-tisu-mini-soft",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige Tisu Mini Soft (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "7550",
+      "promo_price": "4375",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286400101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-mini-soft",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "80LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505029"
+    },
+    {
+      "id": "tiptop-id-01225120101-carmed-moisturizing-lotion-ultimate-essence",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Carmed Moisturizing Lotion Ultimate Essence (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "19900",
+      "promo_price": "11775",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01225120101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/carmed-moisturizing-lotion-ultimate-essence",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8995232701462"
+    },
+    {
+      "id": "tiptop-id-01286380101-favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Molang Tisu Wajah Pop Up 2ply Gentle Touch (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "6950",
+      "promo_price": "4125",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286380101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "200LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505111"
+    },
+    {
+      "id": "tiptop-id-01234800101-montiss-tissu-jumbo-pack-1000-s",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Montiss Tissu Jumbo Pack 1000's (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "38950",
+      "promo_price": "23475",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01234800101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/montiss-tissu-jumbo-pack-1000-s",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "1000'S",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163402137"
+    },
+    {
+      "id": "tiptop-id-00893850101-olay-face-care-total-effects-7-in-1-daily-serum",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Olay Face Care Total Effects 7 In 1 Daily Serum (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "181850",
+      "promo_price": "114425",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00893850101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-total-effects-7-in-1-daily-serum",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430359825"
+    },
+    {
+      "id": "tiptop-id-01027230101-olay-face-care-regenerist-micro-sculpting-cream-nigh",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Olay Face Care Regenerist Micro-sculpting Cream Night (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "314550",
+      "promo_price": "205250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01027230101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-micro-sculpting-cream-night",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430558754"
+    },
+    {
+      "id": "tiptop-id-00925730101-olay-face-care-regenerist-micro-sculpting-serum",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Olay Face Care Regenerist Micro-sculpting Serum (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "314900",
+      "promo_price": "205475",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00925730101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-micro-sculpting-serum",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50ML",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430293341"
+    },
+    {
+      "id": "tiptop-id-00830700101-olay-regenerist-micro-sc-cream",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Olay Regenerist Micro Sc.cream (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "314550",
+      "promo_price": "205250",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/00830700101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-regenerist-micro-sc-cream",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430242875"
+    },
+    {
+      "id": "tiptop-id-01158650102-olay-face-care-regenerist-whip-moisturiser",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Olay Face Care Regenerist Whip Moisturiser (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "349850",
+      "promo_price": "228325",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01158650102a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-whip-moisturiser",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "50GR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "4902430799874"
+    },
+    {
+      "id": "tiptop-id-01286390101-favour-prestige-tisu-wajah-softpack-gentle-and-soft",
+      "catalog_id": "tiptop-location-live",
+      "retailer": "TIP TOP",
+      "product_name": "Favour Prestige Tisu Wajah Softpack Gentle And Soft 3ply (online Rawamangun; min. belanja Rp150.000)",
+      "normal_price": "16875",
+      "promo_price": "11025",
+      "currency": "IDR",
+      "image_url": "https://assets.tiptop.co.id/01286390101a.jpg",
+      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-softpack-gentle-and-soft-3ply",
+      "observed_at": "2026-12-30T08:27:44Z",
+      "package_size": "160LBR",
+      "valid_from": "2026-12-16",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta",
+          "city_code": "31.75",
+          "city": "Kota Administrasi Jakarta Timur"
+        }
+      ],
+      "barcode": "8993163505012"
+    },
     {
       "id": "guardian-id-3130296-melano-cc-vitamin-c-brightening-facial-wash-130gr",
       "catalog_id": "guardian-id-country",
@@ -465,546 +1005,6 @@
           "country": "Indonesia"
         }
       ]
-    },
-    {
-      "id": "tiptop-id-01286410101-favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Wajah Travel Pack Gentle Pack (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "5375",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286410101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-travel-pack-gentle-pack",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505036"
-    },
-    {
-      "id": "tiptop-id-01286370101-favour-molang-tisu-wajah-gentle-touch-mini-soft-pack",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Gentle Touch Mini Soft Pack 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6475",
-      "promo_price": "3350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286370101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-gentle-touch-mini-soft-pack-2ply",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "120LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505135"
-    },
-    {
-      "id": "tiptop-id-01286330101-favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Softpack Gente Touch 2ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12050",
-      "promo_price": "6350",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286330101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-softpack-gente-touch-2ply",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "200LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505128"
-    },
-    {
-      "id": "tiptop-id-01121340103-vanish-penghilang-noda-cair-baju-putih-lebih-putih-p",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Cair Baju Putih Lebih Putih Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01121340103a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-cair-baju-putih-lebih-putih-pouch",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033545"
-    },
-    {
-      "id": "tiptop-id-00960180104-vanish-penghilang-noda-liquid-pouch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Vanish Penghilang Noda Liquid Pouch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "26475",
-      "promo_price": "14250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00960180104a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/vanish-penghilang-noda-liquid-pouch",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "425ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033309"
-    },
-    {
-      "id": "tiptop-id-01204520101-sayuran-jamur-enoki-rrc",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Sayuran Jamur Enoki Rrc (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "4450",
-      "promo_price": "2400",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01204520101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/sayuran-jamur-enoki-rrc",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "100GR",
-      "valid_from": "2026-12-28",
-      "valid_until": "2026-12-30",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8997229179148"
-    },
-    {
-      "id": "tiptop-id-00941650101-harpic-power-plus-lavender",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Power Plus Lavender (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941650101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-power-plus-lavender",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033071"
-    },
-    {
-      "id": "tiptop-id-00941640101-harpic-toilet-clean-power-plus-citrus-botol",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Toilet Clean Power Plus Citrus Botol (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00941640101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-toilet-clean-power-plus-citrus-botol",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033095"
-    },
-    {
-      "id": "tiptop-id-00211620102-harpic-pembersih-toilet-power-plus-10x-advanced-orig",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Harpic Pembersih Toilet Power Plus 10x Advanced Original (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "27250",
-      "promo_price": "14925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00211620102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/harpic-pembersih-toilet-power-plus-10x-advanced-original",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "450ML",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993560033002"
-    },
-    {
-      "id": "tiptop-id-01286420101-favour-multipurpose-towel",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Multipurpose Towel (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "12050",
-      "promo_price": "6925",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286420101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-multipurpose-towel",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "160LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163705016"
-    },
-    {
-      "id": "tiptop-id-01286400101-favour-prestige-tisu-mini-soft",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Mini Soft (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "7550",
-      "promo_price": "4375",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286400101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-mini-soft",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "80LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505029"
-    },
-    {
-      "id": "tiptop-id-01225120101-carmed-moisturizing-lotion-ultimate-essence",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Carmed Moisturizing Lotion Ultimate Essence (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "19900",
-      "promo_price": "11775",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01225120101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/carmed-moisturizing-lotion-ultimate-essence",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8995232701462"
-    },
-    {
-      "id": "tiptop-id-01286380101-favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Molang Tisu Wajah Pop Up 2ply Gentle Touch (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "6950",
-      "promo_price": "4125",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286380101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-molang-tisu-wajah-pop-up-2ply-gentle-touch",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "200LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505111"
-    },
-    {
-      "id": "tiptop-id-01234800101-montiss-tissu-jumbo-pack-1000-s",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Montiss Tissu Jumbo Pack 1000's (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "38950",
-      "promo_price": "23475",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01234800101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/montiss-tissu-jumbo-pack-1000-s",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "1000'S",
-      "valid_from": "2026-12-28",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163402137"
-    },
-    {
-      "id": "tiptop-id-00893850101-olay-face-care-total-effects-7-in-1-daily-serum",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Face Care Total Effects 7 In 1 Daily Serum (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "181850",
-      "promo_price": "114425",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00893850101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-total-effects-7-in-1-daily-serum",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430359825"
-    },
-    {
-      "id": "tiptop-id-01027230101-olay-face-care-regenerist-micro-sculpting-cream-nigh",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Face Care Regenerist Micro-sculpting Cream Night (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "314550",
-      "promo_price": "205250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01027230101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-micro-sculpting-cream-night",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430558754"
-    },
-    {
-      "id": "tiptop-id-00925730101-olay-face-care-regenerist-micro-sculpting-serum",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Face Care Regenerist Micro-sculpting Serum (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "314900",
-      "promo_price": "205475",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00925730101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-micro-sculpting-serum",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50ML",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430293341"
-    },
-    {
-      "id": "tiptop-id-00830700101-olay-regenerist-micro-sc-cream",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Regenerist Micro Sc.cream (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "314550",
-      "promo_price": "205250",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/00830700101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-regenerist-micro-sc-cream",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430242875"
-    },
-    {
-      "id": "tiptop-id-01158650102-olay-face-care-regenerist-whip-moisturiser",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Olay Face Care Regenerist Whip Moisturiser (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "349850",
-      "promo_price": "228325",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01158650102a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/olay-face-care-regenerist-whip-moisturiser",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "50GR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "4902430799874"
-    },
-    {
-      "id": "tiptop-id-01286390101-favour-prestige-tisu-wajah-softpack-gentle-and-soft",
-      "catalog_id": "tiptop-location-live",
-      "retailer": "TIP TOP",
-      "product_name": "Favour Prestige Tisu Wajah Softpack Gentle And Soft 3ply (online Rawamangun; min. belanja Rp150.000)",
-      "normal_price": "16875",
-      "promo_price": "11025",
-      "currency": "IDR",
-      "image_url": "https://assets.tiptop.co.id/01286390101a.jpg",
-      "source_url": "https://shop.tiptop.co.id/outlet/rawamangun/product/favour-prestige-tisu-wajah-softpack-gentle-and-soft-3ply",
-      "observed_at": "2026-12-30T03:07:09Z",
-      "package_size": "160LBR",
-      "valid_from": "2026-12-16",
-      "valid_until": "2027-01-03",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.75",
-          "city": "Kota Administrasi Jakarta Timur"
-        }
-      ],
-      "barcode": "8993163505012"
     },
     {
       "id": "alfamart-id-rexona-free-spirit-50ml-20261224",
