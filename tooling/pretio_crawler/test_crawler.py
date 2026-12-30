@@ -1879,3 +1879,35 @@ class TestUsMiCasa(unittest.TestCase):
                 a.parse(listing,bad,observed)
         with self.assertRaises(ValueError):
             a.parse(listing.replace("$0.89","$0.79"),page(),observed)
+
+class TestChMahler(unittest.TestCase):
+    def test_reviewed_prices_identity_and_stock(self):
+        from .adapters.ch_mahler import ChMahlerAdapter, BASE, REVIEWED, LOCATION
+        a=ChMahlerAdapter()
+        for pid,(path,title,sku,gtin,weight,filename) in REVIEWED.items():
+            url=BASE+"/de/"+path; image=BASE+"/"+filename
+            listing=f'<article data-id-product="{pid}" data-id-product-attribute="0"><a href="{url}">{title}<img src="{image}"></a> {weight}<span class="price">CHF 4.00</span><span class="price-old">statt CHF 5.00</span></article>'
+            p={"@type":"Product","name":title,"sku":sku,"gtin13":gtin,"image":image,"brand":{"name":"Mahler Eigenmarke"},"offers":{"@type":"Offer","url":url,"priceCurrency":"CHF","sku":sku,"gtin13":gtin,"seller":{"name":"Mahler &amp; Co."},"price":"4.00","availability":"http://schema.org/InStock","priceValidUntil":"2027-01-14"}}
+            detail='<script type="application/ld+json">'+json.dumps(p)+'</script><span class="current-price-display price current-price-discount">CHF 4.00</span><span class="regular-price">statt CHF 5.00</span> Artikel: '+sku+' / an Lager Beutel/'+weight+' In den Warenkorb'
+            args=(pid,"2026-12-30T10:30:04Z")
+            r=a.parse(listing,detail,*args)
+            self.assertEqual((r.normal_price,r.promo_price,r.locations,r.package_size,r.valid_until),("5.00","4.00",[LOCATION],weight,None))
+            self.assertEqual(r.barcode,gtin)
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in (detail.replace("CHF","EUR"),detail.replace(image,"https://example.com/img.jpg"),detail.replace("CHF 4.00","CHF 3.00"),detail.replace("an Lager","ausverkauft"),detail.replace("Beutel/"+weight,"Beutel/999g")):
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)
+
+    def test_fetch_passes_each_reviewed_product_id(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from .adapters.ch_mahler import ChMahlerAdapter, LISTING, LOCATION, REVIEWED
+        a=ChMahlerAdapter()
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp); p=root/"pretio/promos/catalog_app.json"; p.parent.mkdir(parents=True)
+            p.write_text(json.dumps({"items":[{"id":a.catalog_id,"url":LISTING,"locations":[LOCATION]}]}))
+            with patch("tooling.pretio_crawler.adapters.ch_mahler._page",return_value="schweizweit CHF 9.90 CHF 50.00"), patch("tooling.pretio_crawler.adapters.ch_mahler.sleep"), patch.object(a,"parse",return_value=None) as parse:
+                self.assertEqual(a.fetch(root,None),[])
+                self.assertEqual([call.args[2] for call in parse.call_args_list],list(REVIEWED))
