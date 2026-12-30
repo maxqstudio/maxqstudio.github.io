@@ -3,75 +3,9 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-highlights-v2-CH-20261230T103126Z",
-  "generated_at": "2026-12-30T10:31:26Z",
+  "revision": "pretio-highlights-v2-CH-20261230T202155Z",
+  "generated_at": "2026-12-30T20:21:55Z",
   "items": [
-    {
-      "id": "obs24-mahler-ch-6769",
-      "catalog_id": "mahler-ch-monatsaktionen",
-      "retailer": "Mahler & Co.",
-      "product_name": "Choc-Oho! Schoggi-Mix (online; check delivery date and shipping)",
-      "normal_price": "52.00",
-      "promo_price": "41.60",
-      "currency": "CHF",
-      "image_url": "https://mahlerundco.ch/12766-home_default/choc-oho-schoggi-mix.jpg",
-      "source_url": "https://mahlerundco.ch/de/vorratspackungen/6769-choc-oho-schoggi-mix-7640157673899.html",
-      "observed_at": "2026-12-30T10:30:04Z",
-      "brand": "Mahler Eigenmarke",
-      "package_size": "1kg",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CH",
-          "country": "Switzerland"
-        }
-      ],
-      "barcode": "7640157673899"
-    },
-    {
-      "id": "obs24-mahler-ch-6137",
-      "catalog_id": "mahler-ch-monatsaktionen",
-      "retailer": "Mahler & Co.",
-      "product_name": "Schweizer Cassisbeeren (online; check delivery date and shipping)",
-      "normal_price": "6.90",
-      "promo_price": "5.52",
-      "currency": "CHF",
-      "image_url": "https://mahlerundco.ch/10549-home_default/schweizer-cassisbeeren-.jpg",
-      "source_url": "https://mahlerundco.ch/de/trockenfruechte/6137-schweizer-cassisbeeren--7640157673028.html",
-      "observed_at": "2026-12-30T10:30:04Z",
-      "brand": "Mahler Eigenmarke",
-      "package_size": "100g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CH",
-          "country": "Switzerland"
-        }
-      ],
-      "barcode": "7640157673028"
-    },
-    {
-      "id": "obs24-mahler-ch-6809",
-      "catalog_id": "mahler-ch-monatsaktionen",
-      "retailer": "Mahler & Co.",
-      "product_name": "Mucki-Mix Maxi Proteinmischung mit Soja (online; check delivery date and shipping)",
-      "normal_price": "19.50",
-      "promo_price": "15.60",
-      "currency": "CHF",
-      "image_url": "https://mahlerundco.ch/13186-home_default/mucki-mix-proteinmischung-mit-soja-500g.jpg",
-      "source_url": "https://mahlerundco.ch/de/apero-snacks/6809-mucki-mix-proteinmischung-mit-soja-500g-7640157673912.html",
-      "observed_at": "2026-12-30T10:30:07Z",
-      "brand": "Mahler Eigenmarke",
-      "package_size": "500g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CH",
-          "country": "Switzerland"
-        }
-      ],
-      "barcode": "7640157673912"
-    },
     {
       "id": "lidl-ch-10064252-prosecco-valdobbiadene-docg",
       "catalog_id": "lidl-ch-online-offers",
@@ -82,7 +16,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/cbY13CR5YKXp9tLHPjeokfnc_229zSxrCc9ip2rJffs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS83NTkyRjQyNzY0NUI0NzI1ODNCQkNFNUU/0QkM5M0E2RTA1OTIxOUM1OTQyNjZFRDRDMTYwRjVFMUNEM0RBRjMwLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/prosecco-valdobbiadene-docg/p10064252",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "package_size": "6 × 0,75 l (4+2 gratis)",
       "valid_from": "2026-12-30",
       "valid_until": "2027-01-06",
@@ -105,7 +39,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/QLD8SQRB6xfb8W1mCmHC1MTFiFVv_fAtbSDff0hYUXs/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS8yMjM4M0Y1REY3ODM4NEEzRDAzNTgwODk/xRkYyNzI0QzU2RTIwOEY2OTQzNzIyRjBDNUNFMjVBQUEzRUU5QzA2LnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/tomaten-mix/p10064148",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "package_size": "500 g",
       "valid_from": "2026-12-30",
       "valid_until": "2027-01-06",
@@ -128,7 +62,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/0TydDvTFX4viIDOTjYxY56NkhKFhk8xNWN8gExYKWFo/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS82MzA5NzhDQkRBNzQ5M0Q4NDUxMDcwNzQ/wQUEwQTZGQTYwQ0M3QTc4MTQ3NDEyRDY3RDgyNkRDNzlBOTE4MkI2LnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/alesto-mini-nussmischungen/p10064225",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "brand": "ALESTO",
       "package_size": "60 g",
       "valid_from": "2026-12-30",
@@ -152,7 +86,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/cIo9IzacoJehvmNm9wOv-eF-U4efqBCWuNVATPFafG0/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9ENDFDRjYzRjJGRjcxMkFGQjBEOEMwMUQ/yNUUzRDUwNDgyRDQxMzMyRjlBNTYzMjRBNDg4RDU3REJGRTYxMDYyLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/alesto-mini-nussmischungen/p10064224",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "brand": "ALESTO",
       "package_size": "60 g",
       "valid_from": "2026-12-30",
@@ -176,7 +110,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/Ce8ypDJ8SflIW_nVylV0UYL2D5crgDaoqXp-ClUV5II/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9BMEFEMzJGMDU0NUJCNjg5ODNFNDRCNzA/2ODc2NjQ1QkFBQjlFOEQzNUM3NUE4Mzg4NEUzQzhBNjg0OEQ3QTVCLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/alesto-cashew-erdnuss-mix/p10064141",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "brand": "ALESTO",
       "package_size": "200 g",
       "valid_from": "2026-12-30",
@@ -200,7 +134,7 @@
       "currency": "CHF",
       "image_url": "https://imgproxy-retcat.assets.schwarz/77YKUBkGlvqtN7Snm5QLR8D2M_amGSwNrng9EB4Dx_o/sm:0/exar:1:ce/w:427/h:320/cz/M6Ly9wcm9kLWNhd/GFsb2ctbWVkaWEvY2gvMS9DRUNGOEYxQTVBRUMyMEVDMkMzNzREQjk/xMUM2NTlENERBOTgzMUE2RTBCMzFENjZFNjkyMEUxQjIyNTc2QTVFLnBuZw.png",
       "source_url": "https://www.lidl.ch/p/de-CH/milbona-weichkaese-in-salzlake/p10064180",
-      "observed_at": "2026-12-30T01:34:33Z",
+      "observed_at": "2026-12-30T20:21:10Z",
       "brand": "MILBONA",
       "package_size": "1 kg",
       "valid_from": "2026-12-30",
@@ -213,6 +147,72 @@
           "country": "Switzerland"
         }
       ]
+    },
+    {
+      "id": "obs24-mahler-ch-6769",
+      "catalog_id": "mahler-ch-monatsaktionen",
+      "retailer": "Mahler & Co.",
+      "product_name": "Choc-Oho! Schoggi-Mix (online; check delivery date and shipping)",
+      "normal_price": "52.00",
+      "promo_price": "41.60",
+      "currency": "CHF",
+      "image_url": "https://mahlerundco.ch/12766-home_default/choc-oho-schoggi-mix.jpg",
+      "source_url": "https://mahlerundco.ch/de/vorratspackungen/6769-choc-oho-schoggi-mix-7640157673899.html",
+      "observed_at": "2026-12-30T20:21:37Z",
+      "brand": "Mahler Eigenmarke",
+      "package_size": "1kg",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ],
+      "barcode": "7640157673899"
+    },
+    {
+      "id": "obs24-mahler-ch-6137",
+      "catalog_id": "mahler-ch-monatsaktionen",
+      "retailer": "Mahler & Co.",
+      "product_name": "Schweizer Cassisbeeren (online; check delivery date and shipping)",
+      "normal_price": "6.90",
+      "promo_price": "5.52",
+      "currency": "CHF",
+      "image_url": "https://mahlerundco.ch/10549-home_default/schweizer-cassisbeeren-.jpg",
+      "source_url": "https://mahlerundco.ch/de/trockenfruechte/6137-schweizer-cassisbeeren--7640157673028.html",
+      "observed_at": "2026-12-30T20:21:41Z",
+      "brand": "Mahler Eigenmarke",
+      "package_size": "100g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ],
+      "barcode": "7640157673028"
+    },
+    {
+      "id": "obs24-mahler-ch-6809",
+      "catalog_id": "mahler-ch-monatsaktionen",
+      "retailer": "Mahler & Co.",
+      "product_name": "Mucki-Mix Maxi Proteinmischung mit Soja (online; check delivery date and shipping)",
+      "normal_price": "19.50",
+      "promo_price": "15.60",
+      "currency": "CHF",
+      "image_url": "https://mahlerundco.ch/13186-home_default/mucki-mix-proteinmischung-mit-soja-500g.jpg",
+      "source_url": "https://mahlerundco.ch/de/apero-snacks/6809-mucki-mix-proteinmischung-mit-soja-500g-7640157673912.html",
+      "observed_at": "2026-12-30T20:21:45Z",
+      "brand": "Mahler Eigenmarke",
+      "package_size": "500g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ],
+      "barcode": "7640157673912"
     },
     {
       "id": "obs24-lidl-sortiment-ch-1025161",

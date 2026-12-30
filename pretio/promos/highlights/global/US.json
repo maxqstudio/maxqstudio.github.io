@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "US",
   "currency": "USD",
-  "revision": "pretio-global-US-be73a4f696f5a810c74001fd",
-  "generated_at": "2026-12-30T10:05:54Z",
+  "revision": "pretio-global-US-0f15c2674999447c108fbec6",
+  "generated_at": "2026-12-30T20:21:55Z",
   "items": [
     {
       "id": "obs24-micasa-us-4032",
@@ -16,7 +16,7 @@
       "currency": "USD",
       "image_url": "https://static.wixstatic.com/media/682241_79651edf8b284fd18970b3e4ab2c9d26~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.micasamarketusa.com/product-page/watermelon-sandia",
-      "observed_at": "2026-12-30T10:05:50Z",
+      "observed_at": "2026-12-30T20:21:31Z",
       "package_size": "per lb",
       "locations": [
         {
