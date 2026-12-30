@@ -1849,3 +1849,33 @@ class TestRsBiospajz(unittest.TestCase):
             for bad in [detail.replace('"RSD"','"EUR"'),detail.replace(image,"https://example.com/p.jpg"),detail.replace("442 RSD","440 RSD"),detail.replace("4 komada","0 komada"),detail.replace("PDV uključen","PDV nepoznat")]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,bad,*args)
+
+class TestUsMiCasa(unittest.TestCase):
+    def test_exact_price_unit_stock_and_scope(self):
+        from .adapters.us_micasa import UsMiCasaAdapter, APP_ID, BASE, URL, IMAGE, TITLE, DESCRIPTION, LOCATIONS
+        a=UsMiCasaAdapter()
+        variant={"id":"cf72c94e-50f9-4db0-8fb0-8bc380c2aacd","sku":"4032","isVisible":True,
+                 "optionsSelections":[],"availableForPreOrder":False,"subscriptionPlans":{"list":[]},"automaticDiscount":None,"surcharge":0,
+                 "inventory":{"status":"in_stock"},"price":1.09,"comparePrice":0.89,"hasDiscount":True}
+        p={"id":"c5e31e15-a2c5-0da3-1eec-8a0550ccceb7","name":TITLE,"sku":"4032","urlPart":"watermelon-sandia",
+           "currency":"USD","isVisible":True,"productType":"physical","options":[],"customTextFields":[],"fileFields":[],
+           "subscriptionPlans":{"list":[],"oneTimePurchase":None},"productItems":[variant],"media":[{"fullUrl":IMAGE}],
+           "isInStock":True,"inventory":{"status":"in_stock"},"price":1.09,"discountedPrice":0.89,"comparePrice":0.89}
+        doc={"@type":"Product","name":TITLE,"sku":"4032","description":DESCRIPTION,"image":[{"contentUrl":IMAGE}],
+             "offers":{"@type":"Offer","url":URL,"priceCurrency":"USD","price":"0.89","availability":"https://schema.org/InStock",
+                       "seller":{"@type":"Organization","name":"Mi Casa Market","sameAs":BASE}}}
+        def page(product=p, d=doc):
+            w={"appsWarmupData":{APP_ID:{"productPage_USD_watermelon-sandia":{"catalog":{"product":product}}}}}
+            return '<script type="application/json" id="wix-warmup-data">'+json.dumps(w)+'</script><script type="application/ld+json">'+json.dumps(d)+'</script>'
+        listing=f'<a href="{URL}">Especial</a><a href="{URL}">{TITLE} Regular Price $1.09 Sale Price $0.89</a>'
+        observed="2026-12-30T09:28:02Z"
+        r=a.parse(listing,page(),observed)
+        self.assertEqual((r.id,r.normal_price,r.promo_price,r.locations,r.package_size,r.valid_until),("obs24-micasa-us-4032","1.09","0.89",LOCATIONS,"per lb",None))
+        self.assertFalse(r.is_countrywide)
+        self.assertIsNone(a.parse("",page(),observed))
+        self.assertIsNone(a.parse(listing,page(dict(p,isInStock=False)),observed))
+        for bad in [page(dict(p,currency="EUR")),page(dict(p,productItems=[dict(variant,price=1.19)])),page(dict(p,productItems=[dict(variant,automaticDiscount={"id":"x"})])),page(p,dict(doc,description="each")),page(p,dict(doc,image=[])),page(p,dict(doc,offers=dict(doc["offers"],price="0.79")))]:
+            with self.assertRaises(ValueError):
+                a.parse(listing,bad,observed)
+        with self.assertRaises(ValueError):
+            a.parse(listing.replace("$0.89","$0.79"),page(),observed)
