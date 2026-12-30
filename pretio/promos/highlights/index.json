@@ -31,8 +31,8 @@
     {
       "code": "ZA",
       "document_id": "ZA",
-      "revision": "pretio-highlights-ZA-20261201T142911Z",
-      "sha256": "02141205d8848a0b9d4b0f653409512acb71ba825a3a5a57f22415a40de3b389",
+      "revision": "pretio-highlights-ZA-20261230T055850Z",
+      "sha256": "1528594d29965b25cd53854b63c7ff077fe2d43fe1c23f903b0cc9a9ccd1bcfc",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/ZA.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-30T01:34:53Z",
+  "revision": "2026-12-30T05:58:50Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }

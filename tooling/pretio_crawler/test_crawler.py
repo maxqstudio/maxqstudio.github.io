@@ -1746,3 +1746,24 @@ class TestAeAnvve(unittest.TestCase):
                         detail.replace(f'value="{variant}"','value="1"'),detail.replace(image,"https://example.com/photo.png")]:
                 with self.assertRaises(ValueError):
                     a.parse(listing,bad,*args)
+
+class TestZaLooters(unittest.TestCase):
+    def test_reviewed_clearance(self):
+        from .adapters.za_looters import ZaLootersAdapter, BASE, REVIEWED, LOCATION
+        a = ZaLootersAdapter()
+        for slug, (sku,title,size,image_path) in REVIEWED.items():
+            url = BASE+"/products/"+slug+"/"
+            image = BASE+"/wp-content/uploads/"+image_path
+            pair = "".join(f'<{tag}><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol">&#82;</span>{price}</bdi></span></{tag}>' for tag,price in (("del","14.90"),("ins","9.90")))
+            listing = f'<a href="{url}" class="woocommerce-LoopProduct-link woocommerce-loop-product__link">Sale! {title}{pair}</a>'
+            product = {"@type":"Product","sku":sku,"name":title+" - Looters Warehouse","@id":url+"#richSnippet","image":[{"url":image}],"offers":{"@type":"Offer","url":url,"price":"9.90","priceCurrency":"ZAR","availability":"http://schema.org/InStock","seller":{"name":"Looters","url":BASE},"shippingDetails":[{"shippingDestination":{"addressCountry":"ZA","addressRegion":["WC","EC","FS","GP","KZN","LP","MP","NC","NW"]}}]}}
+            detail = '<script type="application/ld+json">'+json.dumps({"@graph":[product]})+'</script><p class="price">'+pair+'</p>'
+            args=(slug,"2026-12-30T06:00:00Z")
+            row=a.parse(listing,detail,*args)
+            self.assertEqual((row.normal_price,row.promo_price,row.valid_until,row.locations),("14.90","9.90",None,[LOCATION]))
+            self.assertIsNone(a.parse("",detail,*args))
+            self.assertIsNone(a.parse(listing,detail.replace("InStock","OutOfStock"),*args))
+            for bad in [detail.replace('"ZAR"','"USD"'),detail.replace('"WC", ',''),
+                        detail.replace(image,"https://example.com/other.webp"),detail.replace("14.90","15.90")]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,bad,*args)

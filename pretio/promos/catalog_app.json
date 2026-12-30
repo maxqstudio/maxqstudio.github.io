@@ -121,7 +121,8 @@
     "www.zed.com.ro",
     "magiakuchni.com",
     "globalpacific.store",
-    "anvve.com"
+    "anvve.com",
+    "looters.co.za"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3712,8 +3713,30 @@
           "city": "Dubai"
         }
       ]
+    },
+    {
+      "id": "looters-za-promotions",
+      "merchant": "Looters Warehouse",
+      "publisher": "Looters Warehouse",
+      "title": "Looters Warehouse Online Promotions",
+      "summary": "Official clearance offers; check product best-before dates and stock. Paid delivery across South Africa, collection where available.",
+      "coverage_type": "national",
+      "coverage_label": "South Africa (online; delivery and stock conditions)",
+      "content_type": "webview",
+      "url": "https://looters.co.za/shop/swoof/product_cat-promotions/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2026-12-30T05:58:28Z",
+      "status": "active",
+      "sort_order": 1022,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ZA",
+          "country": "South Africa"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T052944Z",
+  "catalog_revision": "pretio-catalog-20261230T055850Z",
   "schema_version": 2
 }
