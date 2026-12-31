@@ -113,6 +113,13 @@ class CrawlerAdapterTests(unittest.TestCase):
                         listing.replace("3,25", "3,26"), listing.replace('data-src-alt', 'data-src')):
                 with self.assertRaises(ValueError):
                     parse(bad, detail)
+            # Product gone from a valid promotion listing (other promo card present): ended, not an error.
+            other = listing.replace(f'data-product-id="{pid}"', 'data-product-id="999"')
+            self.assertIsNone(parse(other, detail))
+            # Listing without any recognisable promotion card: markup changed, stay an error.
+            for bad in ('<div class="empty"></div>', listing.replace("product_with-lowest-price", "product_plain")):
+                with self.assertRaises(ValueError):
+                    parse(bad, detail)
             for low in ("3,25", "3,30", "4,50"):
                 self.assertIsNone(parse(listing.replace('price__inactive">4,33 zł</strong>', f'price__inactive">{low} zł</strong>'),
                                          detail.replace('js__omnibus-price">4,33 zł</strong>', f'js__omnibus-price">{low} zł</strong>')))
