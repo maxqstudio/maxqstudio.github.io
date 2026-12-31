@@ -3,78 +3,9 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-7a51feac5fe99caacec82be6",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-global-PH-9fe915654e809cc690a87e9d",
+  "generated_at": "2026-12-31T09:01:24Z",
   "items": [
-    {
-      "id": "obs24-iloilo-ph-388086",
-      "catalog_id": "iloilo-supermart-ph-great-deals",
-      "retailer": "Iloilo Supermart",
-      "product_name": "Basin Green/Yellow Big (Iloilo online, stock limited)",
-      "normal_price": "180.00",
-      "promo_price": "65.00",
-      "currency": "PHP",
-      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-1Squares-2-1.jpg",
-      "source_url": "https://store.iloilosupermart.com/product/basin-green-yellow-big/",
-      "observed_at": "2026-12-30T20:18:10Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521304",
-          "province": "Western Visayas",
-          "city_code": "geonames:1711005",
-          "city": "Iloilo"
-        }
-      ]
-    },
-    {
-      "id": "obs24-iloilo-ph-258690",
-      "catalog_id": "iloilo-supermart-ph-great-deals",
-      "retailer": "Iloilo Supermart",
-      "product_name": "Ceramic Cruet 250 ml (Iloilo online, stock limited)",
-      "normal_price": "419.50",
-      "promo_price": "209.75",
-      "currency": "PHP",
-      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
-      "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-30T20:18:10Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521304",
-          "province": "Western Visayas",
-          "city_code": "geonames:1711005",
-          "city": "Iloilo"
-        }
-      ]
-    },
-    {
-      "id": "obs24-iloilo-ph-262296",
-      "catalog_id": "iloilo-supermart-ph-great-deals",
-      "retailer": "Iloilo Supermart",
-      "product_name": "Storage Box (Iloilo online, stock limited)",
-      "normal_price": "300.00",
-      "promo_price": "150.00",
-      "currency": "PHP",
-      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
-      "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-30T20:18:10Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521304",
-          "province": "Western Visayas",
-          "city_code": "geonames:1711005",
-          "city": "Iloilo"
-        }
-      ]
-    },
     {
       "id": "obs24-southstar-ph-96064",
       "catalog_id": "southstar-drug-ph-payday-sale",
@@ -156,6 +87,52 @@
           "country": "Philippines",
           "province_code": "geonames:7521311",
           "province": "National Capital Region"
+        }
+      ]
+    },
+    {
+      "id": "obs24-iloilo-ph-258690",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "Ceramic Cruet 250 ml (Iloilo online, stock limited)",
+      "normal_price": "419.50",
+      "promo_price": "209.75",
+      "currency": "PHP",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
+      "observed_at": "2026-12-31T09:01:20Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
+        }
+      ]
+    },
+    {
+      "id": "obs24-iloilo-ph-262296",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "Storage Box (Iloilo online, stock limited)",
+      "normal_price": "300.00",
+      "promo_price": "150.00",
+      "currency": "PHP",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/storage-box/",
+      "observed_at": "2026-12-31T09:01:20Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
         }
       ]
     }
