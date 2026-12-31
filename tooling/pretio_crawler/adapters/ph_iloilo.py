@@ -5,6 +5,7 @@ import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal
+from urllib.error import HTTPError
 
 from ..models import CrawledOffer, http_get_text, utc_now_iso
 from .cl_super10 import _image_live
@@ -91,6 +92,22 @@ class PhIloiloAdapter:
                             product_name=name,normal_price=normal,promo_price=promo,currency="PHP",
                             source_url=url,image_url=image,observed_at=observed,locations=[LOCATION.copy()])
 
+    def _reviewed_offer(self, ident, observed, listing):
+        url = REVIEWED[ident][3]
+        try:
+            page = http_get_text(url)
+        except HTTPError as exc:
+            # Only a confirmed disappearance from the live Great Deals listing
+            # plus a missing product page is safe to treat as unavailable.
+            if (exc.code in (404, 410) and url not in listing
+                    and any(row[3] in listing for key, row in REVIEWED.items() if key != ident)):
+                return None
+            raise
+        item = self.parse(page, ident, observed)
+        if item and not _image_live(item.image_url):
+            raise ValueError("Iloilo reviewed image unavailable")
+        return item
+
     def fetch(self,root,today):
         cat=json.loads((root/"pretio/promos/catalog_app.json").read_bytes())
         rows=[r for r in cat["items"] if r["id"]==self.catalog_id]
@@ -101,11 +118,9 @@ class PhIloiloAdapter:
             if row["catalog_id"]==self.catalog_id and (row["id"] not in REVIEWED
                     or row["source_url"]!=REVIEWED[row["id"]][3] or row["locations"]!=[LOCATION]):
                 raise ValueError("Iloilo unreviewed prior item")
+        listing = http_get_text(LISTING)
         observed=utc_now_iso()
         def get(ident):
-            item=self.parse(http_get_text(REVIEWED[ident][3]),ident,observed)
-            if item and not _image_live(item.image_url):
-                raise ValueError("Iloilo reviewed image unavailable")
-            return item
+            return self._reviewed_offer(ident, observed, listing)
         with ThreadPoolExecutor(max_workers=3) as pool:
             return [x for x in pool.map(get,REVIEWED) if x]
