@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-7c2ea18dfe45105cb19773aa",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-global-PY-116f240f3a44be71ab1c20a3",
+  "generated_at": "2026-12-31T10:29:35Z",
   "items": [
     {
       "id": "obs24-farmacenter-py-10034187",
@@ -129,6 +129,70 @@
           "province": "Asuncion",
           "city_code": "geonames:3439389",
           "city": "Asunción"
+        }
+      ]
+    },
+    {
+      "id": "xmarket-py-49287517733165",
+      "catalog_id": "xmarket-py-en-oferta",
+      "retailer": "XMarket",
+      "product_name": "Bobinas de papel térmico 80x44 mm (online; envío aparte)",
+      "normal_price": "10000",
+      "promo_price": "6000",
+      "currency": "PYG",
+      "image_url": "https://xmarket.com.py/cdn/shop/files/bobinas-de-papel-termico-80x44mm-647796.jpg?v=1730905954",
+      "source_url": "https://xmarket.com.py/products/bobinas-de-papel-termico-80x44mm",
+      "observed_at": "2026-12-31T10:29:35Z",
+      "valid_from": "2026-11-20",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "xmarket-py-68346368852269",
+      "catalog_id": "xmarket-py-en-oferta",
+      "retailer": "XMarket",
+      "product_name": "Cable USB Tipo C Ecopower (online; envío aparte)",
+      "normal_price": "15000",
+      "promo_price": "8000",
+      "currency": "PYG",
+      "image_url": "https://xmarket.com.py/cdn/shop/files/4e272cdd-a59a-425b-abe1-93bd33811525.jpg?v=1795658639",
+      "source_url": "https://xmarket.com.py/products/cable-usb-tipo-c-ecopower-67",
+      "observed_at": "2026-12-31T10:29:35Z",
+      "brand": "Ecopower",
+      "valid_from": "2026-11-26",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "xmarket-py-48778131996973",
+      "catalog_id": "xmarket-py-en-oferta",
+      "retailer": "XMarket",
+      "product_name": "Adaptador de enchufe universal triple (online; envío aparte)",
+      "normal_price": "10000",
+      "promo_price": "9000",
+      "currency": "PYG",
+      "image_url": "https://xmarket.com.py/cdn/shop/files/adaptador-de-enchufe-universal-triple-132309.jpg?v=1730905761",
+      "source_url": "https://xmarket.com.py/products/adaptador-de-enchufe-universal-triple",
+      "observed_at": "2026-12-31T10:29:35Z",
+      "valid_from": "2026-11-20",
+      "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
         }
       ]
     }

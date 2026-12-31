@@ -127,7 +127,8 @@
     "www.biospajz.rs",
     "www.micasamarketusa.com",
     "mahlerundco.ch",
-    "guzelgida.com"
+    "guzelgida.com",
+    "xmarket.com.py"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3872,8 +3873,30 @@
           "country": "Turkey"
         }
       ]
+    },
+    {
+      "id": "xmarket-py-en-oferta",
+      "merchant": "XMarket",
+      "publisher": "XMarket",
+      "title": "XMarket — En oferta",
+      "summary": "Official continuously updated technology and lifestyle discounts. Nationwide online delivery; standard delivery PYG 25,000, free from PYG 490,000; free pickup in participating stores (stock varies).",
+      "coverage_type": "national",
+      "coverage_label": "Paraguay — online delivery",
+      "content_type": "webview",
+      "url": "https://xmarket.com.py/collections/en-oferta",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-31T10:29:35Z",
+      "sort_order": 1028,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T113755Z",
+  "catalog_revision": "pretio-catalog-20261231T102935Z",
   "schema_version": 2
 }
