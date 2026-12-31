@@ -129,7 +129,8 @@
     "mahlerundco.ch",
     "guzelgida.com",
     "xmarket.com.py",
-    "supermercadoohiggins.cl"
+    "supermercadoohiggins.cl",
+    "highwayimporters.com.na"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3931,8 +3932,30 @@
           "city": "Puerto Varas"
         }
       ]
+    },
+    {
+      "id": "highway-importers-na-sale",
+      "merchant": "Highway Importers",
+      "publisher": "Highway Importers",
+      "title": "Highway Importers — In Stock Sale",
+      "summary": "Official sale products in stock, online orders in Namibia. Courier charges apply; Windhoek delivery N$50, sale items subject to return exclusions.",
+      "coverage_type": "national",
+      "coverage_label": "Namibia (online; selected delivery towns)",
+      "content_type": "webview",
+      "url": "https://highwayimporters.com.na/product-category/sale/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-31T14:32:27Z",
+      "sort_order": 1030,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261231T120430Z",
+  "catalog_revision": "pretio-catalog-20261231T143227Z",
   "schema_version": 2
 }

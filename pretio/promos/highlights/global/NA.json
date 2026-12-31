@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-a491ab6e242b4ca70b7176cd",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-global-NA-822070624df61a8d8a3d137f",
+  "generated_at": "2026-12-31T14:32:27Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -118,6 +118,46 @@
       "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
       "observed_at": "2026-12-31T08:02:17Z",
       "brand": "Hisense",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-highway-importers-na-9431",
+      "catalog_id": "highway-importers-na-sale",
+      "retailer": "Highway Importers",
+      "product_name": "90 cm Anti Fly Food Cover Net (online; delivery extra; while stock lasts)",
+      "normal_price": "295.00",
+      "promo_price": "235.00",
+      "currency": "NAD",
+      "image_url": "https://highwayimporters.com.na/wp-content/uploads/2026/06/1000733186.jpg",
+      "source_url": "https://highwayimporters.com.na/product/90cm-food-net/",
+      "observed_at": "2026-12-31T14:32:27Z",
+      "package_size": "90 cm",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-highway-importers-na-12515",
+      "catalog_id": "highway-importers-na-sale",
+      "retailer": "Highway Importers",
+      "product_name": "Fruit Storage Cover Containers, 4 pcs (online; delivery extra; while stock lasts)",
+      "normal_price": "190.00",
+      "promo_price": "165.00",
+      "currency": "NAD",
+      "image_url": "https://highwayimporters.com.na/wp-content/uploads/2026/09/1000996662.jpg",
+      "source_url": "https://highwayimporters.com.na/product/4pcs-fruit-storage-covers/",
+      "observed_at": "2026-12-31T14:32:27Z",
+      "package_size": "4 pcs",
       "locations": [
         {
           "type": "country",
