@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-aee1213494ef2806d62fe73c",
-  "generated_at": "2026-12-31T09:03:11Z",
+  "revision": "pretio-global-PL-e84129d3a556ea629698b03e",
+  "generated_at": "2026-12-31T20:29:59Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -140,6 +140,48 @@
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
       "valid_until": "2026-12-31",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-wasag-pl-318",
+      "catalog_id": "wasag-pl-online-promotions",
+      "retailer": "Wasąg",
+      "product_name": "Szynka z Roztoczańskiej Wędzarni EKO ok. 350 g (online; do 10 dni; cena wg wagi)",
+      "normal_price": "47.25",
+      "promo_price": "37.80",
+      "currency": "PLN",
+      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1553_500_500/Szynka-z-Roztoczanskiej-Wedzarni-EKO-okolo-350-g-1.jpg",
+      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Szynka-z-Roztoczanskiej-Wedzarni-EKO-okolo-350-g/318",
+      "observed_at": "2026-12-31T20:29:58Z",
+      "brand": "Wasąg",
+      "package_size": "ok. 350 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-wasag-pl-360",
+      "catalog_id": "wasag-pl-online-promotions",
+      "retailer": "Wasąg",
+      "product_name": "Boczek wędzony EKO ok. 350 g (online; do 10 dni; cena wg wagi)",
+      "normal_price": "31.40",
+      "promo_price": "25.12",
+      "currency": "PLN",
+      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1602_500_500/Boczek-wedzony-eko-ok.-0%2C35-kg---1.jpg",
+      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-eko-ok.-350-g/360",
+      "observed_at": "2026-12-31T20:29:58Z",
+      "brand": "Wasąg",
+      "package_size": "ok. 350 g",
       "locations": [
         {
           "type": "country",
