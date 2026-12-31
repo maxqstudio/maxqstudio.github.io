@@ -2093,3 +2093,41 @@ class OhigginsAdapterTest(unittest.TestCase):
         doc = fixture()
         doc["offers"]["availability"] = "https://schema.org/OutOfStock"
         self.assertIsNone(a.parse(page(doc), row, prices, observed))
+
+
+class HighwayImportersAdapterTest(unittest.TestCase):
+    def test_observation_price_stock_and_identity(self):
+        from tooling.pretio_crawler.adapters.na_highway_importers import NaHighwayImportersAdapter, BASE, REVIEWED, LOCATION
+        a = NaHighwayImportersAdapter()
+        row = REVIEWED[0]
+        sku, slug, name, _, image, _ = row
+        url = BASE+'/product/'+slug+'/'
+        def doc():
+            def spec(price):
+                return {'@type':'UnitPriceSpecification', 'price':price,'priceCurrency':'NAD','valueAddedTaxIncluded':True}
+            return {'@graph':[{'@type':'Product','@id':url+'#product','name':name,'sku':sku,'url':url,
+                    'image':[BASE+'/wp-content/uploads/'+image], 'offers':[{'@type':'Offer','url':url,
+                    'priceCurrency':'NAD','seller':{'name':a.retailer,'url':BASE},'price':'235.00',
+                    'priceValidUntil':'2027-12-31','availability':'https://schema.org/InStock',
+                    'shippingDetails':[{'shippingDestination':[{'addressCountry':'NA'}]}],
+                    'priceSpecification':[spec('235.00'),dict(spec('295.00'),priceType='https://schema.org/ListPrice')]}]}]}
+        def page(d, price='235.00', stock='20'):
+            return ('<script type="application/ld+json">'+json.dumps(d)+'</script>'
+                    '<p class="price"><del>295</del><span>Original price was: N&#36;295.00.</span>'
+                    '<ins>235</ins><span>Current price is: N&#36;'+price+'.</span></p>'
+                    '<p class="stock in-stock">'+stock+' in stock</p>')
+        observed = '2026-12-31T14:32:27Z'
+        item = a.parse(page(doc()),row,observed)
+        self.assertEqual((item.normal_price,item.promo_price,item.locations,item.valid_until),('295.00','235.00',[LOCATION],None))
+        self.assertEqual(item.id,'obs24-highway-importers-na-9431')
+        self.assertIsNone(a.parse(page(doc(),stock='0'),row,observed))
+        with self.assertRaises(ValueError):
+            a.parse(page(doc(),price='236.00'),row,observed)
+        d=doc();d['@graph'][0]['offers'][0]['availability']='https://schema.org/OutOfStock'
+        self.assertIsNone(a.parse(page(d),row,observed))
+        d=doc();d['@graph'][0]['offers'][0]['shippingDetails']=[]
+        with self.assertRaises(ValueError):
+            a.parse(page(d),row,observed)
+        d=doc();d['@graph'][0]['image']=[]
+        with self.assertRaises(ValueError):
+            a.parse(page(d),row,observed)
