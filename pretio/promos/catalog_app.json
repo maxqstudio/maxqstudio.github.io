@@ -127,7 +127,8 @@
     "www.biospajz.rs",
     "www.micasamarketusa.com",
     "mahlerundco.ch",
-    "guzelgida.com"
+    "guzelgida.com",
+    "arete.com.py"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3872,8 +3873,34 @@
           "country": "Turkey"
         }
       ]
+    },
+    {
+      "id": "arete-py-amamos-las-ofertas",
+      "merchant": "Areté Supermercados",
+      "publisher": "CAFSA S.A.",
+      "title": "Areté — Amamos las ofertas",
+      "summary": "Official rotating supermarket offers. Conservative scope: Lambaré branch; family consumption, while stocks last, purchase limits may apply. Online orders must be paid via web on offer day.",
+      "coverage_type": "national",
+      "coverage_label": "Lambaré, Central — in-store and online subject to availability",
+      "content_type": "webview",
+      "url": "https://arete.com.py/amamos-las-ofertas",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-31T10:04:22Z",
+      "sort_order": 1028,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437863",
+          "city": "Lambaré"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261230T113755Z",
+  "catalog_revision": "pretio-catalog-20261231T100422Z",
   "schema_version": 2
 }

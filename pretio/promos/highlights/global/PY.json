@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-7c2ea18dfe45105cb19773aa",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-global-PY-bbf54fa2fb1bd341ebefbd6c",
+  "generated_at": "2026-12-31T10:04:47Z",
   "items": [
     {
       "id": "obs24-farmacenter-py-10034187",
@@ -131,6 +131,32 @@
           "city": "Asunción"
         }
       ]
+    },
+    {
+      "id": "obs24-arete-py-108209",
+      "catalog_id": "arete-py-amamos-las-ofertas",
+      "retailer": "Areté Supermercados",
+      "product_name": "Guaraní Chipa Guazú congelado en bandeja 1 kg (online; consumo familiar; stock limitado)",
+      "normal_price": "46750",
+      "promo_price": "39750",
+      "currency": "PYG",
+      "image_url": "https://arete.com.py/userfiles/images/productos/600/7840699001673.JPG",
+      "source_url": "https://arete.com.py/chipa-guazu-guarani-congelado-en-bandeja-1kg-p108209",
+      "observed_at": "2026-12-31T10:04:22Z",
+      "brand": "Guaraní",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PY",
+          "country": "Paraguay",
+          "province_code": "geonames:3439137",
+          "province": "Central Department",
+          "city_code": "geonames:3437863",
+          "city": "Lambaré"
+        }
+      ],
+      "barcode": "7840699001673"
     }
   ]
 }
