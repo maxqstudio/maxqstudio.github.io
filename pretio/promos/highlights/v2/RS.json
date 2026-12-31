@@ -3,33 +3,9 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20261230T230623Z",
-  "generated_at": "2026-12-30T23:06:23Z",
+  "revision": "pretio-highlights-v2-RS-20261231T080329Z",
+  "generated_at": "2026-12-31T08:03:29Z",
   "items": [
-    {
-      "id": "lidl-rs-11000539-golden-sun-bio-pirinac",
-      "catalog_id": "lidl-rs-country",
-      "retailer": "Lidl Srbija",
-      "product_name": "GOLDEN SUN Bio pirinač",
-      "normal_price": "198.49",
-      "promo_price": "159.99",
-      "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcp2e95932c9613485c83701de998ea76c5.png",
-      "source_url": "https://www.lidl.rs/p/golden-sun-bio-pirinac/p11000539",
-      "observed_at": "2026-12-30T23:06:23Z",
-      "brand": "GOLDEN SUN",
-      "package_size": "500 g",
-      "valid_from": "2026-12-31",
-      "valid_until": "2027-01-06",
-      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
     {
       "id": "obs24-biospajz-2201036",
       "catalog_id": "bio-spajz-rs-akcije",
@@ -40,7 +16,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/2812-1794940740330.jpg",
       "source_url": "https://www.biospajz.rs/proizvod/puter-od-indijskog-oraha-190g-bio-spajz-2201036",
-      "observed_at": "2026-12-30T23:05:06Z",
+      "observed_at": "2026-12-31T08:02:59Z",
       "brand": "Bio Špajz",
       "package_size": "190 g",
       "locations": [
@@ -61,7 +37,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/urmin-secer-bio-200g-bio-spajz-694ff6f11825d.webp",
       "source_url": "https://www.biospajz.rs/proizvod/urmin-secer-bio-200g-bio-spajz",
-      "observed_at": "2026-12-30T23:05:16Z",
+      "observed_at": "2026-12-31T08:03:02Z",
       "brand": "Bio Špajz",
       "package_size": "200 g",
       "locations": [
@@ -82,9 +58,102 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz-67de8fc530fb4.webp",
       "source_url": "https://www.biospajz.rs/proizvod/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz",
-      "observed_at": "2026-12-30T23:05:26Z",
+      "observed_at": "2026-12-31T08:03:05Z",
       "brand": "Bio Špajz",
       "package_size": "100 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11030096-doma-a-crvena-jabuka",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaća crvena jabuka",
+      "normal_price": "109.99",
+      "promo_price": "49.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp27df07d1ced34ed993cb779991bdddc7.png",
+      "source_url": "https://www.lidl.rs/p/domaca-crvena-jabuka/p11030096",
+      "observed_at": "2026-12-31T08:02:54Z",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11029951-borovnice",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Borovnice",
+      "normal_price": "319.99",
+      "promo_price": "249.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcpa7a799d6a25a4150919665d9f7b20fad.png",
+      "source_url": "https://www.lidl.rs/p/borovnice/p11029951",
+      "observed_at": "2026-12-31T08:02:54Z",
+      "package_size": "125 g",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11000539-golden-sun-bio-pirina",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "GOLDEN SUN Bio pirinač",
+      "normal_price": "198.49",
+      "promo_price": "159.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp66ce51a5560f43a190dfb01a699d237a.png",
+      "source_url": "https://www.lidl.rs/p/golden-sun-bio-pirinac/p11000539",
+      "observed_at": "2026-12-31T08:02:54Z",
+      "brand": "GOLDEN SUN",
+      "package_size": "500 g",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "lidl-rs-11495273-doma-i-sve-i-svinjski-but",
+      "catalog_id": "lidl-rs-country",
+      "retailer": "Lidl Srbija",
+      "product_name": "Domaći sveži svinjski but",
+      "normal_price": "799.99",
+      "promo_price": "649.99",
+      "currency": "RSD",
+      "image_url": "https://www.lidl.rs/assets/gcp80ae6b496277445fad8eaa1722c3902f.png",
+      "source_url": "https://www.lidl.rs/p/domaci-svezi-svinjski-but/p11495273",
+      "observed_at": "2026-12-31T08:02:54Z",
+      "brand": "SVEŽE MESO",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-03",
+      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
       "locations": [
         {
           "type": "country",
