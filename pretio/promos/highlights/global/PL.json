@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-e868111bbe6f7f88b32f413e",
-  "generated_at": "2026-12-30T20:21:56Z",
+  "revision": "pretio-global-PL-3e9db8cc5953c97dca6adeda",
+  "generated_at": "2026-12-31T08:03:29Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -21,75 +21,6 @@
       "package_size": "1 L",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-01",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:858787",
-          "province": "Mazovia",
-          "city_code": "geonames:756135",
-          "city": "Warsaw"
-        }
-      ]
-    },
-    {
-      "id": "obs24-uchowanca-pl-2266",
-      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
-      "retailer": "Euro Sklep u Chowańca",
-      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
-      "normal_price": "3.49",
-      "promo_price": "2.35",
-      "currency": "PLN",
-      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
-      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-30T20:18:43Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:3337497",
-          "province": "Silesia",
-          "city_code": "geonames:3103402",
-          "city": "Bielsko-Biala"
-        }
-      ]
-    },
-    {
-      "id": "obs24-dht-pl-8635",
-      "catalog_id": "dht-online-pl-warsaw-promotions",
-      "retailer": "DHT Online",
-      "product_name": "Aviko Churros 300 g (online, Warsaw pickup; 30-day low 12.99 PLN)",
-      "normal_price": "12.99",
-      "promo_price": "9.66",
-      "currency": "PLN",
-      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
-      "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-30T20:18:54Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:858787",
-          "province": "Mazovia",
-          "city_code": "geonames:756135",
-          "city": "Warsaw"
-        }
-      ]
-    },
-    {
-      "id": "obs24-dht-pl-11370",
-      "catalog_id": "dht-online-pl-warsaw-promotions",
-      "retailer": "DHT Online",
-      "product_name": "Aviko Sweet Potato Fries 450 g (online, Warsaw pickup; 30-day low 19.99 PLN)",
-      "normal_price": "19.99",
-      "promo_price": "16.36",
-      "currency": "PLN",
-      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
-      "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-30T20:18:59Z",
       "locations": [
         {
           "type": "city",
@@ -145,6 +76,75 @@
       ]
     },
     {
+      "id": "obs24-uchowanca-pl-2266",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
+      "normal_price": "3.49",
+      "promo_price": "2.35",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
+      "observed_at": "2026-12-31T08:00:43Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-8635",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Churros 300 g (online, Warsaw pickup; 30-day low 12.99 PLN)",
+      "normal_price": "12.99",
+      "promo_price": "9.66",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
+      "observed_at": "2026-12-31T08:00:51Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
+      "id": "obs24-dht-pl-11370",
+      "catalog_id": "dht-online-pl-warsaw-promotions",
+      "retailer": "DHT Online",
+      "product_name": "Aviko Sweet Potato Fries 450 g (online, Warsaw pickup; 30-day low 19.99 PLN)",
+      "normal_price": "19.99",
+      "promo_price": "16.36",
+      "currency": "PLN",
+      "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
+      "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
+      "observed_at": "2026-12-31T08:00:55Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ]
+    },
+    {
       "id": "magia-kuchni-pl-733",
       "catalog_id": "magia-kuchni-pl-online-promotions",
       "retailer": "Magia Kuchni",
@@ -154,7 +154,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11341/Scatola_Panettone_Tradizionale-1000g-mk-.png",
       "source_url": "https://magiakuchni.com/-panettone-tradizionale-babka-wloska-id-712",
-      "observed_at": "2026-12-30T20:19:19Z",
+      "observed_at": "2026-12-31T08:01:05Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
@@ -177,7 +177,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11355/Babka-panettone-czekoladowa-Pan-Ducale-mk-.png",
       "source_url": "https://magiakuchni.com/pl/p/Babka-Panettone-z-czekolada-na-naturalnym-zakwasie-1-kg-Pan-Ducale/1988",
-      "observed_at": "2026-12-30T20:19:25Z",
+      "observed_at": "2026-12-31T08:01:10Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
