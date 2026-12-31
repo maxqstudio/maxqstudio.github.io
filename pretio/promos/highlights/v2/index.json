@@ -1,7 +1,7 @@
 {
   "schema": "pretio.product_highlights.index.v3",
   "schema_version": 3,
-  "revision": "2026-12-31T20:38:59Z",
+  "revision": "2026-12-31T21:32:30Z",
   "countries": [
     {
       "code": "CH",
@@ -27,8 +27,8 @@
     {
       "code": "ID",
       "document_id": "ID",
-      "revision": "pretio-highlights-v2-ID-20261231T170406Z",
-      "sha256": "a9bfd341e21e6430f4a63d3107609e9323efa21b67beae9e703d7588c51f480f",
+      "revision": "pretio-highlights-v2-ID-20261231T213230Z",
+      "sha256": "996254ad25b92150f8968404d4ee3e23a67b31eb2218502627a8be7f9661b988",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/ID.json"
     },
     {
