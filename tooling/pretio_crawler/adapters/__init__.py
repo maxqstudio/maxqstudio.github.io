@@ -14,6 +14,7 @@ from .mm_myzaay import MmMyzaayAdapter
 from .iq_cosmeticca import IqCosmeticcaAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
+from .py_xmarket import PyXmarketAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .ph_global_pacific import PhGlobalPacificAdapter
@@ -56,6 +57,7 @@ ALL_ADAPTERS = [
     IqCosmeticcaAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
+    PyXmarketAdapter(),
     PhIloiloAdapter(),
     PhSouthstarAdapter(),
     PhGlobalPacificAdapter(),

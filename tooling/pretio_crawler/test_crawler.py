@@ -2009,3 +2009,38 @@ class TestAeOrganicFoods(unittest.TestCase):
         row["sku"] = "wrong"
         with self.assertRaises(ValueError):
             a.parse(page(), slug, now)
+
+
+class XmarketAdapterTest(unittest.TestCase):
+    def test_exact_factual_price_and_date(self):
+        from tooling.pretio_crawler.adapters.py_xmarket import PyXmarketAdapter, REVIEWED, BASE
+        adapter = PyXmarketAdapter()
+        row = REVIEWED[0]
+        vid, path, name, _, image_path, _ = row
+        url = BASE + "/products/" + path
+        def fixture():
+            return {"@type":"Product", "name":name, "url":url,
+                    "image":[BASE+"/cdn/shop/files/"+image_path+"&width=1920"],
+                    "brand":{"name":"Genérico"}, "offers":[{"@type":"Offer",
+                    "url":url+"?variant="+vid, "itemCondition":"https://schema.org/NewCondition",
+                    "priceCurrency":"PYG", "price":6000, "availability":"https://schema.org/InStock",
+                    "validFrom":"2026-11-20", "priceValidUntil":"2026-12-31",
+                    "shippingDetails":{"shippingDestination":{"addressCountry":"PY"},
+                                       "shippingRate":{"currency":"PYG"}}}]}
+        def page(doc, current="6.000"):
+            return ('<script type="application/ld+json">'+json.dumps(doc)+'</script>'
+                    '<span class="xm-pricebox__compare">10.000Gs</span>'
+                    '<span class="xm-pricebox__current">'+current+'Gs</span>')
+        today = date(2026,12,31)
+        observed = "2026-12-31T10:29:35Z"
+        offer = adapter.parse(page(fixture()),row,today,observed)
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.valid_until),("10000","6000","2026-12-31"))
+        self.assertIsNone(adapter.parse(page(fixture()),row,date(2027,1,1),observed))
+        with self.assertRaises(ValueError):
+            adapter.parse(page(fixture(),"7.000"),row,today,observed)
+        for key,value in [("priceCurrency","USD"),("itemCondition","https://schema.org/UsedCondition"),("url",url)]:
+            doc=fixture();doc["offers"][0][key]=value
+            with self.subTest(key=key),self.assertRaises(ValueError):
+                adapter.parse(page(doc),row,today,observed)
+        doc=fixture();doc["offers"][0]["availability"]="https://schema.org/OutOfStock"
+        self.assertIsNone(adapter.parse(page(doc),row,today,observed))
