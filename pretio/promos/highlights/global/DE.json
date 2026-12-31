@@ -3,9 +3,84 @@
   "schema_version": 2,
   "country": "DE",
   "currency": "EUR",
-  "revision": "pretio-global-DE-8013d398dc9ffd177b8aee98",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-global-DE-fa59e5860dfe5a0ef3f6d897",
+  "generated_at": "2026-12-31T18:34:29Z",
   "items": [
+    {
+      "id": "obs24-aldi-sued-de-558708001-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Milk Friends 200 g, Vollmilchschokolade (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "2.29",
+      "promo_price": "1.89",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/50903943-206c-4b26-956f-487ecb49cc64/Milk%20Friends%20200%20g%20Vollmilchschokolade",
+      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-friends-200-g-vollmilchschokolade-000000000558708001",
+      "observed_at": "2026-12-31T18:34:29Z",
+      "brand": "CHOCEUR",
+      "package_size": "200 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
+    {
+      "id": "obs24-aldi-sued-de-683168001-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Milk Jumbo 150 g, Milch-Haselnuss (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.69",
+      "promo_price": "1.15",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/3afee900-f10e-4782-aa6b-12d99e29e2e5/Milk%20Jumbo%20150%20g%20MilchHaselnuss",
+      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-jumbo-150-g-milch-haselnuss-000000000683168001",
+      "observed_at": "2026-12-31T18:34:29Z",
+      "brand": "CHOCEUR",
+      "package_size": "150 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
+    {
+      "id": "obs24-aldi-sued-de-211639-muelheim",
+      "catalog_id": "aldi-sued-de-country",
+      "retailer": "ALDI Süd",
+      "product_name": "Pizzateig 550 g (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
+      "normal_price": "1.29",
+      "promo_price": "0.99",
+      "currency": "EUR",
+      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/a4d02c58-dc7d-445b-b152-dbc708b436f4/Pizzateig%20550%20g",
+      "source_url": "https://www.aldi-sued.de/produkt/cucina-pizzateig-550-g-000000000000211639",
+      "observed_at": "2026-12-31T18:34:29Z",
+      "brand": "CUCINA",
+      "package_size": "550 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "DE",
+          "country": "Germany",
+          "province_code": "DE-NW",
+          "province": "Nordrhein-Westfalen",
+          "city_code": "geonames:2867838",
+          "city": "Mülheim"
+        }
+      ]
+    },
     {
       "id": "aldi-nord-de-10025690003-saltletts-sticks",
       "catalog_id": "aldi-nord-de-country",
@@ -524,81 +599,6 @@
           "type": "country",
           "country_code": "DE",
           "country": "Germany"
-        }
-      ]
-    },
-    {
-      "id": "obs24-aldi-sued-de-558708001-muelheim",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Milk Friends 200 g, Vollmilchschokolade (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
-      "normal_price": "2.29",
-      "promo_price": "1.89",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/50903943-206c-4b26-956f-487ecb49cc64/Milk%20Friends%20200%20g%20Vollmilchschokolade",
-      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-friends-200-g-vollmilchschokolade-000000000558708001",
-      "observed_at": "2026-12-30T21:35:07Z",
-      "brand": "CHOCEUR",
-      "package_size": "200 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "DE",
-          "country": "Germany",
-          "province_code": "DE-NW",
-          "province": "Nordrhein-Westfalen",
-          "city_code": "geonames:2867838",
-          "city": "Mülheim"
-        }
-      ]
-    },
-    {
-      "id": "obs24-aldi-sued-de-683168001-muelheim",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Milk Jumbo 150 g, Milch-Haselnuss (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
-      "normal_price": "1.69",
-      "promo_price": "1.15",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/3afee900-f10e-4782-aa6b-12d99e29e2e5/Milk%20Jumbo%20150%20g%20MilchHaselnuss",
-      "source_url": "https://www.aldi-sued.de/produkt/choceur-milk-jumbo-150-g-milch-haselnuss-000000000683168001",
-      "observed_at": "2026-12-30T21:35:07Z",
-      "brand": "CHOCEUR",
-      "package_size": "150 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "DE",
-          "country": "Germany",
-          "province_code": "DE-NW",
-          "province": "Nordrhein-Westfalen",
-          "city_code": "geonames:2867838",
-          "city": "Mülheim"
-        }
-      ]
-    },
-    {
-      "id": "obs24-aldi-sued-de-211639-muelheim",
-      "catalog_id": "aldi-sued-de-country",
-      "retailer": "ALDI Süd",
-      "product_name": "Pizzateig 550 g (Mülheim 45475, Mannesmannallee 32; solange Vorrat reicht)",
-      "normal_price": "1.29",
-      "promo_price": "0.99",
-      "currency": "EUR",
-      "image_url": "https://dm.emea.cms.aldi.cx/is/image/aldiprodeu/product/jpg/scaleWidth/500/a4d02c58-dc7d-445b-b152-dbc708b436f4/Pizzateig%20550%20g",
-      "source_url": "https://www.aldi-sued.de/produkt/cucina-pizzateig-550-g-000000000000211639",
-      "observed_at": "2026-12-30T21:35:07Z",
-      "brand": "CUCINA",
-      "package_size": "550 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "DE",
-          "country": "Germany",
-          "province_code": "DE-NW",
-          "province": "Nordrhein-Westfalen",
-          "city_code": "geonames:2867838",
-          "city": "Mülheim"
         }
       ]
     },
