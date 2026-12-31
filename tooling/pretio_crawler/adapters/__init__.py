@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from .cl_super10 import ClSuper10Adapter
 from .cl_santaisabel import ClSantaIsabelAdapter
+from .cl_ohiggins import ClOhigginsAdapter
 from .de_aldi_nord import DeAldiNordAdapter
 from .de_lidl import DeLidlAdapter
 from .es_bioshi import EsBioshiAdapter
@@ -48,6 +49,7 @@ ALL_ADAPTERS = [
     DeLidlAdapter(),
     ClSuper10Adapter(),
     ClSantaIsabelAdapter(),
+    ClOhigginsAdapter(),
     EsBioshiAdapter(),
     EcTiaAdapter(),
     PfTahitiPasCherAdapter(),
