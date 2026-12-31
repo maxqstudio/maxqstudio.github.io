@@ -1130,6 +1130,25 @@ class FarmacenterAdapterTest(unittest.TestCase):
 
 
 class IloiloAdapterTest(unittest.TestCase):
+    def test_missing_reviewed_offer_requires_confirmed_listing_absence(self):
+        from unittest.mock import patch
+        from urllib.error import HTTPError
+        from tooling.pretio_crawler.adapters.ph_iloilo import PhIloiloAdapter, REVIEWED
+        adapter = PhIloiloAdapter()
+        ident, other = list(REVIEWED)[:2]
+        url, other_url = REVIEWED[ident][3], REVIEWED[other][3]
+        for code in (404, 410, 403, 429, 500):
+            with patch("tooling.pretio_crawler.adapters.ph_iloilo.http_get_text",
+                       side_effect=HTTPError(url, code, "test", {}, None)):
+                if code in (404, 410):
+                    self.assertIsNone(adapter._reviewed_offer(ident, "2026-12-31T08:00:00Z", other_url))
+                else:
+                    with self.assertRaises(HTTPError):
+                        adapter._reviewed_offer(ident, "2026-12-31T08:00:00Z", other_url)
+                for listing in ("", url + other_url):
+                    with self.assertRaises(HTTPError):
+                        adapter._reviewed_offer(ident, "2026-12-31T08:00:00Z", listing)
+
     def test_reviewed_discount_stock_and_scope(self):
         from tooling.pretio_crawler.adapters.ph_iloilo import PhIloiloAdapter, REVIEWED, LOCATION, BASE
         adapter=PhIloiloAdapter()
