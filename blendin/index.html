@@ -4,22 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Blend In! - 3D Hide and Seek</title>
-  <meta name="description" content="Blend In! is a 3D hide-and-seek game: hide as furniture, slip into wardrobes and bookshelves, or hunt the hiders with a paint pistol. Story mode, Wi-Fi multiplayer up to 10 players." />
-  <meta name="theme-color" content="#070912" />
-  <link rel="icon" href="../images/blendin_icon.png" />
-  <link rel="stylesheet" href="blendin.css" />
+  <meta name="description" content="Blend In! is a 3D hide-and-seek game for Android. Disguise yourself as furniture or hunt with a paint pistol. Play online 1 vs 4, on the same Wi-Fi with up to 10 players, or through a ten-chapter story." />
+  <meta name="theme-color" content="#06170f" />
+  <link rel="canonical" href="https://maxqstudio.dev/blendin/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Blend In! - 3D Hide and Seek" />
+  <meta property="og:description" content="Disguise yourself as furniture, or hunt the hiders with a paint pistol." />
+  <meta property="og:url" content="https://maxqstudio.dev/blendin/" />
+  <meta property="og:image" content="https://maxqstudio.dev/images/blendin/social.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="../images/blendin_icon.png?v=20270101" />
+  <link rel="stylesheet" href="blendin.css?v=20270101" />
 </head>
 <body>
   <header class="app-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" aria-label="Blend In! home">
-        <img src="../images/blendin_icon.png" alt="Blend In! icon" />
+        <img src="../images/blendin_icon.png?v=20270101" alt="Blend In! icon" />
         <span>Blend In!</span>
       </a>
       <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
       <nav class="nav" aria-label="Main navigation">
         <a href="../index.html">Max-Q</a>
         <a href="#about">About</a>
+        <a href="#modes">Modes</a>
+        <a href="#ranked">Ranked</a>
         <a href="#screenshots">Screenshots</a>
         <a href="privacy.html">Privacy</a>
         <a href="support.html">Support</a>
@@ -30,97 +39,113 @@
   <main>
     <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <p class="eyebrow">3D hide-and-seek game</p>
-          <h1 class="game-title">BLEND IN!</h1>
+        <div class="hero-copy">
+          <h1 class="wordmark"><img src="../images/blendin/wordmark.webp" width="900" height="320" alt="Blend In!" /></h1>
+          <p class="hero-line">Hide in plain sight. Or paint whoever tries.</p>
           <p>
-            Turn into a chair, slip between the books on a shelf, hold your breath inside a wardrobe,
-            or hunt the hiders with a paint pistol. A mysterious mansion, ten rooms, and someone is
-            hiding in every one of them.
+            A 3D hide-and-seek game for Android. Turn into a chair, slip between the books on a
+            shelf, or take the paint pistol and work out which vase is breathing.
           </p>
           <div class="hero-actions">
-            <a class="button primary" href="#about">See the game</a>
-            <a class="button secondary" href="support.html">Contact Support</a>
+            <a class="button primary" href="#modes">See how it plays</a>
+            <a class="button secondary" href="support.html">Get help</a>
           </div>
-          <div class="store-soon">
-            <img src="../images/blendin_icon.png" alt="" />
-            <span>Coming soon on Google Play</span>
-          </div>
+          <p class="store-soon">Coming soon on Google Play</p>
         </div>
-        <div class="hero-preview reveal">
-          <img src="../images/blendin_hider.jpg" alt="A hider blending into the living room" />
-        </div>
+        <img class="hero-art" src="../images/blendin/hero.webp" width="1080" height="1020" alt="Detective Rama in a golden coat, holding a paint pistol" />
       </div>
     </section>
 
     <section id="about" class="section">
-      <div class="container section-grid">
-        <div class="section-title reveal">
-          <p class="eyebrow">About Blend In!</p>
-          <h2>Hide like a chameleon. Seek like a detective.</h2>
-          <p>
-            Hiders are tiny and pale white, and slowly take on the colour of whatever is around
-            them. The shooter has one paint pistol, a whistle, and the security cameras. Who
-            finds whom?
-          </p>
+      <div class="container">
+        <div class="section-title wide">
+          <h2>One mansion, two ways to play it</h2>
         </div>
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <h3>Become anything</h3>
-            <p>Copy the furniture, decorations and toys around you, hang on a wall as a picture, or let your body melt into the colour behind you.</p>
+        <div class="roles">
+          <article class="role">
+            <img src="../images/blendin/hider.webp" width="1280" height="720" loading="lazy" alt="A hider disguised as a chair while the shooter searches the room" />
+            <h3>As a hider</h3>
+            <ul>
+              <li>Copy the furniture, decorations and toys around you, or hang on the wall as a picture.</li>
+              <li>Let your body take on the color behind you. A careful eye can still spot the difference.</li>
+              <li>Climb into wardrobes, drawers, chests and the fridge, sink into a plant or crawl under a rug.</li>
+              <li>Then keep still. Moving and making noise give you away.</li>
+            </ul>
           </article>
-          <article class="feature-card reveal">
-            <h3>Hide inside</h3>
-            <p>Get into wardrobes, drawers, the fridge, chests and boxes, slip between books, sink into plants or crawl under a rug, then move about inside.</p>
-          </article>
-          <article class="feature-card reveal">
-            <h3>Hunt with a paint pistol</h3>
-            <p>Whistle and listen for the answers, crawl to look under tables, open furniture and watch the other rooms on CCTV.</p>
-          </article>
-          <article class="feature-card reveal">
-            <h3>Story mode, Season 1</h3>
-            <p>The Chameleon Powder Case: ten chapters, each opening one more room of the mansion. Play as Detective Rama, then as Lala of the Shadow Gang.</p>
-          </article>
-          <article class="feature-card reveal">
-            <h3>Wi-Fi multiplayer</h3>
-            <p>Play with friends on the same Wi-Fi, up to 10 players. The host chooses how many shooters and fills empty places with bots.</p>
-          </article>
-          <article class="feature-card reveal">
-            <h3>Looks, not advantages</h3>
-            <p>Outfits, weapons and paint colours with their own splashes. Coins only buy looks, never an advantage in a round.</p>
+          <article class="role">
+            <img src="../images/blendin/shooter.webp" width="1280" height="720" loading="lazy" alt="The shooter's view with the paint pistol" />
+            <h3>As the shooter</h3>
+            <ul>
+              <li>Fire paint that splashes and runs over whatever it hits. One splash on a hider and they are out.</li>
+              <li>Whistle and listen for the answers.</li>
+              <li>Open furniture, and crawl to look under the tables.</li>
+              <li>Watch the other rooms on the security cameras.</li>
+            </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="screenshots" class="section screenshots-section">
+    <section id="modes" class="section band">
       <div class="container">
-        <div class="section-title wide reveal">
-          <span class="season-badge">Season 1 · The Chameleon Powder Case</span>
-          <h2>A mysterious mansion full of hiding places</h2>
+        <div class="section-title wide">
+          <h2>Pick your kind of round</h2>
+          <p>Ranked and Classic are always 1 shooter against 4 hiders, with 30 seconds to hide and 4 minutes to seek. If a match is short of players, bots fill the empty places.</p>
+        </div>
+        <dl class="modes">
+          <div><dt>Ranked</dt><dd>Win stars and climb from Bronze to Master. Choose shooter, hider or auto before you queue. Opens with each season.</dd></div>
+          <div><dt>Classic</dt><dd>The same rules and the same matchmaking, with no rank on the line.</dd></div>
+          <div><dt>Custom room</dt><dd>Share a room code and play online with up to 10 players. The host sets the shooters, bots, hiding time and round length.</dd></div>
+          <div><dt>Wi-Fi room</dt><dd>Up to 10 players on the same Wi-Fi. No account and no internet connection needed.</dd></div>
+          <div><dt>Story</dt><dd>The Chameleon Powder Case, in ten chapters. Play as Detective Rama and as Lala of the Shadow Gang, and open the mansion room by room.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="ranked" class="section">
+      <div class="container">
+        <div class="section-title wide">
+          <h2>Six ranks to climb</h2>
+          <p>A win earns a star and a loss costs one. Playing also fills two meters: one can double the star from your next win, the other can save a star when you lose. Season 1 starts with the public launch.</p>
+        </div>
+        <ol class="ranks">
+          <li><img src="../images/blendin/bronze.webp" width="192" height="192" loading="lazy" alt="" /><span>Bronze</span></li>
+          <li><img src="../images/blendin/silver.webp" width="192" height="192" loading="lazy" alt="" /><span>Silver</span></li>
+          <li><img src="../images/blendin/gold.webp" width="192" height="192" loading="lazy" alt="" /><span>Gold</span></li>
+          <li><img src="../images/blendin/platinum.webp" width="192" height="192" loading="lazy" alt="" /><span>Platinum</span></li>
+          <li><img src="../images/blendin/diamond.webp" width="192" height="192" loading="lazy" alt="" /><span>Diamond</span></li>
+          <li><img src="../images/blendin/master.webp" width="192" height="192" loading="lazy" alt="" /><span>Master</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section band">
+      <div class="container">
+        <div class="section-title wide">
+          <h2>Dress up, team up, move in</h2>
+          <p>Add friends and invite them to a room. Collect outfits, pistols and paints, each with its own look. Coins only change how you look, never your chances in a round.</p>
         </div>
         <div class="screenshot-grid">
-          <img class="reveal" src="../images/blendin_shooter.jpg" alt="The shooter's view with the paint pistol" />
-          <img class="reveal" src="../images/blendin_story.jpg" alt="Story mode chapters" />
-          <img class="reveal" src="../images/blendin_menu.jpg" alt="Main menu" />
-          <img class="reveal" src="../images/blendin_shop.jpg" alt="Shop with outfits" />
+          <img src="../images/blendin/menu.webp" width="1280" height="720" loading="lazy" alt="Main menu" />
+          <img src="../images/blendin/online.webp" width="1280" height="720" loading="lazy" alt="Online screen with rank, matchmaking and rooms" />
+          <img src="../images/blendin/story.webp" width="1280" height="720" loading="lazy" alt="Story mode, with Sari briefing Detective Rama" />
+          <img src="../images/blendin/shop.webp" width="1280" height="720" loading="lazy" alt="Shop with outfits" />
         </div>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <div class="support-panel reveal">
+        <div class="support-panel">
           <div>
-            <p class="eyebrow">Your account, your choice</p>
-            <h2>Play as a guest, or sign in to keep your progress</h2>
+            <h2>Your account, your choice</h2>
             <p>
-              Without an account everything stays on your phone. Signing in with Google keeps your
-              coins, items and story progress safe and lets you continue on another phone. You can
-              delete your account at any time.
+              Wi-Fi rooms need no account. Sign in with Google to play online and the story, and to
+              keep your coins, items and rank when you change phones. You can delete your account
+              at any time.
             </p>
           </div>
-          <a class="email-button" href="account-deletion.html">Delete account</a>
+          <a class="button secondary" href="account-deletion.html">How to delete it</a>
         </div>
       </div>
     </section>
@@ -128,7 +153,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© 2026 Max-Q Studio. Blend In! All rights reserved.</p>
+      <p>© 2027 Max-Q Studio. Blend In! All rights reserved.</p>
       <div class="footer-links">
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms</a>
