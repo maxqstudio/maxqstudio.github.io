@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-global-RS-54d8f0b27b84273119c7b82e",
-  "generated_at": "2026-12-31T20:38:59Z",
+  "revision": "pretio-global-RS-920b6375aebfb4f59bf35af1",
+  "generated_at": "2026-12-31T23:01:26Z",
   "items": [
     {
       "id": "obs24-biospajz-2201036",
@@ -154,29 +154,6 @@
       "valid_from": "2026-12-31",
       "valid_until": "2027-01-03",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
-    {
-      "id": "univerexport-rs-plazma-mlevena-2kg-20261225",
-      "catalog_id": "univerexport-rs-country",
-      "retailer": "Univerexport",
-      "product_name": "Keks mleveni Plazma 2 kg (akcija u objektima; zavisi od asortimana i lokalne cene)",
-      "normal_price": "1699.99",
-      "promo_price": "1349.00",
-      "currency": "RSD",
-      "image_url": "https://www.plazma.rs/public/uploads/products/images/CCC0HtgMTVU0ciTy.png",
-      "source_url": "https://www.univerexport.rs/sr/akcije?card=univerexport-nedeljna-akcija2512",
-      "observed_at": "2026-12-26T05:01:52Z",
-      "brand": "Bambi",
-      "package_size": "2 kg",
-      "valid_from": "2026-12-25",
-      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "country",
