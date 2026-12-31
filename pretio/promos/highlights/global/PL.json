@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-aee1213494ef2806d62fe73c",
-  "generated_at": "2026-12-31T09:03:11Z",
+  "revision": "pretio-global-PL-e1ca5fc515c26c1429efa1c6",
+  "generated_at": "2026-12-31T20:38:59Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -43,7 +43,7 @@
       "currency": "PLN",
       "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
       "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-31T08:00:43Z",
+      "observed_at": "2026-12-31T20:36:30Z",
       "locations": [
         {
           "type": "city",
@@ -66,7 +66,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_11052_500_500/aviko-min.jpg",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-CHURROS-300-g/8635",
-      "observed_at": "2026-12-31T08:00:51Z",
+      "observed_at": "2026-12-31T20:36:39Z",
       "locations": [
         {
           "type": "city",
@@ -89,7 +89,7 @@
       "currency": "PLN",
       "image_url": "https://dhtonline.pl/environment/cache/images/productGfx_14138_500_500/Aviko_Frytki_z_batatow_450_g_1000_1000_1_72.png",
       "source_url": "https://dhtonline.pl/pl/p/-Aviko-Frytki-z-batatow-450-g/11370",
-      "observed_at": "2026-12-31T08:00:55Z",
+      "observed_at": "2026-12-31T20:36:43Z",
       "locations": [
         {
           "type": "city",
@@ -112,7 +112,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11341/Scatola_Panettone_Tradizionale-1000g-mk-.png",
       "source_url": "https://magiakuchni.com/-panettone-tradizionale-babka-wloska-id-712",
-      "observed_at": "2026-12-31T08:01:05Z",
+      "observed_at": "2026-12-31T20:36:51Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
@@ -135,7 +135,7 @@
       "currency": "PLN",
       "image_url": "https://magiakuchni.com/userdata/public/gfx/11355/Babka-panettone-czekoladowa-Pan-Ducale-mk-.png",
       "source_url": "https://magiakuchni.com/pl/p/Babka-Panettone-z-czekolada-na-naturalnym-zakwasie-1-kg-Pan-Ducale/1988",
-      "observed_at": "2026-12-31T08:01:10Z",
+      "observed_at": "2026-12-31T20:36:55Z",
       "brand": "Pan Ducale",
       "package_size": "1 kg",
       "valid_from": "2026-12-11",
