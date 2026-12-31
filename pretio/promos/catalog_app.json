@@ -128,7 +128,8 @@
     "www.micasamarketusa.com",
     "mahlerundco.ch",
     "guzelgida.com",
-    "xmarket.com.py"
+    "xmarket.com.py",
+    "supermercadoohiggins.cl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3895,8 +3896,43 @@
           "country": "Paraguay"
         }
       ]
+    },
+    {
+      "id": "ohiggins-cl-puerto-montt-varas",
+      "merchant": "Supermercado O’Higgins",
+      "publisher": "Supermercado O’Higgins",
+      "title": "Ofertas semanales O’Higgins",
+      "summary": "Ofertas oficiales para compra presencial en Puerto Montt (incluye Ahorremas) y Puerto Varas. Stock sujeto a disponibilidad por sucursal; no admite compras online.",
+      "coverage_type": "national",
+      "coverage_label": "Puerto Montt y Puerto Varas, Los Lagos — solo tiendas físicas",
+      "content_type": "webview",
+      "url": "https://supermercadoohiggins.cl/ofertas-de-la-semana",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-31T12:04:30Z",
+      "sort_order": 1029,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LL",
+          "province": "Los Lagos",
+          "city_code": "CL-LL:puerto-montt",
+          "city": "Puerto Montt"
+        },
+        {
+          "type": "city",
+          "country_code": "CL",
+          "country": "Chile",
+          "province_code": "CL-LL",
+          "province": "Los Lagos",
+          "city_code": "CL-LL:puerto-varas",
+          "city": "Puerto Varas"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261231T102935Z",
+  "catalog_revision": "pretio-catalog-20261231T120430Z",
   "schema_version": 2
 }
