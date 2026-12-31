@@ -72,7 +72,14 @@ class AeOrganicFoodsAdapter:
         if not any(x.get("url") == image for x in p.get("images", [])):
             raise ValueError("Organic Foods image changed")
         stock, minimum = p.get("stock"), p.get("minStockToSell")
-        if type(stock) is not int or type(minimum) is not int or minimum < 0:
+        # The weighed banana pack can report fractional inventory (kg), unlike
+        # the reviewed unit-count products. Keep all other stock checks strict.
+        if ((type(stock) is not int and not
+             (slug == "chiquita-organic-banana-pack" and type(stock) is float))
+                or type(minimum) is not int or minimum < 0):
+            raise ValueError("Organic Foods stock missing")
+        stock = Decimal(str(stock))
+        if not stock.is_finite():
             raise ValueError("Organic Foods stock missing")
         if stock <= 0 or stock < minimum or p["discount"] is None:
             return None
