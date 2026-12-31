@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-8e2810f9f871b9ec41a83bdc",
-  "generated_at": "2026-12-31T21:02:39Z",
+  "revision": "pretio-global-PL-86fd255faccdf8d09c5e8bb5",
+  "generated_at": "2026-12-31T23:03:45Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -103,73 +103,6 @@
       ]
     },
     {
-      "id": "magia-kuchni-pl-733",
-      "catalog_id": "magia-kuchni-pl-online-promotions",
-      "retailer": "Magia Kuchni",
-      "product_name": "Babka Panettone Tradycyjne na naturalnym zakwasie 1 kg Pan Ducale (online; dostawa dodatkowo)",
-      "normal_price": "94.59",
-      "promo_price": "85.13",
-      "currency": "PLN",
-      "image_url": "https://magiakuchni.com/userdata/public/gfx/11341/Scatola_Panettone_Tradizionale-1000g-mk-.png",
-      "source_url": "https://magiakuchni.com/-panettone-tradizionale-babka-wloska-id-712",
-      "observed_at": "2026-12-31T20:36:51Z",
-      "brand": "Pan Ducale",
-      "package_size": "1 kg",
-      "valid_from": "2026-12-11",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "magia-kuchni-pl-1988",
-      "catalog_id": "magia-kuchni-pl-online-promotions",
-      "retailer": "Magia Kuchni",
-      "product_name": "Babka Panettone z czekoladą na naturalnym zakwasie 1 kg Pan Ducale (online; dostawa dodatkowo)",
-      "normal_price": "99.89",
-      "promo_price": "89.90",
-      "currency": "PLN",
-      "image_url": "https://magiakuchni.com/userdata/public/gfx/11355/Babka-panettone-czekoladowa-Pan-Ducale-mk-.png",
-      "source_url": "https://magiakuchni.com/pl/p/Babka-Panettone-z-czekolada-na-naturalnym-zakwasie-1-kg-Pan-Ducale/1988",
-      "observed_at": "2026-12-31T20:36:55Z",
-      "brand": "Pan Ducale",
-      "package_size": "1 kg",
-      "valid_from": "2026-12-11",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "obs24-wasag-pl-318",
-      "catalog_id": "wasag-pl-online-promotions",
-      "retailer": "Wasąg",
-      "product_name": "Szynka z Roztoczańskiej Wędzarni EKO ok. 350 g (online; do 10 dni; cena wg wagi)",
-      "normal_price": "47.25",
-      "promo_price": "37.80",
-      "currency": "PLN",
-      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1553_500_500/Szynka-z-Roztoczanskiej-Wedzarni-EKO-okolo-350-g-1.jpg",
-      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Szynka-z-Roztoczanskiej-Wedzarni-EKO-okolo-350-g/318",
-      "observed_at": "2026-12-31T20:29:58Z",
-      "brand": "Wasąg",
-      "package_size": "ok. 350 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
       "id": "obs24-wasag-pl-360",
       "catalog_id": "wasag-pl-online-promotions",
       "retailer": "Wasąg",
@@ -179,9 +112,30 @@
       "currency": "PLN",
       "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1602_500_500/Boczek-wedzony-eko-ok.-0%2C35-kg---1.jpg",
       "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-eko-ok.-350-g/360",
-      "observed_at": "2026-12-31T20:29:58Z",
+      "observed_at": "2026-12-31T23:03:44Z",
       "brand": "Wasąg",
       "package_size": "ok. 350 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-wasag-pl-246",
+      "catalog_id": "wasag-pl-online-promotions",
+      "retailer": "Wasąg",
+      "product_name": "Boczek wędzony EKO ok. 1 kg (online; do 10 dni; cena wg wagi)",
+      "normal_price": "89.70",
+      "promo_price": "71.76",
+      "currency": "PLN",
+      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1603_500_500/Boczek-wedzony-EKO-ok.-1-kg---1.jpg",
+      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-EKO-ok.-1-kg/246",
+      "observed_at": "2026-12-31T23:03:44Z",
+      "brand": "Wasąg",
+      "package_size": "ok. 1 kg",
       "locations": [
         {
           "type": "country",
