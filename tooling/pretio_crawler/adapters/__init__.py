@@ -28,6 +28,7 @@ from .pl_magia_kuchni import PlMagiaKuchniAdapter
 from .ro_zed import RoZedAdapter
 from .ro_lorimer import RoLorimerAdapter
 from .na_beares import NaBearesAdapter
+from .na_highway_importers import NaHighwayImportersAdapter
 from .in_moms_harvest import InMomsHarvestAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
@@ -72,6 +73,7 @@ ALL_ADAPTERS = [
     RoZedAdapter(),
     RoLorimerAdapter(),
     NaBearesAdapter(),
+    NaHighwayImportersAdapter(),
     InAkkadiRootsAdapter(),
     InMomsHarvestAdapter(),
     PeMetroAdapter(),
