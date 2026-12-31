@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "TR",
   "currency": "TRY",
-  "revision": "pretio-global-TR-73b6406c0ab3605e7bb95919",
-  "generated_at": "2026-12-30T20:21:56Z",
+  "revision": "pretio-global-TR-bd096de26e425259e05915d9",
+  "generated_at": "2026-12-31T04:28:15Z",
   "items": [
     {
       "id": "obs24-lezzet-tr-soup",
@@ -140,6 +140,54 @@
           "country": "Turkey"
         }
       ]
+    },
+    {
+      "id": "sok-tr-superfresh-milfoy-hamuru-1000g",
+      "catalog_id": "sok-tr-country",
+      "retailer": "ŞOK",
+      "product_name": "SuperFresh Milföy Hamuru 1 kg (katılımcı mağazalarda, stoklarla sınırlı)",
+      "normal_price": "244",
+      "promo_price": "159",
+      "currency": "TRY",
+      "image_url": "https://superfresh.com.tr/wp-content/uploads/2025/11/superfresh-milfoy-hamuru-1000g.webp",
+      "source_url": "https://kurumsal.sokmarket.com.tr/uploads/pdf/my9rurwh-30aralik-5ocak.pdf#page=7",
+      "observed_at": "2026-12-31T04:28:15Z",
+      "brand": "SuperFresh",
+      "package_size": "1 kg",
+      "valid_from": "2026-12-30",
+      "valid_until": "2027-01-05",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
+        }
+      ],
+      "pack_count": 20
+    },
+    {
+      "id": "sok-tr-cumhuriyet-dana-parmak-sucuk-300g",
+      "catalog_id": "sok-tr-country",
+      "retailer": "ŞOK",
+      "product_name": "Cumhuriyet Dana Parmak Sucuk 300 g (katılımcı mağazalarda, stoklarla sınırlı)",
+      "normal_price": "450",
+      "promo_price": "399",
+      "currency": "TRY",
+      "image_url": "https://www.cumhuriyetsucuklari.com.tr/media/3d0pfbqa/cumhuriyet_sucuklari_cekim_2_urun_33.jpg",
+      "source_url": "https://kurumsal.sokmarket.com.tr/uploads/pdf/my9rurwh-30aralik-5ocak.pdf#page=7",
+      "observed_at": "2026-12-31T04:28:15Z",
+      "brand": "Cumhuriyet",
+      "package_size": "300 g",
+      "valid_from": "2026-12-30",
+      "valid_until": "2027-01-05",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "TR",
+          "country": "Turkey"
+        }
+      ],
+      "barcode": "8697980768024"
     }
   ]
 }
