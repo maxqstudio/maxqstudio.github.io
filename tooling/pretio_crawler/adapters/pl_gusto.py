@@ -13,6 +13,8 @@ from .cl_super10 import _image_live
 BASE = "https://sklep.gusto.pl"
 LISTING = BASE + "/pl/promotions"
 LOCATION = {"type": "country", "country_code": "PL", "country": "Poland"}
+PROMO_CARD = ('class="product product_view-extended s-grid-3 product-main-wrap '
+              'unit-price-info product_with-lowest-price"')
 # Product ID -> stable product path, exact title, SKU, clean gallery image ID/name.
 REVIEWED = {
     "171": ("/pl/p/Borowki-100g/171", "Borówki 100g", "BOR010",
@@ -55,12 +57,25 @@ class PlGustoAdapter:
     retailer = "Gusto"
     max_items = len(REVIEWED)
 
+    @staticmethod
+    def promo_cards(listing):
+        """Map product ID -> promotion cards on the official listing."""
+        cards = re.split(r'data-product-id="([0-9]+)"', listing)
+        found = {}
+        for i in range(1, len(cards), 2):
+            if PROMO_CARD in cards[i+1][:400]:
+                found.setdefault(cards[i], []).append(cards[i+1])
+        if not found:
+            # No recognisable promotion card at all: markup changed, keep prior items.
+            raise ValueError("Gusto promotion listing unrecognised")
+        return found
+
     def parse(self, listing, page, product_id, observed):
         path, title, sku, image_id, filename, label = REVIEWED[product_id]
         image = f"/environment/cache/images/productGfx_{image_id}_300_300/{filename}"
-        cards = re.split(r'data-product-id="([0-9]+)"', listing)
-        matches = [cards[i+1] for i in range(1, len(cards), 2)
-                   if cards[i] == product_id and 'class="product product_view-extended s-grid-3 product-main-wrap unit-price-info product_with-lowest-price"' in cards[i+1][:400]]
+        matches = self.promo_cards(listing).get(product_id, [])
+        if not matches:
+            return None  # reviewed product left the promotion listing: promo ended
         if len(matches) != 1:
             raise ValueError("Gusto exact promotion membership uncertain")
         card = matches[0]
@@ -108,8 +123,11 @@ class PlGustoAdapter:
             if row["catalog_id"] == self.catalog_id and (row["id"] not in allowed or row["locations"] != [LOCATION]):
                 raise ValueError("Gusto unreviewed prior item")
         listing = http_get_text(LISTING)
+        listed = self.promo_cards(listing)
         offers = []
         for product_id, (path, *_) in REVIEWED.items():
+            if product_id not in listed:
+                continue  # promotion ended; no detail fetch needed
             time.sleep(1.1)
             item = self.parse(listing, http_get_text(BASE+path), product_id, utc_now_iso())
             if item:
