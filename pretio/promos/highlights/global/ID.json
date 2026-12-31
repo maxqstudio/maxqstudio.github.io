@@ -3,9 +3,76 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-2a30baffda61a05263ba3732",
-  "generated_at": "2026-12-30T20:27:33Z",
+  "revision": "pretio-global-ID-e18ed8f6a4d40aa8358ef269",
+  "generated_at": "2026-12-31T01:36:55Z",
   "items": [
+    {
+      "id": "indomaret-id-cap-lang-minyak-kayu-putih-120ml",
+      "catalog_id": "indomaret-national-live",
+      "retailer": "Indomaret",
+      "product_name": "Cap Lang Minyak Kayu Putih 120 ml",
+      "normal_price": "56500",
+      "promo_price": "42000",
+      "currency": "IDR",
+      "image_url": "https://caplang.com/uploads/product_images/j1EsA/caplang%20kayu%20putih.png",
+      "source_url": "https://www.indomaret.co.id/wp-content/uploads/HMI-31Des.pdf#page=2",
+      "observed_at": "2026-12-31T01:36:55Z",
+      "brand": "Cap Lang",
+      "package_size": "120 ml",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "51",
+          "province": "Bali"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
       "catalog_id": "guardian-id-country",
