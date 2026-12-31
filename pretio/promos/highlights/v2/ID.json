@@ -3,9 +3,129 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261231T080329Z",
-  "generated_at": "2026-12-31T08:03:29Z",
+  "revision": "pretio-highlights-v2-ID-20261231T170406Z",
+  "generated_at": "2026-12-31T17:04:06Z",
   "items": [
+    {
+      "id": "hypermart-id-jawa-ajinomoto-gyoza-600g-20270101",
+      "catalog_id": "hypermart-national-live",
+      "retailer": "Hypermart",
+      "product_name": "Ajinomoto Chicken Gyoza 600 g (Pulau Jawa; stok tersedia, maks. 2 pcs/produk/konsumen/hari)",
+      "normal_price": "147500",
+      "promo_price": "99900",
+      "currency": "IDR",
+      "image_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/Item-Satuan-1-7-Januari-2027_MURAH-1.png",
+      "source_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/JAWA-1.jpg",
+      "observed_at": "2026-12-31T17:04:06Z",
+      "brand": "Ajinomoto",
+      "package_size": "600 g",
+      "valid_from": "2027-01-01",
+      "valid_until": "2027-01-07",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ]
+    },
+    {
+      "id": "hypermart-id-jawa-kraft-quick-melt-165g-20270101",
+      "catalog_id": "hypermart-national-live",
+      "retailer": "Hypermart",
+      "product_name": "Kraft Quick Melt Mozza 165 g (Pulau Jawa; stok tersedia, maks. 2 pcs/produk/konsumen/hari)",
+      "normal_price": "38400",
+      "promo_price": "22900",
+      "currency": "IDR",
+      "image_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/Item-Satuan-1-7-Januari-2027_MURAH-2.png",
+      "source_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/JAWA-1.jpg",
+      "observed_at": "2026-12-31T17:04:06Z",
+      "brand": "Kraft",
+      "package_size": "165 g",
+      "valid_from": "2027-01-01",
+      "valid_until": "2027-01-07",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
       "catalog_id": "guardian-id-country",
@@ -1384,84 +1504,6 @@
       ]
     },
     {
-      "id": "grandlucky-id-hortex-apple-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Apple Juice 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "id": "grandlucky-id-hortex-apple-garden-mint-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Apple Garden Mint 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-APPLE-GARDEN-MINT-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "id": "grandlucky-id-hortex-blackcurrant-nectar-1l",
-      "catalog_id": "grandlucky-id-jakarta-selatan",
-      "retailer": "GrandLucky",
-      "product_name": "Hortex Blackcurrant Nectar 1 L",
-      "normal_price": "44900",
-      "promo_price": "37900",
-      "currency": "IDR",
-      "image_url": "https://sabangmerauketrading.com/wp-content/uploads/2023/09/HORTEX-BLACKCURRANT-NECTAR-JUICE-1L.png",
-      "source_url": "https://promo.grandlucky.co.id/?slug=the-year-end-feast-1798446085",
-      "observed_at": "2026-12-28T11:02:58Z",
-      "brand": "Hortex",
-      "package_size": "1 L",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta",
-          "city_code": "31.74",
-          "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
       "id": "grandlucky-id-shine-barangan-medan-kg-20261230",
       "catalog_id": "grandlucky-id-jakarta-selatan",
       "retailer": "GrandLucky",
@@ -1485,78 +1527,6 @@
           "province": "Daerah Khusus Ibukota Jakarta",
           "city_code": "31.74",
           "city": "Kota Administrasi Jakarta Selatan"
-        }
-      ]
-    },
-    {
-      "id": "alfamart-id-rexona-free-spirit-50ml-20261224",
-      "catalog_id": "alfamart-national-live",
-      "retailer": "Alfamart",
-      "product_name": "Rexona Free Spirit roll-on 50 ml (promo gerai; kecuali rest area/bandara/stasiun/pelabuhan)",
-      "normal_price": "22500",
-      "promo_price": "18900",
-      "currency": "IDR",
-      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-158.png",
-      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
-      "observed_at": "2026-12-26T04:08:27Z",
-      "brand": "Rexona",
-      "package_size": "50 ml",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "alfamart-id-frisian-flag-full-cream-946ml-20261224",
-      "catalog_id": "alfamart-national-live",
-      "retailer": "Alfamart",
-      "product_name": "Frisian Flag Susu UHT Full Cream 946 ml (harga iklan; cek harga dan stok gerai)",
-      "normal_price": "22500",
-      "promo_price": "19200",
-      "currency": "IDR",
-      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/04/image-329.png",
-      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
-      "observed_at": "2026-12-29T05:00:42Z",
-      "brand": "Frisian Flag",
-      "package_size": "946 ml",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
-        }
-      ]
-    },
-    {
-      "id": "alfamart-id-cap-enaak-belgian-choco-535g-20261224",
-      "catalog_id": "alfamart-national-live",
-      "retailer": "Alfamart",
-      "product_name": "Cap Enaak Krimer Kental Manis Cokelat Belgia 535 g (harga iklan; cek harga dan stok gerai)",
-      "normal_price": "17400",
-      "promo_price": "15900",
-      "currency": "IDR",
-      "image_url": "https://blog.alfagift.id/wp-content/uploads/2026/11/image-160.png",
-      "source_url": "https://blog.alfagift.id/katalog-promo-murah-sejagat-alfamart/",
-      "observed_at": "2026-12-29T10:02:45Z",
-      "brand": "Cap Enaak",
-      "package_size": "535 g",
-      "valid_from": "2026-12-24",
-      "valid_until": "2026-12-31",
-      "logo_url": "https://psrs.alfamart.co.id/static/dist/img_sso/alfamart.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "ID",
-          "country": "Indonesia"
         }
       ]
     },
@@ -1632,57 +1602,6 @@
           "country": "Indonesia",
           "province_code": "18",
           "province": "Lampung"
-        }
-      ]
-    },
-    {
-      "id": "alfamidi-id-kusuka-original-180g-20261216",
-      "catalog_id": "alfamidi-id-jakarta",
-      "retailer": "Alfamidi",
-      "product_name": "Kusuka Keripik Singkong Original 180 g (toko offline Jakarta)",
-      "normal_price": "18900",
-      "promo_price": "16900",
-      "currency": "IDR",
-      "image_url": "https://www.kusukachips.com/media/2026/09/07/2026-ori-180g-edit-website.png",
-      "source_url": "https://alfamidiku.com/medias/promo/product-1797384016-3.jpeg",
-      "observed_at": "2026-12-24T11:32:34Z",
-      "valid_from": "2026-12-16",
-      "valid_until": "2026-12-31",
-      "package_size": "180 g",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "31",
-          "province": "Daerah Khusus Ibukota Jakarta"
-        }
-      ]
-    },
-    {
-      "id": "hypermart-id-batam-formula-sensitive-active-care-3pcs-20261218",
-      "catalog_id": "hypermart-national-live",
-      "retailer": "Hypermart",
-      "product_name": "Formula Sensitive Active Care 2+1 (Batam; tebus min Rp50rb kec. rokok/alkohol/susu bayi 0-11bln; 1/SKU maks5; stok)",
-      "brand": "Formula",
-      "package_size": "3 pcs",
-      "normal_price": "24790",
-      "promo_price": "17900",
-      "currency": "IDR",
-      "image_url": "https://images.squarespace-cdn.com/content/v1/61f0adcd7140a649c016b88a/1690444032335-J8PY3MYQZDOBKMRNL8ES/Banner+SGF_New_Sensitive+Active+Care+3S.jpg?format=750w",
-      "source_url": "https://www.hypermart.co.id/wp-content/uploads/2026/12/BATAM-8.pdf#page=10",
-      "observed_at": "2026-12-26T10:32:55Z",
-      "valid_from": "2026-12-18",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "ID",
-          "country": "Indonesia",
-          "province_code": "21",
-          "province": "Kepulauan Riau",
-          "city_code": "21.71",
-          "city": "Kota Batam"
         }
       ]
     }
