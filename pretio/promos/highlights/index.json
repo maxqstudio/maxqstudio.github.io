@@ -10,8 +10,8 @@
     {
       "code": "CL",
       "document_id": "CL",
-      "revision": "pretio-highlights-CL-20261230T202155Z",
-      "sha256": "1249f4bdd2f665cd54b9593c70b0063681640d6320d55d0b332d1342baa01907",
+      "revision": "pretio-highlights-CL-20261231T070130Z",
+      "sha256": "3ee9d63be5672ed9060713c6e983943be7ac37a53f7d45d0190935764732f60f",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CL.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2026-12-31T00:28:24Z",
+  "revision": "2026-12-31T07:01:30Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }
