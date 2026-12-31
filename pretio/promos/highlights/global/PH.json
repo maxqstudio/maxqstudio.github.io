@@ -3,93 +3,9 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-3e87b01907d1a43c93761629",
-  "generated_at": "2026-12-31T20:38:59Z",
+  "revision": "pretio-global-PH-ab6e08f60bb2f052d686efe4",
+  "generated_at": "2026-12-31T23:31:17Z",
   "items": [
-    {
-      "id": "obs24-southstar-ph-96064",
-      "catalog_id": "southstar-drug-ph-payday-sale",
-      "retailer": "Southstar Drug",
-      "product_name": "SOLA Foundation Primer Natural Beige 7ml Sachet (online, check stock)",
-      "normal_price": "145.00",
-      "promo_price": "116.00",
-      "currency": "PHP",
-      "image_url": "https://southstardrug.com.ph/cdn/shop/files/96064.jpg?v=1768295550",
-      "source_url": "https://southstardrug.com.ph/products/sola-foundation-primer-natural-beige-7ml-sachet",
-      "observed_at": "2026-12-31T08:00:10Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PH",
-          "country": "Philippines"
-        }
-      ]
-    },
-    {
-      "id": "obs24-southstar-ph-96066",
-      "catalog_id": "southstar-drug-ph-payday-sale",
-      "retailer": "Southstar Drug",
-      "product_name": "SOLA Cushion Ultra Matte Sand Beige 7ml Sachet (online, check stock)",
-      "normal_price": "145.00",
-      "promo_price": "116.00",
-      "currency": "PHP",
-      "image_url": "https://southstardrug.com.ph/cdn/shop/files/96066.jpg?v=1768295408",
-      "source_url": "https://southstardrug.com.ph/products/sola-liquid-cushion-foundation-sand-beige-7ml-sachet",
-      "observed_at": "2026-12-31T08:00:10Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PH",
-          "country": "Philippines"
-        }
-      ]
-    },
-    {
-      "id": "obs24-global-pacific-berbc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
-      "normal_price": "566.00",
-      "promo_price": "350.00",
-      "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
-      "observed_at": "2026-12-31T08:00:13Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
-        }
-      ]
-    },
-    {
-      "id": "obs24-global-pacific-berdcc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
-      "normal_price": "546.00",
-      "promo_price": "350.00",
-      "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
-      "observed_at": "2026-12-31T08:00:15Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
-        }
-      ]
-    },
     {
       "id": "obs24-iloilo-ph-258690",
       "catalog_id": "iloilo-supermart-ph-great-deals",
@@ -100,7 +16,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-31T20:36:15Z",
+      "observed_at": "2026-12-31T23:29:35Z",
       "locations": [
         {
           "type": "city",
@@ -123,7 +39,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-31T20:36:15Z",
+      "observed_at": "2026-12-31T23:29:35Z",
       "locations": [
         {
           "type": "city",
@@ -133,6 +49,52 @@
           "province": "Western Visayas",
           "city_code": "geonames:1711005",
           "city": "Iloilo"
+        }
+      ]
+    },
+    {
+      "id": "obs24-global-pacific-berbc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
+      "normal_price": "566.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
+      "observed_at": "2026-12-31T23:29:56Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
+    },
+    {
+      "id": "obs24-global-pacific-berdcc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
+      "normal_price": "546.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
+      "observed_at": "2026-12-31T23:30:03Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
         }
       ]
     }
