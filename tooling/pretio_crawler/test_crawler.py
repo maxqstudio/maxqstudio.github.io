@@ -2044,3 +2044,52 @@ class XmarketAdapterTest(unittest.TestCase):
                 adapter.parse(page(doc),row,today,observed)
         doc=fixture();doc["offers"][0]["availability"]="https://schema.org/OutOfStock"
         self.assertIsNone(adapter.parse(page(doc),row,today,observed))
+
+
+class OhigginsAdapterTest(unittest.TestCase):
+    def test_city_scope_and_price_contract(self):
+        from tooling.pretio_crawler.adapters.cl_ohiggins import (
+            ClOhigginsAdapter, BASE, REVIEWED, STORE_IDS, LOCATIONS, listing_prices)
+        a = ClOhigginsAdapter()
+        row = REVIEWED[0]
+        sku, path, name, brand, _, ean = row
+        url = BASE + "/" + path
+        today = date(2026, 12, 31)
+        observed = "2026-12-31T12:04:30Z"
+        def listing():
+            return ('<time dateTime="2026-12-31">31 diciembre</time><a data-map-store="pm"></a>'
+                    f'<a class="product-link" href="/{path}?branch=pm"><h3>{name}</h3>'
+                    '<div class="product-amount on-sale"><strong>$890</strong><s>$1.090</s></div></a>')
+        def fixture():
+            return {"@type": "Product", "sku": sku, "gtin13": ean, "name": name, "url": url,
+                    "image": [BASE+f"/fotos/productos/{sku}/{ean}.webp"], "brand": {"name": brand},
+                    "offers": {"@type":"Offer", "url":url, "priceCurrency":"CLP", "price":890,
+                               "availability":"https://schema.org/InStoreOnly",
+                               "itemCondition":"https://schema.org/NewCondition",
+                               "availableAtOrFrom": [{"@id": x} for x in STORE_IDS]}}
+        def page(doc, current="890"):
+            return ('<script type="application/ld+json">'+json.dumps(doc)+'</script>'
+                    f'<strong class="abc_sale">${current}</strong>'
+                    '<s><span class="abc_visuallyHidden">Precio normal </span>$1.090</s>')
+        prices = listing_prices(listing(), "pm", today, row)
+        self.assertEqual(prices, (1090,890))
+        offer = a.parse(page(fixture()), row, prices, observed)
+        self.assertEqual(offer.locations, LOCATIONS)
+        self.assertFalse(offer.is_countrywide)
+        self.assertIsNone(offer.valid_until)
+        self.assertEqual(offer.id, "obs24-ohiggins-cl-"+sku)
+        with self.assertRaises(ValueError):
+            listing_prices(listing(), "pm", date(2027,1,1), row)
+        with self.assertRaises(ValueError):
+            listing_prices(listing(), "pv", today, row)
+        with self.assertRaises(ValueError):
+            a.parse(page(fixture(), "900"), row, prices, observed)
+        for key, value in [("availableAtOrFrom", []), ("priceCurrency","USD"),
+                           ("availability","https://schema.org/OnlineOnly")]:
+            doc = fixture()
+            doc["offers"][key] = value
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                a.parse(page(doc), row, prices, observed)
+        doc = fixture()
+        doc["offers"]["availability"] = "https://schema.org/OutOfStock"
+        self.assertIsNone(a.parse(page(doc), row, prices, observed))
