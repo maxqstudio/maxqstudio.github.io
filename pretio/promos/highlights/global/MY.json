@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-207884e694cefad0cf63ca3f",
-  "generated_at": "2026-12-31T20:38:59Z",
+  "revision": "pretio-global-MY-426e13172e2c1d07bdd9bba8",
+  "generated_at": "2026-12-31T22:30:17Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -60,54 +60,6 @@
       ]
     },
     {
-      "id": "obs24-exhealth-my-c046",
-      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
-      "retailer": "EX Excellence Health",
-      "product_name": "Country Farm Organics Cold Pressed Unrefined Avocado Oil 250 ml (Bayan Lepas online; delivery varies)",
-      "normal_price": "51.20",
-      "promo_price": "47.40",
-      "currency": "MYR",
-      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/avocado3.png",
-      "source_url": "https://exhealth.com.my/product/c046-country-farm-organics-avocado-oil-250ml/",
-      "observed_at": "2026-12-31T08:00:04Z",
-      "package_size": "250 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "MY",
-          "country": "Malaysia",
-          "province_code": "geonames:1733047",
-          "province": "Penang",
-          "city_code": "geonames:1735102",
-          "city": "Bayan Lepas"
-        }
-      ]
-    },
-    {
-      "id": "obs24-exhealth-my-c008",
-      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
-      "retailer": "EX Excellence Health",
-      "product_name": "Country Farm Organics Wildflower Honey 1 kg (Bayan Lepas online; delivery varies)",
-      "normal_price": "47.90",
-      "promo_price": "42.20",
-      "currency": "MYR",
-      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/wflower-honey-single.png",
-      "source_url": "https://exhealth.com.my/product/country-farm-organics-wildflower-honey-1kg/",
-      "observed_at": "2026-12-31T08:00:05Z",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "MY",
-          "country": "Malaysia",
-          "province_code": "geonames:1733047",
-          "province": "Penang",
-          "city_code": "geonames:1735102",
-          "city": "Bayan Lepas"
-        }
-      ]
-    },
-    {
       "id": "obs24-cyk-my-pg-10186",
       "catalog_id": "cyk-foodway-my-penang",
       "retailer": "CYK Foodway",
@@ -117,7 +69,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_e168bf30e774438891615e2dc318a6b8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/strawberry-500g-pack",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -141,7 +93,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_040da984ba624158ae5efea1402353e8~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/australia-avacado-pear-nos",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "1 pc",
       "locations": [
         {
@@ -165,7 +117,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_7b4b9fd13d57483b93be7b209df8b1c1~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/endive-frisee-green-300-g",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "300 g",
       "locations": [
         {
@@ -189,7 +141,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_0a4039bc0c5741aebcd5ee4608b87a19~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/mushroom-enoki-pack",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "1 pack",
       "locations": [
         {
@@ -213,7 +165,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_9bc74a1b69d2464b865a86cfe0062b93~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.cykfoodway.com/product-page/hong-kong-cheng-bai-zai-500g",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "180 g",
       "locations": [
         {
@@ -237,7 +189,7 @@
       "currency": "MYR",
       "image_url": "https://static.wixstatic.com/media/a2369d_a066fa4635354083a8bf409f7e2cfb96~mv2.png/v1/fit/w_500,h_500,q_90/file.png",
       "source_url": "https://www.cykfoodway.com/product-page/hong-kong-kai-lan-%E9%A6%99%E6%B8%AF%E8%8A%A5%E5%85%B0-200g",
-      "observed_at": "2026-12-31T20:35:43Z",
+      "observed_at": "2026-12-31T22:29:56Z",
       "package_size": "180 g",
       "locations": [
         {
@@ -248,6 +200,54 @@
           "province": "Penang",
           "city_code": "geonames:1735106",
           "city": "George Town"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exhealth-my-c046",
+      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
+      "retailer": "EX Excellence Health",
+      "product_name": "Country Farm Organics Cold Pressed Unrefined Avocado Oil 250 ml (Bayan Lepas online; delivery varies)",
+      "normal_price": "51.20",
+      "promo_price": "47.40",
+      "currency": "MYR",
+      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/avocado3.png",
+      "source_url": "https://exhealth.com.my/product/c046-country-farm-organics-avocado-oil-250ml/",
+      "observed_at": "2026-12-31T22:30:10Z",
+      "package_size": "250 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735102",
+          "city": "Bayan Lepas"
+        }
+      ]
+    },
+    {
+      "id": "obs24-exhealth-my-c008",
+      "catalog_id": "ex-excellence-health-my-bayan-lepas-promos",
+      "retailer": "EX Excellence Health",
+      "product_name": "Country Farm Organics Wildflower Honey 1 kg (Bayan Lepas online; delivery varies)",
+      "normal_price": "47.90",
+      "promo_price": "42.20",
+      "currency": "MYR",
+      "image_url": "https://exhealth.com.my/wp-content/uploads/2024/04/wflower-honey-single.png",
+      "source_url": "https://exhealth.com.my/product/country-farm-organics-wildflower-honey-1kg/",
+      "observed_at": "2026-12-31T22:30:15Z",
+      "package_size": "1 kg",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang",
+          "city_code": "geonames:1735102",
+          "city": "Bayan Lepas"
         }
       ]
     }
