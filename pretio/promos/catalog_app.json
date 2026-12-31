@@ -130,7 +130,8 @@
     "guzelgida.com",
     "xmarket.com.py",
     "supermercadoohiggins.cl",
-    "highwayimporters.com.na"
+    "highwayimporters.com.na",
+    "wedliny-ekologiczne.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3954,8 +3955,30 @@
           "country": "Namibia"
         }
       ]
+    },
+    {
+      "id": "wasag-pl-online-promotions",
+      "merchant": "Wasąg",
+      "publisher": "Wasąg",
+      "title": "Wasąg — promocje",
+      "summary": "Oficjalne promocje sklepu internetowego w Polsce. Dostawa dodatkowo płatna: 19 zł z góry lub 24 zł za pobraniem, bezpłatna powyżej 299 zł. W okresie świątecznym wysyłka 4 i 7 stycznia w miarę dostępności, standardowo od 11 stycznia. Produkty o zmiennej wadze: końcowa cena według rzeczywistej wagi.",
+      "coverage_type": "national",
+      "coverage_label": "Polska (online)",
+      "content_type": "webview",
+      "url": "https://wedliny-ekologiczne.pl/pl/promotions",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2026-12-31T20:29:58Z",
+      "sort_order": 1031,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261231T143227Z",
+  "catalog_revision": "pretio-catalog-20261231T202958Z",
   "schema_version": 2
 }
