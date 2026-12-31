@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-9fe915654e809cc690a87e9d",
-  "generated_at": "2026-12-31T09:01:24Z",
+  "revision": "pretio-global-PH-3e87b01907d1a43c93761629",
+  "generated_at": "2026-12-31T20:38:59Z",
   "items": [
     {
       "id": "obs24-southstar-ph-96064",
@@ -100,7 +100,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-31T09:01:20Z",
+      "observed_at": "2026-12-31T20:36:15Z",
       "locations": [
         {
           "type": "city",
@@ -123,7 +123,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-31T09:01:20Z",
+      "observed_at": "2026-12-31T20:36:15Z",
       "locations": [
         {
           "type": "city",
