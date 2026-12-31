@@ -1997,8 +1997,15 @@ class TestAeOrganicFoods(unittest.TestCase):
                          ("15.85","12.68","2027-01-31",[LOCATION]))
         self.assertIsNone(a.parse(page(), slug, "2027-01-31T20:00:00Z"))
         self.assertIsNone(a.parse(page(), slug, "2026-11-30T19:00:00Z"))
-        row["stock"] = 0
-        self.assertIsNone(a.parse(page(), slug, now))
+        row["stock"] = 53.6
+        self.assertEqual(a.parse(page(), slug, now).id, offer.id)
+        for stock in (0, 0.9, -0.1):
+            row["stock"] = stock
+            self.assertIsNone(a.parse(page(), slug, now))
+        for stock in (True, "53.6", None, float("nan"), float("inf")):
+            row["stock"] = stock
+            with self.subTest(stock=stock), self.assertRaises(ValueError):
+                a.parse(page(), slug, now)
         row["stock"] = 80
         row["discount"]["price"] = 15.84
         self.assertIsNone(a.parse(page(), slug, now))
@@ -2010,6 +2017,19 @@ class TestAeOrganicFoods(unittest.TestCase):
         with self.assertRaises(ValueError):
             a.parse(page(), slug, now)
 
+
+    def test_nonweighed_stock_must_be_integer(self):
+        from .adapters.ae_organic_foods import AeOrganicFoodsAdapter, REVIEWED, CDN
+        import json
+        slug = "organic-avocado-hass-2pcs"
+        uuid, sku, _, raw_name, _, _, filename = REVIEWED[slug]
+        row = {"id": uuid, "slug": slug, "name": raw_name, "sku": sku,
+               "notOrganic": False, "stock": 5.5, "minStockToSell": 3,
+               "price": 16.54, "images": [{"url": CDN+uuid+"/"+filename}],
+               "discount": {"start":"2025-03-14 14:00:00", "end":"2027-01-31 19:59:59", "price":13.23}}
+        page = "<script>self.__next_f.push("+json.dumps([1,json.dumps(row,separators=(",",":"))])+")</script>"
+        with self.assertRaises(ValueError):
+            AeOrganicFoodsAdapter().parse(page,slug,"2026-12-31T22:31:00Z")
 
 class XmarketAdapterTest(unittest.TestCase):
     def test_exact_factual_price_and_date(self):
