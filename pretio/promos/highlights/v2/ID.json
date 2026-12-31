@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261231T013655Z",
-  "generated_at": "2026-12-31T01:36:55Z",
+  "revision": "pretio-highlights-v2-ID-20261231T033022Z",
+  "generated_at": "2026-12-31T03:30:22Z",
   "items": [
     {
       "id": "indomaret-id-cap-lang-minyak-kayu-putih-120ml",
@@ -21,6 +21,73 @@
       "package_size": "120 ml",
       "valid_from": "2026-12-31",
       "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "31",
+          "province": "Daerah Khusus Ibukota Jakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "32",
+          "province": "Jawa Barat"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "33",
+          "province": "Jawa Tengah"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "34",
+          "province": "Daerah Istimewa Yogyakarta"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "35",
+          "province": "Jawa Timur"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "36",
+          "province": "Banten"
+        },
+        {
+          "type": "province",
+          "country_code": "ID",
+          "country": "Indonesia",
+          "province_code": "51",
+          "province": "Bali"
+        }
+      ]
+    },
+    {
+      "id": "indomaret-id-dua-belibis-saus-cabe-135ml",
+      "catalog_id": "indomaret-national-live",
+      "retailer": "Indomaret",
+      "product_name": "Dua Belibis Saus Cabe 135 ml (promo toko)",
+      "normal_price": "11000",
+      "promo_price": "8500",
+      "currency": "IDR",
+      "image_url": "https://www.anggana.co.id/images/varian/img_1775094627909.png",
+      "source_url": "https://www.indomaret.co.id/wp-content/uploads/P4H-31Des.pdf#page=1",
+      "observed_at": "2026-12-31T03:30:22Z",
+      "brand": "Dua Belibis",
+      "package_size": "135 ml",
+      "valid_from": "2026-12-31",
+      "valid_until": "2027-01-03",
       "locations": [
         {
           "type": "province",
