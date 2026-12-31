@@ -1,7 +1,32 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "entries": [
+    {
+      "product": "max-q-tools",
+      "date": "2026-12-31",
+      "kind": "improvement",
+      "en": {
+        "title": "Unified mobile Workspace bar, pure view-only reader mode, consistent Save to Workspace rules, and expanded guides",
+        "items": [
+          "Redesigned the Workspace bar across PDF, Image, Excel, and Docs Studios with a clean borderless Back to Workspace link, inline VIEW ONLY badge, flat file card, and flat buttons (no colliding drop shadows), placed consistently at the top of each studio.",
+          "Improved mobile editing in all four Workspace Studios with a two-row card showing the full file name above readable Save and Stop Edit buttons (even on 320px screens, including Indonesian labels), and removed the duplicate file name from PDF page headers when opened from Workspace.",
+          "Switched view-only Workspace files in PDF, Image, Excel, and Docs Studios to a clean reader layout: Stop Edit and editing toolbars stay hidden, PDF expands to full width on desktop, Excel keeps Copy, Zoom, formula bar, and sheet tabs, and Image removes the stray toolbar divider.",
+          "Standardized Save to Workspace visibility across all six Studios so the button appears only when you are signed in with a writable Workspace, and kept Download and Save to Workspace on a single compact mobile row.",
+          "Deepened six flagship guides (English and Indonesian) with real tool screenshots, benchmarks, and worked examples, and updated About, How to use, Privacy Policy, and Terms of Use for all twelve Studios."
+        ]
+      },
+      "id": {
+        "title": "Workspace bar mobile yang seragam, mode baca view-only bersih, aturan Simpan ke Workspace konsisten, dan panduan diperdalam",
+        "items": [
+          "Merancang ulang Workspace bar di PDF, Image, Excel, dan Docs Studio dengan tautan kembali ke Workspace tanpa bingkai, badge VIEW ONLY sejajar kanan, card file datar, dan tombol datar (tanpa bayangan bertabrakan) di posisi paling atas yang seragam pada keempat studio.",
+          "Memperbaiki tampilan edit mobile di keempat Studio Workspace dengan card dua baris berisi nama file utuh di atas tombol Simpan dan Selesai edit yang terbaca jelas (termasuk pada layar 320px), serta menghilangkan duplikat nama file di header halaman PDF saat dibuka dari Workspace.",
+          "Mengubah tampilan file Workspace mode view-only di PDF, Image, Excel, dan Docs Studio menjadi mode baca bersih: tombol Selesai edit dan toolbar edit disembunyikan, viewer PDF melebar penuh di desktop, Excel menyisakan Salin, Zoom, formula bar, dan tab lembar kerja, serta garis pemisah nyasar di Image dihilangkan.",
+          "Menyeragamkan aturan tombol Simpan ke Workspace di keenam Studio agar hanya muncul saat Anda sudah masuk dan memiliki Workspace yang dapat diedit, serta menjaga tombol Unduh dan Simpan ke Workspace tetap satu baris di mobile.",
+          "Memperdalam enam panduan utama (Indonesia dan Inggris) dengan tangkapan layar asli alat, tolok ukur, dan contoh pengerjaan, serta menyelaraskan halaman Tentang, Cara pakai, Kebijakan Privasi, dan Ketentuan Penggunaan untuk seluruh dua belas Studio."
+        ]
+      }
+    },
     {
       "product": "max-q-tools",
       "date": "2026-12-30",
