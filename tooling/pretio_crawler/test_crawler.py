@@ -179,6 +179,23 @@ class CrawlerAdapterTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 a.parse(bad, "", "8635", "2027-01-01T09:30:00Z")
 
+    def test_uchowanca_complete_promotion_pages_keep_present_products(self):
+        from unittest.mock import patch
+        from tooling.pretio_crawler.adapters.pl_uchowanca import PlUchowancaAdapter, LISTING
+        a = PlUchowancaAdapter()
+        def page(url, sku):
+            return (f'<link rel="canonical" href="{url}" /><body class="shop_product_promo shop_product_list">'
+                    f'<div data-product-id="{sku}" class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"></div>'
+                    '<a href="/pl/promotions/2">2</a>')
+        pages = {LISTING:page(LISTING, "42487"), LISTING+"/2":page(LISTING+"/2", "999")}
+        module = "tooling.pretio_crawler.adapters.pl_uchowanca"
+        with patch(module+".http_get_text", side_effect=lambda url: pages[url]), patch(module+".time.sleep"):
+            self.assertEqual(set(a.promotion_pages()), {"42487"})
+        pages[LISTING+"/2"] = "<html>temporarily unavailable</html>"
+        with patch(module+".http_get_text", side_effect=lambda url: pages[url]), patch(module+".time.sleep"):
+            with self.assertRaises(ValueError):
+                a.promotion_pages()
+
     def test_uchowanca_exact_promo_card_detail_stock_and_omnibus(self):
         from tooling.pretio_crawler.adapters.pl_uchowanca import PlUchowancaAdapter, REVIEWED, BASE
         from html import escape
@@ -222,17 +239,23 @@ class CrawlerAdapterTests(unittest.TestCase):
         a = m.PlUchowancaAdapter()
         def card(sku):
             return f'<div data-product-id="{sku}" class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"></div>'
-        first = '<a href="/pl/promotions/2">2</a><a href="/pl/promotions/99">99</a><a href="https://evil.example/pl/promotions/3">bad</a>'
-        second = card("43075") + '<a href="/pl/promotions/3">3</a><a href="/pl/promotions/1">1</a>'
-        third = card("2266")
+        def page(n, content):
+            url = m.LISTING if n == 1 else m.LISTING+"/"+str(n)
+            return f'<link rel="canonical" href="{url}" /><body class="shop_product_promo shop_product_list">'+content
+        first = page(1, card("42487")+'<a href="/pl/promotions/2">2</a><a href="https://evil.example/pl/promotions/3">bad</a>')
+        second = page(2, card("43075")+'<a href="/pl/promotions/3">3</a><a href="/pl/promotions/1">1</a>')
+        third = page(3,card("2266"))
         with patch.object(m, "http_get_text", side_effect=[first, second, third]) as get, patch.object(m.time, "sleep"):
-            self.assertEqual(a.promotion_pages(), {"43075": second, "2266": third})
+            self.assertEqual(a.promotion_pages(), {"42487":first,"43075":second,"2266":third})
             self.assertEqual([call.args[0] for call in get.call_args_list], [m.LISTING, m.LISTING+"/2", m.LISTING+"/3"])
         with patch.object(m, "http_get_text", side_effect=[first, second, "missing"]), patch.object(m.time, "sleep"):
-            with self.assertRaisesRegex(ValueError, "membership uncertain"):
+            with self.assertRaisesRegex(ValueError, "promotion page unrecognised"):
                 a.promotion_pages()
-        with patch.object(m, "http_get_text", return_value=card("2266")*2), patch.object(m.time, "sleep"):
+        with patch.object(m, "http_get_text", return_value=page(1,card("2266")*2)), patch.object(m.time, "sleep"):
             with self.assertRaisesRegex(ValueError, "membership ambiguous"):
+                a.promotion_pages()
+        with patch.object(m, "http_get_text", return_value=first+'<a href="/pl/promotions/99">99</a>'), patch.object(m.time, "sleep"):
+            with self.assertRaisesRegex(ValueError, "page budget exceeded"):
                 a.promotion_pages()
 
     def test_cyk_penang_only_fixed_own_price_city_and_exact_sku(self):
