@@ -166,6 +166,19 @@ class CrawlerAdapterTests(unittest.TestCase):
                                detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
             self.assertEqual(discounted.normal_price, "2.99")
 
+    def test_dht_explicit_empty_promotions_not_transport_error(self):
+        from tooling.pretio_crawler.adapters.pl_dht import PlDhtAdapter, LISTING
+        a = PlDhtAdapter()
+        empty = f'<link rel="canonical" href="{LISTING}" /><body class="shop_product_promo shop_product_list"><div class="alert-info alert"><p>Nie znaleziono produktów spełniających podane kryteria.</p></div>'
+        self.assertTrue(a.empty_listing(empty))
+        self.assertIsNone(a.parse(empty, "", "8635", "2027-01-01T09:30:00Z"))
+        for bad in ("", empty.replace(LISTING, "https://other.example/"),
+                    empty.replace("shop_product_promo", "shop_product_search"),
+                    empty+'<div data-product-id="123">', empty+'<a href="/pl/promotions/2">'):
+            self.assertFalse(a.empty_listing(bad))
+            with self.assertRaises(ValueError):
+                a.parse(bad, "", "8635", "2027-01-01T09:30:00Z")
+
     def test_uchowanca_exact_promo_card_detail_stock_and_omnibus(self):
         from tooling.pretio_crawler.adapters.pl_uchowanca import PlUchowancaAdapter, REVIEWED, BASE
         from html import escape
