@@ -2460,3 +2460,71 @@ class DadalalaAdapterTest(unittest.TestCase):
                       (listing,detail,"unknown delivery")]:
             with self.assertRaises(ValueError):
                 a.parse(l,d,t,observed)
+
+class NakiStoreAdapterTests(unittest.TestCase):
+    def fixture(self, ident):
+        from .adapters.in_naki_store import BASE, REVIEWED, image_url
+        slug,pid,vid,title,sku,filename,_ = REVIEWED[ident]
+        url = BASE + "/product-page/" + slug
+        image = image_url(filename)
+        v = dict(id=vid, sku=sku, isVisible=True, optionsSelections=[],
+                 availableForPreOrder=False, subscriptionPlans={"list":[]},
+                 automaticDiscount=None, surcharge=0, inventory={"status":"in_stock"},
+                 price=200, comparePrice=149, hasDiscount=True)
+        p = dict(id=pid, name=title, sku=sku, urlPart=slug, currency="INR",
+                 isVisible=True, productType="physical", options=[], customTextFields=[],
+                 itemDiscount=None, subscriptionPlans={"list":[],"oneTimePurchase":None},
+                 productItems=[v], media=[{"fullUrl":image,"mediaType":"PHOTO"}],
+                 isInStock=True, inventory={"status":"in_stock"},
+                 price=200, discountedPrice=149, comparePrice=149)
+        doc = {"@type":"Product","name":title,"sku":sku,"image":[{"contentUrl":image}],
+               "offers":{"@type":"Offer","url":url,"priceCurrency":"INR","price":"149",
+                         "availability":"https://schema.org/InStock",
+                         "seller":{"@type":"Organization","name":"Naki Store","sameAs":BASE}}}
+        listing = f'<a href="{url}">{title} Regular Price ₹200.00 Sale Price ₹149.00</a>'
+        return slug,p,doc,listing
+
+    def page(self,slug,p,doc):
+        from .adapters.in_naki_store import APP_ID
+        data = {"appsWarmupData":{APP_ID:{slug:{"product":p,"absoluteProductUrl":doc["offers"]["url"]}}}}
+        return ('<script type="application/json" id="wix-warmup-data">'+json.dumps(data)+'</script>'
+                '<script type="application/ld+json">'+json.dumps(doc)+'</script>')
+
+    def test_current_receipts_and_fail_closed(self):
+        from .adapters.in_naki_store import InNakiStoreAdapter, REVIEWED, LOCATION
+        a=InNakiStoreAdapter()
+        stamp="2027-01-01T13:00:00Z"
+        for ident in REVIEWED:
+            slug,p,d,listing=self.fixture(ident)
+            row=a.parse(listing,self.page(slug,p,d),ident,stamp)
+            self.assertEqual((row.id,row.normal_price,row.promo_price,row.locations,row.observed_at),
+                             (ident,"200","149",[LOCATION],stamp))
+            self.assertIsNone(row.valid_until)
+            for key,val in [("currency","USD"),("productItems",[]),("isInStock",False),
+                            ("media",[]),("comparePrice",148),("options",["variant"]),
+                            ("itemDiscount",{"label":"member only"})]:
+                with self.subTest(ident=ident,key=key), self.assertRaises(ValueError):
+                    a.parse(listing,self.page(slug,dict(p,**{key:val}),d),ident,stamp)
+            badv=dict(p["productItems"][0],subscriptionPlans={"list":[{"id":"subscription"}]})
+            with self.assertRaises(ValueError):
+                a.parse(listing,self.page(slug,dict(p,productItems=[badv]),d),ident,stamp)
+            for key,val in [("availability","https://schema.org/OutOfStock"),("price","148"),("priceCurrency","USD")]:
+                bad= dict(d,offers=dict(d["offers"],**{key:val}))
+                with self.assertRaises(ValueError):
+                    a.parse(listing,self.page(slug,p,bad),ident,stamp)
+            with self.assertRaises(ValueError):
+                a.parse(listing.replace("149.00","148.00"),self.page(slug,p,d),ident,stamp)
+            self.assertIsNone(a.parse("",self.page(slug,p,d),ident,stamp))
+            full= dict(p,discountedPrice=200,comparePrice=200,
+                       productItems=[dict(p["productItems"][0],comparePrice=200,hasDiscount=False)])
+            self.assertIsNone(a.parse(listing,self.page(slug,full,dict(d,offers=dict(d["offers"],price="200"))),ident,stamp))
+
+    def test_policy_must_confirm_scope_and_full_payment(self):
+        from .adapters.in_naki_store import InNakiStoreAdapter
+        p=("We currently ship to addresses across India. "
+           "Your order will be processed only after we receive full payment. "
+           "The applicable shipping fee will be displayed at checkout")
+        InNakiStoreAdapter.validate_policy(p)
+        for phrase in ("across India","full payment","shipping fee"):
+            with self.assertRaises(ValueError):
+                InNakiStoreAdapter.validate_policy(p.replace(phrase,"changed"))
