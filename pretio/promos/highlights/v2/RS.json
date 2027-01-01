@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20270101T103413Z",
-  "generated_at": "2027-01-01T10:34:13Z",
+  "revision": "pretio-highlights-v2-RS-20270101T205922Z",
+  "generated_at": "2027-01-01T20:59:22Z",
   "items": [
     {
       "id": "obs24-biospajz-2201040",
@@ -16,7 +16,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/2816-1794939658575.jpg",
       "source_url": "https://www.biospajz.rs/proizvod/puter-od-bundeve-190g-bio-spajz-2201040",
-      "observed_at": "2027-01-01T10:34:00Z",
+      "observed_at": "2027-01-01T20:58:48Z",
       "brand": "Bio Špajz",
       "package_size": "190 g",
       "locations": [
@@ -37,7 +37,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/2814-1794937151883.jpg",
       "source_url": "https://www.biospajz.rs/proizvod/puter-od-kikirikija-340g-bio-spajz-2201038",
-      "observed_at": "2027-01-01T10:34:07Z",
+      "observed_at": "2027-01-01T20:58:51Z",
       "brand": "Bio Špajz",
       "package_size": "340 g",
       "locations": [
@@ -58,7 +58,7 @@
       "currency": "RSD",
       "image_url": "https://www.biospajz.rs/uploads/store/products/images/2813-1794935138475.jpg",
       "source_url": "https://www.biospajz.rs/proizvod/puter-od-badema-340g-bio-spajz-2201037",
-      "observed_at": "2027-01-01T10:34:11Z",
+      "observed_at": "2027-01-01T20:58:55Z",
       "brand": "Bio Špajz",
       "package_size": "340 g",
       "locations": [
@@ -79,31 +79,8 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp27df07d1ced34ed993cb779991bdddc7.png",
       "source_url": "https://www.lidl.rs/p/domaca-crvena-jabuka/p11030096",
-      "observed_at": "2027-01-01T08:31:20Z",
+      "observed_at": "2027-01-01T20:58:42Z",
       "package_size": "1 kg",
-      "valid_from": "2026-12-31",
-      "valid_until": "2027-01-03",
-      "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
-    {
-      "id": "lidl-rs-11029951-borovnice",
-      "catalog_id": "lidl-rs-country",
-      "retailer": "Lidl Srbija",
-      "product_name": "Borovnice",
-      "normal_price": "319.99",
-      "promo_price": "249.99",
-      "currency": "RSD",
-      "image_url": "https://www.lidl.rs/assets/gcpa7a799d6a25a4150919665d9f7b20fad.png",
-      "source_url": "https://www.lidl.rs/p/borovnice/p11029951",
-      "observed_at": "2027-01-01T08:31:20Z",
-      "package_size": "pak. 125 g / 1 kg = 1.840.-",
       "valid_from": "2026-12-31",
       "valid_until": "2027-01-03",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
@@ -125,7 +102,7 @@
       "currency": "RSD",
       "image_url": "https://www.lidl.rs/assets/gcp80ae6b496277445fad8eaa1722c3902f.png",
       "source_url": "https://www.lidl.rs/p/domaci-svezi-svinjski-but/p11495273",
-      "observed_at": "2027-01-01T08:31:20Z",
+      "observed_at": "2027-01-01T20:58:42Z",
       "brand": "SVEŽE MESO",
       "valid_from": "2026-12-31",
       "valid_until": "2027-01-03",

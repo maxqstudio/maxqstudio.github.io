@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "SG",
   "currency": "SGD",
-  "revision": "pretio-global-SG-2b2c68cd030799ab5f296d08",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-SG-1ed4786937a431a9b556b0f4",
+  "generated_at": "2027-01-01T20:59:23Z",
   "items": [
     {
       "id": "dezign-district-sg-lna-tl-20270104",
@@ -38,7 +38,7 @@
       "currency": "SGD",
       "image_url": "https://straitsmarket.com/wp-content/uploads/2025/05/crabclaw.jpg",
       "source_url": "https://straitsmarket.com/product/crab-meat-claw-227gr/",
-      "observed_at": "2027-01-01T08:28:46Z",
+      "observed_at": "2027-01-01T20:55:27Z",
       "brand": "Signature Catch",
       "package_size": "227 g",
       "locations": [

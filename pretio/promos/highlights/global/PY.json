@@ -3,20 +3,40 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-2411b2145a41e6b01d952204",
-  "generated_at": "2027-01-01T16:30:40Z",
+  "revision": "pretio-global-PY-080156aa5b3200a933756a57",
+  "generated_at": "2027-01-01T20:59:23Z",
   "items": [
+    {
+      "id": "obs24-innogar-py-1789",
+      "catalog_id": "innogar-py-ofertas",
+      "retailer": "Innogar",
+      "product_name": "Juego de Comedor Tokyo 6s Off White (contado; IVA incluido; envío según destino)",
+      "normal_price": "5790000",
+      "promo_price": "4998000",
+      "currency": "PYG",
+      "image_url": "https://media.innogar.com.py/f/e51c616274334e1a-1080.webp",
+      "source_url": "https://innogar.com.py/p/juego-de-comedor-tokyo-6s-off-white/",
+      "observed_at": "2027-01-01T11:03:52Z",
+      "brand": "Innogar",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
     {
       "id": "obs24-farmacenter-py-10034187",
       "catalog_id": "farmacenter-py-especial-web",
       "retailer": "Farmacenter",
       "product_name": "Palmolive Smoothies Blackberry & Banana Liquid Soap 250 ml (online; confirm branch stock)",
       "normal_price": "28369",
-      "promo_price": "14185",
+      "promo_price": "17021",
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/38c631/www.farmacenter.com.py/farmpy/e9d3/webp/catalogo/10034187_10034187_1/1000x1000/palmolive-jab-liq-smot-mora-y-ban-250-ml-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/palmolive-jab-liq-smot-mora-y-ban-250-ml_10034187_10034187",
-      "observed_at": "2027-01-01T08:28:28Z",
+      "observed_at": "2027-01-01T20:55:04Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -45,11 +65,11 @@
       "retailer": "Farmacenter",
       "product_name": "Protex Men Sport Liquid Soap 250 ml (online; confirm branch stock)",
       "normal_price": "24100",
-      "promo_price": "12050",
+      "promo_price": "14460",
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/8b61b0/www.farmacenter.com.py/farmpy/d83a/webp/catalogo/10006563_10006563_1/1000x1000/protex-jabon-liq-x-250-ml-men-sport-uni-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/protex-jabon-liq-x-250-ml-men-sport-uni_10006563_10006563",
-      "observed_at": "2027-01-01T08:28:28Z",
+      "observed_at": "2027-01-01T20:55:04Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -96,11 +116,11 @@
       "retailer": "Farmacenter",
       "product_name": "Colgate Total Interdental Toothpaste 140 g (online; confirm branch stock)",
       "normal_price": "51996",
-      "promo_price": "25998",
+      "promo_price": "31198",
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/4e4f56/www.farmacenter.com.py/farmpy/f833/webp/catalogo/10034186_10034186_1/1000x1000/colgate-cr-dent-total-interdental-140-gr-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/colgate-cr-dent-total-interdental-140-gr_10034186_10034186",
-      "observed_at": "2027-01-01T08:28:28Z",
+      "observed_at": "2027-01-01T20:55:04Z",
       "package_size": "140 g",
       "locations": [
         {
@@ -133,26 +153,6 @@
       ]
     },
     {
-      "id": "obs24-innogar-py-1789",
-      "catalog_id": "innogar-py-ofertas",
-      "retailer": "Innogar",
-      "product_name": "Juego de Comedor Tokyo 6s Off White (contado; IVA incluido; envío según destino)",
-      "normal_price": "5790000",
-      "promo_price": "4998000",
-      "currency": "PYG",
-      "image_url": "https://media.innogar.com.py/f/e51c616274334e1a-1080.webp",
-      "source_url": "https://innogar.com.py/p/juego-de-comedor-tokyo-6s-off-white/",
-      "observed_at": "2027-01-01T11:03:52Z",
-      "brand": "Innogar",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PY",
-          "country": "Paraguay"
-        }
-      ]
-    },
-    {
       "id": "obs24-electrojet-py-22836",
       "catalog_id": "electrojet-py-ofertas-del-mes",
       "retailer": "Electrojet",
@@ -162,7 +162,7 @@
       "currency": "PYG",
       "image_url": "https://www.electrojet.com.py/images/productos/22836/fotos/air-fryer-jet-65lts-af6021-d-220v50hz.png",
       "source_url": "https://electrojet.com.py/producto/air-fryer-jet-65lts-af6021-d-220v50hz",
-      "observed_at": "2027-01-01T16:30:12Z",
+      "observed_at": "2027-01-01T20:55:10Z",
       "brand": "JET",
       "package_size": "6.5 L",
       "locations": [
@@ -183,7 +183,7 @@
       "currency": "PYG",
       "image_url": "https://www.electrojet.com.py/images/productos/24077/fotos/horno-goodweather-elctrico-45-lts-gw-45f.png",
       "source_url": "https://electrojet.com.py/producto/horno-goodweather-elctrico-45-lts-gw-45f",
-      "observed_at": "2027-01-01T16:30:11Z",
+      "observed_at": "2027-01-01T20:55:10Z",
       "brand": "GOODWEATHER",
       "package_size": "45 L",
       "locations": [
@@ -204,7 +204,7 @@
       "currency": "PYG",
       "image_url": "https://www.electrojet.com.py/images/productos/20816/fotos/congelador-jet-120-lts-bdw-116.jpg",
       "source_url": "https://electrojet.com.py/producto/congelador-jet-120-lts-bdw-116",
-      "observed_at": "2027-01-01T16:30:22Z",
+      "observed_at": "2027-01-01T20:55:12Z",
       "brand": "JET",
       "package_size": "120 L",
       "locations": [

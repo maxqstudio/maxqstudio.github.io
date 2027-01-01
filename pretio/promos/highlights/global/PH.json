@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-c44a07e5d6e7b8f0df1b6f6e",
-  "generated_at": "2027-01-01T20:31:06Z",
+  "revision": "pretio-global-PH-b2dfcd145bd81c2288064500",
+  "generated_at": "2027-01-01T20:59:23Z",
   "items": [
     {
       "id": "obs24-global-pacific-berbc350x12a-1",
@@ -62,7 +62,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2027-01-01T08:28:29Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",
@@ -85,7 +85,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2027-01-01T08:28:29Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",
@@ -108,7 +108,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-7Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/baby-bed/",
-      "observed_at": "2027-01-01T20:29:38Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",
@@ -131,7 +131,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-2Squares-1.jpg",
       "source_url": "https://store.iloilosupermart.com/product/basin-green-yellow-small/",
-      "observed_at": "2027-01-01T20:29:42Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",
@@ -154,7 +154,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-4Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/oversleeve/",
-      "observed_at": "2027-01-01T20:29:47Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",
@@ -177,7 +177,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/06/SQUARES-11.jpg",
       "source_url": "https://store.iloilosupermart.com/product/3pc-fitted-t200-pl-forbes-gray-king-less-20/",
-      "observed_at": "2027-01-01T20:29:52Z",
+      "observed_at": "2027-01-01T20:55:13Z",
       "locations": [
         {
           "type": "city",

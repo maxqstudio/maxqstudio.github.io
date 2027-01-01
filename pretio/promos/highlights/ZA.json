@@ -1,6 +1,6 @@
 {
   "schema": "pretio.product_highlights.v1",
-  "revision": "pretio-highlights-ZA-20270101T083149Z",
+  "revision": "pretio-highlights-ZA-20270101T205922Z",
   "items": [
     {
       "id": "obs24-looters-6001024103184",
@@ -12,7 +12,7 @@
       "currency": "ZAR",
       "image_url": "https://looters.co.za/wp-content/uploads/2026/06/Koo-Mixed-Vegetables-In-Brine.webp",
       "source_url": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
-      "observed_at": "2027-01-01T08:31:10Z",
+      "observed_at": "2027-01-01T20:58:31Z",
       "package_size": "410 g"
     },
     {
@@ -25,12 +25,12 @@
       "currency": "ZAR",
       "image_url": "https://looters.co.za/wp-content/uploads/2026/11/Dilmah-Premium-Ceylon-Tea.webp",
       "source_url": "https://looters.co.za/products/dilmah-premium-ceylon-tea/",
-      "observed_at": "2027-01-01T08:31:14Z",
+      "observed_at": "2027-01-01T20:58:36Z",
       "package_size": "200 g"
     }
   ],
   "country": "ZA",
   "currency": "ZAR",
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:31:49Z"
+  "generated_at": "2027-01-01T20:59:22Z"
 }

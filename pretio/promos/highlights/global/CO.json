@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-4019e9664f0d3c73c445f331",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-CO-b56dd28bb6ed6a936ea97f73",
+  "generated_at": "2027-01-01T20:59:23Z",
   "items": [
     {
       "id": "obs24-my-tienda-co-aranjuez-354",
@@ -16,7 +16,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022015504.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "150 g × 6",
       "locations": [
         {
@@ -40,7 +40,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630035.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "900 ml × 6",
       "locations": [
         {
@@ -64,7 +64,7 @@
       "currency": "COP",
       "image_url": "https://miazurecdn.azureedge.net/imagenes-productos/por-codigo-barras/7703022630011.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "900 ml × 6",
       "locations": [
         {
@@ -88,7 +88,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23951-a1f36016ce924834b4d105d5ae4a76f6-7709564202372%201000.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "1 kg",
       "locations": [
         {
@@ -112,7 +112,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23949-9373e3a422394fb39c95a0e5064bdb23-7709564202303%202500.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "2.5 kg",
       "locations": [
         {
@@ -136,7 +136,7 @@
       "currency": "COP",
       "image_url": "https://ederstorage.blob.core.windows.net/ederstorage/NoCodeCrud/8/PRODUCTO/23953-7cf6a3a8ad7049f69746d79f39b19b50-7709564202341%20500.webp",
       "source_url": "https://www.supermercadosmytienda.com/Tienda/Index?SoloPromocion=true",
-      "observed_at": "2027-01-01T08:30:52Z",
+      "observed_at": "2027-01-01T20:58:07Z",
       "package_size": "500 g",
       "locations": [
         {
@@ -160,7 +160,7 @@
       "currency": "COP",
       "image_url": "https://olimpica.vtexassets.com/arquivos/ids/2415062/7704353458282_01.jpg?v=639179066819430000",
       "source_url": "https://www.olimpica.com/nevera-haceb-alc-404-se-mi-ti-r2/p",
-      "observed_at": "2027-01-01T08:30:57Z",
+      "observed_at": "2027-01-01T20:58:16Z",
       "brand": "Haceb",
       "package_size": "404 L",
       "valid_until": "2027-01-03",
