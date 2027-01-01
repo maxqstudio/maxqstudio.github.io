@@ -135,7 +135,8 @@
     "www.home1raq.com",
     "dezigndistrict.com",
     "straitsmarket.com",
-    "lavictoria.ec"
+    "lavictoria.ec",
+    "www.dadalala.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4091,8 +4092,30 @@
           "country": "Ecuador"
         }
       ]
+    },
+    {
+      "id": "dadalala-id-katalog",
+      "merchant": "Dadalala",
+      "publisher": "Dadalala",
+      "title": "Dadalala — Katalog produk",
+      "summary": "Katalog resmi peralatan dapur dan hampers; harga online, stok dan ongkos kirim mengikuti alamat dan kurir.",
+      "coverage_type": "national",
+      "coverage_label": "Indonesia (online, wilayah terjangkau kurir)",
+      "content_type": "webview",
+      "url": "https://www.dadalala.com/katalog",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T07:59:22Z",
+      "sort_order": 1037,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T070222Z",
+  "catalog_revision": "pretio-catalog-20270101T075922Z",
   "schema_version": 2
 }
