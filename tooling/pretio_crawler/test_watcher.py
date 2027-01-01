@@ -126,6 +126,9 @@ class AdapterRegistryTests(unittest.TestCase):
         names = {a.name for a in ALL_ADAPTERS}
         self.assertIn("id_tiptop", names)  # Rawamangun-only adapter reverified against live API.
         self.assertFalse(names & set(DISABLED_ADAPTERS))
+        self.assertIn("iq_cosmeticca", DISABLED_ADAPTERS)
+        self.assertIn("Web Bot Auth", DISABLED_ADAPTERS["iq_cosmeticca"])
+        self.assertIn("iq_home1raq", names)  # Other Iraq retailer remains available.
 
 
 if __name__ == "__main__":
