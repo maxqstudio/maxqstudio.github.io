@@ -16,11 +16,9 @@ from .mm_myzaay import MmMyzaayAdapter
 from .iq_home1raq import IqHome1raqAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
-from .py_xmarket import PyXmarketAdapter
 from .py_electrojet import PyElectrojetAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
-from .ph_global_pacific import PhGlobalPacificAdapter
 from .sg_straits_market import SgStraitsMarketAdapter
 from .ae_anvve import AeAnvveAdapter
 from .ae_tamayuz import AeTamayuzAdapter
@@ -70,11 +68,9 @@ ALL_ADAPTERS = [
     IqHome1raqAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
-    PyXmarketAdapter(),
     PyElectrojetAdapter(),
     PhIloiloAdapter(),
     PhSouthstarAdapter(),
-    PhGlobalPacificAdapter(),
     SgStraitsMarketAdapter(),
     AeAnvveAdapter(),
     AeTamayuzAdapter(),
@@ -107,7 +103,9 @@ ALL_ADAPTERS = [
 # Adapters whose code and tests stay in the repo but which the scheduled crawl
 # does not run. Re-enable one by putting its instance back into ALL_ADAPTERS
 # and deleting its entry here. Existing feed items from a disabled adapter are
-# kept until their own valid_until passes.
+# kept until their own validity or observed-at freshness expires.
 DISABLED_ADAPTERS = {
+    "ph_global_pacific": "Retailer agents.md requires Web Bot Auth for hosted/server agent requests, including public HTML. No compliant integration configured; preserve catalog and parser.",
+    "py_xmarket": "Retailer agents.md requires Web Bot Auth for hosted/server agent requests, including public HTML. No compliant integration configured; preserve catalog and parser.",
     "iq_cosmeticca": "Retailer agent-access guidance now requires Web Bot Auth for hosted automated agent requests; no authenticated integration configured. Retain catalog and offline parser until compliant access is available.",
 }
