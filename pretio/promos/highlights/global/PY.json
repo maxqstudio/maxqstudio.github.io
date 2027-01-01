@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-6d69fb53d9f7a79fc1914bec",
-  "generated_at": "2027-01-01T16:06:14Z",
+  "revision": "pretio-global-PY-2411b2145a41e6b01d952204",
+  "generated_at": "2027-01-01T16:30:40Z",
   "items": [
     {
       "id": "obs24-farmacenter-py-10034187",
@@ -156,15 +156,57 @@
       "id": "obs24-electrojet-py-22836",
       "catalog_id": "electrojet-py-ofertas-del-mes",
       "retailer": "Electrojet",
-      "product_name": "Air Fryer JET 6,5 L AF6021-D (precio al contado; envío extra)",
+      "product_name": "Air Fryer JET 6,5 L AF6021-D (precio al contado; envío según ubicación)",
       "normal_price": "399000",
       "promo_price": "363000",
       "currency": "PYG",
       "image_url": "https://www.electrojet.com.py/images/productos/22836/fotos/air-fryer-jet-65lts-af6021-d-220v50hz.png",
       "source_url": "https://electrojet.com.py/producto/air-fryer-jet-65lts-af6021-d-220v50hz",
-      "observed_at": "2027-01-01T16:06:13Z",
+      "observed_at": "2027-01-01T16:30:12Z",
       "brand": "JET",
       "package_size": "6.5 L",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "obs24-electrojet-py-24077",
+      "catalog_id": "electrojet-py-ofertas-del-mes",
+      "retailer": "Electrojet",
+      "product_name": "Horno GOODWEATHER Eléctrico 45 L GW-45F (precio al contado; envío según ubicación)",
+      "normal_price": "528000",
+      "promo_price": "480000",
+      "currency": "PYG",
+      "image_url": "https://www.electrojet.com.py/images/productos/24077/fotos/horno-goodweather-elctrico-45-lts-gw-45f.png",
+      "source_url": "https://electrojet.com.py/producto/horno-goodweather-elctrico-45-lts-gw-45f",
+      "observed_at": "2027-01-01T16:30:11Z",
+      "brand": "GOODWEATHER",
+      "package_size": "45 L",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "obs24-electrojet-py-20816",
+      "catalog_id": "electrojet-py-ofertas-del-mes",
+      "retailer": "Electrojet",
+      "product_name": "Congelador JET 120 L BD(W)-116 (precio al contado; envío según ubicación)",
+      "normal_price": "1634000",
+      "promo_price": "1485000",
+      "currency": "PYG",
+      "image_url": "https://www.electrojet.com.py/images/productos/20816/fotos/congelador-jet-120-lts-bdw-116.jpg",
+      "source_url": "https://electrojet.com.py/producto/congelador-jet-120-lts-bdw-116",
+      "observed_at": "2027-01-01T16:30:22Z",
+      "brand": "JET",
+      "package_size": "120 L",
       "locations": [
         {
           "type": "country",
