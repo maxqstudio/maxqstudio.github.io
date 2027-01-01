@@ -2380,3 +2380,28 @@ class LaVictoriaAdapterTest(unittest.TestCase):
                            (listing,detail,p,"unknown delivery")]:
             with self.assertRaises(ValueError):
                 a.parse(l,d,data,t,observed)
+
+
+class DadalalaAdapterTest(unittest.TestCase):
+    def test_verified_price_and_fail_closed(self):
+        from .adapters.id_dadalala import IdDadalalaAdapter,PDP,IMAGE,THUMB,CART_THUMB,NAME,SKU,LOCATION
+        a = IdDadalalaAdapter()
+        form = '<form action="'+PDP+'">'+''.join(f'<input name="{k}" value="{v}">' for k,v in (
+            ("my-item-id","493/-/"),("my-item-name",NAME),("my-item-url",PDP),("my-item-price","98900"),("my-item-thumb",CART_THUMB)))+'<button name="my-add-button"></button></form>'
+        listing = f'<div class="gridpad"><a href="{PDP}" rel="bookmark" title="{NAME}"><img src="{THUMB}"></a><div class="disclabel"></div><span class="hargathumb">Rp 98.900</span><span class="coret small">Rp 148.900</span><div class="small stock_kode"><font>Tersedia</font> / {SKU}</div>{form}<div class="gridpad">'
+        detail = f'<meta property="og:image" content="{IMAGE}"><div class="boxdetail"><h1>{NAME}</h1><span class="harga">Rp 98.900</span><span class="coret">Rp 148.900</span><table><tr><td>Kode</td><td>{SKU}</td></tr><tr><td>Stok</td><td><font>Tersedia</font> (1000)</td></tr></table>{form}<img src="{IMAGE}" alt="Hampers Dresanala Paket A">REGULER: J&amp;T, JNE, SiCepat CARGO: JNE JTR, J&amp;T Cargo'
+        delivery = "seluruh kota/kabupaten yang dapat dijangkau oleh jasa ekspedisi"
+        observed = "2027-01-01T08:30:00Z"
+        o = a.parse(listing,detail,delivery,observed)
+        self.assertEqual((o.normal_price,o.promo_price,o.locations),("148900","98900",[LOCATION]))
+        self.assertIsNone(o.valid_until)
+        self.assertIsNone(a.parse("",detail,delivery,observed))
+        self.assertIsNone(a.parse(listing,detail.replace("(1000)","(0)"),delivery,observed))
+        self.assertIsNone(a.parse(listing.replace("class=\"disclabel\"","class=\"regular\""),detail,delivery,observed))
+        for l,d,t in [(listing.replace("98900","99900"),detail,delivery),
+                      (listing,detail.replace("Rp 98.900","Rp 99.900"),delivery),
+                      (listing,detail.replace(IMAGE,PDP),delivery),
+                      (listing.replace(SKU,"123"),detail,delivery),
+                      (listing,detail,"unknown delivery")]:
+            with self.assertRaises(ValueError):
+                a.parse(l,d,t,observed)

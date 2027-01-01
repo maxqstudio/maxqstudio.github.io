@@ -42,6 +42,7 @@ from .co_olimpica import CoOlimpicaAdapter
 from .za_looters import ZaLootersAdapter
 from .za_exclusively_food import ZaExclusivelyFoodAdapter
 from .id_guardian import IdGuardianAdapter
+from .id_dadalala import IdDadalalaAdapter
 from .id_tiptop import IdTipTopAdapter
 from .rs_biospajz import RsBiospajzAdapter
 from .us_micasa import UsMiCasaAdapter
@@ -51,6 +52,7 @@ from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
 
 ALL_ADAPTERS = [
     IdGuardianAdapter(),
+    IdDadalalaAdapter(),
     IdTipTopAdapter(),
     DeAldiNordAdapter(),
     DeLidlAdapter(),
