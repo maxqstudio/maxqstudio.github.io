@@ -3,9 +3,55 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-84322c758ec3f829d33e1f5c",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-PH-c44a07e5d6e7b8f0df1b6f6e",
+  "generated_at": "2027-01-01T20:31:06Z",
   "items": [
+    {
+      "id": "obs24-global-pacific-berbc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
+      "normal_price": "566.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
+      "observed_at": "2027-01-01T08:28:32Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
+    },
+    {
+      "id": "obs24-global-pacific-berdcc350x12a-1",
+      "catalog_id": "global-pacific-ph-metro-manila-promotions",
+      "retailer": "Global Pacific",
+      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
+      "normal_price": "546.00",
+      "promo_price": "350.00",
+      "currency": "PHP",
+      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
+      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
+      "observed_at": "2027-01-01T08:28:35Z",
+      "brand": "Beryl's",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
+    },
     {
       "id": "obs24-iloilo-ph-258690",
       "catalog_id": "iloilo-supermart-ph-great-deals",
@@ -53,48 +99,94 @@
       ]
     },
     {
-      "id": "obs24-global-pacific-berbc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
-      "normal_price": "566.00",
-      "promo_price": "350.00",
+      "id": "obs24-iloilo-ph-339989",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "Baby Bed (Iloilo online, stock limited)",
+      "normal_price": "6790.00",
+      "promo_price": "3395.00",
       "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
-      "observed_at": "2027-01-01T08:28:32Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-7Squares.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/baby-bed/",
+      "observed_at": "2027-01-01T20:29:38Z",
       "locations": [
         {
-          "type": "province",
+          "type": "city",
           "country_code": "PH",
           "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
         }
       ]
     },
     {
-      "id": "obs24-global-pacific-berdcc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
-      "normal_price": "546.00",
-      "promo_price": "350.00",
+      "id": "obs24-iloilo-ph-340093",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "Basin Green/Yellow Small (Iloilo online, stock limited)",
+      "normal_price": "70.00",
+      "promo_price": "35.00",
       "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
-      "observed_at": "2027-01-01T08:28:35Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-2Squares-1.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/basin-green-yellow-small/",
+      "observed_at": "2027-01-01T20:29:42Z",
       "locations": [
         {
-          "type": "province",
+          "type": "city",
           "country_code": "PH",
           "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
+        }
+      ]
+    },
+    {
+      "id": "obs24-iloilo-ph-260655",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "Oversleeve (Iloilo online, stock limited)",
+      "normal_price": "50.30",
+      "promo_price": "25.15",
+      "currency": "PHP",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-4Squares.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/oversleeve/",
+      "observed_at": "2027-01-01T20:29:47Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
+        }
+      ]
+    },
+    {
+      "id": "obs24-iloilo-ph-331610",
+      "catalog_id": "iloilo-supermart-ph-great-deals",
+      "retailer": "Iloilo Supermart",
+      "product_name": "3pc Fitted T200 PL Forbes Gray King (Iloilo online, stock limited)",
+      "normal_price": "2200.00",
+      "promo_price": "1760.00",
+      "currency": "PHP",
+      "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/06/SQUARES-11.jpg",
+      "source_url": "https://store.iloilosupermart.com/product/3pc-fitted-t200-pl-forbes-gray-king-less-20/",
+      "observed_at": "2027-01-01T20:29:52Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521304",
+          "province": "Western Visayas",
+          "city_code": "geonames:1711005",
+          "city": "Iloilo"
         }
       ]
     }

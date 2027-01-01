@@ -1182,6 +1182,37 @@ class FarmacenterAdapterTest(unittest.TestCase):
 
 
 class IloiloAdapterTest(unittest.TestCase):
+    def test_grouped_price_and_single_stock_quantity(self):
+        from tooling.pretio_crawler.adapters.ph_iloilo import PhIloiloAdapter, REVIEWED, BASE
+
+        a = PhIloiloAdapter()
+        for ident, visible, stock, quantity in (
+            ("obs24-iloilo-ph-339989", "3,395.00", "1", '<input type="hidden" name="quantity" value="1">'),
+            ("obs24-iloilo-ph-331610", "1,760.00", "2", '<input min="1" max="2" name="quantity" value="1">'),
+        ):
+            sku, pid, title, url, image, _, normal, promo = REVIEWED[ident]
+            doc = {"@type": "Product", "sku": sku, "name": title, "url": url, "image": image,
+                   "offers": [{"@type": "Offer", "url": url, "priceCurrency": "PHP", "price": promo,
+                               "availability": "http://schema.org/InStock",
+                               "seller": {"url": BASE, "name": "Iloilo Supermart Online- Aton Guid ini!"},
+                               "priceSpecification": {"price": promo, "priceCurrency": "PHP"}}]}
+            page = (f'<h1 class="product_title entry-title">{title}</h1>'
+                    '<script type="application/ld+json">'+json.dumps(doc)+'</script>'
+                    f'<p class="stock in-stock">{stock} in stock</p>'
+                    '<p class="price"><span class="woocommerce-Price-amount amount"><bdi>'
+                    '<span class="woocommerce-Price-currencySymbol">&#8369;</span>'+visible+'</bdi></span></p>'
+                    f'<form class="cart" action="{url}" method="post">'+quantity+
+                    f'<button name="add-to-cart" value="{pid}">Add to cart</button></form>')
+            observed = "2027-01-01T20:29:00Z"
+            self.assertEqual(a.parse(page, ident, observed).promo_price, promo)
+            for bad in (page.replace(visible, "3,39,5.00"),
+                        page.replace('name="quantity" value="1"', 'name="quantity" value="2"')):
+                with self.assertRaises(ValueError):
+                    a.parse(bad, ident, observed)
+            if stock == "1":
+                with self.assertRaises(ValueError):
+                    a.parse(page.replace("1 in stock", "2 in stock"), ident, observed)
+
     def test_missing_reviewed_offer_requires_confirmed_listing_absence(self):
         from unittest.mock import patch
         from urllib.error import HTTPError
