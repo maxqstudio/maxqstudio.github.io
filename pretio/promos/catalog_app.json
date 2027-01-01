@@ -4023,8 +4023,30 @@
           "country": "Malaysia"
         }
       ]
+    },
+    {
+      "id": "dezign-district-sg-sale",
+      "merchant": "Dezign District",
+      "publisher": "Dezign District",
+      "title": "Dezign District — Sale",
+      "summary": "Official Singapore online sale. SGD prices include GST; delivery from Malaysia is quoted before payment. Check availability and finish on product page.",
+      "coverage_type": "national",
+      "coverage_label": "Singapore (online)",
+      "content_type": "webview",
+      "url": "https://dezigndistrict.com/sg/shop/sale/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T02:36:27Z",
+      "sort_order": 1034,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "SG",
+          "country": "Singapore"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T020330Z",
+  "catalog_revision": "pretio-catalog-20270101T023627Z",
   "schema_version": 2
 }

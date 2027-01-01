@@ -1,0 +1,32 @@
+{
+  "schema": "pretio.product_highlights.v2",
+  "schema_version": 2,
+  "country": "SG",
+  "currency": "SGD",
+  "revision": "pretio-global-SG-e0d0f32098d257a389365795",
+  "generated_at": "2027-01-01T02:36:27Z",
+  "items": [
+    {
+      "id": "dezign-district-sg-lna-tl-20270104",
+      "catalog_id": "dezign-district-sg-sale",
+      "retailer": "Dezign District",
+      "product_name": "Luna Table Lamp (as shown; ready stock; delivery extra)",
+      "normal_price": "170.00",
+      "promo_price": "110.00",
+      "currency": "SGD",
+      "image_url": "https://dezigndistrict.com/cdn/dd2-lna-tl-view1-hd.png?v=6a9d02e4",
+      "source_url": "https://dezigndistrict.com/sg/product/LNA-TL/",
+      "observed_at": "2027-01-01T02:36:27Z",
+      "brand": "Dezign District",
+      "valid_until": "2027-01-04",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "SG",
+          "country": "Singapore"
+        }
+      ],
+      "variant": "As shown"
+    }
+  ]
+}
