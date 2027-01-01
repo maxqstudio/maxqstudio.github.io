@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IN",
   "currency": "INR",
-  "revision": "pretio-global-IN-4ff5c8a4269ff0ff6b7f08b9",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-IN-ee4c7512f01343b0bd84ecef",
+  "generated_at": "2027-01-01T12:00:00Z",
   "items": [
     {
       "id": "obs24-akkadi-in-rajamudi",
@@ -134,6 +134,27 @@
       "source_url": "https://www.momsharvest.in/product-page/mom-s-harvest-organic-palm-jaggery-karupatti-900-grams-single-pack",
       "observed_at": "2027-01-01T08:30:49Z",
       "package_size": "900 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "obs24-naki-in-nakiblr06",
+      "catalog_id": "naki-store-in-all-products",
+      "retailer": "Naki Store",
+      "product_name": "NAKI Chak-Hao Black Rice 350 g (prepaid online; shipping extra)",
+      "normal_price": "200",
+      "promo_price": "149",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/9d47fb_e6963437adb64071b6a61d6bf1d542db~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.nakistore.in/product-page/buy-black-rice-online-chakhao-manipur-black-rice-350gm",
+      "observed_at": "2027-01-01T11:59:59Z",
+      "brand": "NAKI",
+      "package_size": "350 g",
       "locations": [
         {
           "type": "country",
