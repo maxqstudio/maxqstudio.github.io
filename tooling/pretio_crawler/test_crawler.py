@@ -2283,3 +2283,28 @@ class TamayuzAdapterTest(unittest.TestCase):
                         (listing, detail.replace("1000 ML</a>", "150 gm</a>"), delivery)]:
             with self.assertRaises(ValueError):
                 a.parse(l, d, product, z, observed)
+
+class StraitsMarketAdapterTest(unittest.TestCase):
+    def test_exact_current_offer_and_ambiguous_prices(self):
+        from .adapters.sg_straits_market import SgStraitsMarketAdapter, PDP, IMAGE, NAME, LOCATION
+        a = SgStraitsMarketAdapter()
+        price = '<span>Original price was: &#036;18.50.</span><span>Current price is: &#036;14.80.</span>'
+        listing = f'<li class="post-1373842 sale instock purchasable product-type-simple"><a href="{PDP}">{NAME}</a><a data-product_id="1373842" data-product_sku="TFN13">{price}{price}</a></li>'
+        d = {"@type":"Product", "@id":PDP+"#product", "name":NAME, "sku":"TFN13", "image":IMAGE,
+             "offers":[dict(url=PDP,priceCurrency="SGD",availability="http://schema.org/InStock",price="14.80")]}
+        detail = f'<h1 class="product_title entry-title">{NAME}</h1><p class="price">{price}</p><script type="application/ld+json">'+json.dumps({"@graph":[d]})+'</script>'
+        p = dict(id=1373842,sku="TFN13",name=NAME,permalink=PDP,type="simple",on_sale=True,
+                 is_in_stock=True,is_purchasable=True,images=[dict(id=1373909,src=IMAGE,alt="Signature Catch crab meat claw 227g")],
+                 prices=dict(currency_code="SGD",currency_minor_unit=2,price_range=None,price="1480",sale_price="1480",regular_price="1850"))
+        delivery = "Singapore home delivery service for other residents living in Singapore"
+        observed = "2027-01-01T05:30:00Z"
+        o = a.parse(listing, detail, p, delivery, observed)
+        self.assertEqual((o.id,o.normal_price,o.promo_price,o.locations),("obs24-straits-market-sg-tfn13","18.50","14.80",[LOCATION]))
+        self.assertIsNone(o.valid_until)
+        self.assertIsNone(a.parse(listing, detail, dict(p,is_in_stock=False),delivery,observed))
+        with self.assertRaises(ValueError):
+            a.parse(listing.replace(price+price,price+price.replace("14.80","15.80")),detail,p,delivery,observed)
+        with self.assertRaises(ValueError):
+            a.parse(listing,detail,dict(p,prices=dict(p["prices"],currency_code="USD")),delivery,observed)
+        with self.assertRaises(ValueError):
+            a.parse(listing,detail,p,"unverified delivery",observed)
