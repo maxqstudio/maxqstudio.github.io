@@ -2308,3 +2308,45 @@ class StraitsMarketAdapterTest(unittest.TestCase):
             a.parse(listing,detail,dict(p,prices=dict(p["prices"],currency_code="USD")),delivery,observed)
         with self.assertRaises(ValueError):
             a.parse(listing,detail,p,"unverified delivery",observed)
+
+
+class OlimpicaAdapterTest(unittest.TestCase):
+    def test_exact_offer_and_fail_closed(self):
+        from .adapters.co_olimpica import CoOlimpicaAdapter, PDP, IMAGE, NAME, SKU, SLUG, LOCATION
+        a = CoOlimpicaAdapter()
+        end = "2027-01-04T05:00:00Z"
+        now = "2027-01-01T06:30:00Z"
+        day = date(2027, 1, 1)
+        terms = "nivel nacional; Puntos Olímpica; máximo 2 unidades"
+        def product(sku):
+            o = dict(sku=sku, seller={"name":"Olimpica"}, price=1760340, priceCurrency="COP",
+                     availability="http://schema.org/InStock", itemCondition="http://schema.org/NewCondition",
+                     priceValidUntil=end)
+            return {"@type":"Product","@id":PDP,"mpn":SKU,"sku":sku,"name":NAME,"brand":{"name":"Haceb"},
+                    "image":IMAGE,"offers":dict(priceCurrency="COP",lowPrice=1760340,highPrice=1760340,offerCount=1,offers=[o])}
+        def script(obj):
+            return '<script type="application/ld+json">'+json.dumps(obj)+'</script>'
+        home = script({"@type":"ItemList","itemListElement":[{"item":product(SKU)}]}) + json.dumps({
+            "$Product:sp-"+SKU+".priceRange.listPrice":{"highPrice":2933900,"lowPrice":2933900},
+            "$Product:sp-"+SKU+".priceRange.sellingPrice":{"highPrice":1760340,"lowPrice":1760340}})
+        native = {"Price":1760340,"ListPrice":2933900,"PriceWithoutDiscount":1760340,
+                  "AvailableQuantity":8,"PriceValidUntil":end}
+        key = "$Product:"+SLUG+".items.0.sellers.0.commertialOffer"
+        detail = script(product("0"+SKU)) + json.dumps({key:native})
+        o = a.parse(home, detail, terms, now, day)
+        self.assertEqual((o.normal_price, o.promo_price, o.valid_until, o.locations),
+                         ("2933900", "1760340", "2027-01-03", [LOCATION]))
+        self.assertIsNone(a.parse(home, detail.replace('"AvailableQuantity": 8','"AvailableQuantity": 0'), terms, now, day))
+        self.assertIsNone(a.parse(home, detail, terms, "2027-01-04T05:00:01Z", date(2027,1,4)))
+        self.assertIsNone(a.parse(home.replace(end,"2027-02-04T05:00:00Z"),
+                                  detail.replace(end,"2027-02-04T05:00:00Z"),terms,now,day))
+        with self.assertRaises(ValueError):
+            a.parse(home.replace("2933900","2933000"),detail,terms,now,day)
+        with self.assertRaises(ValueError):
+            a.parse(home,detail.replace(end,"2027-01-05T05:00:00Z"),terms,now,day)
+        with self.assertRaises(ValueError):
+            a.parse(home,detail,"region unknown",now,day)
+        with self.assertRaises(ValueError):
+            a.parse(home,detail.replace(IMAGE,"https://www.olimpica.com/wrong.jpg"),terms,now,day)
+        with self.assertRaises(ValueError):
+            a.parse(home,detail+json.dumps({key:dict(native,Price=1)}),terms,now,day)

@@ -37,6 +37,7 @@ from .in_moms_harvest import InMomsHarvestAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
 from .co_mytienda import CoMytiendaAdapter
+from .co_olimpica import CoOlimpicaAdapter
 from .za_looters import ZaLootersAdapter
 from .za_exclusively_food import ZaExclusivelyFoodAdapter
 from .id_guardian import IdGuardianAdapter
@@ -86,6 +87,7 @@ ALL_ADAPTERS = [
     InMomsHarvestAdapter(),
     PeMetroAdapter(),
     CoMytiendaAdapter(),
+    CoOlimpicaAdapter(),
     ZaExclusivelyFoodAdapter(),
     ZaLootersAdapter(),
     make_ch_lidl_adapter(),
