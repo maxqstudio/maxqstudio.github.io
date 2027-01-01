@@ -54,8 +54,21 @@ class PlDhtAdapter:
     retailer = "DHT Online"
     max_items = len(REVIEWED)
 
+    @staticmethod
+    def empty_listing(listing):
+        """Recognise the retailer's explicit empty promotions page, not a broken response."""
+        markers = (
+            '<link rel="canonical" href="' + LISTING + '" />',
+            '<body class="shop_product_promo shop_product_list">',
+        )
+        return (all(marker in listing for marker in markers)
+                and len(re.findall(r'<div class="alert-info alert">\s*<p>Nie znaleziono produktów spełniających podane kryteria\.</p>\s*</div>', listing)) == 1
+                and not re.search(r'data-product-id="[0-9]+"|href="/pl/promotions/[0-9]+"', listing))
+
     def parse(self, listing, page, sku, observed):
         path, title, image, label = REVIEWED[sku]
+        if self.empty_listing(listing):
+            return None
         cards = re.split(r'data-product-id="([0-9]+)"', listing)
         matches = [cards[i + 1] for i in range(1, len(cards), 2) if cards[i] == sku and 'class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"' in cards[i + 1][:400]]
         if len(matches) != 1:
@@ -105,6 +118,8 @@ class PlDhtAdapter:
                 raise ValueError("DHT Online unreviewed prior item")
         # Retailer's robots crawl-delay and request-rate: no parallel calls.
         listing = http_get_text(LISTING)
+        if self.empty_listing(listing):
+            return []
         offers = []
         for sku, (path, _, _, _) in REVIEWED.items():
             time.sleep(1.1)
