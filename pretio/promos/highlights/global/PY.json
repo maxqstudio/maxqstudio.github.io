@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-e33d16daa72b927343c1fea0",
-  "generated_at": "2027-01-01T11:03:53Z",
+  "revision": "pretio-global-PY-6d69fb53d9f7a79fc1914bec",
+  "generated_at": "2027-01-01T16:06:14Z",
   "items": [
     {
       "id": "obs24-farmacenter-py-10034187",
@@ -144,6 +144,27 @@
       "source_url": "https://innogar.com.py/p/juego-de-comedor-tokyo-6s-off-white/",
       "observed_at": "2027-01-01T11:03:52Z",
       "brand": "Innogar",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "obs24-electrojet-py-22836",
+      "catalog_id": "electrojet-py-ofertas-del-mes",
+      "retailer": "Electrojet",
+      "product_name": "Air Fryer JET 6,5 L AF6021-D (precio al contado; envío extra)",
+      "normal_price": "399000",
+      "promo_price": "363000",
+      "currency": "PYG",
+      "image_url": "https://www.electrojet.com.py/images/productos/22836/fotos/air-fryer-jet-65lts-af6021-d-220v50hz.png",
+      "source_url": "https://electrojet.com.py/producto/air-fryer-jet-65lts-af6021-d-220v50hz",
+      "observed_at": "2027-01-01T16:06:13Z",
+      "brand": "JET",
+      "package_size": "6.5 L",
       "locations": [
         {
           "type": "country",

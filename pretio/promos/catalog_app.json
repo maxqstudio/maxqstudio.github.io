@@ -139,7 +139,9 @@
     "www.dadalala.com",
     "innogar.com.py",
     "media.innogar.com.py",
-    "www.nakistore.in"
+    "www.nakistore.in",
+    "electrojet.com.py",
+    "www.electrojet.com.py"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4161,8 +4163,30 @@
           "country": "India"
         }
       ]
+    },
+    {
+      "id": "electrojet-py-ofertas-del-mes",
+      "merchant": "Electrojet",
+      "publisher": "Electrojet",
+      "title": "Electrojet — Ofertas del mes",
+      "summary": "Ofertas mensuales oficiales de electrodomésticos y tecnología. Precio al contado; costo de entrega según ubicación o retiro sin costo.",
+      "coverage_type": "national",
+      "coverage_label": "Paraguay (online, delivery o retiro)",
+      "content_type": "webview",
+      "url": "https://electrojet.com.py/ofertas-del-mes",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T16:06:13Z",
+      "sort_order": 1040,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T115959Z",
+  "catalog_revision": "pretio-catalog-20270101T160613Z",
   "schema_version": 2
 }
