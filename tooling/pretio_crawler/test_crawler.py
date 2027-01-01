@@ -2242,3 +2242,44 @@ class WasagAdapterTest(unittest.TestCase):
                     a.parse(listing, invalid, sku, observed)
             with self.assertRaises(ValueError):
                 a.parse(listing.replace(f'data-product-id="{sku}"', 'data-product-id="999"'), page, sku, observed)
+
+class TamayuzAdapterTest(unittest.TestCase):
+    def test_reviewed_store_api_and_visible_scope(self):
+        from .adapters.ae_tamayuz import AeTamayuzAdapter, BASE, PDP, IMAGE, THUMB, NAME, SKU
+        from .adapters.ae_anvve import LOCATION
+        from copy import deepcopy
+        a = AeTamayuzAdapter()
+        money = '<del aria-hidden="true"><span class="woocommerce-Price-amount amount"><bdi>65.00&nbsp;<span class="woocommerce-Price-currencySymbol">&#x62f;.&#x625;</span></bdi></span></del><ins aria-hidden="true"><span class="woocommerce-Price-amount amount"><bdi>50.00&nbsp;<span class="woocommerce-Price-currencySymbol">&#x62f;.&#x625;</span></bdi></span></ins>'
+        listing = (f'<li class="product post-6689 sale instock purchasable product-type-simple"><a href="{PDP}">'
+                   f'<img src="{THUMB}"><h2 class="woocommerce-loop-product__title">{NAME}</h2>{money}</a>'
+                   f'<a data-product_id="6689" data-product_sku="{SKU}">Add to cart</a></li>')
+        detail = (f'<img class="attachment-full size-full wp-image-6690" src="{IMAGE}">'
+                  f'<h1 class="product_title entry-title">{NAME}</h1>{money}<span class="sku">{SKU}</span>'
+                  f'<a href="{BASE}/weight/1000-ml/" rel="tag">1000 ML</a>'
+                  '<form><button name="add-to-cart" value="6689" class="single_add_to_cart_button">Add to cart</button></form>')
+        product = dict(id=6689, sku=SKU, name=NAME, permalink=PDP, type="simple", on_sale=True,
+                       is_purchasable=True, is_in_stock=True,
+                       attributes=[dict(taxonomy="pa_weight", has_variations=False, terms=[{"name":"1000 ML"}])],
+                       images=[dict(id=6690, src=IMAGE, thumbnail=THUMB)],
+                       prices=dict(currency_code="AED", currency_minor_unit=2, price_range=None,
+                                   price="5000", sale_price="5000", regular_price="6500"))
+        delivery = "Tamayuz Trading delivers across all major Dubai zones"
+        observed = "2027-01-01T04:00:00Z"
+        o = a.parse(listing, detail, product, delivery, observed)
+        self.assertEqual((o.id, o.normal_price, o.promo_price, o.locations),
+                         ("obs24-tamayuz-ae-6689", "65.00", "50.00", [LOCATION]))
+        self.assertIsNone(o.valid_until)
+        self.assertIsNone(a.parse(listing, detail, dict(product, is_in_stock=False), delivery, observed))
+        for key, value in [
+            ("sku", "OLO6"),
+            ("attributes", [dict(taxonomy="pa_weight", has_variations=False, terms=[{"name":"150 gm"}])]),
+            ("images", [dict(id=6690, src=IMAGE+"?different", thumbnail=THUMB)]),
+            ("prices", dict(product["prices"], currency_code="USD")),
+        ]:
+            with self.subTest(key=key), self.assertRaises(ValueError):
+                a.parse(listing, detail, dict(product, **{key:value}), delivery, observed)
+        for l, d, z in [(listing, detail.replace("50.00", "55.00"), delivery),
+                        (listing, detail, "unverified delivery"),
+                        (listing, detail.replace("1000 ML</a>", "150 gm</a>"), delivery)]:
+            with self.assertRaises(ValueError):
+                a.parse(l, d, product, z, observed)
