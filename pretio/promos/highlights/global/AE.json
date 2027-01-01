@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-d77130a27fc546010ab3b3a9",
-  "generated_at": "2027-01-01T03:30:51Z",
+  "revision": "pretio-global-AE-533432ce33c88c0e44286a62",
+  "generated_at": "2027-01-01T04:03:57Z",
   "items": [
     {
       "id": "obs24-anvve-46525324427366",
@@ -207,16 +207,16 @@
       ]
     },
     {
-      "id": "obs24-tamayuz-ae-6693",
+      "id": "obs24-tamayuz-ae-6689",
       "catalog_id": "tamayuz-ae-dubai-online",
       "retailer": "Tamayuz Trading",
-      "product_name": "Syrian Olive Oil 1000 ml (Dubai online; delivery at checkout)",
+      "product_name": "Jordan Olive Oil 1000 ml (Dubai online; delivery at checkout)",
       "normal_price": "65.00",
-      "promo_price": "45.00",
+      "promo_price": "50.00",
       "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/afb9bb3051.jpg",
-      "source_url": "https://tamayuztrading.com/product/syrian-olive-oil-1000-ml/",
-      "observed_at": "2027-01-01T03:30:50Z",
+      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/9ecace85a8.jpg",
+      "source_url": "https://tamayuztrading.com/product/jordan-olive-oil-1000-ml/",
+      "observed_at": "2027-01-01T04:03:53Z",
       "package_size": "1000 ml",
       "locations": [
         {
