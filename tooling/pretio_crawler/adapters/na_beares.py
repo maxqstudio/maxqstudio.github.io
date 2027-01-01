@@ -60,11 +60,29 @@ class NaBearesAdapter:
     retailer = "Beares"
     max_items = len(REVIEWED)
 
+    @staticmethod
+    def on_listing(listing, sku):
+        """True if the reviewed product has one card on the promotions listing.
+
+        A product absent from a recognisable, single-page listing has left the
+        promotion: it is dropped, not an error. Duplicates, a listing with no
+        product cards at all, or a paginated listing stay errors so prior
+        items are kept.
+        """
+        if 'id="product-item-info_' not in listing:
+            raise ValueError("Beares promotions listing unrecognised")
+        if "pages-item-next" in listing:
+            raise ValueError("Beares promotions listing paginated")
+        count = listing.count('id="product-item-info_' + REVIEWED[sku][0] + '"')
+        if count > 1:
+            raise ValueError("Beares product missing or ambiguous")
+        return count == 1
+
     def parse(self, listing, detail, sku, observed):
         product_id, url, title, feed_title, image = REVIEWED[sku]
         anchor = 'id="product-item-info_' + product_id + '"'
-        if listing.count(anchor) != 1:
-            raise ValueError("Beares product missing or ambiguous")
+        if not self.on_listing(listing, sku):
+            return None
         start = listing.index(anchor)
         end = listing.find('class="product-item-info', start + len(anchor))
         card = listing[start:end if end >= 0 else start + 16000]
@@ -136,6 +154,8 @@ class NaBearesAdapter:
         listing = http_get_text(LISTING)
         offers = []
         for sku, (_, url, *_) in REVIEWED.items():
+            if not self.on_listing(listing, sku):
+                continue  # Promotion ended for this product.
             time.sleep(1.1)
             detail = http_get_text(url)
             row = self.parse(listing, detail, sku, utc_now_iso())
