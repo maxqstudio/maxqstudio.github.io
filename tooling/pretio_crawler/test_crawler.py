@@ -1536,6 +1536,14 @@ class NaBearesAdapterTest(unittest.TestCase):
                     with self.assertRaises(ValueError):
                         a.parse(l,d,sku,obs)
                 self.assertIsNone(a.parse(listing.replace('129.99','100.00'),detail.replace('129.99','100.00'),sku,obs))
+                # Product gone from a recognisable listing (other card present): ended, not an error.
+                other = '<div id="product-item-info_99999"></div>'
+                self.assertIsNone(a.parse(other, detail, sku, obs))
+                self.assertFalse(a.on_listing(other, sku))
+                # No product cards at all, or a paginated listing: stay an error.
+                for bad in ('<div class="empty"></div>', listing + '<li class="item pages-item-next">'):
+                    with self.assertRaises(ValueError):
+                        a.parse(bad, detail, sku, obs)
 
                 # A cluster may be in stock while its specific branch has zero.
                 from tooling.pretio_crawler.adapters.na_beares import STOCK_API, REGIONAL_SKUS, CITY_LOCATIONS
