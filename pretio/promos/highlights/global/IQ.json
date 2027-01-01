@@ -3,7 +3,27 @@
   "schema_version": 2,
   "country": "IQ",
   "currency": "IQD",
-  "revision": "pretio-global-IQ-c8d06860b6d7736599d266db",
-  "generated_at": "2026-12-31T23:31:17Z",
-  "items": []
+  "revision": "pretio-global-IQ-fb833c0b69f4ea0e18c186a7",
+  "generated_at": "2027-01-01T00:03:57Z",
+  "items": [
+    {
+      "id": "obs24-home1raq-iq-cmwahuj5b00076nhiulpxnajn",
+      "catalog_id": "home1raq-iq-online-promotions",
+      "retailer": "Home1raq",
+      "product_name": "مسدس رش ماء بـ8 أنماط وخزان صابون",
+      "normal_price": "34000",
+      "promo_price": "29000",
+      "currency": "IQD",
+      "image_url": "https://czumsdewnyvlryvcwrfa.supabase.co/storage/v1/object/public/products/products/b17cb38e-b180-439e-b7db-e0c6b683ba86.webp",
+      "source_url": "https://www.home1raq.com/p/cmwahuj5b00076nhiulpxnajn",
+      "observed_at": "2027-01-01T00:03:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
+    }
+  ]
 }
