@@ -20,6 +20,7 @@ from .py_xmarket import PyXmarketAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .ph_global_pacific import PhGlobalPacificAdapter
+from .sg_straits_market import SgStraitsMarketAdapter
 from .ae_anvve import AeAnvveAdapter
 from .ae_tamayuz import AeTamayuzAdapter
 from .ae_organic_foods import AeOrganicFoodsAdapter
@@ -68,6 +69,7 @@ ALL_ADAPTERS = [
     PhIloiloAdapter(),
     PhSouthstarAdapter(),
     PhGlobalPacificAdapter(),
+    SgStraitsMarketAdapter(),
     AeAnvveAdapter(),
     AeTamayuzAdapter(),
     AeOrganicFoodsAdapter(),
