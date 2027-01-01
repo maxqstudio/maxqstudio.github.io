@@ -3,9 +3,72 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20270101T083149Z",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-highlights-v2-RS-20270101T103413Z",
+  "generated_at": "2027-01-01T10:34:13Z",
   "items": [
+    {
+      "id": "obs24-biospajz-2201040",
+      "catalog_id": "bio-spajz-rs-akcije",
+      "retailer": "Bio Špajz",
+      "product_name": "Puter od bundeve 190 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
+      "normal_price": "435.00",
+      "promo_price": "369.75",
+      "currency": "RSD",
+      "image_url": "https://www.biospajz.rs/uploads/store/products/images/2816-1794939658575.jpg",
+      "source_url": "https://www.biospajz.rs/proizvod/puter-od-bundeve-190g-bio-spajz-2201040",
+      "observed_at": "2027-01-01T10:34:00Z",
+      "brand": "Bio Špajz",
+      "package_size": "190 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-biospajz-2201038",
+      "catalog_id": "bio-spajz-rs-akcije",
+      "retailer": "Bio Špajz",
+      "product_name": "Puter od kikirikija 340 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
+      "normal_price": "325.00",
+      "promo_price": "276.25",
+      "currency": "RSD",
+      "image_url": "https://www.biospajz.rs/uploads/store/products/images/2814-1794937151883.jpg",
+      "source_url": "https://www.biospajz.rs/proizvod/puter-od-kikirikija-340g-bio-spajz-2201038",
+      "observed_at": "2027-01-01T10:34:07Z",
+      "brand": "Bio Špajz",
+      "package_size": "340 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-biospajz-2201037",
+      "catalog_id": "bio-spajz-rs-akcije",
+      "retailer": "Bio Špajz",
+      "product_name": "Puter od badema 340 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
+      "normal_price": "850.00",
+      "promo_price": "722.50",
+      "currency": "RSD",
+      "image_url": "https://www.biospajz.rs/uploads/store/products/images/2813-1794935138475.jpg",
+      "source_url": "https://www.biospajz.rs/proizvod/puter-od-badema-340g-bio-spajz-2201037",
+      "observed_at": "2027-01-01T10:34:11Z",
+      "brand": "Bio Špajz",
+      "package_size": "340 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
     {
       "id": "lidl-rs-11030096-doma-a-crvena-jabuka",
       "catalog_id": "lidl-rs-country",
@@ -67,69 +130,6 @@
       "valid_from": "2026-12-31",
       "valid_until": "2027-01-03",
       "logo_url": "https://www.lidl.rs/apple-touch-icon.png",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
-    {
-      "id": "obs24-biospajz-2201036",
-      "catalog_id": "bio-spajz-rs-akcije",
-      "retailer": "Bio Špajz",
-      "product_name": "Puter od indijskog oraha 190 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
-      "normal_price": "520.00",
-      "promo_price": "442.00",
-      "currency": "RSD",
-      "image_url": "https://www.biospajz.rs/uploads/store/products/images/2812-1794940740330.jpg",
-      "source_url": "https://www.biospajz.rs/proizvod/puter-od-indijskog-oraha-190g-bio-spajz-2201036",
-      "observed_at": "2026-12-31T20:38:28Z",
-      "brand": "Bio Špajz",
-      "package_size": "190 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
-    {
-      "id": "obs24-biospajz-35030112",
-      "catalog_id": "bio-spajz-rs-akcije",
-      "retailer": "Bio Špajz",
-      "product_name": "Urmin šećer (organski proizvod) 200 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
-      "normal_price": "465.00",
-      "promo_price": "395.25",
-      "currency": "RSD",
-      "image_url": "https://www.biospajz.rs/uploads/store/products/images/urmin-secer-bio-200g-bio-spajz-694ff6f11825d.webp",
-      "source_url": "https://www.biospajz.rs/proizvod/urmin-secer-bio-200g-bio-spajz",
-      "observed_at": "2026-12-31T20:38:31Z",
-      "brand": "Bio Špajz",
-      "package_size": "200 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RS",
-          "country": "Serbia"
-        }
-      ]
-    },
-    {
-      "id": "obs24-biospajz-2110080",
-      "catalog_id": "bio-spajz-rs-akcije",
-      "retailer": "Bio Špajz",
-      "product_name": "Ovseni keks sa višnjom i kakaom 100 g Bio Špajz (online; minimum order 1,000 RSD, delivery extra)",
-      "normal_price": "250.00",
-      "promo_price": "212.50",
-      "currency": "RSD",
-      "image_url": "https://www.biospajz.rs/uploads/store/products/images/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz-67de8fc530fb4.webp",
-      "source_url": "https://www.biospajz.rs/proizvod/ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz",
-      "observed_at": "2026-12-31T20:38:34Z",
-      "brand": "Bio Špajz",
-      "package_size": "100 g",
       "locations": [
         {
           "type": "country",
