@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-fd620171abcde4a91ab5a182",
-  "generated_at": "2027-01-01T22:05:04Z",
+  "revision": "pretio-global-PT-4d6b97595b9b7e37c892fabc",
+  "generated_at": "2027-01-01T23:31:57Z",
   "items": [
     {
       "id": "lidl-pt-11036284-20261228",
@@ -360,6 +360,58 @@
       "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwc70c3017/images/col/773/7737008-frente.jpg?sw=280&sh=280",
       "source_url": "https://www.continente.pt/produto/torre-de-aquecimento-2000w-bazarao-7737008.html",
       "observed_at": "2027-01-01T22:05:03Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-7736509",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Termoventilador Dupla Posição 200W Verde Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "24.99",
+      "promo_price": "12.49",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw6a7ce150/images/col/773/7736509-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/termoventilador-dupla-posicao-200w-verde-bazarao-7736509.html",
+      "observed_at": "2027-01-01T23:31:49Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8124172",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Difusor de Aromas Led 100ml com 4 Aromas Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "14.99",
+      "promo_price": "7.49",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw02641102/images/col/812/8124172-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/difusor-de-aromas-led-100ml-com-4-aromas-bazarao-8124172.html",
+      "observed_at": "2027-01-01T23:31:54Z",
       "brand": "Bazarão",
       "valid_from": "2026-12-29",
       "valid_until": "2027-01-11",
