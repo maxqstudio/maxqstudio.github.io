@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-cee7c83df468ce24fbbeda02",
-  "generated_at": "2027-01-01T05:00:21Z",
+  "revision": "pretio-global-CO-445face7140c539cb3cefbd8",
+  "generated_at": "2027-01-01T05:59:50Z",
   "items": [
     {
       "id": "obs24-my-tienda-co-aranjuez-354",
@@ -147,6 +147,28 @@
           "province": "Antioquia",
           "city_code": "geonames:3674962",
           "city": "Medellín"
+        }
+      ]
+    },
+    {
+      "id": "olimpica-co-2322718",
+      "catalog_id": "olimpica-co-promotions",
+      "retailer": "Olímpica",
+      "product_name": "Nevera Haceb 404 L No Frost R2 (online; Puntos Olímpica; entrega según zona)",
+      "normal_price": "2933900",
+      "promo_price": "1760340",
+      "currency": "COP",
+      "image_url": "https://olimpica.vtexassets.com/arquivos/ids/2415062/7704353458282_01.jpg?v=639179066819430000",
+      "source_url": "https://www.olimpica.com/nevera-haceb-alc-404-se-mi-ti-r2/p",
+      "observed_at": "2027-01-01T05:59:49Z",
+      "brand": "Haceb",
+      "package_size": "404 L",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CO",
+          "country": "Colombia"
         }
       ]
     }
