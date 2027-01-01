@@ -2151,3 +2151,45 @@ class HighwayImportersAdapterTest(unittest.TestCase):
         d=doc();d['@graph'][0]['image']=[]
         with self.assertRaises(ValueError):
             a.parse(page(d),row,observed)
+
+
+class Home1raqAdapterTest(unittest.TestCase):
+    def test_reviewed_iq_sale_page_contract(self):
+        from tooling.pretio_crawler.adapters.iq_home1raq import (
+            IqHome1raqAdapter, listing_prices, NAME, PATH, IMAGE, SHIPPING)
+        a = IqHome1raqAdapter()
+        loc = [{"type": "country", "country_code": "IQ", "country": "Iraq"}]
+        observed = "2027-01-01T00:30:00Z"
+        listing = (f'<h1>العروض والخصومات</h1>عدد النتائج: <a href="{PATH}">'
+                   f'<span>عرض</span><h3>{NAME}</h3>'
+                   '<span class="x line-through">٣٤٬٠٠٠</span>'
+                   '<span class="font-black x">٢٩٬٠٠٠</span>دينار عراقي</a>')
+        page = (f'<img src="{IMAGE}"><h1>{NAME}</h1>'
+                '<a href="/products?promo=1">ضمن العروض</a>'
+                '<p class="x line-through">٣٤٬٠٠٠<!-- --> د.ع</p>'
+                '<span class="font-black x">٢٩٬٠٠٠</span>دينار عراقي'
+                f'<p>{SHIPPING}</p><button type="button">أضف إلى السلة</button>'
+                'منتجات مشابهة<button type="button">أضف إلى السلة</button>')
+        prices = listing_prices(listing)
+        self.assertEqual(prices, (34000, 29000))
+        offer = a.parse(page, prices, observed, loc)
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.currency),
+                         ("34000", "29000", "IQD"))
+        self.assertEqual(offer.image_url, IMAGE)
+        self.assertEqual(offer.locations, loc)
+        self.assertIsNone(offer.valid_until)
+        self.assertEqual(offer.observed_at, observed)
+        self.assertIsNone(a.parse(page.replace('type="button"', 'type="button" disabled=""', 1),
+                                  prices, observed, loc))
+        self.assertIsNone(a.parse(page.replace("ضمن العروض", "منتج"), prices, observed, loc))
+        for invalid in (page.replace(SHIPPING, "Baghdad only"),
+                        page.replace("٢٩٬٠٠٠", "٢٨٬٠٠٠"),
+                        page.replace(IMAGE, "https://example.com/image.webp"),
+                        page.replace(NAME, "Different product"),
+                        page.replace("دينار عراقي", "USD")):
+            with self.subTest(invalid=invalid), self.assertRaises(ValueError):
+                a.parse(invalid, prices, observed, loc)
+        with self.assertRaises(ValueError):
+            listing_prices(listing.replace(PATH, "/p/other"))
+        with self.assertRaises(ValueError):
+            listing_prices(listing.replace("٣٤٬٠٠٠", "٣٤٬٠"))

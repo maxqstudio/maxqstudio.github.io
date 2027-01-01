@@ -13,6 +13,7 @@ from .my_cyk_penang import MyCykPenangAdapter
 from .my_exhealth import MyExHealthAdapter
 from .mm_myzaay import MmMyzaayAdapter
 from .iq_cosmeticca import IqCosmeticcaAdapter
+from .iq_home1raq import IqHome1raqAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
 from .py_xmarket import PyXmarketAdapter
@@ -58,6 +59,7 @@ ALL_ADAPTERS = [
     MyExHealthAdapter(),
     MmMyzaayAdapter(),
     IqCosmeticcaAdapter(),
+    IqHome1raqAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
     PyXmarketAdapter(),
