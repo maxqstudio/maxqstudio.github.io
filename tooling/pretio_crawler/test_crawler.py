@@ -2054,7 +2054,13 @@ class XmarketAdapterTest(unittest.TestCase):
         today = date(2026,12,31)
         observed = "2026-12-31T10:29:35Z"
         offer = adapter.parse(page(fixture()),row,today,observed)
-        self.assertEqual((offer.normal_price, offer.promo_price, offer.valid_until),("10000","6000","2026-12-31"))
+        self.assertEqual((offer.normal_price, offer.promo_price, offer.valid_until),("10000","6000",None))
+        self.assertEqual(offer.id, "obs24-xmarket-py-"+vid)
+        rollover=fixture(); rollover["offers"][0]["priceValidUntil"]="2027-12-31"
+        refreshed=adapter.parse(page(rollover),row,date(2027,1,1),"2027-01-01T03:05:42Z")
+        self.assertIsNone(refreshed.valid_until)
+        self.assertIsNone(refreshed.valid_from)
+        self.assertEqual(refreshed.observed_at,"2027-01-01T03:05:42Z")
         self.assertIsNone(adapter.parse(page(fixture()),row,date(2027,1,1),observed))
         with self.assertRaises(ValueError):
             adapter.parse(page(fixture(),"7.000"),row,today,observed)

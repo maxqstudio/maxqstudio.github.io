@@ -87,12 +87,15 @@ class PyXmarketAdapter:
             raise ValueError("XMarket visible price mismatch")
         if not 0 < promo < normal or (normal-promo)*100 < normal*5:
             return None
-        return CrawledOffer(id="xmarket-py-"+vid, catalog_id=self.catalog_id,
+        # The store regenerated its structured year-end price validity on New Year's
+        # Day even for products whose discount ended. Treat it as a current
+        # eligibility check, not a guaranteed promotion end date.
+        return CrawledOffer(id="obs24-xmarket-py-"+vid, catalog_id=self.catalog_id,
                             retailer=self.retailer, country=self.country,
                             product_name=label+" (online; envío aparte)",
                             normal_price=str(normal), promo_price=str(promo), currency="PYG",
                             source_url=url, image_url=image, observed_at=observed,
-                            locations=[LOCATION.copy()], brand=brand, valid_from=start, valid_until=end)
+                            locations=[LOCATION.copy()], brand=brand)
 
     def fetch(self, root, today):
         cat = json.loads((root / "pretio/promos/catalog_app.json").read_bytes())
