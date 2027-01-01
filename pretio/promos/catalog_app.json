@@ -131,7 +131,8 @@
     "xmarket.com.py",
     "supermercadoohiggins.cl",
     "highwayimporters.com.na",
-    "wedliny-ekologiczne.pl"
+    "wedliny-ekologiczne.pl",
+    "www.home1raq.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -3977,8 +3978,30 @@
           "country": "Poland"
         }
       ]
+    },
+    {
+      "id": "home1raq-iq-online-promotions",
+      "merchant": "Home1raq",
+      "publisher": "Home1raq",
+      "title": "Home1raq — العروض والخصومات",
+      "summary": "عروض المتجر الرسمية عبر الإنترنت داخل العراق. التوصيل مجاني لجميع أنحاء العراق حسب صفحة المنتج.",
+      "coverage_type": "national",
+      "coverage_label": "Iraq (online)",
+      "content_type": "webview",
+      "url": "https://www.home1raq.com/products?promo=1",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T00:03:56Z",
+      "sort_order": 1032,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20261231T202958Z",
+  "catalog_revision": "pretio-catalog-20270101T000356Z",
   "schema_version": 2
 }
