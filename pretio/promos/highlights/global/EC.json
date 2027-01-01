@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "EC",
   "currency": "USD",
-  "revision": "pretio-global-EC-f7b3fb75e681162af84a318d",
-  "generated_at": "2027-01-01T00:34:37Z",
+  "revision": "pretio-global-EC-edd8dba9ab3609099e5be1d9",
+  "generated_at": "2027-01-01T07:02:22Z",
   "items": [
     {
       "id": "tia-ec-oferwow-134618000",
@@ -125,6 +125,27 @@
           "country_code": "EC"
         }
       ]
+    },
+    {
+      "id": "obs24-la-victoria-ec-wbba02",
+      "catalog_id": "la-victoria-ec-ofertas",
+      "retailer": "La Victoria",
+      "product_name": "Base portátil para proyector Wanbo WBBA02 (online; IVA incluido; envío aparte)",
+      "normal_price": "9.99",
+      "promo_price": "4.99",
+      "currency": "USD",
+      "image_url": "https://lavictoria.ec/wp-content/uploads/2026/06/BASE-PORTATIL-PEQUENA-PARA-PROYECTOR-WBBA02-WANBO-1.jpg",
+      "source_url": "https://lavictoria.ec/producto/base-portatil-pequena-para-proyector-wbba02-wanbo/",
+      "observed_at": "2027-01-01T07:02:22Z",
+      "brand": "WANBO",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ],
+      "barcode": "6970885350610"
     }
   ]
 }
