@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IN",
   "currency": "INR",
-  "revision": "pretio-global-IN-ee4c7512f01343b0bd84ecef",
-  "generated_at": "2027-01-01T12:00:00Z",
+  "revision": "pretio-global-IN-6bd5928e704d398c0403d57d",
+  "generated_at": "2027-01-01T15:37:54Z",
   "items": [
     {
       "id": "obs24-akkadi-in-rajamudi",
@@ -152,7 +152,28 @@
       "currency": "INR",
       "image_url": "https://static.wixstatic.com/media/9d47fb_e6963437adb64071b6a61d6bf1d542db~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.nakistore.in/product-page/buy-black-rice-online-chakhao-manipur-black-rice-350gm",
-      "observed_at": "2027-01-01T11:59:59Z",
+      "observed_at": "2027-01-01T15:37:33Z",
+      "brand": "NAKI",
+      "package_size": "350 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IN",
+          "country": "India"
+        }
+      ]
+    },
+    {
+      "id": "obs24-naki-in-nakibr05",
+      "catalog_id": "naki-store-in-all-products",
+      "retailer": "Naki Store",
+      "product_name": "NAKI Brown Rice 350 g (prepaid online; shipping extra)",
+      "normal_price": "200",
+      "promo_price": "149",
+      "currency": "INR",
+      "image_url": "https://static.wixstatic.com/media/9d47fb_38dbc209171d427e8c476b61ef03e212~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.nakistore.in/product-page/buy-brown-rice-online-india",
+      "observed_at": "2027-01-01T15:37:40Z",
       "brand": "NAKI",
       "package_size": "350 g",
       "locations": [
