@@ -13,7 +13,6 @@ from .pf_tahiti_pas_cher import PfTahitiPasCherAdapter
 from .my_cyk_penang import MyCykPenangAdapter
 from .my_exhealth import MyExHealthAdapter
 from .mm_myzaay import MmMyzaayAdapter
-from .iq_cosmeticca import IqCosmeticcaAdapter
 from .iq_home1raq import IqHome1raqAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
@@ -67,7 +66,6 @@ ALL_ADAPTERS = [
     MyCykPenangAdapter(),
     MyExHealthAdapter(),
     MmMyzaayAdapter(),
-    IqCosmeticcaAdapter(),
     IqHome1raqAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
@@ -108,4 +106,6 @@ ALL_ADAPTERS = [
 # does not run. Re-enable one by putting its instance back into ALL_ADAPTERS
 # and deleting its entry here. Existing feed items from a disabled adapter are
 # kept until their own valid_until passes.
-DISABLED_ADAPTERS = {}
+DISABLED_ADAPTERS = {
+    "iq_cosmeticca": "Retailer agent-access guidance now requires Web Bot Auth for hosted automated agent requests; no authenticated integration configured. Retain catalog and offline parser until compliant access is available.",
+}
