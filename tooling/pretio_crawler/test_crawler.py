@@ -28,6 +28,15 @@ REPO_ROOT = Path(__file__).resolve().parents[2]
 
 
 class CrawlerAdapterTests(unittest.TestCase):
+    def test_unconfigured_web_bot_auth_adapters_are_not_scheduled(self):
+        from tooling.pretio_crawler.adapters import ALL_ADAPTERS, DISABLED_ADAPTERS
+
+        active = {adapter.name for adapter in ALL_ADAPTERS}
+        held = {"ph_global_pacific", "py_xmarket", "iq_cosmeticca"}
+        self.assertTrue(held <= DISABLED_ADAPTERS.keys())
+        self.assertFalse(held & active)
+        self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
+
     def test_lidl_de_exact_national_online_offer(self):
         from html import escape
         from tooling.pretio_crawler.adapters.de_lidl import DeLidlAdapter, REVIEWED, BASE
