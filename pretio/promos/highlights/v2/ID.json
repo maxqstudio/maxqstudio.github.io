@@ -3,9 +3,29 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20261231T213230Z",
-  "generated_at": "2026-12-31T21:32:30Z",
+  "revision": "pretio-highlights-v2-ID-20270101T075923Z",
+  "generated_at": "2027-01-01T07:59:23Z",
   "items": [
+    {
+      "id": "obs24-dadalala-id-493",
+      "catalog_id": "dadalala-id-katalog",
+      "retailer": "Dadalala",
+      "product_name": "Dadalala Hampers Dresanala Paket A (online; ongkir terpisah)",
+      "normal_price": "148900",
+      "promo_price": "98900",
+      "currency": "IDR",
+      "image_url": "https://www.dadalala.com/wp-content/uploads/2026/12/Hampers-Dresanala-Paket-A.webp",
+      "source_url": "https://www.dadalala.com/hampers/493/hampers-dresanala-paket-a",
+      "observed_at": "2027-01-01T07:59:22Z",
+      "brand": "Dadalala",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
+    },
     {
       "id": "guardian-id-3128175-bodibreze-leona-fragrance-brightening-body-serum-300ml",
       "catalog_id": "guardian-id-country",
