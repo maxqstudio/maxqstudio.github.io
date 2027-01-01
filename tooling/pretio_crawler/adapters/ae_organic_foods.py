@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from urllib.request import Request, urlopen
 from zoneinfo import ZoneInfo
@@ -19,10 +19,10 @@ LOCATION = {"type": "city", "country_code": "AE", "country": "United Arab Emirat
 # Existing published identities, exact product UUID, SKU, and image verified on 30 Dec.
 REVIEWED = {
     "chiquita-organic-banana-pack": ("598fa392-48fd-11ec-b4fb-0a520340c4c4", "5425003611124", "20261231", "Chiquita Organic Banana Pack", "Chiquita Organic Banana Pack (Dubai online; approx. 1 kg)", "approx. 1 kg", "6a587b88bf8d68.78424900.webp"),
-    "organic-avocado-hass-2pcs": ("b8988c71-c6d6-11ec-9db7-0a520340c4c4", "6161103800707", "20261231", "Organic Avocado Hass Pre Pack 2pcs", "Organic Avocado Hass Pre Pack 2 pcs (Dubai online)", "2 pcs", "6a587b46986aa9.82391552.webp"),
+    "organic-avocado-hass-2pcs": ("b8988c71-c6d6-11ec-9db7-0a520340c4c4", "6161103800707", "20261231", "Organic Avocado Hass Pre Pack 2pcs", "Organic Avocado Hass Pre Pack 2 pcs (Dubai online)", "2 pcs", "6b37bbc115c762.06536609.webp"),
     "strawberries-200g1": ("0e9759b1-fa6b-11ef-be46-0af88fd0d23d", "6298044096750", "20270131", "Strawberries 200g", "Pure Harvest Strawberries 200 g (Dubai online; non-organic)", "200 g", "67c973959adcd2.73441478.jpg"),
-    "organic-blueberries-125g1": ("c6889637-dfda-11eb-af58-0a8b933a216c", "5600786081061", "20270131", "Organic Blueberries 125g", "Organic Blueberries 125 g (Dubai online)", "125 g", "6899a86c499d80.89684320.jpg"),
-    "organic-french-beans-200g": ("d9af4241-da2c-11eb-af58-0a8b933a216c", "6291104286443", "20270131", "Organic Larder French Beans 200g", "Organic Larder French Beans 200 g (Dubai online)", "200 g", "670bad5cbf1b22.73823078.jpg"),
+    "organic-blueberries-125g1": ("c6889637-dfda-11eb-af58-0a8b933a216c", "5600786081061", "20270131", "Organic Blueberries 125g", "Organic Blueberries 125 g (Dubai online)", "125 g", "6b37b6999081f3.24348193.webp"),
+    "organic-french-beans-200g": ("d9af4241-da2c-11eb-af58-0a8b933a216c", "6291104286443", "20270131", "Organic Larder French Beans 200g", "Organic Larder French Beans 200 g (Dubai online)", "200 g", "6b37bc010d81c8.31629342.webp"),
 }
 CDN = "https://organic-public.s3.us-west-1.amazonaws.com/product/"
 
@@ -98,12 +98,21 @@ class AeOrganicFoodsAdapter:
         if not start <= now <= end:
             return None
         local_end = end.astimezone(ZoneInfo("Asia/Dubai"))
+        # The feed expiry is an inclusive market-local calendar day. A source
+        # ending before midnight must never be displayed past its actual expiry.
+        # Publish only through the last full local day and disclose the actual
+        # retailer cutoff on the offer; do not misrepresent it as midnight.
+        display_end = local_end.date()
         if (local_end.hour, local_end.minute, local_end.second) != (23, 59, 59):
-            raise ValueError("Organic Foods partial-day expiry cannot be represented")
+            display_end -= timedelta(days=1)
+            if now.astimezone(ZoneInfo("Asia/Dubai")).date() > display_end:
+                return None
+            name = name[:-1] + f"; retailer ends {local_end:%d %b %H:%M} Dubai)"
+
         return CrawledOffer(id=f"organic-foods-cafe-ae-{sku}-{suffix}", catalog_id=self.catalog_id,
             retailer=self.retailer, country=self.country, product_name=name, normal_price=f"{regular:.2f}",
             promo_price=f"{sale:.2f}", currency="AED", image_url=image, source_url=BASE+"/product/"+slug,
-            observed_at=observed, valid_until=local_end.date().isoformat(), package_size=size, locations=[LOCATION.copy()])
+            observed_at=observed, valid_until=display_end.isoformat(), package_size=size, locations=[LOCATION.copy()])
 
     def fetch(self, root, today):
         rows = json.loads((root/"pretio/promos/catalog_app.json").read_bytes())["items"]
