@@ -136,7 +136,9 @@
     "dezigndistrict.com",
     "straitsmarket.com",
     "lavictoria.ec",
-    "www.dadalala.com"
+    "www.dadalala.com",
+    "innogar.com.py",
+    "media.innogar.com.py"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4114,8 +4116,30 @@
           "country": "Indonesia"
         }
       ]
+    },
+    {
+      "id": "innogar-py-ofertas",
+      "merchant": "Innogar",
+      "publisher": "Innogar",
+      "title": "Innogar — Ofertas",
+      "summary": "Ofertas oficiales de muebles y electrodomésticos, precio al contado con IVA; envío según dirección y confirmación de stock, armado incluido.",
+      "coverage_type": "national",
+      "coverage_label": "Paraguay (online, transportadora al interior)",
+      "content_type": "webview",
+      "url": "https://innogar.com.py/ofertas/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T11:03:52Z",
+      "sort_order": 1038,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T075922Z",
+  "catalog_revision": "pretio-catalog-20270101T110352Z",
   "schema_version": 2
 }
