@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "SG",
   "currency": "SGD",
-  "revision": "pretio-global-SG-e0d0f32098d257a389365795",
-  "generated_at": "2027-01-01T02:36:27Z",
+  "revision": "pretio-global-SG-ed13185a6faa6fbecb9880fb",
+  "generated_at": "2027-01-01T04:29:13Z",
   "items": [
     {
       "id": "dezign-district-sg-lna-tl-20270104",
@@ -27,6 +27,27 @@
         }
       ],
       "variant": "As shown"
+    },
+    {
+      "id": "obs24-straits-market-sg-tfn13",
+      "catalog_id": "straits-market-sg-sale",
+      "retailer": "Straits Market",
+      "product_name": "Signature Catch Crab Meat Claw 227 g (chilled; online; tax and delivery at checkout)",
+      "normal_price": "18.50",
+      "promo_price": "14.80",
+      "currency": "SGD",
+      "image_url": "https://straitsmarket.com/wp-content/uploads/2025/05/crabclaw.jpg",
+      "source_url": "https://straitsmarket.com/product/crab-meat-claw-227gr/",
+      "observed_at": "2027-01-01T04:29:12Z",
+      "brand": "Signature Catch",
+      "package_size": "227 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "SG",
+          "country": "Singapore"
+        }
+      ]
     }
   ]
 }
