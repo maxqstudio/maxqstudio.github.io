@@ -3,30 +3,9 @@
   "schema_version": 2,
   "country": "CO",
   "currency": "COP",
-  "revision": "pretio-global-CO-d27978ae38714f9f7c45b574",
-  "generated_at": "2026-12-31T20:38:59Z",
+  "revision": "pretio-global-CO-cee7c83df468ce24fbbeda02",
+  "generated_at": "2027-01-01T05:00:21Z",
   "items": [
-    {
-      "id": "olimpica-co-2330173",
-      "catalog_id": "olimpica-co-promotions",
-      "retailer": "Olímpica",
-      "product_name": "Nevera Mabe 415 L No Frost Grafito RMP415BCG (online; Puntos Olímpica; entrega según zona; 31 dic 19:00)",
-      "normal_price": "2819900",
-      "promo_price": "1776900",
-      "currency": "COP",
-      "image_url": "https://www.mabeglobal.com/medias/515Wx515H-A-RMP415BCG-mabe-refrigerador-automatico-415L-Grafito-Frente.jpg?context=bWFzdGVyfGltYWdlc3wzMjg4NXxpbWFnZS9qcGVnfGFHTXhMMmczWVM4eE16UXhOVFl5TlRFMk1qYzRNaTgxTVRWWGVEVXhOVWhmUVY5U1RWQTBNVFZDUTBkZmJXRmlaVjl5WldaeWFXZGxjbUZrYjNKZllYVjBiMjFoZEdsamIxODBNVFZNWDBkeVlXWnBkRzlmUm5KbGJuUmxMbXB3Wnd8Njk1NzZlMWIxZGZmOGE3MzFhZTQ4Mjc1NjE3OTI4NjkxMjY3MmIxZjhhMzNkYTNkNDk0ZjYwMTcyYzJkMTVjNg",
-      "source_url": "https://www.olimpica.com/nevera-no-frost-415-l-brutos-grafito-mabe-rmp415bcg/p",
-      "observed_at": "2026-12-25T03:29:00Z",
-      "valid_until": "2026-12-31",
-      "package_size": "415 L",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "CO",
-          "country": "Colombia"
-        }
-      ]
-    },
     {
       "id": "obs24-my-tienda-co-aranjuez-354",
       "catalog_id": "mytienda-co-medellin-promotions",
