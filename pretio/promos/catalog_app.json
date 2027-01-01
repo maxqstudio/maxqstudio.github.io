@@ -134,7 +134,8 @@
     "wedliny-ekologiczne.pl",
     "www.home1raq.com",
     "dezigndistrict.com",
-    "straitsmarket.com"
+    "straitsmarket.com",
+    "lavictoria.ec"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4068,8 +4069,30 @@
           "country": "Singapore"
         }
       ]
+    },
+    {
+      "id": "la-victoria-ec-ofertas",
+      "merchant": "La Victoria",
+      "publisher": "TECNODIGI CIA. LTDA.",
+      "title": "La Victoria — Ofertas",
+      "summary": "Ofertas oficiales de la tienda electrónica en Ecuador. Precios USD con IVA; registro y disponibilidad según condiciones, entrega por courier y costo según dirección.",
+      "coverage_type": "national",
+      "coverage_label": "Ecuador (online)",
+      "content_type": "webview",
+      "url": "https://lavictoria.ec/categoria-producto/ofertas/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T07:02:22Z",
+      "sort_order": 1036,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EC",
+          "country": "Ecuador"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T042912Z",
+  "catalog_revision": "pretio-catalog-20270101T070222Z",
   "schema_version": 2
 }
