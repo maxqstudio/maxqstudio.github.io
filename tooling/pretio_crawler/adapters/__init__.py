@@ -23,6 +23,7 @@ from .ph_global_pacific import PhGlobalPacificAdapter
 from .ae_anvve import AeAnvveAdapter
 from .ae_organic_foods import AeOrganicFoodsAdapter
 from .pl_uchowanca import PlUchowancaAdapter
+from .pl_wasag import PlWasagAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
 from .pl_magia_kuchni import PlMagiaKuchniAdapter
@@ -69,6 +70,7 @@ ALL_ADAPTERS = [
     AeAnvveAdapter(),
     AeOrganicFoodsAdapter(),
     PlUchowancaAdapter(),
+    PlWasagAdapter(),
     PlDhtAdapter(),
     PlGustoAdapter(),
     PlMagiaKuchniAdapter(),

@@ -2193,3 +2193,46 @@ class Home1raqAdapterTest(unittest.TestCase):
             listing_prices(listing.replace(PATH, "/p/other"))
         with self.assertRaises(ValueError):
             listing_prices(listing.replace("٣٤٬٠٠٠", "٣٤٬٠"))
+
+
+class WasagAdapterTest(unittest.TestCase):
+    def test_reviewed_weighted_products(self):
+        from tooling.pretio_crawler.adapters.pl_wasag import PlWasagAdapter, REVIEWED, BASE, LOCATION
+        a = PlWasagAdapter()
+        for sku, (path, title, retail_sku, stock, image, size) in REVIEWED.items():
+            listing = (f'<div data-product-id="{sku}" class="product center row">'
+                       f'<a href="{path}"><span class="productname">{title}</span>'
+                       f'<img data-src="{image}?overlay=1"></a>'
+                       '<p><em class="color">8,00 zł</em></p>'
+                       '<p class="price__regular">Cena regularna:<del class="price__inactive">10,00 zł</del></p>'
+                       '<strong class="price__inactive">10,00 zł</strong>'
+                       f'<input value="{stock}" name="stock_id"><span class="unit">szt.</span>'
+                       '<button class="addtobasket btn btn-red" type="submit">Do koszyka</button></div>')
+            page = (f'<meta property="og:title" content="{title}"/>'
+                    f'<meta property="og:image" content="{BASE+image}"/>'
+                    f'<meta itemprop="sku" content="{retail_sku}"/>'
+                    '<span>Wysyłka w:</span><span class="second">10 dni</span>'
+                    '<div class="bottomborder row" itemprop="offers" itemscope itemtype="https://schema.org/Offer">'
+                    f'<link itemprop="url" href="{BASE+path}">'
+                    '<em class="main-price color">8,00 zł</em><del>10,00 zł</del>'
+                    '<span class="none" itemprop="price">8.00</span>'
+                    '<meta itemprop="priceCurrency" content="PLN">'
+                    'Najniższa cena z 30 dni przed tą promocją:<strong class="js__omnibus-price">10,00 zł</strong>'
+                    '<link itemprop="availability" href="https://schema.org/InStock"/>'
+                    f'<form><input value="{stock}" name="stock_id"><input value="{sku}" name="product_id">'
+                    '<span class="unit">szt.</span><button type="submit" class="addtobasket btn btn-red">Do koszyka</button></form>')
+            observed = "2027-01-01T01:00:00Z"
+            offer = a.parse(listing, page, sku, observed)
+            self.assertEqual((offer.normal_price, offer.promo_price, offer.package_size, offer.locations),
+                             ("10.00", "8.00", size, [LOCATION]))
+            self.assertEqual(offer.observed_at, observed)
+            self.assertIsNone(offer.valid_until)
+            self.assertIsNone(a.parse(listing, page.replace("InStock", "OutOfStock"), sku, observed))
+            self.assertIsNone(a.parse(listing.replace('price__inactive">10,00 zł</strong>', 'price__inactive">8,00 zł</strong>'),
+                                      page.replace('js__omnibus-price">10,00 zł', 'js__omnibus-price">8,00 zł'), sku, observed))
+            for invalid in (page.replace("PLN", "EUR"), page.replace("8.00", "7.00"), page.replace("10 dni", "20 dni"),
+                            page.replace(BASE+image, "https://example.com/image.png")):
+                with self.assertRaises(ValueError):
+                    a.parse(listing, invalid, sku, observed)
+            with self.assertRaises(ValueError):
+                a.parse(listing.replace(f'data-product-id="{sku}"', 'data-product-id="999"'), page, sku, observed)
