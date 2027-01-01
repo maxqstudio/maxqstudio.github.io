@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-5fca487f256b7ea145979206",
-  "generated_at": "2027-01-01T00:00:58Z",
+  "revision": "pretio-global-PT-fd620171abcde4a91ab5a182",
+  "generated_at": "2027-01-01T22:05:04Z",
   "items": [
     {
       "id": "lidl-pt-11036284-20261228",
@@ -92,33 +92,6 @@
           "type": "country",
           "country_code": "PT",
           "country": "Portugal"
-        }
-      ]
-    },
-    {
-      "id": "continente-pt-9067633",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Requeijão Tradicional Plantury 180 g (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "4.99",
-      "promo_price": "3.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw0740a238/images/col/906/9067633-frente.png?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/requeijao-tradicional-plantury-9067633.html",
-      "observed_at": "2026-12-28T23:37:16Z",
-      "brand": "Plantury",
-      "package_size": "180 g",
-      "valid_from": "2026-12-18",
-      "valid_until": "2027-01-01",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
         }
       ]
     },
@@ -320,6 +293,85 @@
           "province": "Lisbon",
           "city_code": "geonames:2271772",
           "city": "Amadora"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-9067633",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Requeijão Tradicional Plantury 180 g (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "4.99",
+      "promo_price": "3.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw0740a238/images/col/906/9067633-frente.png?sw=2000&sh=2000",
+      "source_url": "https://www.continente.pt/produto/requeijao-tradicional-plantury-9067633.html",
+      "observed_at": "2026-12-28T23:37:16Z",
+      "brand": "Plantury",
+      "package_size": "180 g",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-01",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-7736871",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Convetor Elétrico Portátil 2000W Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "14.99",
+      "promo_price": "7.49",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw652ab4e0/images/col/773/7736871-cima.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/convetor-eletrico-portatil-2000w-bazarao-7736871.html",
+      "observed_at": "2027-01-01T22:05:03Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-7737008",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Torre de Aquecimento 2000W Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "44.99",
+      "promo_price": "22.49",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwc70c3017/images/col/773/7737008-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/torre-de-aquecimento-2000w-bazarao-7737008.html",
+      "observed_at": "2027-01-01T22:05:03Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
         }
       ]
     }
