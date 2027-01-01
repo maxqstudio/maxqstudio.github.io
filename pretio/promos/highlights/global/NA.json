@@ -3,129 +3,9 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-0108793a0655cb61bf68235c",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-NA-4555d5c78cdc0d8c8d0c3be0",
+  "generated_at": "2027-01-01T09:05:43Z",
   "items": [
-    {
-      "id": "obs24-beares-na-711408",
-      "catalog_id": "beares-na-promotions",
-      "retailer": "Beares",
-      "product_name": "Samsung 55-inch Ultra HD Smart TV UA55DU7000KXXA (cash; check store stock)",
-      "normal_price": "14999.99",
-      "promo_price": "12999.99",
-      "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
-      "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
-      "observed_at": "2026-12-31T20:37:15Z",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "NA",
-          "country": "Namibia"
-        }
-      ]
-    },
-    {
-      "id": "obs24-beares-na-711513",
-      "catalog_id": "beares-na-promotions",
-      "retailer": "Beares",
-      "product_name": "Russell Hobbs 36L Black Microwave RHEM36PO42DB (cash; while stocks last)",
-      "normal_price": "2999.99",
-      "promo_price": "1499.99",
-      "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711513_RUSSELL_HOBBS_RHEM36PO42DB_36LT_BB_MWO_Isolate1_HR_4229.jpg?width=312&height=207&store=en_na&image-type=small_image",
-      "source_url": "https://www.beares.co.na/promotions#product-item-info_1554",
-      "observed_at": "2026-12-31T20:37:21Z",
-      "brand": "Russell Hobbs",
-      "package_size": "36 L",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354021",
-          "city": "Oshakati"
-        }
-      ]
-    },
-    {
-      "id": "obs24-beares-na-711543",
-      "catalog_id": "beares-na-promotions",
-      "retailer": "Beares",
-      "product_name": "Jamie 6-piece cookware set (cash; while stocks last)",
-      "normal_price": "1299.99",
-      "promo_price": "999.99",
-      "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6pcs_red_cookware_Lifestyle1_HR_a119.jpg?width=312&height=207&store=en_na&image-type=small_image",
-      "source_url": "https://www.beares.co.na/promotions#product-item-info_1403",
-      "observed_at": "2026-12-31T20:37:28Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354247",
-          "city": "Ondangwa"
-        },
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:3371207",
-          "province": "Oshana Region",
-          "city_code": "geonames:3354147",
-          "city": "Ongwediva"
-        }
-      ]
-    },
-    {
-      "id": "obs24-beares-na-711549",
-      "catalog_id": "beares-na-promotions",
-      "retailer": "Beares",
-      "product_name": "Hisense AX5100Q 5.1 Dolby Atmos Sound Bar with Subwoofer (cash; while stocks last)",
-      "normal_price": "4999.99",
-      "promo_price": "1999.99",
-      "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711549_Hisense_AX5100Q_5.1_Dolby_Atmos_Sound_Bar_Isolate_HR_107d.jpg?width=312&height=207&store=en_na&image-type=small_image",
-      "source_url": "https://www.beares.co.na/promotions#product-item-info_1443",
-      "observed_at": "2026-12-31T20:37:34Z",
-      "brand": "Hisense",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "NA",
-          "country": "Namibia",
-          "province_code": "geonames:1090052",
-          "province": "Zambezi Region",
-          "city_code": "geonames:877178",
-          "city": "Katima Mulilo"
-        }
-      ]
-    },
-    {
-      "id": "obs24-beares-na-708078",
-      "catalog_id": "beares-na-promotions",
-      "retailer": "Beares",
-      "product_name": "Hisense 40-inch Full HD Smart TV 40A4G (cash; check store stock)",
-      "normal_price": "6999.99",
-      "promo_price": "5999.99",
-      "currency": "NAD",
-      "image_url": "https://www.beares.co.na/api/catalog/product/7/0/708078_Hisense_40A4G_40inch_FHD_Smart_LED_Isolate_Web_f663.jpg?width=312&height=207&store=en_na&image-type=small_image",
-      "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
-      "observed_at": "2026-12-31T20:37:40Z",
-      "brand": "Hisense",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "NA",
-          "country": "Namibia"
-        }
-      ]
-    },
     {
       "id": "obs24-highway-importers-na-9431",
       "catalog_id": "highway-importers-na-sale",
@@ -158,6 +38,77 @@
       "source_url": "https://highwayimporters.com.na/product/4pcs-fruit-storage-covers/",
       "observed_at": "2027-01-01T08:30:48Z",
       "package_size": "4 pcs",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-711408",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Samsung 55-inch Ultra HD Smart TV UA55DU7000KXXA (cash; check store stock)",
+      "normal_price": "14999.99",
+      "promo_price": "12999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711408_Samsung_UA55DU7000KXXA_55_UHD_smart_LED_Isolate_HR_3689.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1492",
+      "observed_at": "2027-01-01T09:05:12Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-711543",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Jamie 6-piece cookware set (cash; while stocks last)",
+      "normal_price": "1299.99",
+      "promo_price": "999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/1/711543_Jamie_6pcs_red_cookware_Lifestyle1_HR_a119.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1403",
+      "observed_at": "2027-01-01T09:05:23Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354247",
+          "city": "Ondangwa"
+        },
+        {
+          "type": "city",
+          "country_code": "NA",
+          "country": "Namibia",
+          "province_code": "geonames:3371207",
+          "province": "Oshana Region",
+          "city_code": "geonames:3354147",
+          "city": "Ongwediva"
+        }
+      ]
+    },
+    {
+      "id": "obs24-beares-na-708078",
+      "catalog_id": "beares-na-promotions",
+      "retailer": "Beares",
+      "product_name": "Hisense 40-inch Full HD Smart TV 40A4G (cash; check store stock)",
+      "normal_price": "6999.99",
+      "promo_price": "5999.99",
+      "currency": "NAD",
+      "image_url": "https://www.beares.co.na/api/catalog/product/7/0/708078_Hisense_40A4G_40inch_FHD_Smart_LED_Isolate_Web_f663.jpg?width=312&height=207&store=en_na&image-type=small_image",
+      "source_url": "https://www.beares.co.na/promotions#product-item-info_1408",
+      "observed_at": "2027-01-01T09:05:35Z",
+      "brand": "Hisense",
       "locations": [
         {
           "type": "country",
