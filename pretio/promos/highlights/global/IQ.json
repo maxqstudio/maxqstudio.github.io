@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IQ",
   "currency": "IQD",
-  "revision": "pretio-global-IQ-fb833c0b69f4ea0e18c186a7",
-  "generated_at": "2027-01-01T00:03:57Z",
+  "revision": "pretio-global-IQ-baa2a6a3b070da91f2822912",
+  "generated_at": "2027-01-01T08:31:49Z",
   "items": [
     {
       "id": "obs24-home1raq-iq-cmwahuj5b00076nhiulpxnajn",
@@ -16,7 +16,7 @@
       "currency": "IQD",
       "image_url": "https://czumsdewnyvlryvcwrfa.supabase.co/storage/v1/object/public/products/products/b17cb38e-b180-439e-b7db-e0c6b683ba86.webp",
       "source_url": "https://www.home1raq.com/p/cmwahuj5b00076nhiulpxnajn",
-      "observed_at": "2027-01-01T00:03:56Z",
+      "observed_at": "2027-01-01T08:28:27Z",
       "locations": [
         {
           "type": "country",

@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-ab6e08f60bb2f052d686efe4",
-  "generated_at": "2026-12-31T23:31:17Z",
+  "revision": "pretio-global-PH-84322c758ec3f829d33e1f5c",
+  "generated_at": "2027-01-01T08:31:49Z",
   "items": [
     {
       "id": "obs24-iloilo-ph-258690",
@@ -16,7 +16,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-3Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/ceramic-cruet-250ml/",
-      "observed_at": "2026-12-31T23:29:35Z",
+      "observed_at": "2027-01-01T08:28:29Z",
       "locations": [
         {
           "type": "city",
@@ -39,7 +39,7 @@
       "currency": "PHP",
       "image_url": "https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg",
       "source_url": "https://store.iloilosupermart.com/product/storage-box/",
-      "observed_at": "2026-12-31T23:29:35Z",
+      "observed_at": "2027-01-01T08:28:29Z",
       "locations": [
         {
           "type": "city",
@@ -62,7 +62,7 @@
       "currency": "PHP",
       "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
       "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
-      "observed_at": "2026-12-31T23:29:56Z",
+      "observed_at": "2027-01-01T08:28:32Z",
       "brand": "Beryl's",
       "package_size": "350 g",
       "locations": [
@@ -85,7 +85,7 @@
       "currency": "PHP",
       "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
       "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
-      "observed_at": "2026-12-31T23:30:03Z",
+      "observed_at": "2027-01-01T08:28:35Z",
       "brand": "Beryl's",
       "package_size": "350 g",
       "locations": [

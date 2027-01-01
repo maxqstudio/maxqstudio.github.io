@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-9d23bbfa0317411cf1e5ca8a",
-  "generated_at": "2026-12-31T20:38:59Z",
+  "revision": "pretio-global-NA-0108793a0655cb61bf68235c",
+  "generated_at": "2027-01-01T08:31:49Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -136,7 +136,7 @@
       "currency": "NAD",
       "image_url": "https://highwayimporters.com.na/wp-content/uploads/2026/06/1000733186.jpg",
       "source_url": "https://highwayimporters.com.na/product/90cm-food-net/",
-      "observed_at": "2026-12-31T20:37:52Z",
+      "observed_at": "2027-01-01T08:30:41Z",
       "package_size": "90 cm",
       "locations": [
         {
@@ -156,7 +156,7 @@
       "currency": "NAD",
       "image_url": "https://highwayimporters.com.na/wp-content/uploads/2026/09/1000996662.jpg",
       "source_url": "https://highwayimporters.com.na/product/4pcs-fruit-storage-covers/",
-      "observed_at": "2026-12-31T20:37:57Z",
+      "observed_at": "2027-01-01T08:30:48Z",
       "package_size": "4 pcs",
       "locations": [
         {

@@ -3,9 +3,29 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-58caf19ea4d238cf7549ffc4",
-  "generated_at": "2027-01-01T03:06:08Z",
+  "revision": "pretio-global-PY-00da1e1ea9aaa80e49d87ec5",
+  "generated_at": "2027-01-01T08:31:49Z",
   "items": [
+    {
+      "id": "obs24-xmarket-py-68346368852269",
+      "catalog_id": "xmarket-py-en-oferta",
+      "retailer": "XMarket",
+      "product_name": "Cable USB Tipo C Ecopower (online; envío aparte)",
+      "normal_price": "15000",
+      "promo_price": "8000",
+      "currency": "PYG",
+      "image_url": "https://xmarket.com.py/cdn/shop/files/4e272cdd-a59a-425b-abe1-93bd33811525.jpg?v=1795658639",
+      "source_url": "https://xmarket.com.py/products/cable-usb-tipo-c-ecopower-67",
+      "observed_at": "2027-01-01T03:06:06Z",
+      "brand": "Ecopower",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
+        }
+      ]
+    },
     {
       "id": "obs24-farmacenter-py-10034187",
       "catalog_id": "farmacenter-py-especial-web",
@@ -16,7 +36,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/38c631/www.farmacenter.com.py/farmpy/e9d3/webp/catalogo/10034187_10034187_1/1000x1000/palmolive-jab-liq-smot-mora-y-ban-250-ml-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/palmolive-jab-liq-smot-mora-y-ban-250-ml_10034187_10034187",
-      "observed_at": "2027-01-01T00:33:59Z",
+      "observed_at": "2027-01-01T08:28:28Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -49,7 +69,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/8b61b0/www.farmacenter.com.py/farmpy/d83a/webp/catalogo/10006563_10006563_1/1000x1000/protex-jabon-liq-x-250-ml-men-sport-uni-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/protex-jabon-liq-x-250-ml-men-sport-uni_10006563_10006563",
-      "observed_at": "2027-01-01T00:33:59Z",
+      "observed_at": "2027-01-01T08:28:28Z",
       "package_size": "250 ml",
       "locations": [
         {
@@ -100,7 +120,7 @@
       "currency": "PYG",
       "image_url": "https://f.fcdn.app/imgs/4e4f56/www.farmacenter.com.py/farmpy/f833/webp/catalogo/10034186_10034186_1/1000x1000/colgate-cr-dent-total-interdental-140-gr-unica.jpg",
       "source_url": "https://www.farmacenter.com.py/catalogo/colgate-cr-dent-total-interdental-140-gr_10034186_10034186",
-      "observed_at": "2027-01-01T00:33:59Z",
+      "observed_at": "2027-01-01T08:28:28Z",
       "package_size": "140 g",
       "locations": [
         {
@@ -129,26 +149,6 @@
           "province": "Asuncion",
           "city_code": "geonames:3439389",
           "city": "Asunción"
-        }
-      ]
-    },
-    {
-      "id": "obs24-xmarket-py-68346368852269",
-      "catalog_id": "xmarket-py-en-oferta",
-      "retailer": "XMarket",
-      "product_name": "Cable USB Tipo C Ecopower (online; envío aparte)",
-      "normal_price": "15000",
-      "promo_price": "8000",
-      "currency": "PYG",
-      "image_url": "https://xmarket.com.py/cdn/shop/files/4e272cdd-a59a-425b-abe1-93bd33811525.jpg?v=1795658639",
-      "source_url": "https://xmarket.com.py/products/cable-usb-tipo-c-ecopower-67",
-      "observed_at": "2027-01-01T03:06:06Z",
-      "brand": "Ecopower",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PY",
-          "country": "Paraguay"
         }
       ]
     }
