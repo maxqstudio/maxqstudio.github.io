@@ -253,9 +253,6 @@ h3 { margin: 0 0 8px; font-size: 22px; letter-spacing: -0.025em; }
 .modes div { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; padding: 20px 0; border-top: 1px solid var(--line); }
 .modes dt { color: var(--green); font-size: 20px; font-weight: 850; }
 .modes dd { margin: 0; color: var(--soft); max-width: 62ch; }
-.ranks { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; text-align: center; }
-.ranks img { width: min(128px, 100%); height: auto; margin: 0 auto 8px; }
-.ranks span { font-weight: 800; }
 .screenshot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .screenshot-grid img { height: auto; border-radius: var(--radius-md); }
 .support-panel .button { flex-shrink: 0; }
@@ -271,7 +268,6 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 @media (max-width: 680px) {
   .roles, .screenshot-grid { grid-template-columns: 1fr; }
   .modes div { grid-template-columns: 1fr; gap: 4px; }
-  .ranks { grid-template-columns: repeat(3, 1fr); }
   .data-table { font-size: 13px; }
   .legal-card { padding: 24px 20px; }
 }
