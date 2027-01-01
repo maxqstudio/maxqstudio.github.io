@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "RO",
   "currency": "RON",
-  "revision": "pretio-global-RO-6ccc0ff69fd1553fbbf85d12",
-  "generated_at": "2026-12-31T22:00:18Z",
+  "revision": "pretio-global-RO-6080efa617935096129dbff7",
+  "generated_at": "2027-01-01T00:34:37Z",
   "items": [
     {
       "id": "kaufland-ro-roman-kbio-limes-250g-20261228",
@@ -34,6 +34,113 @@
       ]
     },
     {
+      "id": "obs24-zed-ro-e8700216804936",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Ariel All in One PODS Color, 65 spălări – detergent capsule (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "87.99",
+      "promo_price": "64.99",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/50/50719a9074cd1447a3113cb1ac41346ff777ae1b102c9017bf6320967bb09898-800.webp",
+      "source_url": "https://www.zed.com.ro/products/ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936",
+      "observed_at": "2027-01-01T00:34:03Z",
+      "brand": "Ariel",
+      "package_size": "65 capsules",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ],
+      "barcode": "8700216804936"
+    },
+    {
+      "id": "obs24-zed-ro-e5941200003482",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Jacobs Krönung Alintaroma, 250 g – cafea măcinată (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "28.99",
+      "promo_price": "21.99",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/0a/0a3177847d188013829f002dc3e18ac91c55157990c33c777db6d256356eb50b-800.webp",
+      "source_url": "https://www.zed.com.ro/products/ground-coffee-kronung-alintaroma-250-g",
+      "observed_at": "2027-01-01T00:34:08Z",
+      "brand": "Jacobs",
+      "package_size": "250 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ],
+      "barcode": "5941200003482"
+    },
+    {
+      "id": "obs24-zed-ro-zp-ptpxnx88n4",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Lindt Lindor asortate, 337 g – praline (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "37.99",
+      "promo_price": "32.99",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/97/9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9-800.webp",
+      "source_url": "https://www.zed.com.ro/products/lindt-lindor-asortate-337-g-praline",
+      "observed_at": "2027-01-01T00:34:13Z",
+      "brand": "Lindt",
+      "package_size": "337 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
+    },
+    {
+      "id": "obs24-zed-ro-zp-yw6nncg1pv",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Always Ultra Normal, mărimea 1, 40 buc – absorbante (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "32.99",
+      "promo_price": "26.99",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/fc/fc1e30e266422ef53bbf8ce002d5139c5abc5965c01590a617fb5682232f716a-800.webp",
+      "source_url": "https://www.zed.com.ro/products/sanitary-pads-ultra-normal-size-1-40-pcs",
+      "observed_at": "2027-01-01T00:34:17Z",
+      "brand": "Always",
+      "package_size": "40 pcs",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
+    },
+    {
+      "id": "obs24-zed-ro-zp-jqtctc3tzz",
+      "catalog_id": "zed-ro-online-reduceri",
+      "retailer": "ZED",
+      "product_name": "Ferrero Rocher, 30 buc, 375 g – praline (online; preț anterior 30 zile; transport separat)",
+      "normal_price": "64.99",
+      "promo_price": "49.99",
+      "currency": "RON",
+      "image_url": "https://www.zed.com.ro/img/c9/c9d0a2dda302f17ce71b21ff7895f944d1e2cca830c6c7e04e730bbb0233cbdd-800.webp",
+      "source_url": "https://www.zed.com.ro/products/praline-375-grame",
+      "observed_at": "2027-01-01T00:34:29Z",
+      "brand": "Ferrero Rocher",
+      "package_size": "375 g / 30 pcs",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RO",
+          "country": "Romania"
+        }
+      ]
+    },
+    {
       "id": "lorimer-ro-8005121214437",
       "catalog_id": "lorimer-ro-pascani-promotii",
       "retailer": "LORIMER",
@@ -43,7 +150,7 @@
       "currency": "RON",
       "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/divella-ca-cao.png",
       "source_url": "https://lorimermarket.ro/product/divella-biscuiti-ca-cao/",
-      "observed_at": "2026-12-31T08:01:33Z",
+      "observed_at": "2027-01-01T00:34:12Z",
       "brand": "Divella",
       "package_size": "400 g",
       "valid_from": "2026-12-02",
@@ -71,7 +178,7 @@
       "currency": "RON",
       "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/hartie-copt.png",
       "source_url": "https://lorimermarket.ro/product/luxia-hartie-copt-siliconata/",
-      "observed_at": "2026-12-31T08:01:35Z",
+      "observed_at": "2027-01-01T00:34:18Z",
       "brand": "Luxia",
       "package_size": "10 coli",
       "valid_from": "2026-12-02",
@@ -99,7 +206,7 @@
       "currency": "RON",
       "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/cozonac-rahat.png",
       "source_url": "https://lorimermarket.ro/product/boromir-cozonac-cacao-rahat/",
-      "observed_at": "2026-12-31T08:01:38Z",
+      "observed_at": "2027-01-01T00:34:27Z",
       "brand": "Boromir",
       "package_size": "500 g",
       "valid_from": "2026-12-02",
@@ -127,7 +234,7 @@
       "currency": "RON",
       "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/BOMB.TOFFIFEE-125G.png",
       "source_url": "https://lorimermarket.ro/product/toffifee-bomboane/",
-      "observed_at": "2026-12-31T08:01:40Z",
+      "observed_at": "2027-01-01T00:34:32Z",
       "brand": "Toffifee",
       "package_size": "125 g",
       "valid_from": "2026-12-02",
@@ -154,7 +261,7 @@
       "currency": "RON",
       "image_url": "https://lorimermarket.ro/wp-content/uploads/2026/12/popcorn-unt.png",
       "source_url": "https://lorimermarket.ro/product/mogyi-porumb-unt/",
-      "observed_at": "2026-12-31T08:01:43Z",
+      "observed_at": "2027-01-01T00:34:35Z",
       "brand": "Mogyi",
       "package_size": "170 g",
       "valid_from": "2026-12-02",
@@ -168,113 +275,6 @@
           "province": "Iași County",
           "city_code": "geonames:6945426",
           "city": "Paşcani"
-        }
-      ]
-    },
-    {
-      "id": "obs24-zed-ro-e8700216804936",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Ariel All in One PODS Color, 65 spălări – detergent capsule (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "87.99",
-      "promo_price": "64.99",
-      "currency": "RON",
-      "image_url": "https://www.zed.com.ro/img/50/50719a9074cd1447a3113cb1ac41346ff777ae1b102c9017bf6320967bb09898-800.webp",
-      "source_url": "https://www.zed.com.ro/products/ariel-all-in-one-pods-color-capsule-laundry-detergent-65-washes-e8700216804936",
-      "observed_at": "2026-12-31T20:36:59Z",
-      "brand": "Ariel",
-      "package_size": "65 capsules",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
-        }
-      ],
-      "barcode": "8700216804936"
-    },
-    {
-      "id": "obs24-zed-ro-e5941200003482",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Jacobs Krönung Alintaroma, 250 g – cafea măcinată (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "28.99",
-      "promo_price": "21.99",
-      "currency": "RON",
-      "image_url": "https://www.zed.com.ro/img/0a/0a3177847d188013829f002dc3e18ac91c55157990c33c777db6d256356eb50b-800.webp",
-      "source_url": "https://www.zed.com.ro/products/ground-coffee-kronung-alintaroma-250-g",
-      "observed_at": "2026-12-31T20:37:02Z",
-      "brand": "Jacobs",
-      "package_size": "250 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
-        }
-      ],
-      "barcode": "5941200003482"
-    },
-    {
-      "id": "obs24-zed-ro-zp-ptpxnx88n4",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Lindt Lindor asortate, 337 g – praline (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "37.99",
-      "promo_price": "32.99",
-      "currency": "RON",
-      "image_url": "https://www.zed.com.ro/img/97/9700edbf37614e219e75b5d10ec819ae30a63253e12d71c1e740b1cae225bfd9-800.webp",
-      "source_url": "https://www.zed.com.ro/products/lindt-lindor-asortate-337-g-praline",
-      "observed_at": "2026-12-31T20:37:04Z",
-      "brand": "Lindt",
-      "package_size": "337 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
-        }
-      ]
-    },
-    {
-      "id": "obs24-zed-ro-zp-yw6nncg1pv",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Always Ultra Normal, mărimea 1, 40 buc – absorbante (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "32.99",
-      "promo_price": "26.99",
-      "currency": "RON",
-      "image_url": "https://www.zed.com.ro/img/fc/fc1e30e266422ef53bbf8ce002d5139c5abc5965c01590a617fb5682232f716a-800.webp",
-      "source_url": "https://www.zed.com.ro/products/sanitary-pads-ultra-normal-size-1-40-pcs",
-      "observed_at": "2026-12-31T20:37:07Z",
-      "brand": "Always",
-      "package_size": "40 pcs",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
-        }
-      ]
-    },
-    {
-      "id": "obs24-zed-ro-zp-jqtctc3tzz",
-      "catalog_id": "zed-ro-online-reduceri",
-      "retailer": "ZED",
-      "product_name": "Ferrero Rocher, 30 buc, 375 g – praline (online; preț anterior 30 zile; transport separat)",
-      "normal_price": "64.99",
-      "promo_price": "49.99",
-      "currency": "RON",
-      "image_url": "https://www.zed.com.ro/img/c9/c9d0a2dda302f17ce71b21ff7895f944d1e2cca830c6c7e04e730bbb0233cbdd-800.webp",
-      "source_url": "https://www.zed.com.ro/products/praline-375-grame",
-      "observed_at": "2026-12-31T20:37:09Z",
-      "brand": "Ferrero Rocher",
-      "package_size": "375 g / 30 pcs",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "RO",
-          "country": "Romania"
         }
       ]
     }
