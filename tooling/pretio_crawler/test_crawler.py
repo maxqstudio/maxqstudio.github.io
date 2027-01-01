@@ -2095,8 +2095,12 @@ class TestAeOrganicFoods(unittest.TestCase):
         self.assertIsNone(a.parse(page(), slug, now))
         row["discount"]["price"] = 12.68
         row["discount"]["end"] = "2027-01-31 19:00:00"
-        with self.assertRaises(ValueError):
-            a.parse(page(), slug, now)
+        partial = a.parse(page(), slug, now)
+        self.assertEqual(partial.valid_until, "2027-01-30")
+        self.assertIn("retailer ends 31 Jan 23:00 Dubai", partial.product_name)
+        # On the partial final local day, the inclusive date-only feed cannot
+        # safely display the offer, even before the actual 23:00 cutoff.
+        self.assertIsNone(a.parse(page(), slug, "2027-01-31T10:00:00Z"))
         row["sku"] = "wrong"
         with self.assertRaises(ValueError):
             a.parse(page(), slug, now)
