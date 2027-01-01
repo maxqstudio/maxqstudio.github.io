@@ -35,6 +35,7 @@ from .ro_lorimer import RoLorimerAdapter
 from .na_beares import NaBearesAdapter
 from .na_highway_importers import NaHighwayImportersAdapter
 from .in_moms_harvest import InMomsHarvestAdapter
+from .in_naki_store import InNakiStoreAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
 from .pe_metro import PeMetroAdapter
 from .co_mytienda import CoMytiendaAdapter
@@ -89,6 +90,7 @@ ALL_ADAPTERS = [
     NaHighwayImportersAdapter(),
     InAkkadiRootsAdapter(),
     InMomsHarvestAdapter(),
+    InNakiStoreAdapter(),
     PeMetroAdapter(),
     CoMytiendaAdapter(),
     CoOlimpicaAdapter(),
