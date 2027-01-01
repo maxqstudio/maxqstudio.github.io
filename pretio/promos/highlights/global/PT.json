@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-71d04ee7f1d2cfb90e031290",
-  "generated_at": "2026-12-31T07:57:20Z",
+  "revision": "pretio-global-PT-5fca487f256b7ea145979206",
+  "generated_at": "2027-01-01T00:00:58Z",
   "items": [
     {
       "id": "lidl-pt-11036284-20261228",
@@ -96,58 +96,6 @@
       ]
     },
     {
-      "id": "continente-pt-8172627",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Aspirador Sólidos e Líquidos 20L Boost (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "79.99",
-      "promo_price": "39.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw40ee59d8/images/col/817/8172627-frente.jpg?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/aspirador-solidos-e-liquidos-20l-boost-8172627.html",
-      "observed_at": "2026-12-28T23:37:16Z",
-      "brand": "Boost",
-      "valid_from": "2026-01-02",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
-        }
-      ]
-    },
-    {
-      "id": "continente-pt-8520894",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Jogo PS5 EA Sports FC 26 Playstation (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "79.99",
-      "promo_price": "39.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwdd6bd7c2/images/col/852/8520894-frente1.jpg?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/jogo-ps5-ea-sports-fc-26-playstation-8520894.html",
-      "observed_at": "2026-12-28T23:37:16Z",
-      "brand": "Playstation",
-      "valid_from": "2026-11-03",
-      "valid_until": "2026-12-31",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
-        }
-      ]
-    },
-    {
       "id": "continente-pt-9067633",
       "catalog_id": "continente-pt-country",
       "retailer": "Continente",
@@ -187,31 +135,6 @@
       "observed_at": "2026-12-23T16:34:48Z",
       "valid_from": "2026-12-16",
       "valid_until": "2027-01-11",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2271772",
-          "city": "Amadora"
-        }
-      ]
-    },
-    {
-      "id": "auchan-pt-3862567",
-      "catalog_id": "auchan-pt-country",
-      "retailer": "Auchan",
-      "product_name": "Coluna one two fun com 2 microfones (online, 2650-435 Amadora)",
-      "normal_price": "24.99",
-      "promo_price": "14.99",
-      "currency": "EUR",
-      "image_url": "https://www.auchan.pt/dw/image/v2/BFRC_PRD/on/demandware.static/-/Sites-auchan-pt-master-catalog/default/dw28ce6179/images/hi-res/003862567.jpg?sw=250&sh=250&sm=fit&bgcolor=FFFFFF",
-      "source_url": "https://www.auchan.pt/pt/brinquedos/brinquedos-educativos-e-criativos/instrumentos-musicais-de-brincar/coluna-one-two-fun-com-2-microfones/3862567.html",
-      "observed_at": "2026-12-23T16:34:48Z",
-      "valid_from": "2026-10-27",
-      "valid_until": "2026-12-31",
       "locations": [
         {
           "type": "city",
