@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-3a87f7945a44165cf92af6e8",
-  "generated_at": "2027-01-01T09:26:58Z",
+  "revision": "pretio-global-PL-d536569943fb4559dd7b1dc2",
+  "generated_at": "2027-01-01T09:29:07Z",
   "items": [
     {
       "id": "auchan-pl-warsaw-00997333-20261228",
@@ -30,29 +30,6 @@
           "province": "Mazovia",
           "city_code": "geonames:756135",
           "city": "Warsaw"
-        }
-      ]
-    },
-    {
-      "id": "obs24-uchowanca-pl-2266",
-      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
-      "retailer": "Euro Sklep u Chowańca",
-      "product_name": "Kinder Délice 39 g (online, Bielsko-Biała; 30-day low 3.49 PLN)",
-      "normal_price": "3.49",
-      "promo_price": "2.35",
-      "currency": "PLN",
-      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg",
-      "source_url": "https://sklep.uchowanca.pl/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
-      "observed_at": "2026-12-31T20:36:30Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:3337497",
-          "province": "Silesia",
-          "city_code": "geonames:3103402",
-          "city": "Bielsko-Biala"
         }
       ]
     },
@@ -95,6 +72,29 @@
           "type": "country",
           "country_code": "PL",
           "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-uchowanca-pl-42487",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Dr. Gerard Pryncykostka white cream wafers 110 g (online, Bielsko-Biała; 30-day low 5.99 PLN)",
+      "normal_price": "5.99",
+      "promo_price": "4.59",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_38167_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Dr.-Gerard-Pryncykostka-wafelki-z-kremem-white-110-g/42487",
+      "observed_at": "2027-01-01T09:29:07Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
         }
       ]
     }

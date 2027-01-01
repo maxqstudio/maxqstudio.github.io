@@ -17,6 +17,9 @@ LOCATION = {"type":"city", "country_code":"PL", "country":"Poland",
             "city_code":"geonames:3103402", "city":"Bielsko-Biala"}
 # Reviewed single-unit products: path, exact title, GTIN, image, display name.
 REVIEWED = {
+    "42487": ("/pl/p/Dr.-Gerard-Pryncykostka-wafelki-z-kremem-white-110-g/42487",
+              "Dr. Gerard Pryncykostka wafelki z kremem white 110 g", "5907471422490",
+              "/environment/cache/images/productGfx_38167_500_500/zdjecie_glowne.jpg", "Dr. Gerard Pryncykostka white cream wafers 110 g"),
     "2266": ("/pl/p/Kinder-Delice-Kakaowy-biszkopt-z-mlecznym-nadzieniem-39-g/2266",
              "Kinder Délice - Kakaowy biszkopt z mlecznym nadzieniem - 39 g", "8000500267035",
              "/environment/cache/images/productGfx_41343_500_500/zdjecie_glowne.jpg", "Kinder Délice 39 g"),
@@ -67,25 +70,37 @@ class PlUchowancaAdapter:
         pending = {1}
         seen = set()
         found = {}
+        advertised = {1}
         while pending and len(seen) < 10 and len(found) < len(REVIEWED):
             number = min(pending)
             pending.remove(number)
             if seen:
                 time.sleep(1.1)
-            listing = http_get_text(LISTING if number == 1 else f"{LISTING}/{number}")
+            url = LISTING if number == 1 else f"{LISTING}/{number}"
+            listing = http_get_text(url)
+            if (f'<link rel="canonical" href="{url}" />' not in listing
+                    or '<body class="shop_product_promo shop_product_list">' not in listing
+                    or 'class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price"' not in listing):
+                raise ValueError("Euro Sklep promotion page unrecognised")
             seen.add(number)
             for sku in REVIEWED:
                 matches = self._cards(listing, sku)
-                if len(matches) > 1:
+                if len(matches) > 1 or (matches and sku in found):
                     raise ValueError("Euro Sklep exact promotion membership ambiguous")
-                if matches and sku not in found:
+                if matches:
                     found[sku] = listing
             for link in re.findall(r'href="/pl/promotions/([1-9][0-9]?)"', listing):
                 page = int(link)
-                if page <= 10 and page not in seen:
+                if page > 10:
+                    raise ValueError("Euro Sklep promotion page budget exceeded")
+                advertised.add(page)
+                if page not in seen:
                     pending.add(page)
+        # Only treat missing SKUs as ended if every advertised page was checked
+        # and the page numbers form a complete, bounded contiguous range.
         if set(found) != set(REVIEWED):
-            raise ValueError("Euro Sklep exact promotion membership uncertain")
+            if (pending or seen != advertised or seen != set(range(1, max(seen)+1))):
+                raise ValueError("Euro Sklep exact promotion membership uncertain")
         return found
 
     def parse(self, listing, page, sku, observed):
@@ -141,6 +156,8 @@ class PlUchowancaAdapter:
         listings = self.promotion_pages()
         offers = []
         for sku, (path, _, _, _, _) in REVIEWED.items():
+            if sku not in listings:
+                continue
             time.sleep(1.1)
             page = http_get_text(BASE+path)
             item = self.parse(listings[sku], page, sku, utc_now_iso())
