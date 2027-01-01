@@ -133,7 +133,8 @@
     "highwayimporters.com.na",
     "wedliny-ekologiczne.pl",
     "www.home1raq.com",
-    "dezigndistrict.com"
+    "dezigndistrict.com",
+    "straitsmarket.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4045,8 +4046,30 @@
           "country": "Singapore"
         }
       ]
+    },
+    {
+      "id": "straits-market-sg-sale",
+      "merchant": "Straits Market",
+      "publisher": "Straits Market",
+      "title": "Straits Market — Today’s Deal",
+      "summary": "Official Singapore online grocery and seafood sale. Delivery charges, applicable tax and address availability confirmed at checkout.",
+      "coverage_type": "national",
+      "coverage_label": "Singapore (online)",
+      "content_type": "webview",
+      "url": "https://straitsmarket.com/sale/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T04:29:12Z",
+      "sort_order": 1035,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "SG",
+          "country": "Singapore"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T023627Z",
+  "catalog_revision": "pretio-catalog-20270101T042912Z",
   "schema_version": 2
 }
