@@ -2350,3 +2350,33 @@ class OlimpicaAdapterTest(unittest.TestCase):
             a.parse(home,detail.replace(IMAGE,"https://www.olimpica.com/wrong.jpg"),terms,now,day)
         with self.assertRaises(ValueError):
             a.parse(home,detail+json.dumps({key:dict(native,Price=1)}),terms,now,day)
+
+
+class LaVictoriaAdapterTest(unittest.TestCase):
+    def test_tax_inclusive_offer_and_fail_closed(self):
+        from .adapters.ec_la_victoria import EcLaVictoriaAdapter, PDP, IMAGE, NAME, SKU, LOCATION
+        a = EcLaVictoriaAdapter()
+        price = '<span>Original price was: &#36;9,99.</span><span>Current price is: &#36;4,99.</span>'
+        listing = f'<div class="porto-tb-item product post-99332 sale instock purchasable product-type-simple"><a href="{PDP}">{NAME}</a><a data-product_id="99332" data-product_sku="{SKU}">{price}</a></div><div class="porto-tb-item product post-123">'
+        s = dict(price="4.34", priceCurrency="USD", valueAddedTaxIncluded="false")
+        o = dict(price="4.34", priceCurrency="USD", availability="http://schema.org/InStock", url=PDP,
+                 seller={"name":"LA VICTORIA"}, priceSpecification=s, priceValidUntil="2028-12-31")
+        product = {"@type":"Product","@id":PDP+"#richSnippet","name":NAME+" - La Victoria - Ecuador",
+                   "sku":SKU,"image":[{"url":IMAGE}],"brand":{"name":"WANBO"},"offers":o}
+        detail = f'<h1 class="page-title">{NAME}</h1><div class="single-product-price"><p class="price">{price}</p></div><script type="application/ld+json">'+json.dumps({"@graph":[product]})+'</script>'
+        p = dict(id=99332,sku=SKU,name=NAME,permalink=PDP,type="simple",on_sale=True,is_in_stock=True,is_purchasable=True,
+                 images=[dict(id=99333,src=IMAGE)],prices=dict(currency_code="USD",currency_minor_unit=2,price_range=None,price="499",sale_price="499",regular_price="999"))
+        terms = "incluyen IVA; a nivel nacional, a través de las empresas de courier Servientrega o Laar Courier"
+        observed = "2027-01-01T07:30:00Z"
+        result = a.parse(listing,detail,p,terms,observed)
+        self.assertEqual((result.normal_price,result.promo_price,result.locations,result.barcode),("9.99","4.99",[LOCATION],SKU))
+        self.assertIsNone(result.valid_until)
+        self.assertIsNone(a.parse(listing,detail,dict(p,is_in_stock=False),terms,observed))
+        self.assertIsNone(a.parse("",detail,p,terms,observed))
+        for l,d,data,t in [(listing.replace("4,99","4,89"),detail,p,terms),
+                           (listing,detail.replace("4,99","4,89"),p,terms),
+                           (listing,detail.replace('"valueAddedTaxIncluded": "false"','"valueAddedTaxIncluded": true'),p,terms),
+                           (listing,detail,dict(p,images=[dict(id=99333,src=PDP)]),terms),
+                           (listing,detail,p,"unknown delivery")]:
+            with self.assertRaises(ValueError):
+                a.parse(l,d,data,t,observed)
