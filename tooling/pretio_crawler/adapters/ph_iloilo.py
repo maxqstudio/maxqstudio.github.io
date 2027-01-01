@@ -42,7 +42,23 @@ REVIEWED = {'obs24-iloilo-ph-388086': ('388086',
                             'https://store.iloilosupermart.com/wp-content/uploads/2026/08/Artboard-5Squares.jpg',
                             'Storage Box (Iloilo online, stock limited)',
                             '300.00',
-                            '150.00')}
+                            '150.00'),
+ 'obs24-iloilo-ph-339989': ('339989', '88015', 'Baby Bed Less 50%',
+                            BASE + '/product/baby-bed/',
+                            BASE + '/wp-content/uploads/2026/08/Artboard-7Squares.jpg',
+                            'Baby Bed (Iloilo online, stock limited)', '6790.00', '3395.00'),
+ 'obs24-iloilo-ph-340093': ('340093', '88010', 'Basin Green/Yellow-Small Less 50%',
+                            BASE + '/product/basin-green-yellow-small/',
+                            BASE + '/wp-content/uploads/2026/08/Artboard-2Squares-1.jpg',
+                            'Basin Green/Yellow Small (Iloilo online, stock limited)', '70.00', '35.00'),
+ 'obs24-iloilo-ph-260655': ('260655', '88012', 'Oversleeve Less 50%',
+                            BASE + '/product/oversleeve/',
+                            BASE + '/wp-content/uploads/2026/08/Artboard-4Squares.jpg',
+                            'Oversleeve (Iloilo online, stock limited)', '50.30', '25.15'),
+ 'obs24-iloilo-ph-331610': ('331610', '86646', '3PC FITTED T200 PL FORBES GRAY KING LESS 20%',
+                            BASE + '/product/3pc-fitted-t200-pl-forbes-gray-king-less-20/',
+                            BASE + '/wp-content/uploads/2026/06/SQUARES-11.jpg',
+                            '3pc Fitted T200 PL Forbes Gray King (Iloilo online, stock limited)', '2200.00', '1760.00')}
 
 class PhIloiloAdapter:
     name = "ph_iloilo"
@@ -79,14 +95,22 @@ class PhIloiloAdapter:
         stock=re.findall(r'<p class="stock in-stock">([1-9][0-9]*) in stock</p>',page)
         if o.get("availability")!="http://schema.org/InStock" or len(stock)!=1:
             raise ValueError("Iloilo stock uncertain")
-        price=re.findall(r'<p class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol">&#8369;</span>([0-9.]+)</bdi></span></p>',page)
-        if (len(price)!=1 or Decimal(price[0])!=Decimal(promo)
+        price=re.findall(r'<p class="price"><span class="woocommerce-Price-amount amount"><bdi><span class="woocommerce-Price-currencySymbol">&#8369;</span>((?:[0-9]+|[0-9]{1,3}(?:,[0-9]{3})+)\.[0-9]{2})</bdi></span></p>',page)
+        if (len(price)!=1 or Decimal(price[0].replace(",",""))!=Decimal(promo)
                 or Decimal(str(o.get("price")))!=Decimal(promo)
                 or Decimal(str(o.get("priceSpecification",{}).get("price")))!=Decimal(promo)):
             raise ValueError("Iloilo reviewed promotion price changed")
         forms=re.findall(r'<form class="cart" action="([^"]+)"[^>]*>(.*?)</form>',page,re.S)
-        if (len(forms)!=1 or forms[0][0]!=url or f'name="add-to-cart" value="{pid}"' not in forms[0][1]
-                or not re.search(r'\bmin="1"\s+max="[1-9][0-9]*"\s+name="quantity"\s+value="1"',forms[0][1])):
+        if len(forms)!=1 or forms[0][0]!=url or f'name="add-to-cart" value="{pid}"' not in forms[0][1]:
+            raise ValueError("Iloilo purchase terms changed")
+        form = forms[0][1]
+        qty = re.findall(r'<input\b[^>]*\bname="quantity"[^>]*>', form)
+        if len(qty) != 1:
+            raise ValueError("Iloilo quantity uncertain")
+        regular_qty = re.search(r'\bmin="1"\s+max="[1-9][0-9]*"\s+name="quantity"\s+value="1"', qty[0])
+        single_qty = (stock == ["1"] and re.search(r'\btype="hidden"(?=\s|/?>)', qty[0])
+                      and re.search(r'\bname="quantity"\s+value="1"', qty[0]))
+        if not (regular_qty or single_qty):
             raise ValueError("Iloilo purchase terms changed")
         return CrawledOffer(id=ident,catalog_id=self.catalog_id,retailer=self.retailer,country=self.country,
                             product_name=name,normal_price=normal,promo_price=promo,currency="PHP",
