@@ -13,6 +13,9 @@ SHIPPING = BASE + "/informacije-o-dostavi"
 TERMS = BASE + "/uslovi-koriscenja"
 LOCATION = {"type":"country","country_code":"RS","country":"Serbia"}
 REVIEWED = {
+    "puter-od-bundeve-190g-bio-spajz-2201040": ("2201040","Puter od bundeve 190 g Bio Špajz",190,"2816-1794939658575.jpg"),
+    "puter-od-kikirikija-340g-bio-spajz-2201038": ("2201038","Puter od kikirikija 340 g Bio Špajz",340,"2814-1794937151883.jpg"),
+    "puter-od-badema-340g-bio-spajz-2201037": ("2201037","Puter od badema 340 g Bio Špajz",340,"2813-1794935138475.jpg"),
     "puter-od-indijskog-oraha-190g-bio-spajz-2201036": ("2201036","Puter od indijskog oraha 190 g Bio Špajz",190,"2812-1794940740330.jpg"),
     "urmin-secer-bio-200g-bio-spajz": ("35030112","Urmin šećer (organski proizvod) 200 g Bio Špajz",200,"urmin-secer-bio-200g-bio-spajz-694ff6f11825d.webp"),
     "ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz": ("2110080","Ovseni keks sa višnjom i kakaom 100 g Bio Špajz",100,"ovseni-keks-sa-visnjom-i-kakaom-100-g-bio-spajz-67de8fc530fb4.webp"),
@@ -99,6 +102,8 @@ class RsBiospajzAdapter:
         listing=_page(LISTING)
         result=[]
         for slug in REVIEWED:
+            if not re.search(r'<a[^>]*href="/proizvod/'+re.escape(slug)+r'"',listing):
+                continue
             sleep(1.1)
             item=self.parse(listing,_page(BASE+"/proizvod/"+slug),slug,utc_now_iso())
             if item:
