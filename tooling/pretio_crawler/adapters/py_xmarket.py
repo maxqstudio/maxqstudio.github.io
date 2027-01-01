@@ -97,12 +97,27 @@ class PyXmarketAdapter:
                             source_url=url, image_url=image, observed_at=observed,
                             locations=[LOCATION.copy()], brand=brand)
 
+    @staticmethod
+    def listing_empty(listing):
+        if f'<link rel="canonical" href="{LISTING}">' not in listing:
+            raise ValueError("XMarket collection identity changed")
+        links = re.findall(r'href="/products/[^"]+"', listing)
+        empty = ('class="collection collection--empty w-full text-center" id="product-grid"' in listing
+                 and 'No se encontró ningún producto' in listing)
+        if empty and links:
+            raise ValueError("XMarket inconsistent promotion listing")
+        if not links and not empty:
+            raise ValueError("XMarket unrecognised empty promotions listing")
+        return empty
+
     def fetch(self, root, today):
         cat = json.loads((root / "pretio/promos/catalog_app.json").read_bytes())
         rows = [r for r in cat["items"] if r["id"] == self.catalog_id]
         if len(rows) != 1 or rows[0]["url"] != LISTING or rows[0]["locations"] != [LOCATION]:
             raise ValueError("XMarket catalog scope changed")
         listing = http_get_text(LISTING)
+        if self.listing_empty(listing):
+            return []
         offers = []
         for row in REVIEWED:
             path = "/products/" + row[1]

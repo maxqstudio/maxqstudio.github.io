@@ -2076,6 +2076,17 @@ class TestAeOrganicFoods(unittest.TestCase):
             AeOrganicFoodsAdapter().parse(page,slug,"2026-12-31T22:31:00Z")
 
 class XmarketAdapterTest(unittest.TestCase):
+    def test_recognises_explicit_empty_promotion_page(self):
+        from .adapters.py_xmarket import PyXmarketAdapter, LISTING
+        a = PyXmarketAdapter()
+        canonical = f'<link rel="canonical" href="{LISTING}">'
+        empty = canonical+'<div class="collection collection--empty w-full text-center" id="product-grid"><h3>No se encontró ningún producto</h3></div>'
+        self.assertTrue(a.listing_empty(empty))
+        self.assertFalse(a.listing_empty(canonical+'<a href="/products/offer">Offer</a>'))
+        for bad in ("",canonical,empty+'<a href="/products/offer">Offer</a>',empty.replace(LISTING,"https://example.com/")):
+            with self.assertRaises(ValueError):
+                a.listing_empty(bad)
+
     def test_exact_factual_price_and_date(self):
         from tooling.pretio_crawler.adapters.py_xmarket import PyXmarketAdapter, REVIEWED, BASE
         adapter = PyXmarketAdapter()
