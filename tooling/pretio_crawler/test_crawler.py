@@ -2528,3 +2528,41 @@ class NakiStoreAdapterTests(unittest.TestCase):
         for phrase in ("across India","full payment","shipping fee"):
             with self.assertRaises(ValueError):
                 InNakiStoreAdapter.validate_policy(p.replace(phrase,"changed"))
+
+
+class ElectrojetAdapterTests(unittest.TestCase):
+    def test_reviewed_cash_offers_and_fail_closed(self):
+        from .adapters.py_electrojet import PyElectrojetAdapter, REVIEWED, BASE, IMAGE_BASE
+        a = PyElectrojetAdapter()
+        for sku, (slug, title, ext, _, _, _) in REVIEWED.items():
+            path = "/producto/" + slug
+            listing = ('<h1>¡Aprovechá las superofertas de <span>Enero<!-- -->!</span></h1>'
+                       f'<a class="block h-full" href="{path}"><p>{title}</p>'
+                       '<div aria-selected="true">Al contado</div>'
+                       '<p class="line-through">Gs. <!-- -->399.000</p>'
+                       '<span class="font-bold text-primary-blue block">Gs. <!-- -->363.000</span>'
+                       '<p>Te ahorrás Gs. <!-- -->36.000</p></a>')
+            o = {"@type": "Offer", "url": BASE + path, "priceCurrency": "PYG", "price": 363000,
+                 "availability": "https://schema.org/InStock", "itemCondition": "https://schema.org/NewCondition"}
+            p = {"@type": "Product", "sku": sku, "name": title,
+                 "image": IMAGE_BASE + sku + "/fotos/" + slug + "." + ext, "offers": o}
+            def page(obj):
+                return ('<script type="application/ld+json">' + json.dumps(obj) + '</script>'
+                        '<span>Disponible</span><p>Precio contado</p></div><div class="flex items-baseline gap-3">'
+                        '<span class="current">Gs. <!-- -->363.000</span>'
+                        '<span class="line-through">Gs. <!-- -->399.000</span>')
+            loc = [{"type": "country", "country_code": "PY", "country": "Paraguay"}]
+            stamp = "2027-01-01T16:40:00Z"
+            offer = a.parse(listing, page(p), sku, loc, stamp)
+            self.assertEqual((offer.normal_price, offer.promo_price), ("399000", "363000"))
+            self.assertEqual(offer.currency, "PYG")
+            self.assertIsNone(offer.valid_until)
+            self.assertIsNone(a.parse(listing, page(dict(p, offers=dict(o, availability="https://schema.org/OutOfStock"))), sku, loc, stamp))
+            for bad_listing, bad_page in [(listing.replace('Al contado', 'En cuotas'), page(p)),
+                    (listing.replace('36.000','35.000'), page(p)),
+                    (listing.replace('Enero','Diciembre'), page(p)),
+                    (listing, page(dict(p, offers=dict(o, price=362000)))),
+                    (listing, page(p).replace('399.000','400.000'))]:
+                with self.assertRaises(ValueError):
+                    a.parse(bad_listing, bad_page, sku, loc, stamp)
+            self.assertIsNone(a.parse(listing.split('<a')[0], page(p), sku, loc, stamp))
