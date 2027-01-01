@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-426e13172e2c1d07bdd9bba8",
-  "generated_at": "2026-12-31T22:30:17Z",
+  "revision": "pretio-global-MY-b3cbe64405dadf5b01005b60",
+  "generated_at": "2027-01-01T02:03:30Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -250,6 +250,28 @@
           "city": "Bayan Lepas"
         }
       ]
+    },
+    {
+      "id": "dezign-district-my-lna-tl-20270104",
+      "catalog_id": "dezign-district-my-sale",
+      "retailer": "Dezign District",
+      "product_name": "Luna Table Lamp (as shown; ready stock; delivery extra)",
+      "normal_price": "490.00",
+      "promo_price": "310.00",
+      "currency": "MYR",
+      "image_url": "https://dezigndistrict.com/cdn/dd2-lna-tl-view1-hd.png?v=6a9d02e4",
+      "source_url": "https://dezigndistrict.com/product/LNA-TL/",
+      "observed_at": "2027-01-01T02:03:30Z",
+      "brand": "Dezign District",
+      "valid_until": "2027-01-04",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "MY",
+          "country": "Malaysia"
+        }
+      ],
+      "variant": "As shown"
     }
   ]
 }

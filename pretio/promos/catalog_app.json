@@ -132,7 +132,8 @@
     "supermercadoohiggins.cl",
     "highwayimporters.com.na",
     "wedliny-ekologiczne.pl",
-    "www.home1raq.com"
+    "www.home1raq.com",
+    "dezigndistrict.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4000,8 +4001,30 @@
           "country": "Iraq"
         }
       ]
+    },
+    {
+      "id": "dezign-district-my-sale",
+      "merchant": "Dezign District",
+      "publisher": "Dezign District",
+      "title": "Dezign District — Sale",
+      "summary": "Official Malaysia retail sale. Delivery priced by address; East Malaysia may require separate delivery quotation. Check finish, availability and current terms on product page.",
+      "coverage_type": "national",
+      "coverage_label": "Malaysia (online)",
+      "content_type": "webview",
+      "url": "https://dezigndistrict.com/shop/sale/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-01T02:03:30Z",
+      "sort_order": 1033,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "MY",
+          "country": "Malaysia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T000356Z",
+  "catalog_revision": "pretio-catalog-20270101T020330Z",
   "schema_version": 2
 }
