@@ -3,108 +3,9 @@
   "schema_version": 2,
   "country": "AE",
   "currency": "AED",
-  "revision": "pretio-global-AE-78ccc55c3acd715703a5340f",
-  "generated_at": "2027-01-01T08:31:49Z",
+  "revision": "pretio-global-AE-ba87e0d01cdd724bc3079def",
+  "generated_at": "2027-01-01T20:59:23Z",
   "items": [
-    {
-      "id": "obs24-anvve-46525324427366",
-      "catalog_id": "anvve-ae-dubai-online-promotions",
-      "retailer": "Anvve",
-      "product_name": "Organic bitter Orange Marmalade 305g (Dubai online; delivery extra where applicable)",
-      "normal_price": "60.00",
-      "promo_price": "48.00",
-      "currency": "AED",
-      "image_url": "https://anvve.com/cdn/shop/files/Organic_bitter_Orange_Marmalade_305g.png?v=1785750584&width=1920",
-      "source_url": "https://anvve.com/products/organic-bitter-orange-marmalade-305g?variant=46525324427366",
-      "observed_at": "2027-01-01T08:28:49Z",
-      "brand": "LoRUSSo",
-      "package_size": "305 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-anvve-46525317578854",
-      "catalog_id": "anvve-ae-dubai-online-promotions",
-      "retailer": "Anvve",
-      "product_name": "EPLEBLOMSTEN Apple & Raspberry Juice - Refreshing Fruit Drink, 750ml (Dubai online; delivery extra where applicable)",
-      "normal_price": "37.50",
-      "promo_price": "25.00",
-      "currency": "AED",
-      "image_url": "https://anvve.com/cdn/shop/files/EPLEBLOMSTEN_Apple_Raspberry_juice_750ml.jpg?v=1785750543&width=1920",
-      "source_url": "https://anvve.com/products/epleblomsten-apple-raspberry-juice-750ml?variant=46525317578854",
-      "observed_at": "2027-01-01T08:28:51Z",
-      "brand": "Nordic Essence",
-      "package_size": "750 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-anvve-46525316825190",
-      "catalog_id": "anvve-ae-dubai-online-promotions",
-      "retailer": "Anvve",
-      "product_name": "Apple and Raspberry Juice 250ml online (Dubai online; delivery extra where applicable)",
-      "normal_price": "18.00",
-      "promo_price": "9.00",
-      "currency": "AED",
-      "image_url": "https://anvve.com/cdn/shop/files/Apple_and_Raspberry_Juice.jpg?v=1790433440&width=1920",
-      "source_url": "https://anvve.com/products/apple-and-raspberry-juice-250ml?variant=46525316825190",
-      "observed_at": "2027-01-01T08:28:54Z",
-      "brand": "Nordic Essence",
-      "package_size": "250 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
-    {
-      "id": "obs24-tamayuz-ae-6689",
-      "catalog_id": "tamayuz-ae-dubai-online",
-      "retailer": "Tamayuz Trading",
-      "product_name": "Jordan Olive Oil 1000 ml (Dubai online; delivery at checkout)",
-      "normal_price": "65.00",
-      "promo_price": "50.00",
-      "currency": "AED",
-      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/9ecace85a8.jpg",
-      "source_url": "https://tamayuztrading.com/product/jordan-olive-oil-1000-ml/",
-      "observed_at": "2027-01-01T08:29:02Z",
-      "package_size": "1000 ml",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "AE",
-          "country": "United Arab Emirates",
-          "province_code": "geonames:292224",
-          "province": "Dubai",
-          "city_code": "geonames:292223",
-          "city": "Dubai"
-        }
-      ]
-    },
     {
       "id": "organic-foods-cafe-ae-5425003611124-20261231",
       "catalog_id": "organic-foods-cafe-ae-dubai-offers",
@@ -218,6 +119,105 @@
       "observed_at": "2027-01-01T08:29:09Z",
       "package_size": "200 g",
       "valid_until": "2027-01-31",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525324427366",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "Organic bitter Orange Marmalade 305g (Dubai online; delivery extra where applicable)",
+      "normal_price": "60.00",
+      "promo_price": "48.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/Organic_bitter_Orange_Marmalade_305g.png?v=1785750584&width=1920",
+      "source_url": "https://anvve.com/products/organic-bitter-orange-marmalade-305g?variant=46525324427366",
+      "observed_at": "2027-01-01T20:55:30Z",
+      "brand": "LoRUSSo",
+      "package_size": "305 g",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525317578854",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "EPLEBLOMSTEN Apple & Raspberry Juice - Refreshing Fruit Drink, 750ml (Dubai online; delivery extra where applicable)",
+      "normal_price": "37.50",
+      "promo_price": "25.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/EPLEBLOMSTEN_Apple_Raspberry_juice_750ml.jpg?v=1785750543&width=1920",
+      "source_url": "https://anvve.com/products/epleblomsten-apple-raspberry-juice-750ml?variant=46525317578854",
+      "observed_at": "2027-01-01T20:55:33Z",
+      "brand": "Nordic Essence",
+      "package_size": "750 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-anvve-46525316825190",
+      "catalog_id": "anvve-ae-dubai-online-promotions",
+      "retailer": "Anvve",
+      "product_name": "Apple and Raspberry Juice 250ml online (Dubai online; delivery extra where applicable)",
+      "normal_price": "18.00",
+      "promo_price": "9.00",
+      "currency": "AED",
+      "image_url": "https://anvve.com/cdn/shop/files/Apple_and_Raspberry_Juice.jpg?v=1790433440&width=1920",
+      "source_url": "https://anvve.com/products/apple-and-raspberry-juice-250ml?variant=46525316825190",
+      "observed_at": "2027-01-01T20:55:35Z",
+      "brand": "Nordic Essence",
+      "package_size": "250 ml",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "AE",
+          "country": "United Arab Emirates",
+          "province_code": "geonames:292224",
+          "province": "Dubai",
+          "city_code": "geonames:292223",
+          "city": "Dubai"
+        }
+      ]
+    },
+    {
+      "id": "obs24-tamayuz-ae-6689",
+      "catalog_id": "tamayuz-ae-dubai-online",
+      "retailer": "Tamayuz Trading",
+      "product_name": "Jordan Olive Oil 1000 ml (Dubai online; delivery at checkout)",
+      "normal_price": "65.00",
+      "promo_price": "50.00",
+      "currency": "AED",
+      "image_url": "https://tamayuztrading.com/wp-content/uploads/2023/03/9ecace85a8.jpg",
+      "source_url": "https://tamayuztrading.com/product/jordan-olive-oil-1000-ml/",
+      "observed_at": "2027-01-01T20:55:43Z",
+      "package_size": "1000 ml",
       "locations": [
         {
           "type": "city",
