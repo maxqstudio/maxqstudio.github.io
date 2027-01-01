@@ -18,6 +18,7 @@ from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
 from .py_electrojet import PyElectrojetAdapter
 from .ph_iloilo import PhIloiloAdapter
+from .pt_continente import PtContinenteAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .sg_straits_market import SgStraitsMarketAdapter
 from .ae_anvve import AeAnvveAdapter
@@ -70,6 +71,7 @@ ALL_ADAPTERS = [
     PyFarmacenterAdapter(),
     PyElectrojetAdapter(),
     PhIloiloAdapter(),
+    PtContinenteAdapter(),
     PhSouthstarAdapter(),
     SgStraitsMarketAdapter(),
     AeAnvveAdapter(),

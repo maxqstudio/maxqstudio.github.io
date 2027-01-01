@@ -2610,3 +2610,55 @@ class ElectrojetAdapterTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     a.parse(bad_listing, bad_page, sku, loc, stamp)
             self.assertIsNone(a.parse(listing.split('<a')[0], page(p), sku, loc, stamp))
+
+
+class ContinenteAdapterTests(unittest.TestCase):
+    def test_local_price_date_and_image_proof(self):
+        from datetime import date
+        from .adapters.pt_continente import BASE, candidates, parse_offer
+        sku = "7736871"
+        url = BASE + "/produto/convetor-eletrico-portatil-2000w-bazarao-" + sku + ".html"
+        image = BASE + "/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw652ab4e0/images/col/773/" + sku + "-cima.jpg?sw=280&sh=280"
+        listing = '<a href="' + url + '"><img src="' + image.replace("&", "&amp;") + '"></a>'
+        self.assertEqual(list(candidates(listing)), [(url, sku, image)])
+        self.assertEqual(list(candidates(listing.replace('7736871-cima','7736872-cima'))), [])
+        product = dict(**{"@type":"Product"},sku=sku,mpn=sku,name="Convetor Elétrico Portátil 2000W Bazarão",brand={"name":"Bazarão"},
+          itemCondition="https://schema.org/NewCondition",image=[image.split("?")[0]+"?sw=2000&sh=2000"],
+          offers={"@type":"Offer","url":url,"priceCurrency":"EUR","price":"7.49","priceValidUntil":"2027-01-11","availability":"https://schema.org/InStock"})
+        page = '<button data-method-selected="home" data-default-channel="col_1500-392" data-home-value="1500-392 Lisboa"></button>'
+        page += '<script type="application/ld+json">'+json.dumps(product)+'</script>'
+        page += 'Promoção válida de 29/12/2026 a 11/01/2027'
+        page += '<span class="strike-through pwc-tile--price-dashed"><span class="value pwc-tile--price-value" content="7.49">14,99&euro;</span></span><span class="pwc-tile--price-primary">7<span class="decimalPrice">,49&euro;</span></span>'
+        args = (url,sku,image,date(2027,1,2),"2027-01-02T12:00:00Z")
+        offer = parse_offer(page,*args)
+        self.assertEqual((offer.normal_price,offer.promo_price,offer.valid_until),("14.99","7.49","2027-01-11"))
+        self.assertEqual(offer.locations[0]["city"],"Lisbon")
+        for bad in [page.replace("col_1500-392","col_1000-100"),page.replace('"price": "7.49"','"price": "9.99"'),
+                    page.replace("cima.jpg?sw=2000","outro.jpg?sw=2000"),page.replace('"priceCurrency": "EUR"','"priceCurrency": "USD"')]:
+            with self.assertRaises(ValueError):
+                parse_offer(bad,*args)
+        self.assertIsNone(parse_offer(page.replace("InStock","OutOfStock"),*args))
+        self.assertIsNone(parse_offer(page.replace("14,99","7,50"),*args))
+        self.assertIsNone(parse_offer(page,url,sku,image,date(2027,1,12),args[-1]))
+
+    def test_existing_valid_rows_preserved_without_refresh(self):
+        from datetime import date
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from .adapters.pt_continente import PtContinenteAdapter, BASE, LOCATIONS
+        from .models import CrawledOffer
+        a = PtContinenteAdapter()
+        old = CrawledOffer(id="continente-pt-1234567",catalog_id=a.catalog_id,retailer=a.retailer,country="PT",
+          product_name="Existing reviewed offer",normal_price="5",promo_price="4",currency="EUR",
+          image_url=BASE+"/example.jpg",source_url=BASE+"/example.html",observed_at="2026-12-29T12:00:00Z",
+          locations=LOCATIONS,valid_from="2026-12-29",valid_until="2027-01-10")
+        new = CrawledOffer(**{**old.__dict__,"id":"continente-pt-7654321","observed_at":"2027-01-02T12:00:00Z"})
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            g=root/"pretio/promos/highlights/global"
+            g.mkdir(parents=True)
+            (g/"PT.json").write_text(json.dumps({"items":[old.to_v2_dict()]}))
+            (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[{"id":a.catalog_id,"url":BASE+"/folhetos/","locations":[{"type":"country","country_code":"PT","country":"Portugal"}]}]}))
+            with patch("tooling.pretio_crawler.adapters.pt_continente._get",return_value="fixture"), patch("tooling.pretio_crawler.adapters.pt_continente.candidates",return_value=[("url","7654321","image")]), patch("tooling.pretio_crawler.adapters.pt_continente.sleep"), patch("tooling.pretio_crawler.adapters.pt_continente.parse_offer",return_value=new), patch("tooling.pretio_crawler.adapters.pt_continente._image_live",return_value=True):
+                self.assertEqual(a.fetch(root,date(2027,1,2)),[old,new])
