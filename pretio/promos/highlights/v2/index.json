@@ -1,20 +1,20 @@
 {
   "schema": "pretio.product_highlights.index.v3",
   "schema_version": 3,
-  "revision": "2027-01-01T07:59:23Z",
+  "revision": "2027-01-01T08:31:49Z",
   "countries": [
     {
       "code": "CH",
       "document_id": "CH",
-      "revision": "pretio-highlights-v2-CH-20261231T203859Z",
-      "sha256": "1555ec715ad5309a9fa3109acfa522e0322a44e4ecf95a74a9715b7d48423098",
+      "revision": "pretio-highlights-v2-CH-20270101T083149Z",
+      "sha256": "e820fe178473d070f985b7cd38b876dc57396dd2425cb0686ac8b4b35b17d33e",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/CH.json"
     },
     {
       "code": "CL",
       "document_id": "CL",
-      "revision": "pretio-highlights-v2-CL-20261231T203859Z",
-      "sha256": "5c0dfb5390dc0d70fcc867ad8b7d7581554b66607eee5e29032c02242bc7317d",
+      "revision": "pretio-highlights-v2-CL-20270101T083149Z",
+      "sha256": "ff1a82f20b2dfa55d99edb0ab187f7c84cb54d01d1fc57fcb64b70ce1475823e",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/CL.json"
     },
     {
@@ -27,29 +27,29 @@
     {
       "code": "ID",
       "document_id": "ID",
-      "revision": "pretio-highlights-v2-ID-20270101T075923Z",
-      "sha256": "e3a578fedef0a1807588701171ae73701f35b333a8ed0d4e32e2d27de40ea6f9",
+      "revision": "pretio-highlights-v2-ID-20270101T083149Z",
+      "sha256": "121f9d27a66f6e8e5ec3fd5b4a080ca42b8d01684ae2e683bb67548fc192ad97",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/ID.json"
     },
     {
       "code": "RS",
       "document_id": "RS",
-      "revision": "pretio-highlights-v2-RS-20261231T230126Z",
-      "sha256": "45651afd6c0fd9e0ffc5a8176ca8108fb19a8db7ca2b1f420c18f1c47cead27b",
+      "revision": "pretio-highlights-v2-RS-20270101T083149Z",
+      "sha256": "d266bfa41a7f5281fb9e0b6eeecf5abebe7420ec6a2e55f9501d45cad98af3a1",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/RS.json"
     },
     {
       "code": "US",
       "document_id": "US",
-      "revision": "pretio-highlights-v2-US-20261231T203859Z",
-      "sha256": "53f88d60d99435ad2e3daa515896ed4460cc0ed9142ef39e51f5cbe44f9de47f",
+      "revision": "pretio-highlights-v2-US-20270101T083149Z",
+      "sha256": "30f079e1ef68acb6040c9305ca02c28ff61cbd91f5d96bab704fa0925ea8fbbf",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/US.json"
     },
     {
       "code": "ZA",
       "document_id": "ZA",
-      "revision": "pretio-highlights-v2-ZA-20261231T203859Z",
-      "sha256": "903a2ac574f16c9492d5a3777149d81012488c8c6fe0150ea9964b08410b81d4",
+      "revision": "pretio-highlights-v2-ZA-20270101T083149Z",
+      "sha256": "60a76503f88eee0b46fb6849a3cbbfdde10a89bf4cd16a599976e8d6dc06b216",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/v2/ZA.json"
     }
   ]
