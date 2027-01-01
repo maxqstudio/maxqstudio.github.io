@@ -8,6 +8,7 @@ from .de_aldi_nord import DeAldiNordAdapter
 from .de_lidl import DeLidlAdapter
 from .es_bioshi import EsBioshiAdapter
 from .ec_tia import EcTiaAdapter
+from .ec_la_victoria import EcLaVictoriaAdapter
 from .pf_tahiti_pas_cher import PfTahitiPasCherAdapter
 from .my_cyk_penang import MyCykPenangAdapter
 from .my_exhealth import MyExHealthAdapter
@@ -58,6 +59,7 @@ ALL_ADAPTERS = [
     ClOhigginsAdapter(),
     EsBioshiAdapter(),
     EcTiaAdapter(),
+    EcLaVictoriaAdapter(),
     PfTahitiPasCherAdapter(),
     MyCykPenangAdapter(),
     MyExHealthAdapter(),
