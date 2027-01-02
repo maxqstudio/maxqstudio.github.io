@@ -35,6 +35,7 @@ from .ro_zed import RoZedAdapter
 from .ro_lorimer import RoLorimerAdapter
 from .na_beares import NaBearesAdapter
 from .na_highway_importers import NaHighwayImportersAdapter
+from .na_luxuryliving import NaLuxuryLivingAdapter
 from .in_moms_harvest import InMomsHarvestAdapter
 from .in_naki_store import InNakiStoreAdapter
 from .in_akkadi_roots import InAkkadiRootsAdapter
@@ -90,6 +91,7 @@ ALL_ADAPTERS = [
     RoLorimerAdapter(),
     NaBearesAdapter(),
     NaHighwayImportersAdapter(),
+    NaLuxuryLivingAdapter(),
     InAkkadiRootsAdapter(),
     InMomsHarvestAdapter(),
     InNakiStoreAdapter(),
