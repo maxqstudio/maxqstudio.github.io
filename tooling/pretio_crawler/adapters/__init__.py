@@ -51,6 +51,7 @@ from .id_dadalala import IdDadalalaAdapter
 from .id_tiptop import IdTipTopAdapter
 from .rs_biospajz import RsBiospajzAdapter
 from .us_micasa import UsMiCasaAdapter
+from .us_whole_natural import UsWholeNaturalAdapter
 from .ch_mahler import ChMahlerAdapter
 from .tr_guzel import TrGuzelAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
@@ -108,6 +109,7 @@ ALL_ADAPTERS = [
     make_rs_lidl_adapter(),
     RsBiospajzAdapter(),
     UsMiCasaAdapter(),
+    UsWholeNaturalAdapter(),
     ChMahlerAdapter(),
     TrGuzelAdapter(),
 ]
