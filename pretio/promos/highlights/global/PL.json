@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-4a9f3241adff7e328b4f23d9",
-  "generated_at": "2027-01-02T03:06:44Z",
+  "revision": "pretio-global-PL-155d5f8506bc7eb1a98b26bb",
+  "generated_at": "2027-01-02T03:34:25Z",
   "items": [
     {
       "id": "obs24-uchowanca-pl-42487",
@@ -94,6 +94,34 @@
           "city": "Dąbrowa Tarnowska"
         }
       ]
+    },
+    {
+      "id": "auchan-pl-00454181-20270102",
+      "catalog_id": "auchan-pl-warsaw-promotions",
+      "retailer": "Auchan",
+      "product_name": "Pomidory krojone w soku pomidorowym Auchan 400 g (online, min. 100 PLN; sprawdź adres dostawy)",
+      "normal_price": "2.99",
+      "promo_price": "2.00",
+      "currency": "PLN",
+      "image_url": "https://zakupy.auchan.pl/images-v3/91f3b8f0-9eaa-434b-8554-b0f1db433c99/d29d59ed-cc92-408a-8454-76808ba85372/1280x1280.webp",
+      "source_url": "https://zakupy.auchan.pl/products/pomidory-krojone-w-soku-pomidorowym-auchan-400-g/00454181",
+      "observed_at": "2027-01-02T03:34:25Z",
+      "brand": "Auchan",
+      "package_size": "400 g",
+      "valid_from": "2027-01-02",
+      "valid_until": "2027-01-13",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858787",
+          "province": "Mazovia",
+          "city_code": "geonames:756135",
+          "city": "Warsaw"
+        }
+      ],
+      "barcode": "5999086450180"
     }
   ]
 }
