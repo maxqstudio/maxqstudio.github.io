@@ -3,9 +3,53 @@
   "schema_version": 2,
   "country": "RS",
   "currency": "RSD",
-  "revision": "pretio-highlights-v2-RS-20270102T075404Z",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-highlights-v2-RS-20270102T160632Z",
+  "generated_at": "2027-01-02T16:06:32Z",
   "items": [
+    {
+      "id": "bioline-rs-9138",
+      "catalog_id": "bioline-rs-akcija",
+      "retailer": "Bioline",
+      "product_name": "Čoko smokvica Frutecco 200 g (online; dostava se obračunava)",
+      "normal_price": "250.00",
+      "promo_price": "229.99",
+      "currency": "RSD",
+      "image_url": "https://bioline.rs/wp-content/uploads/2026/12/9138.webp",
+      "source_url": "https://bioline.rs/p/coko-smokvica-frutecco-200-g/",
+      "observed_at": "2027-01-02T16:06:32Z",
+      "brand": "Frutecco",
+      "package_size": "200 g",
+      "valid_until": "2027-01-03",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
+    {
+      "id": "bioline-rs-8570",
+      "catalog_id": "bioline-rs-akcija",
+      "retailer": "Bioline",
+      "product_name": "Kikiriki pasta Bioland 1 kg (online; dostava se obračunava)",
+      "normal_price": "1050.00",
+      "promo_price": "849.99",
+      "currency": "RSD",
+      "image_url": "https://bioline.rs/wp-content/uploads/2025/11/kikiriki-1-kg.webp",
+      "source_url": "https://bioline.rs/p/kikiriki-pasta-1kg-bioland/",
+      "observed_at": "2027-01-02T16:06:32Z",
+      "brand": "Bioland",
+      "package_size": "1 kg",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
+    },
     {
       "id": "obs24-biospajz-2201040",
       "catalog_id": "bio-spajz-rs-akcije",
