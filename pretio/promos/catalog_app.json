@@ -143,7 +143,8 @@
     "electrojet.com.py",
     "www.electrojet.com.py",
     "groszekdt.pl",
-    "nonpesa.it"
+    "nonpesa.it",
+    "luxurylivingnamibia.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4239,8 +4240,30 @@
           "city": "Pozzuoli"
         }
       ]
+    },
+    {
+      "id": "luxury-living-na-sale",
+      "merchant": "Luxury Living Namibia",
+      "publisher": "Luxury Living Investments CC",
+      "title": "Luxury Living Namibia — Products on Sale",
+      "summary": "Official home furnishings sale, online in Namibia; current stock, delivery charges and conditions must be checked for the destination.",
+      "coverage_type": "national",
+      "coverage_label": "Namibia (online; check delivery)",
+      "content_type": "webview",
+      "url": "https://luxurylivingnamibia.com/sale/",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-02T04:59:20Z",
+      "sort_order": 1043,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T040347Z",
+  "catalog_revision": "pretio-catalog-20270102T045920Z",
   "schema_version": 2
 }

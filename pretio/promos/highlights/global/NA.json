@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-faadc0c4b692c8fe021b49f0",
-  "generated_at": "2027-01-01T20:59:23Z",
+  "revision": "pretio-global-NA-060d6441b2a50b0f67f33bd3",
+  "generated_at": "2027-01-02T04:59:21Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -116,6 +116,64 @@
           "country": "Namibia"
         }
       ]
+    },
+    {
+      "id": "obs24-luxuryliving-na-thrw263",
+      "catalog_id": "luxury-living-na-sale",
+      "retailer": "Luxury Living Namibia",
+      "product_name": "Amanda Biome Wild Dove Throw 200 × 230 cm (online; check delivery and stock)",
+      "normal_price": "1091.00",
+      "promo_price": "928.00",
+      "currency": "NAD",
+      "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2025/07/Wild-Dove.webp",
+      "source_url": "https://luxurylivingnamibia.com/product/amanda-wild-dove-throw/",
+      "observed_at": "2027-01-02T04:59:20Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-luxuryliving-na-mr015",
+      "catalog_id": "luxury-living-na-sale",
+      "retailer": "Luxury Living Namibia",
+      "product_name": "Lily Floating Box Mirror – Grey (online; check delivery and stock)",
+      "normal_price": "5825.00",
+      "promo_price": "4368.75",
+      "currency": "NAD",
+      "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2022/06/Mirror-Lily-Floating-Box1.jpg",
+      "source_url": "https://luxurylivingnamibia.com/product/lily-floating-box-grey/",
+      "observed_at": "2027-01-02T04:59:20Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ]
+    },
+    {
+      "id": "obs24-luxuryliving-na-bskt023",
+      "catalog_id": "luxury-living-na-sale",
+      "retailer": "Luxury Living Namibia",
+      "product_name": "Rafiki Basket Set – White Wash (set of 2) (online; check delivery and stock)",
+      "normal_price": "1935.00",
+      "promo_price": "1451.25",
+      "currency": "NAD",
+      "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2022/07/Basket-Rafiki-White-Wash.jpg",
+      "source_url": "https://luxurylivingnamibia.com/product/rafiki-basket-set-white-wash/",
+      "observed_at": "2027-01-02T04:59:20Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "NA",
+          "country": "Namibia"
+        }
+      ],
+      "pack_count": 2
     }
   ]
 }
