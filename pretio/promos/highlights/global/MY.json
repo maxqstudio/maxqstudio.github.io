@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-ef0bd9b23dce91445ebc003c",
-  "generated_at": "2027-01-02T13:28:40Z",
+  "revision": "pretio-global-MY-1e45326a53158116b7fc53fb",
+  "generated_at": "2027-01-02T14:34:57Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -283,7 +283,7 @@
       "currency": "MYR",
       "image_url": "https://www.furnituredirect.com.my/wp-content/uploads/2026/10/HOGAN-BEDSIDE-2.jpg",
       "source_url": "https://www.furnituredirect.com.my/product/hogan-1-drawer-bedside-table-white/",
-      "observed_at": "2027-01-02T13:28:05Z",
+      "observed_at": "2027-01-02T14:34:47Z",
       "brand": "ELVINA HOME",
       "locations": [
         {
@@ -389,7 +389,7 @@
       "currency": "MYR",
       "image_url": "https://www.furnituredirect.com.my/wp-content/uploads/2026/10/MYER-STOOL-6.jpg",
       "source_url": "https://www.furnituredirect.com.my/product/myer-29-swivel-bar-chair-black/",
-      "observed_at": "2027-01-02T13:28:05Z",
+      "observed_at": "2027-01-02T14:34:54Z",
       "brand": "NEXT",
       "locations": [
         {

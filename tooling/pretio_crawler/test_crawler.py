@@ -2997,3 +2997,33 @@ class ContinenteAdapterTests(unittest.TestCase):
             (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[{"id":a.catalog_id,"url":BASE+"/folhetos/","locations":[{"type":"country","country_code":"PT","country":"Portugal"}]}]}))
             with patch("tooling.pretio_crawler.adapters.pt_continente._get",return_value="fixture"), patch("tooling.pretio_crawler.adapters.pt_continente.candidates",return_value=[("url","7654321","image")]), patch("tooling.pretio_crawler.adapters.pt_continente.sleep"), patch("tooling.pretio_crawler.adapters.pt_continente.parse_offer",return_value=new), patch("tooling.pretio_crawler.adapters.pt_continente._image_live",return_value=True):
                 self.assertEqual(a.fetch(root,date(2027,1,2)),[old,new])
+
+
+class FurnitureDirectAdapterTests(unittest.TestCase):
+    def test_clearance_prices_identity_and_delivery(self):
+        from .adapters.my_furniture_direct import MyFurnitureDirectAdapter, BASE, REVIEWED, REGIONS
+        a = MyFurnitureDirectAdapter()
+        for ident,(slug,sku,name,brand,filename,label) in REVIEWED.items():
+            pdp=BASE+"/product/"+slug+"/"
+            image=BASE+"/wp-content/uploads/2026/10/"+filename
+            prices='<del aria-hidden="true"><bdi>RM&nbsp;132.00</bdi></del><ins aria-hidden="true"><bdi>RM&nbsp;65.00</bdi></ins>'
+            listing=f'<div class="wd-product wd-col instock sale purchasable product-type-simple product_cat-stock-clearance" data-id="{ident}"><a href="{pdp}" data-product_sku="{sku}"></a><span class="price">{prices}</span></div>'
+            offer={"url":pdp,"seller":{"@id":BASE+"/#organization"},"availability":"https://schema.org/InStock",
+                "priceSpecification":[{"@type":"UnitPriceSpecification","price":"65.00","priceCurrency":"MYR"},
+                    {"@type":"UnitPriceSpecification","price":"132.00","priceCurrency":"MYR","priceType":"https://schema.org/ListPrice"}],
+                "shippingDetails":[{"shippingDestination":[{"@type":"DefinedRegion","addressCountry":"MY","addressRegion":region}]} for region in sorted(REGIONS)]}
+            product={"@type":"Product","name":name,"sku":sku,"url":pdp,"brand":{"name":brand},"image":{"@id":pdp+"#primaryimage"},"offers":[offer]}
+            def page(obj):
+                return '<script type="application/ld+json">'+json.dumps({"@graph":[obj,{"@id":pdp+"#primaryimage","url":image,"contentUrl":image}]})+'</script>'+f'<p class="price">{prices}</p><p class="stock in-stock">2 in stock</p><button type="submit" name="add-to-cart" value="{ident}" class="single_add_to_cart_button button alt">Add to cart</button>'
+            loc=[{"type":"province","country_code":"MY","country":"Malaysia","province":"Selangor","province_code":"geonames:1733037"}]
+            args=(ident,loc,"2027-01-02T14:00:00Z")
+            row=a.parse(listing,page(product),*args)
+            self.assertEqual((row.id,row.normal_price,row.promo_price,row.locations,row.product_name),("obs24-furniture-direct-my-"+ident,"132.00","65.00",loc,label))
+            self.assertFalse(row.is_countrywide)
+            self.assertIsNone(a.parse("",page(product),*args))
+            self.assertIsNone(a.parse(listing,page(product).replace("2 in stock","0 in stock"),*args))
+            for bad in [dict(offer, shippingDetails=offer["shippingDetails"][:-1]),dict(offer,seller={"@id":"https://other.example"}),dict(offer,priceSpecification=[offer["priceSpecification"][0],dict(offer["priceSpecification"][1],priceType="MSRP")]),dict(offer,priceSpecification=[dict(offer["priceSpecification"][0],price="66.00"),offer["priceSpecification"][1]])]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,page(dict(product,offers=[bad])),*args)
+            with self.assertRaises(ValueError):
+                a.parse(listing,page(product).replace("RM&nbsp;65.00","RM&nbsp;66.00"),*args)
