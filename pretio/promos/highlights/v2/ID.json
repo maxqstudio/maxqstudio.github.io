@@ -3,9 +3,29 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-highlights-v2-ID-20270102T075404Z",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-highlights-v2-ID-20270102T145930Z",
+  "generated_at": "2027-01-02T14:59:30Z",
   "items": [
+    {
+      "id": "obs24-arumah-id-11297",
+      "catalog_id": "arumah-id-promotions",
+      "retailer": "A RUMAH Furniture",
+      "product_name": "Meja Kopi Kayu Solid AFC-3001 (meja saja; online; konfirmasi ongkir)",
+      "normal_price": "3290000",
+      "promo_price": "1974000",
+      "currency": "IDR",
+      "image_url": "https://arumahfurniture.com/wp-content/uploads/2026/10/AFC-3001-angle-680.webp",
+      "source_url": "https://arumahfurniture.com/shop/meja-kopi-buffet-tv-red-sun-art-6002-afc-3001/",
+      "observed_at": "2027-01-02T14:59:30Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ],
+      "variant": "Coffee Table"
+    },
     {
       "id": "obs24-dadalala-id-493",
       "catalog_id": "dadalala-id-katalog",
