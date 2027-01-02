@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "EC",
   "currency": "USD",
-  "revision": "pretio-global-EC-d001889178167007b706f678",
-  "generated_at": "2027-01-01T20:59:23Z",
+  "revision": "pretio-global-EC-d7659b982d16615accda207f",
+  "generated_at": "2027-01-02T07:54:04Z",
   "items": [
     {
       "id": "tia-ec-oferwow-134618000",
@@ -16,7 +16,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/f/g/fg71.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/amoladora-4-1-2-800w-furius-ref-fg71-134618000.html",
-      "observed_at": "2027-01-01T20:54:20Z",
+      "observed_at": "2027-01-02T07:48:09Z",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-10",
       "locations": [
@@ -37,7 +37,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_139096000-1.png_1739914652246.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/afeitadora-corporal-para-ducha-phillips-ref-0515-139096000.html",
-      "observed_at": "2027-01-01T20:54:21Z",
+      "observed_at": "2027-01-02T07:48:07Z",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-10",
       "locations": [
@@ -58,7 +58,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_151983002_1_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
       "source_url": "https://www.tia.com.ec/celular-redmi-a5-4gb-128gb-xiaomi-azul-151983002.html",
-      "observed_at": "2027-01-01T20:54:20Z",
+      "observed_at": "2027-01-02T07:48:10Z",
       "locations": [
         {
           "country": "Ecuador",
@@ -77,7 +77,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_152922001_1.jpeg_1757450420734.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/armario-3-puertas-2-cajones-el-bosque-fit-3-2-cafe-152922001.html",
-      "observed_at": "2027-01-01T20:54:20Z",
+      "observed_at": "2027-01-02T07:48:10Z",
       "valid_from": "2026-12-28",
       "valid_until": "2027-01-10",
       "locations": [
@@ -98,7 +98,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/m/s/ms_154849000_1.jpeg?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds",
       "source_url": "https://www.tia.com.ec/televisor-40-android-14-fhd-house-tv-ref-0030-154849000.html",
-      "observed_at": "2027-01-01T20:54:22Z",
+      "observed_at": "2027-01-02T07:48:12Z",
       "locations": [
         {
           "country": "Ecuador",
@@ -117,7 +117,7 @@
       "currency": "USD",
       "image_url": "https://www.tia.com.ec/media/catalog/product/a/c/ac_indurama_completo.png?width=265&height=265&canvas=265,265&optimize=medium&bg-color=255,255,255&fit=bounds&format=jpeg",
       "source_url": "https://www.tia.com.ec/aire-acondicionado-12000-btu-inverter-indurama-ref-3595-155084000.html",
-      "observed_at": "2027-01-01T20:54:22Z",
+      "observed_at": "2027-01-02T07:48:10Z",
       "locations": [
         {
           "country": "Ecuador",
@@ -136,7 +136,7 @@
       "currency": "USD",
       "image_url": "https://lavictoria.ec/wp-content/uploads/2026/06/BASE-PORTATIL-PEQUENA-PARA-PROYECTOR-WBBA02-WANBO-1.jpg",
       "source_url": "https://lavictoria.ec/producto/base-portatil-pequena-para-proyector-wbba02-wanbo/",
-      "observed_at": "2027-01-01T20:54:33Z",
+      "observed_at": "2027-01-02T07:48:20Z",
       "brand": "WANBO",
       "locations": [
         {
