@@ -150,7 +150,8 @@
     "www.wholeandnatural.com",
     "mazmoon.app",
     "mandauefoam.ph",
-    "www.aredo.ch"
+    "www.aredo.ch",
+    "www.furnituredirect.com.my"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4509,8 +4510,116 @@
           "country": "Switzerland"
         }
       ]
+    },
+    {
+      "id": "furniture-direct-my-peninsular-clearance",
+      "merchant": "Furniture Direct",
+      "publisher": "Home Direct Group Sdn Bhd",
+      "title": "Furniture Direct — Stock Clearance",
+      "summary": "Official online-only furniture clearance in Peninsular Malaysia (13 listed delivery regions). Shipping and assembly charges may apply; stock varies.",
+      "coverage_type": "national",
+      "coverage_label": "Peninsular Malaysia (online)",
+      "content_type": "webview",
+      "url": "https://www.furnituredirect.com.my/product-category/stock-clearance/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T13:28:05Z",
+      "status": "active",
+      "sort_order": 1068,
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733035",
+          "province": "Melaka"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733036",
+          "province": "Terengganu"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733037",
+          "province": "Selangor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733040",
+          "province": "Perlis"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733041",
+          "province": "Perak"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733042",
+          "province": "Pahang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733043",
+          "province": "Negeri Sembilan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733044",
+          "province": "Kelantan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733046",
+          "province": "Kuala Lumpur"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733048",
+          "province": "Kedah"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733049",
+          "province": "Johor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1996552",
+          "province": "Putrajaya"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T122937Z",
+  "catalog_revision": "pretio-catalog-20270102T132805Z",
   "schema_version": 2
 }
