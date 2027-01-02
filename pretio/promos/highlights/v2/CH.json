@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CH",
   "currency": "CHF",
-  "revision": "pretio-highlights-v2-CH-20270102T123007Z",
-  "generated_at": "2027-01-02T12:30:07Z",
+  "revision": "pretio-highlights-v2-CH-20270102T130133Z",
+  "generated_at": "2027-01-02T13:01:33Z",
   "items": [
     {
       "id": "obs24-aredo-ch-47675",
@@ -16,7 +16,7 @@
       "currency": "CHF",
       "image_url": "https://www.aredo.ch/cdn/shop/files/BC_Upload_87b0705b-ef32-4ef2-bafa-fc2c33e52331_1024x1024.jpg?v=1771707929",
       "source_url": "https://www.aredo.ch/products/esstisch-saloon-160-200cm-ausziehbar-eiche-timber-look-keramikplatte-travertin",
-      "observed_at": "2027-01-02T12:29:37Z",
+      "observed_at": "2027-01-02T13:01:31Z",
       "brand": "Aredo",
       "locations": [
         {

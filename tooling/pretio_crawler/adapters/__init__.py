@@ -56,6 +56,7 @@ from .rs_biospajz import RsBiospajzAdapter
 from .us_micasa import UsMiCasaAdapter
 from .us_whole_natural import UsWholeNaturalAdapter
 from .ch_mahler import ChMahlerAdapter
+from .ch_aredo import ChAredoAdapter
 from .tr_guzel import TrGuzelAdapter
 from .lidl_schwarz import make_ch_lidl_adapter, make_rs_lidl_adapter
 
@@ -117,6 +118,7 @@ ALL_ADAPTERS = [
     UsMiCasaAdapter(),
     UsWholeNaturalAdapter(),
     ChMahlerAdapter(),
+    ChAredoAdapter(),
     TrGuzelAdapter(),
 ]
 
