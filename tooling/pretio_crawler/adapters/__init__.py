@@ -13,6 +13,7 @@ from .ec_la_victoria import EcLaVictoriaAdapter
 from .pf_tahiti_pas_cher import PfTahitiPasCherAdapter
 from .my_cyk_penang import MyCykPenangAdapter
 from .my_exhealth import MyExHealthAdapter
+from .my_furniture_direct import MyFurnitureDirectAdapter
 from .mm_myzaay import MmMyzaayAdapter
 from .iq_home1raq import IqHome1raqAdapter
 from .iq_mazmoon import IqMazmoonAdapter
@@ -76,6 +77,7 @@ ALL_ADAPTERS = [
     PfTahitiPasCherAdapter(),
     MyCykPenangAdapter(),
     MyExHealthAdapter(),
+    MyFurnitureDirectAdapter(),
     MmMyzaayAdapter(),
     IqHome1raqAdapter(),
     IqMazmoonAdapter(),
