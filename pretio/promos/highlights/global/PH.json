@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-54033c1075c6f8ffd657695b",
-  "generated_at": "2027-01-02T11:29:03Z",
+  "revision": "pretio-global-PH-f13022cf32c9cf27b0f408b9",
+  "generated_at": "2027-01-02T12:01:56Z",
   "items": [
     {
       "id": "obs24-iloilo-ph-258690",
@@ -154,7 +154,7 @@
       "currency": "PHP",
       "image_url": "https://mandauefoam.ph/cdn/shop/files/mandaue-foam-brighton-budget-sofa-bed-beige-1151819580.png?v=1760859961&width=1024",
       "source_url": "https://mandauefoam.ph/products/brighton-budget-sofa-bed?variant=43488627654834",
-      "observed_at": "2027-01-02T11:28:14Z",
+      "observed_at": "2027-01-02T12:01:53Z",
       "locations": [
         {
           "type": "province",

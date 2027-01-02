@@ -37,6 +37,43 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_mandaue_foam_exact_variant_price_and_regional_stock(self):
+        from .adapters.ph_mandaue_foam import PhMandaueFoamAdapter, BASE, SLUG, NAME, PDP, IMAGE, VARIANT
+        a = PhMandaueFoamAdapter()
+        prices = ('<sale-price class="text-on-sale"><span class="sr-only">Sale price</span>₱8,890.00</sale-price>'
+                  '<compare-at-price><span class="sr-only">Regular price</span>₱12,700.00</compare-at-price>')
+        listing = (f'<product-card handle="{SLUG}"><a href="/products/{SLUG}" class="bold" data-instant>{NAME}</a>'
+                   + prices + '</product-card>')
+        p = {"@type": "Product", "name": NAME, "url": BASE+"/products/"+SLUG,
+             "image": {"url":IMAGE,"name":"#color_Beige"},
+             "offers":[{"name":"Beige","sku":"79623","url":PDP,"priceCurrency":"PHP",
+                        "price":8890,"availability":"https://schema.org/InStock",
+                        "priceValidUntil":"2027-01-12"}]}
+        detail = ('<script type="application/ld+json">'+json.dumps(p)+'</script>'
+                  + '<price-list>'+prices.replace('<sale-price ', '<sale-price form="product-form-2040258625651-template--12__main" ')+ '</price-list>'
+                  + f'<div class="warehouse-list__variant" data-variant-id="{VARIANT}">'
+                  + '<p class="warehouse-list__item">Metro Manila Area:<span class="warehouse-list__status warehouse-list__status--in-stock">In stock</span></p></div>'
+                  + f'<input name="id" value="{VARIANT}"><button type="submit">Add to cart</button>')
+        loc = canonical_province_locations(REPO_ROOT, "PH", ["geonames:7521311"])
+        parse = lambda l,d: a.parse(l,d,loc,"2027-01-02T12:00:00Z")
+        result = parse(listing,detail)
+        self.assertEqual((result.normal_price,result.promo_price),("12700.00","8890.00"))
+        self.assertEqual(result.locations,loc)
+        self.assertIsNone(result.valid_until)
+        self.assertIsNone(parse("", detail))
+        self.assertIsNone(parse(listing, detail.replace("InStock","OutOfStock")))
+        self.assertIsNone(parse(listing, detail.replace("status--in-stock","status--out-of-stock").replace(">In stock<",">Out of stock<")))
+        for bad in (detail.replace("₱8,890.00","₱8,990.00"),
+                    detail.replace(IMAGE,"https://example.com/p.png"),
+                    detail.replace('"PHP"','"USD"'),
+                    detail.replace('"79623"','"79622"'),
+                    detail.replace("Metro Manila Area","Cebu Area"),
+                    detail.replace('data-variant-id=', 'hidden data-variant-id=')):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+
     def test_mazmoon_exact_listing_pdp_scope_and_stock(self):
         from .adapters.iq_mazmoon import IqMazmoonAdapter, REVIEWED, BASE, CDN
         a=IqMazmoonAdapter(); row=REVIEWED[0]

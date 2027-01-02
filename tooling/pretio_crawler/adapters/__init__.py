@@ -21,6 +21,7 @@ from .py_farmacenter import PyFarmacenterAdapter
 from .py_electrojet import PyElectrojetAdapter
 from .py_innogar import PyInnogarAdapter
 from .ph_iloilo import PhIloiloAdapter
+from .ph_mandaue_foam import PhMandaueFoamAdapter
 from .pt_continente import PtContinenteAdapter
 from .ph_southstar import PhSouthstarAdapter
 from .sg_straits_market import SgStraitsMarketAdapter
@@ -82,6 +83,7 @@ ALL_ADAPTERS = [
     PyElectrojetAdapter(),
     PyInnogarAdapter(),
     PhIloiloAdapter(),
+    PhMandaueFoamAdapter(),
     PtContinenteAdapter(),
     PhSouthstarAdapter(),
     SgStraitsMarketAdapter(),
