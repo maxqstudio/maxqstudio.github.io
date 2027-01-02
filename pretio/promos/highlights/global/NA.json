@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "NA",
   "currency": "NAD",
-  "revision": "pretio-global-NA-060d6441b2a50b0f67f33bd3",
-  "generated_at": "2027-01-02T04:59:21Z",
+  "revision": "pretio-global-NA-fa72d93d7e42ba01273f43a1",
+  "generated_at": "2027-01-02T05:33:19Z",
   "items": [
     {
       "id": "obs24-beares-na-711408",
@@ -127,7 +127,7 @@
       "currency": "NAD",
       "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2025/07/Wild-Dove.webp",
       "source_url": "https://luxurylivingnamibia.com/product/amanda-wild-dove-throw/",
-      "observed_at": "2027-01-02T04:59:20Z",
+      "observed_at": "2027-01-02T05:33:05Z",
       "locations": [
         {
           "type": "country",
@@ -146,7 +146,7 @@
       "currency": "NAD",
       "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2022/06/Mirror-Lily-Floating-Box1.jpg",
       "source_url": "https://luxurylivingnamibia.com/product/lily-floating-box-grey/",
-      "observed_at": "2027-01-02T04:59:20Z",
+      "observed_at": "2027-01-02T05:33:10Z",
       "locations": [
         {
           "type": "country",
@@ -165,7 +165,7 @@
       "currency": "NAD",
       "image_url": "https://luxurylivingnamibia.com/wp-content/uploads/2022/07/Basket-Rafiki-White-Wash.jpg",
       "source_url": "https://luxurylivingnamibia.com/product/rafiki-basket-set-white-wash/",
-      "observed_at": "2027-01-02T04:59:20Z",
+      "observed_at": "2027-01-02T05:33:16Z",
       "locations": [
         {
           "type": "country",

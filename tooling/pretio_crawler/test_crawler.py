@@ -175,6 +175,40 @@ class CrawlerAdapterTests(unittest.TestCase):
                                detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
             self.assertEqual(discounted.normal_price, "2.99")
 
+    def test_luxuryliving_exact_catalog_sku_price_and_stock(self):
+        import json
+        from tooling.pretio_crawler.adapters.na_luxuryliving import NaLuxuryLivingAdapter, REVIEWED, BASE
+        a=NaLuxuryLivingAdapter()
+        prices='<del>1091</del><span>Original price was: N&#036;&nbsp;1,091.00.</span><ins>928</ins><span>Current price is: N&#036;&nbsp;928.00.</span>'
+        for row in REVIEWED:
+            sku,pid,slug,title,label,img,count=row
+            url=BASE+"/product/"+slug+"/"
+            image=BASE+"/wp-content/uploads/"+img
+            listing=(f'<li class="product type-product post-{pid} instock sale purchasable product-type-simple">'
+                     f'<a href="{url}" data-product_id="{pid}" data-product_sku="{sku}">Add to cart</a>{prices}</li>')
+            product={"@type":"Product","name":title,"sku":sku,"url":url,"@id":url+"#product","image":image,
+                     "description":"Set of 2 baskets." if count==2 else title,
+                     "offers":[{"@type":"Offer","url":url,"seller":{"@type":"Organization","name":a.retailer,"url":BASE},
+                     "availability":"http://schema.org/InStock","priceValidUntil":"2028-12-31",
+                     "priceSpecification":[{"@type":"UnitPriceSpecification","price":"928.00","priceCurrency":"NAD","valueAddedTaxIncluded":True},
+                     {"@type":"UnitPriceSpecification","price":"1091.00","priceCurrency":"NAD","valueAddedTaxIncluded":True,"priceType":"https://schema.org/ListPrice"}]}]}
+            detail=(f'<script type="application/ld+json">{json.dumps(product)}</script><p class="price">{prices}</p>'
+                    f'<p class="stock in-stock">2 in stock</p><button name="add-to-cart" value="{pid}" class="single_add_to_cart_button button alt">Add</button>')
+            parse=lambda l,d:a.parse(l,d,row,"2027-01-02T05:31:00Z")
+            item=parse(listing,detail)
+            self.assertEqual((item.normal_price,item.promo_price),("1091.00","928.00"))
+            self.assertIsNone(item.valid_until)
+            self.assertEqual(item.pack_count,count)
+            self.assertTrue(item.is_countrywide)
+            for bad in (detail.replace("InStock","OutOfStock"),detail.replace("2 in stock","0 in stock"),detail.replace("NAD","USD"),
+                        detail.replace(image,"https://other.example/img.jpg"),detail.replace("928.00","929.00",1)):
+                with self.assertRaises(ValueError):
+                    parse(listing,bad)
+            for bad in (listing.replace("instock","outofstock"),listing.replace(f'data-product_sku="{sku}"','data-product_sku="wrong"'),listing+listing,
+                        listing.replace("928.00","929.00")):
+                with self.assertRaises(ValueError):
+                    parse(bad,detail)
+
     def test_nonpesa_exact_city_products_prices_end_and_stock(self):
         from datetime import date
         from tooling.pretio_crawler.adapters.it_nonpesa import ItNonpesaAdapter, REVIEWED, BASE
