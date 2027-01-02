@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "EG",
   "currency": "EGP",
-  "revision": "pretio-global-EG-20261225T110552Z",
-  "generated_at": "2026-12-25T11:05:52Z",
+  "revision": "pretio-global-EG-b39669313ebb1ea848a4593d",
+  "generated_at": "2027-01-02T07:01:17Z",
   "items": [
     {
       "catalog_id": "spinneys-eg-weekly-deals",
@@ -135,6 +135,26 @@
       "image_url": "https://mcprod.spinneys-egypt.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/u/n/untitled_design_49_.png?width=250&format=webp",
       "valid_from": "2026-12-21",
       "valid_until": "2027-01-04"
+    },
+    {
+      "id": "obs24-lmtd-eg-bubble-pots-grey",
+      "catalog_id": "lmtd-eg-sale",
+      "retailer": "LMTD EG",
+      "product_name": "Bubble Pot 18 × 16 cm (Grey; other colors pictured; check stock and delivery)",
+      "normal_price": "650.00",
+      "promo_price": "520.00",
+      "currency": "EGP",
+      "image_url": "https://static.wixstatic.com/media/fa78fe_b720a709a2374de9a8eb57950eb7b73d~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
+      "source_url": "https://www.lmtdeg.com/product-page/bubble-pots",
+      "observed_at": "2027-01-02T07:01:04Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EG",
+          "country": "Egypt"
+        }
+      ],
+      "variant": "Grey"
     }
   ]
 }
