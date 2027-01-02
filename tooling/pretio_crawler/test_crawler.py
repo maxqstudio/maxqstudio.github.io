@@ -37,6 +37,22 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_continente_rotating_listing_linked_brand_fallback(self):
+        from .adapters.pt_continente import BASE, BRAND_LISTING, discover_candidates
+        sku = "8585600"
+        url = BASE + "/produto/tabua-puzzle-com-4-pecas-bambu-bazarao-" + sku + ".html"
+        image = BASE + "/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwf5df0c53/images/col/858/" + sku + "-frente.jpg?sw=280&sh=280"
+        card = f'<a href="{url}"><img src="{image}"></a>'
+        with patch("tooling.pretio_crawler.adapters.pt_continente._get", return_value=card) as get, patch("tooling.pretio_crawler.adapters.pt_continente.sleep"):
+            self.assertEqual(discover_candidates(f'<a href="{BRAND_LISTING}">Bazarão</a>'), [(url, sku, image)])
+            get.assert_called_once_with(BRAND_LISTING, 5_000_000)
+            get.reset_mock()
+            self.assertEqual(discover_candidates(card), [(url, sku, image)])
+            get.assert_not_called()
+            with self.assertRaises(ValueError):
+                discover_candidates('<a href="https://example.org/">Bazarão</a>')
+            get.assert_not_called()
+
     def test_lmtd_egypt_exact_grey_variant(self):
         from tooling.pretio_crawler.adapters.eg_lmtd import EgLmtdAdapter, URL, IMAGE, BASE, VARIANT_ID
         a = EgLmtdAdapter()

@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-3ec48e0b64835219f0a6ba77",
-  "generated_at": "2027-01-02T00:45:53Z",
+  "revision": "pretio-global-PT-8139d8764d90d9296eb24546",
+  "generated_at": "2027-01-02T08:02:12Z",
   "items": [
     {
       "id": "lidl-pt-11036284-20261228",
@@ -385,6 +385,136 @@
       "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw02641102/images/col/812/8124172-frente.jpg?sw=280&sh=280",
       "source_url": "https://www.continente.pt/produto/difusor-de-aromas-led-100ml-com-4-aromas-bazarao-8124172.html",
       "observed_at": "2027-01-01T23:31:54Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8585600",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Tábua Puzzle com 4 Peças Bambu Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "12.99",
+      "promo_price": "6.49",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwf5df0c53/images/col/858/8585600-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/tabua-puzzle-com-4-pecas-bambu-bazarao-8585600.html",
+      "observed_at": "2027-01-02T08:01:39Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8584796",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Mala Dobrável Tábua de Aperitivos com Facas Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "19.99",
+      "promo_price": "9.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwd16a7fa2/images/col/858/8584796-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/mala-dobravel-tabua-de-aperitivos-com-facas-bazarao-8584796.html",
+      "observed_at": "2027-01-02T08:01:46Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8401125",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Desumidificador 240W 10L Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "99.99",
+      "promo_price": "49.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw6d077b6c/images/col/840/8401125-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/desumidificador-240w-10l-bazarao-8401125.html",
+      "observed_at": "2027-01-02T08:01:55Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8033956",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Fritadeira sem Óleo Dupla 4,5L e 4,5L Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "99.99",
+      "promo_price": "49.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw7de49ec0/images/col/803/8033956-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/fritadeira-sem-oleo-dupla-45l-e-45l-bazarao-8033956.html",
+      "observed_at": "2027-01-02T08:02:01Z",
+      "brand": "Bazarão",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-11",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PT",
+          "country": "Portugal",
+          "province_code": "geonames:2267056",
+          "province": "Lisbon",
+          "city_code": "geonames:2267057",
+          "city": "Lisbon"
+        }
+      ]
+    },
+    {
+      "id": "continente-pt-8170626",
+      "catalog_id": "continente-pt-country",
+      "retailer": "Continente",
+      "product_name": "Fritadeira Dupla sem Óleo 8,5L Bazarão (online, 1500-392 Lisboa; mínimo de compra)",
+      "normal_price": "89.99",
+      "promo_price": "44.99",
+      "currency": "EUR",
+      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dwcc528f25/images/col/817/8170626-frente.jpg?sw=280&sh=280",
+      "source_url": "https://www.continente.pt/produto/fritadeira-dupla-sem-oleo-85l-bazarao-8170626.html",
+      "observed_at": "2027-01-02T08:02:07Z",
       "brand": "Bazarão",
       "valid_from": "2026-12-29",
       "valid_until": "2027-01-11",

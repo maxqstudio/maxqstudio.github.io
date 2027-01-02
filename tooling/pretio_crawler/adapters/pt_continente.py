@@ -15,6 +15,7 @@ from ..models import CrawledOffer, USER_AGENT, utc_now_iso
 BASE = "https://www.continente.pt"
 LISTING = BASE + "/oportunidades/"
 CATALOG_URL = BASE + "/folhetos/"
+BRAND_LISTING = BASE + "/casa-e-jardim/bazarao/"
 PDP = re.compile(re.escape(BASE) + r"/produto/[a-z0-9-]+-([0-9]{7})\.html")
 IMAGE = re.compile(re.escape(BASE) + r"/dw/image/v2/BDVS_PRD/on/demandware\.static/-/Sites-col-master-catalog/default/dw[0-9a-f]+/images/col/[0-9]{3}/([0-9]{7})-[a-z0-9-]+\.jpg\?sw=280&sh=280")
 LOCATIONS = [{"type":"city","country_code":"PT","country":"Portugal",
@@ -67,6 +68,22 @@ def candidates(page):
         exact = [i for i in images if IMAGE.fullmatch(i) and IMAGE.fullmatch(i).group(1) == sku]
         if len(exact) == 1:
             yield url, sku, exact[0]
+
+
+def discover_candidates(page):
+    """Use the linked official brand category when rotating opportunity cards disappear."""
+    try:
+        reviewed = list(candidates(page))
+    except ValueError as exc:
+        if str(exc) != "Continente listing missing Bazarão products":
+            raise
+        reviewed = []
+    if reviewed:
+        return reviewed
+    if f'href="{BRAND_LISTING}"' not in unescape(page):
+        raise ValueError("Continente brand category is not linked")
+    sleep(1)
+    return list(candidates(_get(BRAND_LISTING, 5_000_000)))
 
 
 def parse_offer(page, url, sku, image, today, observed):
@@ -130,7 +147,7 @@ class PtContinenteAdapter:
         old = json.loads((root/"pretio/promos/highlights/global/PT.json").read_bytes())["items"]
         old = {r["id"]: CrawledOffer(country="PT", **r) for r in old
                if r["catalog_id"] == self.catalog_id and (r.get("valid_until") or "") >= today.isoformat()}
-        reviewed = list(candidates(_get(LISTING, 5_000_000)))
+        reviewed = discover_candidates(_get(LISTING, 5_000_000))
         fresh = {}
         for url, sku, image in reviewed:
             sleep(1)
