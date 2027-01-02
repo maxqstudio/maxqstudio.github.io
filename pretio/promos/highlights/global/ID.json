@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ID",
   "currency": "IDR",
-  "revision": "pretio-global-ID-800ad3c2b86efca970a9fad6",
-  "generated_at": "2027-01-02T14:59:30Z",
+  "revision": "pretio-global-ID-b06f437fd975181c52c8659b",
+  "generated_at": "2027-01-02T15:29:00Z",
   "items": [
     {
       "id": "obs24-arumah-id-11297",
@@ -16,7 +16,7 @@
       "currency": "IDR",
       "image_url": "https://arumahfurniture.com/wp-content/uploads/2026/10/AFC-3001-angle-680.webp",
       "source_url": "https://arumahfurniture.com/shop/meja-kopi-buffet-tv-red-sun-art-6002-afc-3001/",
-      "observed_at": "2027-01-02T14:59:30Z",
+      "observed_at": "2027-01-02T15:28:58Z",
       "locations": [
         {
           "type": "country",

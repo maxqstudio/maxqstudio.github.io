@@ -3027,3 +3027,32 @@ class FurnitureDirectAdapterTests(unittest.TestCase):
                     a.parse(listing,page(dict(product,offers=[bad])),*args)
             with self.assertRaises(ValueError):
                 a.parse(listing,page(product).replace("RM&nbsp;65.00","RM&nbsp;66.00"),*args)
+
+
+class ArumahAdapterTests(unittest.TestCase):
+    def test_single_coffee_table_variant_and_visible_prices(self):
+        from .adapters.id_arumah import IdArumahAdapter,BASE,PDP,IMAGE,NAME,ITEM
+        a=IdArumahAdapter()
+        price='<del aria-hidden="true"><bdi>Rp3.290.000</bdi></del><ins aria-hidden="true"><bdi>Rp1.974.000</bdi></ins>'
+        listing=f'<li class="product post-11282 instock sale purchasable product-type-variable"><a href="{PDP}"><img src="{IMAGE}">{NAME}</a><span class="price">{price}</span></li>'
+        v={"variation_id":11297,"sku":"AFC 3001","attributes":{"attribute_type":"Coffe Table"},"image_id":11287,
+           "is_in_stock":True,"is_purchasable":True,"variation_is_active":True,"variation_is_visible":True,
+           "backorders_allowed":False,"display_regular_price":3290000,"display_price":1974000}
+        offer={"url":PDP,"priceCurrency":"IDR","price":"1974000","seller":{"name":"A RUMAH Furniture","url":BASE},
+           "availability":"https://schema.org/InStock","priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"IDR","price":"1974000"}]}
+        p={"@type":"Product","name":NAME,"url":PDP,"sku":11282,"image":IMAGE,"offers":[offer]}
+        def page(obj=p,variations=None):
+            if variations is None: variations=[v]
+            return ('<script type="application/ld+json">'+json.dumps({"@graph":[obj]})+'</script>'
+                    f'<form class="variations_form cart" action="{PDP}" data-product_id="11282" data-product_variations=\'{json.dumps(variations)}\'>'
+                    f'<div class="price arumah-price-card">{price}</div><div class="arumah-shipping-row"><span>Pengiriman</span><div><b>Indonesia</b></div></div>')
+        loc=[{"type":"country","country_code":"ID","country":"Indonesia"}]
+        args=(loc,"2027-01-02T15:28:00Z")
+        row=a.parse(listing,page(),*args)
+        self.assertEqual((row.id,row.normal_price,row.promo_price,row.variant,row.locations),(ITEM,"3290000","1974000","Coffee Table",loc))
+        self.assertIsNone(row.valid_until)
+        self.assertIsNone(a.parse("",page(),*args))
+        self.assertIsNone(a.parse(listing,page(variations=[dict(v,is_in_stock=False)]),*args))
+        for detail in [page(variations=[dict(v,sku="wrong")]),page(variations=[dict(v,display_regular_price=3300000)]),page(variations=[v,v]),page(dict(p,image="https://other.example/img.jpg")),page(dict(p,offers=[dict(offer,price="1975000")])),page().replace("<b>Indonesia</b>","<b>Other</b>"),page().replace("Rp1.974.000","Rp1.975.000")]:
+            with self.assertRaises(ValueError):
+                a.parse(listing,detail,*args)
