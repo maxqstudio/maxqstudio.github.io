@@ -11,14 +11,14 @@
       "currency": "USD",
       "image_url": "https://cdn11.bigcommerce.com/s-cw1rp75/images/stencil/1280x1280/products/4859/12821/BackgroundEraser_20240707_190154679__70834.1798424261.jpg?c=2",
       "source_url": "https://www.wholeandnatural.com/shibolim-salted-caramel-chocolate-rice-cake-crisps-pack-of-4/",
-      "observed_at": "2027-01-02T09:58:09Z",
+      "observed_at": "2027-01-02T10:00:21Z",
       "brand": "Shibolim",
       "package_size": "4 x 1.14 oz"
     }
   ],
-  "generated_at": "2027-01-02T09:58:10Z",
+  "generated_at": "2027-01-02T10:00:36Z",
   "currency": "USD",
   "schema": "pretio.product_highlights.v1",
-  "revision": "pretio-highlights-US-20270102T095810Z",
+  "revision": "pretio-highlights-US-20270102T100036Z",
   "schema_version": 1
 }

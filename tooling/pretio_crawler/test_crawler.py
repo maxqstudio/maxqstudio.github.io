@@ -37,6 +37,37 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_whole_natural_exact_own_price_stock_scope(self):
+        from .adapters.us_whole_natural import UsWholeNaturalAdapter, PDP, IMAGE, NAME
+        a = UsWholeNaturalAdapter()
+        prices = ('<div class="price-section price-section--withoutTax non-sale-price--withoutTax" >'
+                  '<span data-product-non-sale-price-without-tax>$5.95</span></div>'
+                  '<div class="price-section price-section--withoutTax price--withoutTax" >'
+                  '<span data-product-price-without-tax>$4.95</span></div>')
+        listing = f'<article data-test="card-4859" data-name="{NAME}"><a href="{PDP}" data-button-type="add-cart">Add</a>{prices}</article>'
+        p = {"@type":"Product","name":NAME,"url":PDP,"gtin14":"00852686051612","brand":{"name":"Shibolim"},
+             "image":[IMAGE],"offers":{"url":PDP,"priceCurrency":"USD","itemCondition":"https://schema.org/NewCondition",
+             "availability":"https://schema.org/InStock","price":"4.95","priceValidUntil":"2028-01-02",
+             "shippingDetails":{"shippingDestination":{"addressCountry":"US"}}}}
+        detail = (f'<section class="productView-details product-data"><h1 class="productView-title">{NAME}</h1>{prices}</section>'
+                  '<input id="form-action-addToCart" value="Add to Cart">'
+                  '<script type="application/ld+json">'+json.dumps(p)+'</script>')
+        parse = lambda l,d: a.parse(l,d,[{"type":"country","country_code":"US"}],"2027-01-02T09:58:00Z")
+        result = parse(listing,detail)
+        self.assertEqual((result.normal_price,result.promo_price,result.pack_count),("5.95","4.95",4))
+        self.assertIsNone(result.valid_until)
+        self.assertIsNone(parse("",detail))
+        self.assertIsNone(parse(listing,detail.replace("InStock","OutOfStock")))
+        self.assertIsNone(parse(listing,detail.replace('value="Add to Cart"','disabled value="Add to Cart"')))
+        for bad in (detail.replace("$5.95","$5.85"),detail.replace(IMAGE,"https://example.com/x.jpg"),
+                    detail.replace('"USD"','"EUR"'),detail.replace('"US"','"CA"')):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+        with self.assertRaises(ValueError):
+            parse(listing.replace('non-sale-price--withoutTax" >', 'non-sale-price--withoutTax" style="display: none;">'),detail)
+
     def test_tienda_porcelana_reviewed_price_image_and_stock(self):
         from .adapters.es_tienda_porcelana import EsTiendaPorcelanaAdapter, PDP, IMAGE, NAME
         a = EsTiendaPorcelanaAdapter()
