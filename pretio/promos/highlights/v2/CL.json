@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "CL",
   "currency": "CLP",
-  "revision": "pretio-highlights-v2-CL-20270102T075404Z",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-highlights-v2-CL-20270102T083145Z",
+  "generated_at": "2027-01-02T08:31:45Z",
   "items": [
     {
       "id": "obs24-santaisabel-cl-1790810",
@@ -467,111 +467,6 @@
           "country": "Chile"
         }
       ]
-    },
-    {
-      "id": "obs24-ohiggins-cl-7732",
-      "catalog_id": "ohiggins-cl-puerto-montt-varas",
-      "retailer": "Supermercado O’Higgins",
-      "product_name": "Arroz Bonanza largo especial grado 2 1 kg",
-      "normal_price": "1090",
-      "promo_price": "890",
-      "currency": "CLP",
-      "image_url": "https://supermercadoohiggins.cl/fotos/productos/7732/7808743600043.webp",
-      "source_url": "https://supermercadoohiggins.cl/arroz-bonanza-l-esc-gr-2-1kg-7732",
-      "observed_at": "2027-01-01T08:27:31Z",
-      "brand": "Bonanza",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-montt",
-          "city": "Puerto Montt"
-        },
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-varas",
-          "city": "Puerto Varas"
-        }
-      ],
-      "barcode": "7808743600043"
-    },
-    {
-      "id": "obs24-ohiggins-cl-7708",
-      "catalog_id": "ohiggins-cl-puerto-montt-varas",
-      "retailer": "Supermercado O’Higgins",
-      "product_name": "Milo Softpack 1 kg",
-      "normal_price": "11390",
-      "promo_price": "8990",
-      "currency": "CLP",
-      "image_url": "https://supermercadoohiggins.cl/fotos/productos/7708/7613030120582.webp",
-      "source_url": "https://supermercadoohiggins.cl/milo-softpack-1-kilo-7708",
-      "observed_at": "2027-01-01T08:27:32Z",
-      "brand": "Milo",
-      "package_size": "1 kg",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-montt",
-          "city": "Puerto Montt"
-        },
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-varas",
-          "city": "Puerto Varas"
-        }
-      ],
-      "barcode": "7613030120582"
-    },
-    {
-      "id": "obs24-ohiggins-cl-35811",
-      "catalog_id": "ohiggins-cl-puerto-montt-varas",
-      "retailer": "Supermercado O’Higgins",
-      "product_name": "Mayonesa Don Juan Clásica 800 g",
-      "normal_price": "2590",
-      "promo_price": "2090",
-      "currency": "CLP",
-      "image_url": "https://supermercadoohiggins.cl/fotos/productos/35811/7802351002701.webp",
-      "source_url": "https://supermercadoohiggins.cl/mayonesa-don-juan-clasica-800-grs-35811",
-      "observed_at": "2027-01-01T08:27:34Z",
-      "brand": "Don Juan",
-      "package_size": "800 g",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-montt",
-          "city": "Puerto Montt"
-        },
-        {
-          "type": "city",
-          "country_code": "CL",
-          "country": "Chile",
-          "province_code": "CL-LL",
-          "province": "Los Lagos",
-          "city_code": "CL-LL:puerto-varas",
-          "city": "Puerto Varas"
-        }
-      ],
-      "barcode": "7802351002701"
     },
     {
       "id": "alvi-cl-nescafe-tradicion-170g-20261125-club",
