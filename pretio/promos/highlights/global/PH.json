@@ -3,55 +3,9 @@
   "schema_version": 2,
   "country": "PH",
   "currency": "PHP",
-  "revision": "pretio-global-PH-369d902eb3ae8f430a436e59",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-PH-34e9d213ec7f93549ec16581",
+  "generated_at": "2027-01-02T08:31:45Z",
   "items": [
-    {
-      "id": "obs24-global-pacific-berbc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S BITTERSWEET CHIPS 350G (Metro Manila online; shipping extra)",
-      "normal_price": "566.00",
-      "promo_price": "350.00",
-      "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsBittersweetChocolatePremiumBakingChips350g.jpg?v=1749527745&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-bittersweet-chips-350gx12?variant=49251776397610",
-      "observed_at": "2027-01-01T08:28:32Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
-        }
-      ]
-    },
-    {
-      "id": "obs24-global-pacific-berdcc350x12a-1",
-      "catalog_id": "global-pacific-ph-metro-manila-promotions",
-      "retailer": "Global Pacific",
-      "product_name": "BERYL'S DARK CHOCOLATE CHUNK 350G (Metro Manila online; shipping extra)",
-      "normal_price": "546.00",
-      "promo_price": "350.00",
-      "currency": "PHP",
-      "image_url": "https://globalpacific.store/cdn/shop/files/BerylsDarkChocolatePremiumBakingChunks350g.jpg?v=1749527736&width=1024",
-      "source_url": "https://globalpacific.store/products/beryls-dark-chocolate-chunk-350gx12?variant=49251811721514",
-      "observed_at": "2027-01-01T08:28:35Z",
-      "brand": "Beryl's",
-      "package_size": "350 g",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "PH",
-          "country": "Philippines",
-          "province_code": "geonames:7521311",
-          "province": "National Capital Region"
-        }
-      ]
-    },
     {
       "id": "obs24-iloilo-ph-258690",
       "catalog_id": "iloilo-supermart-ph-great-deals",
