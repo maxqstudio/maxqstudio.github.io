@@ -152,7 +152,8 @@
     "mandauefoam.ph",
     "www.aredo.ch",
     "www.furnituredirect.com.my",
-    "arumahfurniture.com"
+    "arumahfurniture.com",
+    "bioline.rs"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4641,8 +4642,30 @@
           "country": "Indonesia"
         }
       ]
+    },
+    {
+      "id": "bioline-rs-akcija",
+      "merchant": "Bioline",
+      "publisher": "Bioline",
+      "title": "Bioline — Akcija",
+      "summary": "Official health-food retailer sale listing. Online offers in Serbian dinars; delivery charges depend on order value and weight.",
+      "coverage_type": "national",
+      "coverage_label": "Serbia (online)",
+      "content_type": "webview",
+      "url": "https://bioline.rs/c/zdrava-hrana-akcija/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T16:06:32Z",
+      "status": "active",
+      "sort_order": 1070,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "RS",
+          "country": "Serbia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T145930Z",
+  "catalog_revision": "pretio-catalog-20270102T160632Z",
   "schema_version": 2
 }
