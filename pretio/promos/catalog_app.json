@@ -151,7 +151,8 @@
     "mazmoon.app",
     "mandauefoam.ph",
     "www.aredo.ch",
-    "www.furnituredirect.com.my"
+    "www.furnituredirect.com.my",
+    "arumahfurniture.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4618,8 +4619,30 @@
           "province": "Putrajaya"
         }
       ]
+    },
+    {
+      "id": "arumah-id-promotions",
+      "merchant": "A RUMAH Furniture",
+      "publisher": "A RUMAH Furniture",
+      "title": "A RUMAH Furniture — Promo Pilihan",
+      "summary": "Official promotions page for the Jepara furniture manufacturer. Online prices in IDR; delivery availability and charges depend on the destination and order. Confirm shipping with the retailer.",
+      "coverage_type": "national",
+      "coverage_label": "Indonesia (online; confirm delivery destination)",
+      "content_type": "webview",
+      "url": "https://arumahfurniture.com/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T14:59:30Z",
+      "status": "active",
+      "sort_order": 1069,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "ID",
+          "country": "Indonesia"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T132805Z",
+  "catalog_revision": "pretio-catalog-20270102T145930Z",
   "schema_version": 2
 }
