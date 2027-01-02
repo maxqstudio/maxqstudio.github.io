@@ -1,7 +1,20 @@
 {
   "currency": "CHF",
-  "revision": "pretio-highlights-CH-20270102T075404Z",
+  "revision": "pretio-highlights-CH-20270102T123007Z",
   "items": [
+    {
+      "id": "obs24-aredo-ch-47675",
+      "catalog_id": "aredo-ch-sale",
+      "retailer": "Aredo",
+      "product_name": "Esstisch Saloon 160–200 cm, Eiche Timber Look, Keramik Travertin (online; Versand extra)",
+      "normal_price": "1397.00",
+      "promo_price": "918.00",
+      "currency": "CHF",
+      "image_url": "https://www.aredo.ch/cdn/shop/files/BC_Upload_87b0705b-ef32-4ef2-bafa-fc2c33e52331_1024x1024.jpg?v=1771707929",
+      "source_url": "https://www.aredo.ch/products/esstisch-saloon-160-200cm-ausziehbar-eiche-timber-look-keramikplatte-travertin",
+      "observed_at": "2027-01-02T12:29:37Z",
+      "brand": "Aredo"
+    },
     {
       "id": "lidl-ch-10064252-prosecco-valdobbiadene-docg",
       "catalog_id": "lidl-ch-online-offers",
@@ -162,7 +175,7 @@
       "logo_url": "https://www.lidl.ch/apple-touch-icon.png"
     }
   ],
-  "generated_at": "2027-01-02T07:54:04Z",
+  "generated_at": "2027-01-02T12:30:07Z",
   "country": "CH",
   "schema_version": 1,
   "schema": "pretio.product_highlights.v1"
