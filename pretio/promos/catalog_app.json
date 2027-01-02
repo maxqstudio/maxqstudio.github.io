@@ -142,7 +142,8 @@
     "www.nakistore.in",
     "electrojet.com.py",
     "www.electrojet.com.py",
-    "groszekdt.pl"
+    "groszekdt.pl",
+    "nonpesa.it"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4212,8 +4213,34 @@
           "city": "Dąbrowa Tarnowska"
         }
       ]
+    },
+    {
+      "id": "nonpesa-it-pozzuoli-offerte",
+      "merchant": "NonPesa.it (Supermercati Dok)",
+      "publisher": "Ischia Supermercati S.r.l.",
+      "title": "NonPesa.it — Offerte",
+      "summary": "Offerte ufficiali Supermercati Dok online per Pozzuoli CAP 80078; verifica il CAP. Consegna a domicilio, minimo 30 EUR, costo 5 EUR fino a 75 EUR o 3,50 EUR oltre.",
+      "coverage_type": "national",
+      "coverage_label": "Pozzuoli, CAP 80078 (online)",
+      "content_type": "webview",
+      "url": "https://nonpesa.it/offerte",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-02T04:03:47Z",
+      "sort_order": 1042,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:3181042",
+          "province": "Campania",
+          "city_code": "geonames:3169984",
+          "city": "Pozzuoli"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T023106Z",
+  "catalog_revision": "pretio-catalog-20270102T040347Z",
   "schema_version": 2
 }

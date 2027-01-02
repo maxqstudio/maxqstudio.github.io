@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IT",
   "currency": "EUR",
-  "revision": "pretio-global-IT-58af1077b1903fdac60c0ff3",
-  "generated_at": "2026-12-28T23:01:35Z",
+  "revision": "pretio-global-IT-c9f070ab8dd923876fd58ff3",
+  "generated_at": "2027-01-02T04:03:48Z",
   "items": [
     {
       "id": "conad-it-sardinia-cracker-leggeri-230g-20261229",
@@ -41,6 +41,87 @@
           "city": "Sestu"
         }
       ]
+    },
+    {
+      "id": "nonpesa-it-38025-20270106",
+      "catalog_id": "nonpesa-it-pozzuoli-offerte",
+      "retailer": "NonPesa.it (Supermercati Dok)",
+      "product_name": "Mutti Passata di Pomodoro 800 g (online CAP 80078, min. 30 EUR; consegna extra)",
+      "normal_price": "1.46",
+      "promo_price": "0.99",
+      "currency": "EUR",
+      "image_url": "https://nonpesa.it/public/uploads/prodotti/img/8005110080081_0.jpg",
+      "source_url": "https://nonpesa.it/prodotto/mutti-passata-di-pomodoro-800-g",
+      "observed_at": "2027-01-02T04:03:47Z",
+      "brand": "Mutti",
+      "package_size": "800 g",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:3181042",
+          "province": "Campania",
+          "city_code": "geonames:3169984",
+          "city": "Pozzuoli"
+        }
+      ],
+      "barcode": "8005110080081"
+    },
+    {
+      "id": "nonpesa-it-46464-20270106",
+      "catalog_id": "nonpesa-it-pozzuoli-offerte",
+      "retailer": "NonPesa.it (Supermercati Dok)",
+      "product_name": "Pizzoli Patate a pasta gialla 2 kg (online CAP 80078, min. 30 EUR; consegna extra)",
+      "normal_price": "2.60",
+      "promo_price": "1.99",
+      "currency": "EUR",
+      "image_url": "https://nonpesa.it/public/uploads/prodotti/img/8002411504032_0.jpg",
+      "source_url": "https://nonpesa.it/prodotto/pizzoli-patate-a-pasta-gialla-2-kg",
+      "observed_at": "2027-01-02T04:03:47Z",
+      "brand": "Pizzoli",
+      "package_size": "2 kg",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:3181042",
+          "province": "Campania",
+          "city_code": "geonames:3169984",
+          "city": "Pozzuoli"
+        }
+      ],
+      "barcode": "8002411504032"
+    },
+    {
+      "id": "nonpesa-it-38141-20270106",
+      "catalog_id": "nonpesa-it-pozzuoli-offerte",
+      "retailer": "NonPesa.it (Supermercati Dok)",
+      "product_name": "Valfrutta cannellini 360 g (online CAP 80078, min. 30 EUR; consegna extra)",
+      "normal_price": "1.00",
+      "promo_price": "0.79",
+      "currency": "EUR",
+      "image_url": "https://nonpesa.it/public/uploads/prodotti/img/8001440001390_0.jpg",
+      "source_url": "https://nonpesa.it/prodotto/valfrutta-cannellini-360-g",
+      "observed_at": "2027-01-02T04:03:47Z",
+      "brand": "Valfrutta",
+      "package_size": "360 g",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "IT",
+          "country": "Italy",
+          "province_code": "geonames:3181042",
+          "province": "Campania",
+          "city_code": "geonames:3169984",
+          "city": "Pozzuoli"
+        }
+      ],
+      "barcode": "8001440001390"
     }
   ]
 }
