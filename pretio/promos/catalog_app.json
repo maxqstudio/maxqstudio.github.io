@@ -147,7 +147,8 @@
     "luxurylivingnamibia.com",
     "www.lmtdeg.com",
     "www.tiendaporcelana.es",
-    "www.wholeandnatural.com"
+    "www.wholeandnatural.com",
+    "mazmoon.app"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4438,8 +4439,30 @@
           "country": "United States"
         }
       ]
+    },
+    {
+      "id": "mazmoon-iq-deals",
+      "merchant": "Mazmoon",
+      "publisher": "Mazmoon",
+      "title": "Mazmoon — Deals",
+      "summary": "Official appliance and electronics offers with delivery to every Iraqi governorate. Confirm stock, delivery fee and dealer warranty.",
+      "coverage_type": "national",
+      "coverage_label": "Iraq (online; delivery fees vary)",
+      "content_type": "webview",
+      "url": "https://mazmoon.app/en/deals",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T10:32:42Z",
+      "status": "active",
+      "sort_order": 1065,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T095809Z",
+  "catalog_revision": "pretio-catalog-20270102T103242Z",
   "schema_version": 2
 }
