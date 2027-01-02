@@ -3,29 +3,9 @@
   "schema_version": 2,
   "country": "PY",
   "currency": "PYG",
-  "revision": "pretio-global-PY-b9019f276014bf98b87d6aca",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-PY-836161231f7e3f97da710f3c",
+  "generated_at": "2027-01-02T10:29:55Z",
   "items": [
-    {
-      "id": "obs24-innogar-py-1789",
-      "catalog_id": "innogar-py-ofertas",
-      "retailer": "Innogar",
-      "product_name": "Juego de Comedor Tokyo 6s Off White (contado; IVA incluido; envío según destino)",
-      "normal_price": "5790000",
-      "promo_price": "4998000",
-      "currency": "PYG",
-      "image_url": "https://media.innogar.com.py/f/e51c616274334e1a-1080.webp",
-      "source_url": "https://innogar.com.py/p/juego-de-comedor-tokyo-6s-off-white/",
-      "observed_at": "2027-01-01T11:03:52Z",
-      "brand": "Innogar",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PY",
-          "country": "Paraguay"
-        }
-      ]
-    },
     {
       "id": "obs24-electrojet-py-22836",
       "catalog_id": "electrojet-py-ofertas-del-mes",
@@ -212,6 +192,26 @@
           "province": "Asuncion",
           "city_code": "geonames:3439389",
           "city": "Asunción"
+        }
+      ]
+    },
+    {
+      "id": "obs24-innogar-py-1789",
+      "catalog_id": "innogar-py-ofertas",
+      "retailer": "Innogar",
+      "product_name": "Juego de Comedor Tokyo 6s Off White (contado; IVA incluido; envío según destino)",
+      "normal_price": "5790000",
+      "promo_price": "4998000",
+      "currency": "PYG",
+      "image_url": "https://media.innogar.com.py/f/e51c616274334e1a-1080.webp",
+      "source_url": "https://innogar.com.py/p/juego-de-comedor-tokyo-6s-off-white/",
+      "observed_at": "2027-01-02T10:29:55Z",
+      "brand": "Innogar",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PY",
+          "country": "Paraguay"
         }
       ]
     }

@@ -37,6 +37,36 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_innogar_cash_price_and_identity(self):
+        from html import escape
+        from .adapters.py_innogar import PyInnogarAdapter, PDP, IMAGE, NAME, SLUG
+        a = PyInnogarAdapter()
+        meta = escape(json.dumps({"id":1789,"slug":SLUG,"nombre":NAME,"cod":"AR-4373",
+                  "foto":"f/e51c616274334e1a:webp:1080,720,360","antes":5790000,"precio":4998000}),quote=True)
+        old = '<p class="antes"><span class="sr">Antes </span>Gs. 5.790.000</p>'
+        listing = (f'<article class="tarj con-oferta" data-prod data-id="1789" data-p="{meta}">'
+                   f'<span class="stk ok"></span><a href="/p/{SLUG}/"><img src="{IMAGE}"></a>{old}'
+                   '<p class="precio rebaja"><span class="sr">Ahora </span>Gs. 4.998.000</p></article>')
+        p = {"@type":"Product","name":NAME,"sku":"AR-4373","brand":{"name":"Innogar"},"image":[IMAGE],
+             "offers":{"price":4998000,"priceCurrency":"PYG","url":PDP,"itemCondition":"https://schema.org/NewCondition",
+                       "availability":"https://schema.org/InStock","seller":{"name":"Innogar"}}}
+        detail = (f'<article class="ficha wrap" id="ficha" data-prod data-ficha data-id="1789" data-p="{meta}">'
+                  f'<div class="v v-contado">{old}<p class="grande rebaja">Gs. 4.998.000</p></div>'
+                  '<button class="btn g agregar" type="button" data-accion="agregar">Add</button></article>'
+                  '<script type="application/ld+json">'+json.dumps(p)+'</script>')
+        parse = lambda l,d: a.parse(l,d,[{"type":"country","country_code":"PY"}],"2027-01-02T10:29:55Z")
+        result = parse(listing,detail)
+        self.assertEqual((result.normal_price,result.promo_price),("5790000","4998000"))
+        self.assertIsNone(result.valid_until)
+        self.assertIsNone(parse("",detail))
+        self.assertIsNone(parse(listing,detail.replace("InStock","OutOfStock")))
+        for bad in (detail.replace("4.998.000","600.000"),detail.replace(IMAGE,"https://example.com/x.webp"),
+                    detail.replace('"PYG"','"USD"'),detail.replace('"AR-4373"','"AR-4374"')):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+
     def test_whole_natural_exact_own_price_stock_scope(self):
         from .adapters.us_whole_natural import UsWholeNaturalAdapter, PDP, IMAGE, NAME
         a = UsWholeNaturalAdapter()
