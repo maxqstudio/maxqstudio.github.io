@@ -175,6 +175,42 @@ class CrawlerAdapterTests(unittest.TestCase):
                                detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
             self.assertEqual(discounted.normal_price, "2.99")
 
+    def test_nonpesa_exact_city_products_prices_end_and_stock(self):
+        from datetime import date
+        from tooling.pretio_crawler.adapters.it_nonpesa import ItNonpesaAdapter, REVIEWED, BASE
+        a = ItNonpesaAdapter()
+        location = "<span>Pozzuoli, 80078</span><span>a domicilio</span><a onclick=\"showTimeSlotsModal('0010','home_dely')\"></a>"
+        for sku,(ean,title,brand,size,slug) in REVIEWED.items():
+            url=BASE+"/prodotto/"+slug
+            image=BASE+"/public/uploads/prodotti/img/"+ean+"_0.jpg"
+            listing=(location+f'<div class="pp-{sku} pprod aiz-card-box" data-pid="{sku}">'
+                     '<div class="discount-info">-33% fino al 06/01</div>'
+                     f'<a href="{url}"><img data-src="{image}" alt="{title}"></a>'
+                     '<del class="fw-600 opacity-50 mr-1">€1,46</del><span class="fw-700 text-primary">€0,99</span>'
+                     f'<input name="id" value="{sku}"></div>')
+            detail=(location+f'<meta property="og:title" content="{title} | NonPesa.it - Spesa Online">'
+                    f'<meta property="og:url" content="{url}"><meta property="og:image" content="{image}">'
+                    '<span itemprop="priceCurrency" content="EUR"></span>'
+                    '<del class="fs-20 opacity-60 mr-1"> €1,46 </del>'
+                    '<span itemprop="price" content="€0,99">€0,99</span>'
+                    '<span class="text-primary">fino al 06/01</span><link itemprop="availability" href="https://schema.org/InStock">'
+                    f'<input name="id" value="{sku}">')
+            parse=lambda l,d,t=date(2027,1,2):a.parse(l,d,sku,t,"2027-01-02T04:31:00Z")
+            item=parse(listing,detail)
+            self.assertEqual((item.normal_price,item.promo_price,item.valid_until),("1.46","0.99","2027-01-06"))
+            self.assertEqual(item.locations[0]["city_code"],"geonames:3169984")
+            self.assertEqual(item.barcode,ean)
+            self.assertFalse(item.is_countrywide)
+            self.assertIsNone(parse(listing,detail,date(2027,1,7)))
+            for bad in (detail.replace("InStock","OutOfStock"),detail.replace("0010","0011"),detail.replace("€0,99","€0,98"),
+                        detail.replace("06/01","07/01"),detail.replace(image,"https://other.example/img.jpg"),detail.replace("EUR","USD")):
+                with self.assertRaises(ValueError):
+                    parse(listing,bad)
+            for bad in (listing.replace("Pozzuoli","Roma"),listing.replace(f'data-pid="{sku}"','data-pid="000"'),listing+listing):
+                with self.assertRaises(ValueError):
+                    parse(bad,detail)
+            self.assertIsNone(parse(listing.replace("€1,46","€1,00"),detail.replace("€1,46","€1,00")))
+
     def test_groszekdt_exact_city_mango_date_stock_and_discount(self):
         from tooling.pretio_crawler.adapters.pl_groszekdt import PlGroszekdtAdapter, LISTING, PATH, IMAGE, BASE
         a = PlGroszekdtAdapter()
