@@ -28,6 +28,7 @@ from .pl_uchowanca import PlUchowancaAdapter
 from .pl_wasag import PlWasagAdapter
 from .pl_dht import PlDhtAdapter
 from .pl_gusto import PlGustoAdapter
+from .pl_groszekdt import PlGroszekdtAdapter
 from .pl_magia_kuchni import PlMagiaKuchniAdapter
 from .ro_zed import RoZedAdapter
 from .ro_lorimer import RoLorimerAdapter
@@ -81,6 +82,7 @@ ALL_ADAPTERS = [
     PlWasagAdapter(),
     PlDhtAdapter(),
     PlGustoAdapter(),
+    PlGroszekdtAdapter(),
     PlMagiaKuchniAdapter(),
     RoZedAdapter(),
     RoLorimerAdapter(),

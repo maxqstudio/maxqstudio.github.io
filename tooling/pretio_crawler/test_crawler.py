@@ -175,6 +175,42 @@ class CrawlerAdapterTests(unittest.TestCase):
                                detail.replace('price__inactive">3,49 zł</strong>', 'price__inactive">2,99 zł</strong>'))
             self.assertEqual(discounted.normal_price, "2.99")
 
+    def test_groszekdt_exact_city_mango_date_stock_and_discount(self):
+        from tooling.pretio_crawler.adapters.pl_groszekdt import PlGroszekdtAdapter, LISTING, PATH, IMAGE, BASE
+        a = PlGroszekdtAdapter()
+        listing = (f'<link rel="canonical" href="{LISTING}" /><body class="shop_product_promo shop_product_list">'
+                   '<div data-product-id="9599" class="product product_view-extended s-grid-3 product-main-wrap product_with-lowest-price">'
+                   f'<a href="{PATH}"><span class="productname">MANGO SZT</span></a>'
+                   f'<img data-src="{IMAGE.replace("_500_500/", "_300_300/")}?overlay=1">'
+                   '<p><em>4,99 zł</em></p><p class="price__regular">Cena regularna: <del class="price__inactive">7,99 zł</del></p>'
+                   '<strong class="js__omnibus-price-gross price__inactive">7,99 zł</strong>'
+                   '<form class="basket" action="/pl/basket/add/post" method="post"><span class="unit">szt.</span>'
+                   '<button class="addtobasket btn btn-red" type="submit"></button></form></div>')
+        detail = (f'<meta property="og:title" content="MANGO SZT"><meta property="og:image" content="{BASE+IMAGE}">'
+                  '<em class="main-price color">4,99 zł</em>'
+                  '<p class="price__regular">Cena regularna: <del class="price__inactive">7,99 zł</del></p>'
+                  '<span class="none" itemprop="price"> 4.99 </span>'
+                  '<strong class="js__omnibus-price-gross price__inactive">7,99 zł</strong>'
+                  '<p class="promo-time">Promocja trwa do 6 stycznia 2027</p>'
+                  '<meta itemprop="priceCurrency" content="PLN"><link itemprop="availability" href="https://schema.org/InStock">')
+        parse = lambda l,d: a.parse(l,d,"2027-01-02T03:05:00Z")
+        item = parse(listing, detail)
+        self.assertEqual((item.normal_price,item.promo_price,item.valid_until),("7.99","4.99","2027-01-06"))
+        self.assertEqual(item.locations[0]["city_code"],"geonames:773569")
+        self.assertFalse(item.is_countrywide)
+        self.assertIsNone(parse(listing,detail.replace("6 stycznia","1 stycznia")))
+        self.assertIsNone(parse(listing,detail.replace('<p class="promo-time">Promocja trwa do 6 stycznia 2027</p>',"")).valid_until)
+        for bad in (detail.replace("InStock","OutOfStock"),detail.replace("4.99","4.98"),detail.replace("PLN","EUR"),
+                    detail.replace("6 stycznia","unknown"),detail.replace(BASE+IMAGE,"https://other.example/img.jpg")):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        for bad in (listing.replace(PATH,"/other"),listing.replace("szt.","kg"),listing.replace("9599","9598"),listing+listing):
+            with self.assertRaises(ValueError):
+                parse(bad,detail)
+        for low in ("4,99","4,50","5,01"):
+            self.assertIsNone(parse(listing.replace('price__inactive">7,99 zł</strong>',f'price__inactive">{low} zł</strong>'),
+                                    detail.replace('price__inactive">7,99 zł</strong>',f'price__inactive">{low} zł</strong>')))
+
     def test_dht_explicit_empty_promotions_not_transport_error(self):
         from tooling.pretio_crawler.adapters.pl_dht import PlDhtAdapter, LISTING
         a = PlDhtAdapter()
