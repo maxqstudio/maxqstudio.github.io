@@ -146,7 +146,8 @@
     "nonpesa.it",
     "luxurylivingnamibia.com",
     "www.lmtdeg.com",
-    "www.tiendaporcelana.es"
+    "www.tiendaporcelana.es",
+    "www.wholeandnatural.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4415,8 +4416,30 @@
           "province": "Basque Country"
         }
       ]
+    },
+    {
+      "id": "whole-and-natural-us-deals",
+      "merchant": "Whole And Natural",
+      "publisher": "Whole And Natural",
+      "title": "Whole And Natural — Deals",
+      "summary": "Official online grocery specials; ships to all 50 US states. Confirm stock and shipping fees at retailer.",
+      "coverage_type": "national",
+      "coverage_label": "United States (online; shipping fees may apply)",
+      "content_type": "webview",
+      "url": "https://www.wholeandnatural.com/specials/",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T09:58:09Z",
+      "status": "active",
+      "sort_order": 1055,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "US",
+          "country": "United States"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T073143Z",
+  "catalog_revision": "pretio-catalog-20270102T095809Z",
   "schema_version": 2
 }

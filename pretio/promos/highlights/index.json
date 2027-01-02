@@ -24,8 +24,8 @@
     {
       "code": "US",
       "document_id": "US",
-      "revision": "pretio-highlights-US-20261227T003235Z",
-      "sha256": "ac69b89622ae1d0bfd03c8994c0e47a3c392e191e8c96f4367773c35247de2a8",
+      "revision": "pretio-highlights-US-20270102T095810Z",
+      "sha256": "8538d221193507b5fdf6b9ac2855555011128b8c3c90e9eda071008f4d608293",
       "url": "https://maxqstudio.dev/pretio/promos/highlights/US.json"
     },
     {
@@ -50,7 +50,7 @@
       "url": "https://maxqstudio.dev/pretio/promos/highlights/CH.json"
     }
   ],
-  "revision": "2027-01-02T07:54:04Z",
+  "revision": "2027-01-02T09:58:10Z",
   "schema": "pretio.product_highlights.index.v2",
   "schema_version": 2
 }

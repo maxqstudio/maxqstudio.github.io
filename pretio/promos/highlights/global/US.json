@@ -3,9 +3,31 @@
   "schema_version": 2,
   "country": "US",
   "currency": "USD",
-  "revision": "pretio-global-US-20b79f337d5aabfcfc70880f",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-US-a21c6f0b35c9a28f16e954fd",
+  "generated_at": "2027-01-02T09:58:10Z",
   "items": [
+    {
+      "id": "obs24-whole-and-natural-us-4859",
+      "catalog_id": "whole-and-natural-us-deals",
+      "retailer": "Whole And Natural",
+      "product_name": "Shibolim Salted Caramel Coated Multigrain Chips 4 x 1.14 oz (online; excludes shipping)",
+      "normal_price": "5.95",
+      "promo_price": "4.95",
+      "currency": "USD",
+      "image_url": "https://cdn11.bigcommerce.com/s-cw1rp75/images/stencil/1280x1280/products/4859/12821/BackgroundEraser_20240707_190154679__70834.1798424261.jpg?c=2",
+      "source_url": "https://www.wholeandnatural.com/shibolim-salted-caramel-chocolate-rice-cake-crisps-pack-of-4/",
+      "observed_at": "2027-01-02T09:58:09Z",
+      "brand": "Shibolim",
+      "package_size": "4 x 1.14 oz",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "US",
+          "country": "United States"
+        }
+      ],
+      "pack_count": 4
+    },
     {
       "id": "obs24-micasa-us-4032",
       "catalog_id": "mi-casa-market-us-weekly",
