@@ -2279,11 +2279,11 @@
       "coverage_type": "national",
       "coverage_label": "Myanmar",
       "content_type": "webview",
-      "url": "https://www.oceansupercenter.com.mm/promotion?lang=en",
+      "url": "https://www.oceansupercenter.com.mm/promotion",
       "source_type": "official_retailer",
       "valid_from": null,
       "valid_until": null,
-      "last_verified_at": "2026-11-12T09:33:19+08:00",
+      "last_verified_at": "2026-12-31T02:58:00Z",
       "status": "active",
       "sort_order": 770,
       "locations": [
