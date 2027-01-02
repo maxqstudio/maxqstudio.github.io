@@ -3056,3 +3056,51 @@ class ArumahAdapterTests(unittest.TestCase):
         for detail in [page(variations=[dict(v,sku="wrong")]),page(variations=[dict(v,display_regular_price=3300000)]),page(variations=[v,v]),page(dict(p,image="https://other.example/img.jpg")),page(dict(p,offers=[dict(offer,price="1975000")])),page().replace("<b>Indonesia</b>","<b>Other</b>"),page().replace("Rp1.974.000","Rp1.975.000")]:
             with self.assertRaises(ValueError):
                 a.parse(listing,detail,*args)
+
+
+class BiolineAdapterTests(unittest.TestCase):
+    def test_reviewed_sale_dates_and_source_identity(self):
+        from datetime import date
+        from .adapters.rs_bioline import RsBiolineAdapter,BASE,REVIEWED
+        a=RsBiolineAdapter()
+        for sku,(ident,slug,name,filename,brand,size) in REVIEWED.items():
+            pdp=BASE+"/p/"+slug+"/"; image=BASE+"/wp-content/uploads/"+filename
+            price='<del aria-hidden="true"><bdi>250,00&nbsp;rsd</bdi></del><ins aria-hidden="true"><bdi>229,99&nbsp;rsd</bdi></ins>'
+            listing=f'<div class="product-grid-item instock sale purchasable product-type-simple product_cat-zdrava-hrana-akcija" data-id="{ident}"><a href="{pdp}" data-product_sku="{sku}">{name}</a><span class="price">{price}</span></div>'
+            o={"url":pdp,"priceCurrency":"RSD","price":"229.99","seller":{"name":"Bioline","url":BASE},
+                "availability":"https://schema.org/InStock","priceValidUntil":"2027-01-06",
+                "priceSpecification":[{"@type":"UnitPriceSpecification","priceCurrency":"RSD","price":"229.99","validThrough":"2027-01-06"},
+                    {"@type":"UnitPriceSpecification","priceCurrency":"RSD","price":"250.00","priceType":"https://schema.org/ListPrice"}]}
+            p={"@type":"Product","name":name,"url":pdp,"sku":sku,"image":image,"brand":{"name":brand},"offers":[o]}
+            def page(obj):
+                return '<script type="application/ld+json">'+json.dumps({"@graph":[obj]})+'</script>'+f'<p class="price">{price}</p><button type="submit" name="add-to-cart" value="{ident}" class="single_add_to_cart_button button alt">Dodaj u korpu</button>'
+            loc=[{"type":"country","country_code":"RS","country":"Serbia"}]
+            args=(sku,loc,date(2027,1,2),"2027-01-02T16:30:00Z")
+            row=a.parse(listing,page(p),*args)
+            self.assertEqual((row.id,row.normal_price,row.promo_price,row.valid_until,row.locations),("bioline-rs-"+sku,"250.00","229.99","2027-01-06",loc))
+            self.assertIsNone(a.parse("",page(p),*args))
+            self.assertIsNone(a.parse(listing,page(p),sku,loc,date(2027,1,7),args[-1]))
+            self.assertIsNone(a.parse(listing,page(dict(p,offers=[dict(o,availability="https://schema.org/OutOfStock")])),*args))
+            for bad in [dict(o,priceValidUntil="2027-01-07"),dict(o,price="229.98"),dict(o,priceSpecification=[o["priceSpecification"][0],dict(o["priceSpecification"][1],priceType="MSRP")]),dict(o,seller={"name":"Other","url":BASE})]:
+                with self.assertRaises(ValueError):
+                    a.parse(listing,page(dict(p,offers=[bad])),*args)
+            with self.assertRaises(ValueError):
+                a.parse(listing,page(dict(p,image="https://other.example/photo.jpg")),*args)
+
+    def test_missing_listing_preserves_dated_prior_without_refresh(self):
+        from datetime import date
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from .adapters.rs_bioline import RsBiolineAdapter,LISTING
+        from .models import CrawledOffer
+        a=RsBiolineAdapter()
+        loc=[{"type":"country","country_code":"RS","country":"Serbia"}]
+        prior=CrawledOffer(id="bioline-rs-9138",catalog_id=a.catalog_id,retailer=a.retailer,country="RS",product_name="Review",normal_price="5",promo_price="4",currency="RSD",image_url="https://bioline.rs/example.webp",source_url="https://bioline.rs/p/example/",observed_at="2027-01-01T12:00:00Z",valid_until="2027-01-03",locations=loc)
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp); g=root/"pretio/promos/highlights/global"; g.mkdir(parents=True)
+            (g/"RS.json").write_text(json.dumps({"items":[prior.to_v2_dict()]}))
+            (root/"pretio/promos/catalog_app.json").write_text(json.dumps({"items":[{"id":a.catalog_id,"url":LISTING,"locations":loc}]}))
+            with patch("tooling.pretio_crawler.adapters.rs_bioline.canonical_country_location",return_value=loc),patch("tooling.pretio_crawler.adapters.rs_bioline._get",return_value="pouzdanu dostavu širom zemlje"),patch("tooling.pretio_crawler.adapters.rs_bioline.sleep"):
+                self.assertEqual(a.fetch(root,date(2027,1,2)),[prior])
+                self.assertEqual(a.fetch(root,date(2027,1,4)),[])
