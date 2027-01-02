@@ -149,7 +149,8 @@
     "www.tiendaporcelana.es",
     "www.wholeandnatural.com",
     "mazmoon.app",
-    "mandauefoam.ph"
+    "mandauefoam.ph",
+    "www.aredo.ch"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4486,8 +4487,30 @@
           "province": "National Capital Region"
         }
       ]
+    },
+    {
+      "id": "aredo-ch-sale",
+      "merchant": "Aredo",
+      "publisher": "Aredo GmbH",
+      "title": "Aredo — Sale",
+      "summary": "Official discounted furniture and home accessories; delivery throughout Switzerland, shipping and stock vary.",
+      "coverage_type": "national",
+      "coverage_label": "Switzerland (online)",
+      "content_type": "webview",
+      "url": "https://www.aredo.ch/collections/sale",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T12:29:37Z",
+      "status": "active",
+      "sort_order": 1067,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "CH",
+          "country": "Switzerland"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T112814Z",
+  "catalog_revision": "pretio-catalog-20270102T122937Z",
   "schema_version": 2
 }
