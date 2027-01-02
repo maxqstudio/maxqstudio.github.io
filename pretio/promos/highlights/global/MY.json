@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "MY",
   "currency": "MYR",
-  "revision": "pretio-global-MY-bec86796e3cf47682cca3f4d",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-MY-ef0bd9b23dce91445ebc003c",
+  "generated_at": "2027-01-02T13:28:40Z",
   "items": [
     {
       "id": "aeon-my-hr2562-00-maluri-20261221",
@@ -270,6 +270,218 @@
           "province": "Penang",
           "city_code": "geonames:1735102",
           "city": "Bayan Lepas"
+        }
+      ]
+    },
+    {
+      "id": "obs24-furniture-direct-my-211775",
+      "catalog_id": "furniture-direct-my-peninsular-clearance",
+      "retailer": "Furniture Direct",
+      "product_name": "HOGAN 1 Drawer Bedside Table - White (online; self-assembly; delivery extra)",
+      "normal_price": "132.00",
+      "promo_price": "65.00",
+      "currency": "MYR",
+      "image_url": "https://www.furnituredirect.com.my/wp-content/uploads/2026/10/HOGAN-BEDSIDE-2.jpg",
+      "source_url": "https://www.furnituredirect.com.my/product/hogan-1-drawer-bedside-table-white/",
+      "observed_at": "2027-01-02T13:28:05Z",
+      "brand": "ELVINA HOME",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733035",
+          "province": "Melaka"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733036",
+          "province": "Terengganu"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733037",
+          "province": "Selangor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733040",
+          "province": "Perlis"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733041",
+          "province": "Perak"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733042",
+          "province": "Pahang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733043",
+          "province": "Negeri Sembilan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733044",
+          "province": "Kelantan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733046",
+          "province": "Kuala Lumpur"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733048",
+          "province": "Kedah"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733049",
+          "province": "Johor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1996552",
+          "province": "Putrajaya"
+        }
+      ]
+    },
+    {
+      "id": "obs24-furniture-direct-my-213085",
+      "catalog_id": "furniture-direct-my-peninsular-clearance",
+      "retailer": "Furniture Direct",
+      "product_name": "MYER 29-inch Swivel Bar Chair - Black (one chair; online; delivery extra; photo illustrative)",
+      "normal_price": "204.00",
+      "promo_price": "115.00",
+      "currency": "MYR",
+      "image_url": "https://www.furnituredirect.com.my/wp-content/uploads/2026/10/MYER-STOOL-6.jpg",
+      "source_url": "https://www.furnituredirect.com.my/product/myer-29-swivel-bar-chair-black/",
+      "observed_at": "2027-01-02T13:28:05Z",
+      "brand": "NEXT",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733035",
+          "province": "Melaka"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733036",
+          "province": "Terengganu"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733037",
+          "province": "Selangor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733040",
+          "province": "Perlis"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733041",
+          "province": "Perak"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733042",
+          "province": "Pahang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733043",
+          "province": "Negeri Sembilan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733044",
+          "province": "Kelantan"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733046",
+          "province": "Kuala Lumpur"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733047",
+          "province": "Penang"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733048",
+          "province": "Kedah"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1733049",
+          "province": "Johor"
+        },
+        {
+          "type": "province",
+          "country_code": "MY",
+          "country": "Malaysia",
+          "province_code": "geonames:1996552",
+          "province": "Putrajaya"
         }
       ]
     }
