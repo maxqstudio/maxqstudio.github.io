@@ -37,6 +37,40 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_aredo_exact_product_price_and_swiss_shipping(self):
+        from .adapters.ch_aredo import ChAredoAdapter, SLUG, NAME, PDP, IMAGE
+        a = ChAredoAdapter()
+        prices = ('<div class="price__compare-at visible" data-price-compare-container>'
+                  '<span class="visually-hidden">Ursprünglicher Preis</span>'
+                  '<span class="money price__compare-at--single" data-price-compare>CHF 1,397.00</span></div>'
+                  '<div class="price__current price__current--on-sale" data-price-container>'
+                  '<span class="visually-hidden">Aktueller Preis</span><span class="money" data-price>CHF 918.00</span></div>')
+        listing = (f'<div class="productgrid--item sale" data-product-item data-product-quickshop-url="/collections/sale/products/{SLUG}">'
+                   +prices+f'<h3 class="productitem--title"><a href="/collections/sale/products/{SLUG}" data-product-page-link>{NAME}</a></h3></div>')
+        p = {"@type":"Product","name":NAME,"sku":"47675","image":IMAGE,"brand":{"name":"Aredo"},
+             "offers":{"url":PDP+"?variant=53908185809225","priceCurrency":"CHF","price":918,
+                       "availability":"http://schema.org/InStock","itemCondition":"http://schema.org/NewCondition",
+                       "seller":{"name":"Aredo"},"shippingDetails":{"shippingDestination":{"addressCountry":"CH"}}}}
+        detail = ('<script type="application/ld+json">'+json.dumps(p)+'</script>'
+                  +'<div class="price product__price ">'+prices+'</div>'
+                  +'<button type="submit" data-product-atc><span class="atc-button--text">Zum Warenkorb hinzufügen</span></button>'
+                  +'zzgl. <a href="/pages/versandinformationen">Versandkosten</a>')
+        loc = canonical_country_location(REPO_ROOT,"CH")
+        parse = lambda l,d:a.parse(l,d,loc,"2027-01-02T13:00:00Z")
+        result = parse(listing,detail)
+        self.assertEqual((result.normal_price,result.promo_price),("1397.00","918.00"))
+        self.assertTrue(result.is_countrywide)
+        self.assertIsNone(result.valid_until)
+        self.assertIsNone(parse("",detail))
+        self.assertIsNone(parse(listing,detail.replace("InStock","OutOfStock")))
+        for bad in (detail.replace("CHF 918.00","CHF 919.00"),detail.replace(IMAGE,"https://example.com/x.jpg"),
+                    detail.replace('"CHF"','"EUR"'),detail.replace('"CH"','"DE"'),
+                    detail.replace('"47675"','"47676"'),detail.replace("data-product-atc","disabled data-product-atc")):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+
     def test_mandaue_foam_exact_variant_price_and_regional_stock(self):
         from .adapters.ph_mandaue_foam import PhMandaueFoamAdapter, BASE, SLUG, NAME, PDP, IMAGE, VARIANT
         a = PhMandaueFoamAdapter()
