@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IQ",
   "currency": "IQD",
-  "revision": "pretio-global-IQ-d28beef5799a91399b2cc5e2",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-IQ-9dc9406f7e03b7dc624408b6",
+  "generated_at": "2027-01-02T10:32:42Z",
   "items": [
     {
       "id": "obs24-home1raq-iq-cmwahuj5b00076nhiulpxnajn",
@@ -17,6 +17,46 @@
       "image_url": "https://czumsdewnyvlryvcwrfa.supabase.co/storage/v1/object/public/products/products/b17cb38e-b180-439e-b7db-e0c6b683ba86.webp",
       "source_url": "https://www.home1raq.com/p/cmwahuj5b00076nhiulpxnajn",
       "observed_at": "2027-01-02T07:48:56Z",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
+    },
+    {
+      "id": "obs24-mazmoon-iq-enzo-en1117",
+      "catalog_id": "mazmoon-iq-deals",
+      "retailer": "Mazmoon",
+      "product_name": "ENZO EN1117 Waxing machine, White (online; excludes delivery; photo illustrative)",
+      "normal_price": "25000",
+      "promo_price": "15000",
+      "currency": "IQD",
+      "image_url": "https://pub-c310d85336014ecdb01133e1611411b3.r2.dev/dev-jum3a/products/enzo-en1117/1.jpg",
+      "source_url": "https://mazmoon.app/en/p/enzo-en1117",
+      "observed_at": "2027-01-02T10:32:42Z",
+      "brand": "ENZO",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "IQ",
+          "country": "Iraq"
+        }
+      ]
+    },
+    {
+      "id": "obs24-mazmoon-iq-midea-s8",
+      "catalog_id": "mazmoon-iq-deals",
+      "retailer": "Mazmoon",
+      "product_name": "Midea S8+ Robot Vacuum with Station (online; excludes delivery; photo illustrative)",
+      "normal_price": "695000",
+      "promo_price": "399000",
+      "currency": "IQD",
+      "image_url": "https://pub-c310d85336014ecdb01133e1611411b3.r2.dev/dev-jum3a/products/midea-s8/1.jpg",
+      "source_url": "https://mazmoon.app/en/p/midea-s8",
+      "observed_at": "2027-01-02T10:32:42Z",
+      "brand": "MIDEA",
       "locations": [
         {
           "type": "country",
