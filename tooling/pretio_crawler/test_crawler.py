@@ -37,6 +37,38 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_lmtd_egypt_exact_grey_variant(self):
+        from tooling.pretio_crawler.adapters.eg_lmtd import EgLmtdAdapter, URL, IMAGE, BASE, VARIANT_ID
+        a = EgLmtdAdapter()
+        listing = (f'<li data-hook="product-list-grid-item"><div data-slug="bubble-pots"><a href="{URL}">'
+                   '<p data-hook="product-item-name">Bubble Pots</p>'
+                   '<span data-hook="product-item-price-before-discount" data-wix-original-price="EGP 650.00">EGP 650.00</span>'
+                   '<span data-hook="product-item-price-to-pay" data-wix-price="EGP 520.00">EGP 520.00</span></a></div></li>')
+        product = {"@type": "Product", "name": "Bubble Pots", "description": "18cm by 16cm",
+                   "image": [{"contentUrl": IMAGE}], "offers": {"url": URL, "priceCurrency": "EGP", "price": "520",
+                    "availability": "https://schema.org/InStock", "seller": {"@type": "Organization",
+                    "name": "LMTD EG", "sameAs": BASE}}}
+        row = {"id": VARIANT_ID, "optionsSelections": [4], "isVisible": True, "availableForPreOrder": False,
+               "isTrackingInventory": True, "hasDiscount": True, "price": 650, "comparePrice": 520,
+               "inventory": {"status": "in_stock", "quantity": 1}}
+        options = [{"title": "Color", "selections": [{"id": 4, "key": "Grey", "description": "Grey"}]}]
+        detail = ('<script type="application/ld+json">' + json.dumps(product) + '</script>'
+                  '<span data-hook="formatted-secondary-price" data-wix-original-price="EGP 650.00">EGP 650.00</span>'
+                  '<span data-hook="formatted-primary-price" data-wix-price="EGP 520.00">EGP 520.00</span>'
+                  '<script>' + json.dumps({"options": options, "productItems": [row]}, separators=(",", ":")) + '</script>')
+        parse = lambda l, d: a.parse(l, d, "2027-01-02T07:01:00Z")
+        item = parse(listing, detail)
+        self.assertEqual((item.normal_price, item.promo_price, item.variant), ("650.00", "520.00", "Grey"))
+        self.assertIsNone(item.valid_until)
+        self.assertTrue(item.is_countrywide)
+        for bad in (detail.replace('"quantity":1', '"quantity":0'), detail.replace('"Grey"', '"Blue"'),
+                    detail.replace('"price":650', '"price":660'), detail.replace(IMAGE, 'https://other.example/photo.jpg'),
+                    detail.replace('"priceCurrency": "EGP"', '"priceCurrency": "USD"')):
+            with self.assertRaises(ValueError):
+                parse(listing, bad)
+        with self.assertRaises(ValueError):
+            parse(listing + listing, detail)
+
     def test_lidl_de_exact_national_online_offer(self):
         from html import escape
         from tooling.pretio_crawler.adapters.de_lidl import DeLidlAdapter, REVIEWED, BASE

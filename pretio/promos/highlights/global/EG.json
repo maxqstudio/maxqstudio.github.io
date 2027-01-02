@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "EG",
   "currency": "EGP",
-  "revision": "pretio-global-EG-b39669313ebb1ea848a4593d",
-  "generated_at": "2027-01-02T07:01:17Z",
+  "revision": "pretio-global-EG-738556fe240cc9efa93abd78",
+  "generated_at": "2027-01-02T07:04:02Z",
   "items": [
     {
       "catalog_id": "spinneys-eg-weekly-deals",
@@ -146,7 +146,7 @@
       "currency": "EGP",
       "image_url": "https://static.wixstatic.com/media/fa78fe_b720a709a2374de9a8eb57950eb7b73d~mv2.jpg/v1/fit/w_500,h_500,q_90/file.jpg",
       "source_url": "https://www.lmtdeg.com/product-page/bubble-pots",
-      "observed_at": "2027-01-02T07:01:04Z",
+      "observed_at": "2027-01-02T07:04:00Z",
       "locations": [
         {
           "type": "country",
