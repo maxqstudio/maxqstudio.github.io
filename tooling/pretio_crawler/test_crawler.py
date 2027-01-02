@@ -37,6 +37,35 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_mazmoon_exact_listing_pdp_scope_and_stock(self):
+        from .adapters.iq_mazmoon import IqMazmoonAdapter, REVIEWED, BASE, CDN
+        a=IqMazmoonAdapter(); row=REVIEWED[0]
+        slug,name,sku,brand=row
+        u=BASE+"/en/p/"+slug;im=CDN+slug+"/1.jpg"
+        listing=(f'<article data-mz-product="id"><a href="/en/p/{slug}">{name}</a>'
+                 '<span class="text-[15px] truncate font-extrabold leading-tight text-primary">15,000 IQD</span>'
+                 '<span class="text-xs truncate leading-snug text-muted line-through decoration-muted/70">25,000 IQD</span></article>')
+        p={"@type":"Product","name":name,"sku":sku,"url":u,"brand":{"name":brand},"image":[im],
+           "offers":{"url":u,"priceCurrency":"IQD","price":15000,"priceSpecification":{"priceCurrency":"IQD",
+             "priceType":"https://schema.org/StrikethroughPrice","price":25000},
+             "itemCondition":"https://schema.org/NewCondition","availability":"https://schema.org/InStock",
+             "seller":{"@id":BASE+"/#store"},"shippingDetails":{"shippingDestination":{"addressCountry":"IQ"}}}}
+        detail=(f'<p>Model : {sku} ● In stock 15,000 IQD 25,000 IQD</p><button>Add to cart</button><button>Buy now</button>'
+                '<script type="application/ld+json">'+json.dumps(p)+'</script>')
+        parse=lambda l,d:a.parse(l,d,row,[{"type":"country","country_code":"IQ"}],"2027-01-02T11:00:19Z")
+        r=parse(listing,detail)
+        self.assertEqual((r.normal_price,r.promo_price),("25000","15000"))
+        self.assertIsNone(r.valid_until)
+        self.assertIsNone(parse("",detail))
+        self.assertIsNone(parse(listing,detail.replace("InStock","OutOfStock")))
+        for bad in (detail.replace("15,000 IQD","19,000 IQD"),detail.replace(im,"https://example.com/f.jpg"),
+                    detail.replace('"IQD"','"USD"'),detail.replace('"IQ"','"US"'),
+                    detail.replace("StrikethroughPrice","ListPrice")):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+
     def test_innogar_cash_price_and_identity(self):
         from html import escape
         from .adapters.py_innogar import PyInnogarAdapter, PDP, IMAGE, NAME, SLUG
