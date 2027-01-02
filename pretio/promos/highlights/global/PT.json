@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "PT",
   "currency": "EUR",
-  "revision": "pretio-global-PT-4d6b97595b9b7e37c892fabc",
-  "generated_at": "2027-01-01T23:31:57Z",
+  "revision": "pretio-global-PT-3ec48e0b64835219f0a6ba77",
+  "generated_at": "2027-01-02T00:45:53Z",
   "items": [
     {
       "id": "lidl-pt-11036284-20261228",
@@ -293,33 +293,6 @@
           "province": "Lisbon",
           "city_code": "geonames:2271772",
           "city": "Amadora"
-        }
-      ]
-    },
-    {
-      "id": "continente-pt-9067633",
-      "catalog_id": "continente-pt-country",
-      "retailer": "Continente",
-      "product_name": "Requeijão Tradicional Plantury 180 g (online, 1500-392 Lisboa; mínimo de compra)",
-      "normal_price": "4.99",
-      "promo_price": "3.99",
-      "currency": "EUR",
-      "image_url": "https://www.continente.pt/dw/image/v2/BDVS_PRD/on/demandware.static/-/Sites-col-master-catalog/default/dw0740a238/images/col/906/9067633-frente.png?sw=2000&sh=2000",
-      "source_url": "https://www.continente.pt/produto/requeijao-tradicional-plantury-9067633.html",
-      "observed_at": "2026-12-28T23:37:16Z",
-      "brand": "Plantury",
-      "package_size": "180 g",
-      "valid_from": "2026-12-18",
-      "valid_until": "2027-01-01",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PT",
-          "country": "Portugal",
-          "province_code": "geonames:2267056",
-          "province": "Lisbon",
-          "city_code": "geonames:2267057",
-          "city": "Lisbon"
         }
       ]
     },
