@@ -148,7 +148,8 @@
     "www.lmtdeg.com",
     "www.tiendaporcelana.es",
     "www.wholeandnatural.com",
-    "mazmoon.app"
+    "mazmoon.app",
+    "mandauefoam.ph"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4461,8 +4462,32 @@
           "country": "Iraq"
         }
       ]
+    },
+    {
+      "id": "mandaue-foam-ph-metro-manila-sale",
+      "merchant": "Mandaue Foam",
+      "publisher": "Mandaue Foam Industries, Inc.",
+      "title": "Mandaue Foam — Sale",
+      "summary": "Official furniture and home offers. Metro Manila online stock checked; delivery charge and item availability may vary.",
+      "coverage_type": "national",
+      "coverage_label": "Metro Manila (online)",
+      "content_type": "webview",
+      "url": "https://mandauefoam.ph/collections/sale",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T11:28:14Z",
+      "status": "active",
+      "sort_order": 1066,
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "PH",
+          "country": "Philippines",
+          "province_code": "geonames:7521311",
+          "province": "National Capital Region"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T103242Z",
+  "catalog_revision": "pretio-catalog-20270102T112814Z",
   "schema_version": 2
 }
