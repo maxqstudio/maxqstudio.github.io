@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "IQ",
   "currency": "IQD",
-  "revision": "pretio-global-IQ-9dc9406f7e03b7dc624408b6",
-  "generated_at": "2027-01-02T10:32:42Z",
+  "revision": "pretio-global-IQ-947c8a8a08712fecf220d925",
+  "generated_at": "2027-01-02T11:00:19Z",
   "items": [
     {
       "id": "obs24-home1raq-iq-cmwahuj5b00076nhiulpxnajn",
@@ -35,7 +35,7 @@
       "currency": "IQD",
       "image_url": "https://pub-c310d85336014ecdb01133e1611411b3.r2.dev/dev-jum3a/products/enzo-en1117/1.jpg",
       "source_url": "https://mazmoon.app/en/p/enzo-en1117",
-      "observed_at": "2027-01-02T10:32:42Z",
+      "observed_at": "2027-01-02T11:00:19Z",
       "brand": "ENZO",
       "locations": [
         {
@@ -55,7 +55,7 @@
       "currency": "IQD",
       "image_url": "https://pub-c310d85336014ecdb01133e1611411b3.r2.dev/dev-jum3a/products/midea-s8/1.jpg",
       "source_url": "https://mazmoon.app/en/p/midea-s8",
-      "observed_at": "2027-01-02T10:32:42Z",
+      "observed_at": "2027-01-02T11:00:19Z",
       "brand": "MIDEA",
       "locations": [
         {

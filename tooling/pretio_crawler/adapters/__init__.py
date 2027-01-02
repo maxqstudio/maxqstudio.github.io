@@ -15,6 +15,7 @@ from .my_cyk_penang import MyCykPenangAdapter
 from .my_exhealth import MyExHealthAdapter
 from .mm_myzaay import MmMyzaayAdapter
 from .iq_home1raq import IqHome1raqAdapter
+from .iq_mazmoon import IqMazmoonAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
 from .py_electrojet import PyElectrojetAdapter
@@ -75,6 +76,7 @@ ALL_ADAPTERS = [
     MyExHealthAdapter(),
     MmMyzaayAdapter(),
     IqHome1raqAdapter(),
+    IqMazmoonAdapter(),
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
     PyElectrojetAdapter(),
