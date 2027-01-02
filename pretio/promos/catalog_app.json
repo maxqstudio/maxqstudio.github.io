@@ -145,7 +145,8 @@
     "groszekdt.pl",
     "nonpesa.it",
     "luxurylivingnamibia.com",
-    "www.lmtdeg.com"
+    "www.lmtdeg.com",
+    "www.tiendaporcelana.es"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4285,8 +4286,137 @@
           "country": "Egypt"
         }
       ]
+    },
+    {
+      "id": "tienda-porcelana-es-ofertas",
+      "merchant": "Tienda de la Porcelana",
+      "publisher": "Tienda de la Porcelana",
+      "title": "Tienda de la Porcelana — Ofertas y descuentos",
+      "summary": "Official tableware offers for mainland Spain and the Balearic Islands. Delivery time and fees depend on factory stock and address.",
+      "coverage_type": "national",
+      "coverage_label": "Mainland Spain and Balearic Islands (online; confirm stock and delivery)",
+      "content_type": "webview",
+      "url": "https://www.tiendaporcelana.es/ofertas-y-descuentos-tiendaporcelana-vajillas-porcelana.html",
+      "source_type": "official_retailer",
+      "last_verified_at": "2027-01-02T07:31:43Z",
+      "status": "active",
+      "sort_order": 1045,
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2513413",
+          "province": "Murcia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2521383",
+          "province": "Balearic Islands"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593109",
+          "province": "Andalusia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593111",
+          "province": "Castille-La Mancha"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593112",
+          "province": "Extremadura"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593113",
+          "province": "Valencia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3114710",
+          "province": "Asturias"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3115609",
+          "province": "Navarre"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3117732",
+          "province": "Madrid"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336897",
+          "province": "La Rioja"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336898",
+          "province": "Cantabria"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336899",
+          "province": "Aragon"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336900",
+          "province": "Castille and León"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336901",
+          "province": "Catalonia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336902",
+          "province": "Galicia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336903",
+          "province": "Basque Country"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T070104Z",
+  "catalog_revision": "pretio-catalog-20270102T073143Z",
   "schema_version": 2
 }
