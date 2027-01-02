@@ -141,7 +141,8 @@
     "media.innogar.com.py",
     "www.nakistore.in",
     "electrojet.com.py",
-    "www.electrojet.com.py"
+    "www.electrojet.com.py",
+    "groszekdt.pl"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4185,8 +4186,34 @@
           "country": "Paraguay"
         }
       ]
+    },
+    {
+      "id": "groszekdt-pl-dabrowa-tarnowska-promotions",
+      "merchant": "Groszek DT",
+      "publisher": "F.H. SMOLIK S.C.",
+      "title": "Groszek DT — Promocje",
+      "summary": "Aktualne promocje sklepu internetowego Groszek w Dąbrowie Tarnowskiej. Zamówienie min. 50 PLN; dostawa płatna lub odbiór osobisty.",
+      "coverage_type": "national",
+      "coverage_label": "Dąbrowa Tarnowska (online)",
+      "content_type": "webview",
+      "url": "https://groszekdt.pl/pl/promotions",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-02T02:31:06Z",
+      "sort_order": 1041,
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858786",
+          "province": "Lesser Poland",
+          "city_code": "geonames:773569",
+          "city": "Dąbrowa Tarnowska"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270101T160613Z",
+  "catalog_revision": "pretio-catalog-20270102T023106Z",
   "schema_version": 2
 }
