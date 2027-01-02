@@ -144,7 +144,8 @@
     "www.electrojet.com.py",
     "groszekdt.pl",
     "nonpesa.it",
-    "luxurylivingnamibia.com"
+    "luxurylivingnamibia.com",
+    "www.lmtdeg.com"
   ],
   "location_contract": {
     "no_catalog_message": "No catalog yet in this location",
@@ -4262,8 +4263,30 @@
           "country": "Namibia"
         }
       ]
+    },
+    {
+      "id": "lmtd-eg-sale",
+      "merchant": "LMTD EG",
+      "publisher": "LMTD EG",
+      "title": "LMTD EG — Sale",
+      "summary": "Official ceramic and home decor sale; online delivery within Egypt, verify available variants and delivery fees.",
+      "coverage_type": "national",
+      "coverage_label": "Egypt (online; check delivery)",
+      "content_type": "webview",
+      "url": "https://www.lmtdeg.com/sale",
+      "source_type": "official_retailer",
+      "status": "active",
+      "last_verified_at": "2027-01-02T07:01:04Z",
+      "sort_order": 1044,
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "EG",
+          "country": "Egypt"
+        }
+      ]
     }
   ],
-  "catalog_revision": "pretio-catalog-20270102T045920Z",
+  "catalog_revision": "pretio-catalog-20270102T070104Z",
   "schema_version": 2
 }
