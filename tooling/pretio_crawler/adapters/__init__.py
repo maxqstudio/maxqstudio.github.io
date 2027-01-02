@@ -18,6 +18,7 @@ from .iq_home1raq import IqHome1raqAdapter
 from .tr_lezzetkapimda import TrLezzetkapimdaAdapter
 from .py_farmacenter import PyFarmacenterAdapter
 from .py_electrojet import PyElectrojetAdapter
+from .py_innogar import PyInnogarAdapter
 from .ph_iloilo import PhIloiloAdapter
 from .pt_continente import PtContinenteAdapter
 from .ph_southstar import PhSouthstarAdapter
@@ -77,6 +78,7 @@ ALL_ADAPTERS = [
     TrLezzetkapimdaAdapter(),
     PyFarmacenterAdapter(),
     PyElectrojetAdapter(),
+    PyInnogarAdapter(),
     PhIloiloAdapter(),
     PtContinenteAdapter(),
     PhSouthstarAdapter(),
