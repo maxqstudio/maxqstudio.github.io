@@ -3,8 +3,8 @@
   "schema_version": 2,
   "country": "ZA",
   "currency": "ZAR",
-  "revision": "pretio-highlights-v2-ZA-20270101T205922Z",
-  "generated_at": "2027-01-01T20:59:22Z",
+  "revision": "pretio-highlights-v2-ZA-20270102T075404Z",
+  "generated_at": "2027-01-02T07:54:04Z",
   "items": [
     {
       "id": "obs24-exclusively-food-za-cookies-milk",
@@ -16,7 +16,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2021/05/BEACON-COOKIES-N-MILK-SLAB-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/beacon-cookies-n-milk-slab-80g/",
-      "observed_at": "2027-01-01T20:58:18Z",
+      "observed_at": "2027-01-02T07:53:02Z",
       "package_size": "80 g",
       "valid_from": "2026-12-21",
       "valid_until": "2027-01-03",
@@ -51,7 +51,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/BEACON-FOREST-FRUIT-AND-NUT-SLAB-80g-01.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-38/",
-      "observed_at": "2027-01-01T20:58:18Z",
+      "observed_at": "2027-01-02T07:53:02Z",
       "package_size": "80 g",
       "valid_from": "2026-12-21",
       "valid_until": "2027-01-03",
@@ -86,7 +86,7 @@
       "currency": "ZAR",
       "image_url": "https://exclusivelyfood.co.za/wp-content/uploads/2020/04/Beacon-Hazel-Heaven-80g.jpg",
       "source_url": "https://exclusivelyfood.co.za/product/product-39/",
-      "observed_at": "2027-01-01T20:58:18Z",
+      "observed_at": "2027-01-02T07:53:02Z",
       "package_size": "80 g",
       "valid_from": "2026-12-21",
       "valid_until": "2027-01-03",
@@ -121,7 +121,7 @@
       "currency": "ZAR",
       "image_url": "https://looters.co.za/wp-content/uploads/2026/06/Koo-Mixed-Vegetables-In-Brine.webp",
       "source_url": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
-      "observed_at": "2027-01-01T20:58:31Z",
+      "observed_at": "2027-01-02T07:53:15Z",
       "package_size": "410 g",
       "locations": [
         {
@@ -141,7 +141,7 @@
       "currency": "ZAR",
       "image_url": "https://looters.co.za/wp-content/uploads/2026/11/Dilmah-Premium-Ceylon-Tea.webp",
       "source_url": "https://looters.co.za/products/dilmah-premium-ceylon-tea/",
-      "observed_at": "2027-01-01T20:58:36Z",
+      "observed_at": "2027-01-02T07:53:20Z",
       "package_size": "200 g",
       "locations": [
         {

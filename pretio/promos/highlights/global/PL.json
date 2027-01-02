@@ -3,98 +3,9 @@
   "schema_version": 2,
   "country": "PL",
   "currency": "PLN",
-  "revision": "pretio-global-PL-155d5f8506bc7eb1a98b26bb",
-  "generated_at": "2027-01-02T03:34:25Z",
+  "revision": "pretio-global-PL-d32d7799516553e41968d969",
+  "generated_at": "2027-01-02T07:54:04Z",
   "items": [
-    {
-      "id": "obs24-uchowanca-pl-42487",
-      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
-      "retailer": "Euro Sklep u Chowańca",
-      "product_name": "Dr. Gerard Pryncykostka white cream wafers 110 g (online, Bielsko-Biała; 30-day low 5.99 PLN)",
-      "normal_price": "5.99",
-      "promo_price": "4.59",
-      "currency": "PLN",
-      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_38167_500_500/zdjecie_glowne.jpg",
-      "source_url": "https://sklep.uchowanca.pl/pl/p/Dr.-Gerard-Pryncykostka-wafelki-z-kremem-white-110-g/42487",
-      "observed_at": "2027-01-01T20:56:08Z",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:3337497",
-          "province": "Silesia",
-          "city_code": "geonames:3103402",
-          "city": "Bielsko-Biala"
-        }
-      ]
-    },
-    {
-      "id": "obs24-wasag-pl-246",
-      "catalog_id": "wasag-pl-online-promotions",
-      "retailer": "Wasąg",
-      "product_name": "Boczek wędzony EKO ok. 1 kg (online; do 10 dni; cena wg wagi)",
-      "normal_price": "89.70",
-      "promo_price": "71.76",
-      "currency": "PLN",
-      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1603_500_500/Boczek-wedzony-EKO-ok.-1-kg---1.jpg",
-      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-EKO-ok.-1-kg/246",
-      "observed_at": "2027-01-01T20:56:14Z",
-      "brand": "Wasąg",
-      "package_size": "ok. 1 kg",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "obs24-wasag-pl-360",
-      "catalog_id": "wasag-pl-online-promotions",
-      "retailer": "Wasąg",
-      "product_name": "Boczek wędzony EKO ok. 350 g (online; do 10 dni; cena wg wagi)",
-      "normal_price": "31.40",
-      "promo_price": "25.12",
-      "currency": "PLN",
-      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1602_500_500/Boczek-wedzony-eko-ok.-0%2C35-kg---1.jpg",
-      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-eko-ok.-350-g/360",
-      "observed_at": "2027-01-01T20:56:19Z",
-      "brand": "Wasąg",
-      "package_size": "ok. 350 g",
-      "locations": [
-        {
-          "type": "country",
-          "country_code": "PL",
-          "country": "Poland"
-        }
-      ]
-    },
-    {
-      "id": "obs24-groszekdt-pl-9599",
-      "catalog_id": "groszekdt-pl-dabrowa-tarnowska-promotions",
-      "retailer": "Groszek DT",
-      "product_name": "Mango (1 szt.; online, min. zamówienie 50 PLN; dostawa dodatkowo)",
-      "normal_price": "7.99",
-      "promo_price": "4.99",
-      "currency": "PLN",
-      "image_url": "https://groszekdt.pl/environment/cache/images/productGfx_9511_500_500/mango-szt.jpg",
-      "source_url": "https://groszekdt.pl/pl/p/MANGO-SZT/9599",
-      "observed_at": "2027-01-02T03:05:00Z",
-      "valid_until": "2027-01-06",
-      "locations": [
-        {
-          "type": "city",
-          "country_code": "PL",
-          "country": "Poland",
-          "province_code": "geonames:858786",
-          "province": "Lesser Poland",
-          "city_code": "geonames:773569",
-          "city": "Dąbrowa Tarnowska"
-        }
-      ]
-    },
     {
       "id": "auchan-pl-00454181-20270102",
       "catalog_id": "auchan-pl-warsaw-promotions",
@@ -122,6 +33,95 @@
         }
       ],
       "barcode": "5999086450180"
+    },
+    {
+      "id": "obs24-uchowanca-pl-42487",
+      "catalog_id": "euro-sklep-uchowanca-pl-bielsko-promotions",
+      "retailer": "Euro Sklep u Chowańca",
+      "product_name": "Dr. Gerard Pryncykostka white cream wafers 110 g (online, Bielsko-Biała; 30-day low 5.99 PLN)",
+      "normal_price": "5.99",
+      "promo_price": "4.59",
+      "currency": "PLN",
+      "image_url": "https://sklep.uchowanca.pl/environment/cache/images/productGfx_38167_500_500/zdjecie_glowne.jpg",
+      "source_url": "https://sklep.uchowanca.pl/pl/p/Dr.-Gerard-Pryncykostka-wafelki-z-kremem-white-110-g/42487",
+      "observed_at": "2027-01-02T07:50:03Z",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:3337497",
+          "province": "Silesia",
+          "city_code": "geonames:3103402",
+          "city": "Bielsko-Biala"
+        }
+      ]
+    },
+    {
+      "id": "obs24-wasag-pl-246",
+      "catalog_id": "wasag-pl-online-promotions",
+      "retailer": "Wasąg",
+      "product_name": "Boczek wędzony EKO ok. 1 kg (online; do 10 dni; cena wg wagi)",
+      "normal_price": "89.70",
+      "promo_price": "71.76",
+      "currency": "PLN",
+      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1603_500_500/Boczek-wedzony-EKO-ok.-1-kg---1.jpg",
+      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-EKO-ok.-1-kg/246",
+      "observed_at": "2027-01-02T07:50:09Z",
+      "brand": "Wasąg",
+      "package_size": "ok. 1 kg",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-wasag-pl-360",
+      "catalog_id": "wasag-pl-online-promotions",
+      "retailer": "Wasąg",
+      "product_name": "Boczek wędzony EKO ok. 350 g (online; do 10 dni; cena wg wagi)",
+      "normal_price": "31.40",
+      "promo_price": "25.12",
+      "currency": "PLN",
+      "image_url": "https://wedliny-ekologiczne.pl/environment/cache/images/productGfx_1602_500_500/Boczek-wedzony-eko-ok.-0%2C35-kg---1.jpg",
+      "source_url": "https://wedliny-ekologiczne.pl/pl/p/Boczek-wedzony-eko-ok.-350-g/360",
+      "observed_at": "2027-01-02T07:50:13Z",
+      "brand": "Wasąg",
+      "package_size": "ok. 350 g",
+      "locations": [
+        {
+          "type": "country",
+          "country_code": "PL",
+          "country": "Poland"
+        }
+      ]
+    },
+    {
+      "id": "obs24-groszekdt-pl-9599",
+      "catalog_id": "groszekdt-pl-dabrowa-tarnowska-promotions",
+      "retailer": "Groszek DT",
+      "product_name": "Mango (1 szt.; online, min. zamówienie 50 PLN; dostawa dodatkowo)",
+      "normal_price": "7.99",
+      "promo_price": "4.99",
+      "currency": "PLN",
+      "image_url": "https://groszekdt.pl/environment/cache/images/productGfx_9511_500_500/mango-szt.jpg",
+      "source_url": "https://groszekdt.pl/pl/p/MANGO-SZT/9599",
+      "observed_at": "2027-01-02T07:50:24Z",
+      "valid_until": "2027-01-06",
+      "locations": [
+        {
+          "type": "city",
+          "country_code": "PL",
+          "country": "Poland",
+          "province_code": "geonames:858786",
+          "province": "Lesser Poland",
+          "city_code": "geonames:773569",
+          "city": "Dąbrowa Tarnowska"
+        }
+      ]
     }
   ]
 }
