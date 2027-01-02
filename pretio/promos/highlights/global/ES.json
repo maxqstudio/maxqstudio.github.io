@@ -3,137 +3,9 @@
   "schema_version": 2,
   "country": "ES",
   "currency": "EUR",
-  "revision": "pretio-global-ES-bc4ab0315f071d00bc6c8dec",
-  "generated_at": "2027-01-02T07:54:04Z",
+  "revision": "pretio-global-ES-b8f7c2a5b5821c9ca43d6d8a",
+  "generated_at": "2027-01-02T08:33:25Z",
   "items": [
-    {
-      "id": "obs24-tienda-porcelana-es-ornament-18",
-      "catalog_id": "tienda-porcelana-es-ofertas",
-      "retailer": "Tienda de la Porcelana",
-      "product_name": "Vajilla 18 piezas Vista Alegre ORNAMENT (online; confirm factory stock and delivery)",
-      "normal_price": "608.00",
-      "promo_price": "430.46",
-      "currency": "EUR",
-      "image_url": "https://www.tiendaporcelana.es/pub/media/catalog/product/cache/e573b859fea7eaa1d5ca8a06d4b4d9f6/o/r/ornament-vista-alegre-vajilla-18-piezas-gr.jpg",
-      "source_url": "https://www.tiendaporcelana.es/ornament-vajilla-set-18piezas-vista-alegre-porcelana-estilo-moderno.html",
-      "observed_at": "2027-01-02T07:30:29Z",
-      "brand": "Vista Alegre",
-      "locations": [
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2513413",
-          "province": "Murcia"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2521383",
-          "province": "Balearic Islands"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2593109",
-          "province": "Andalusia"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2593111",
-          "province": "Castille-La Mancha"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2593112",
-          "province": "Extremadura"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:2593113",
-          "province": "Valencia"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3114710",
-          "province": "Asturias"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3115609",
-          "province": "Navarre"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3117732",
-          "province": "Madrid"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336897",
-          "province": "La Rioja"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336898",
-          "province": "Cantabria"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336899",
-          "province": "Aragon"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336900",
-          "province": "Castille and León"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336901",
-          "province": "Catalonia"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336902",
-          "province": "Galicia"
-        },
-        {
-          "type": "province",
-          "country_code": "ES",
-          "country": "Spain",
-          "province_code": "geonames:3336903",
-          "province": "Basque Country"
-        }
-      ],
-      "pack_count": 18
-    },
     {
       "id": "obs24-bioshi-es-98927",
       "catalog_id": "bioshi-es-ofertas",
@@ -361,6 +233,134 @@
           "country": "Spain"
         }
       ]
+    },
+    {
+      "id": "obs24-tienda-porcelana-es-ornament-18",
+      "catalog_id": "tienda-porcelana-es-ofertas",
+      "retailer": "Tienda de la Porcelana",
+      "product_name": "Vajilla 18 piezas Vista Alegre ORNAMENT (online; confirm factory stock and delivery)",
+      "normal_price": "608.00",
+      "promo_price": "430.46",
+      "currency": "EUR",
+      "image_url": "https://www.tiendaporcelana.es/pub/media/catalog/product/cache/e573b859fea7eaa1d5ca8a06d4b4d9f6/o/r/ornament-vista-alegre-vajilla-18-piezas-gr.jpg",
+      "source_url": "https://www.tiendaporcelana.es/ornament-vajilla-set-18piezas-vista-alegre-porcelana-estilo-moderno.html",
+      "observed_at": "2027-01-02T08:33:20Z",
+      "brand": "Vista Alegre",
+      "locations": [
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2513413",
+          "province": "Murcia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2521383",
+          "province": "Balearic Islands"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593109",
+          "province": "Andalusia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593111",
+          "province": "Castille-La Mancha"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593112",
+          "province": "Extremadura"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:2593113",
+          "province": "Valencia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3114710",
+          "province": "Asturias"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3115609",
+          "province": "Navarre"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3117732",
+          "province": "Madrid"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336897",
+          "province": "La Rioja"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336898",
+          "province": "Cantabria"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336899",
+          "province": "Aragon"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336900",
+          "province": "Castille and León"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336901",
+          "province": "Catalonia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336902",
+          "province": "Galicia"
+        },
+        {
+          "type": "province",
+          "country_code": "ES",
+          "country": "Spain",
+          "province_code": "geonames:3336903",
+          "province": "Basque Country"
+        }
+      ],
+      "pack_count": 18
     }
   ]
 }

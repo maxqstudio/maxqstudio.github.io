@@ -37,6 +37,26 @@ class CrawlerAdapterTests(unittest.TestCase):
         self.assertFalse(held & active)
         self.assertTrue({"ph_iloilo", "py_electrojet", "iq_home1raq"} <= active)
 
+    def test_tienda_porcelana_reviewed_price_image_and_stock(self):
+        from .adapters.es_tienda_porcelana import EsTiendaPorcelanaAdapter, PDP, IMAGE, NAME
+        a = EsTiendaPorcelanaAdapter()
+        prices = ('<span class="price-label">Precio especial</span><span id="product-price-1127" data-price-amount="430.46" data-price-type="finalPrice"><span class="price">430,46 €</span></span>'
+                  '<span class="price-label">Precio habitual</span><span id="old-price-1127" data-price-amount="608" data-price-type="oldPrice"><span class="price">608,00 €</span></span>')
+        listing = f'<li class="item product product-item"><a href="{PDP}">{NAME}</a>{prices}</li>'
+        p = {"@type": "Product", "name": NAME, "sku": NAME, "image": IMAGE, "brand": {"name": "Vista Alegre"},
+             "offers": {"url": PDP, "priceCurrency": "EUR", "price": "430.46", "availability": "https://schema.org/InStock"}}
+        detail = ('<div class="price-box price-final_price" data-role="priceBox" data-product-id="1127">'+prices+'</div>'
+                  '<button id="product-addtocart-button"></button><script type="application/ld+json">'+json.dumps(p)+'</script>')
+        parse = lambda l,d: a.parse(l,d,[{"type":"province"}],"2027-01-02T08:30:00Z")
+        self.assertEqual((parse(listing,detail).normal_price,parse(listing,detail).promo_price),("608.00","430.46"))
+        for bad in (detail.replace("430,46","430,45"),detail.replace(IMAGE,"https://example.com/x.jpg"),detail.replace('"EUR"','"USD"')):
+            with self.assertRaises(ValueError):
+                parse(listing,bad)
+        self.assertIsNone(parse(listing,detail.replace("InStock","OutOfStock")))
+        self.assertIsNone(parse(listing,detail.replace('id="product-addtocart-button"','disabled id="product-addtocart-button"')))
+        with self.assertRaises(ValueError):
+            parse(listing+listing,detail)
+
     def test_continente_rotating_listing_linked_brand_fallback(self):
         from .adapters.pt_continente import BASE, BRAND_LISTING, discover_candidates
         sku = "8585600"
